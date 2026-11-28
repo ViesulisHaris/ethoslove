@@ -2117,3 +2117,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
 | 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
 | 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |

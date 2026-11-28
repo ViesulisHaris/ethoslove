@@ -1,0 +1,142 @@
+{
+  "slug": "birthday-letter-to-best-friend",
+  "keyword": "birthday letter to best friend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace \"12:00 their time\" with midnight, since 12:00 reads as noon to US and UK readers. Polish: mixed favourite/Favorite spelling, a greeting-card last line in the far-away sample, a vaguer sign-off."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All product claims verified against the code. Fixes: \"two letters\" for a three-letter nickname, 12:00 to midnight, UK-only \"basket\" and \"in hospital\". Spanish: \"hacer caso\" misused, a translated-sounding h2 and h3, \"desde seis horas por detrás\", a muddled \"para cuando\" in the last FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The other results are lists of 50 to 70 generic wishes or one stranger's open letter, while this gives the method, a way to find the details, five letters and the timing, on one page that isn't padded."
+        }
+      ],
+      "applied": [
+        "12:00 -> \"Time it for their midnight\"",
+        "\"in two letters\" -> \"in one word\"",
+        "basket -> \"open in a tab all week\"",
+        "\"in hospital\" -> \"in the hospital\"",
+        "ES: \"Odias que te hagan caso\" -> \"Como no te gustan los numeritos\"",
+        "ES h2 -> \"Ejemplos de cartas de cumpleaños para tu mejor amiga\"",
+        "ES h3 -> \"Para una mejor amiga que vive lejos\"",
+        "ES: \"desde seis horas por detrás\" -> \"desde aquí, donde todavía son seis horas menos\"",
+        "ES FAQ: \"para cuando\" -> \"deja de escribir cuando\"",
+        "Polish taken to head off fixes: \"built the same way\" -> \"on the same bones\" (ES \"con el mismo esqueleto\"); mail -> \"If it has to travel\"; \"cancelled\" -> \"called off\" and \"favourite person\" -> \"my person\" (US/UK spelling); ES \"una vez\", \"frase\" for \"línea\", \"Divide la carta en cinco partes\", dropped \"el correo es lento\" to match the English"
+      ],
+      "rejected": [
+        "Reader polish to drop the /gifts link: the playbook asks for /gifts with the words \"digital gifts\" when the reader is choosing a gift"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fix confirmed. A five-part method, phone prompts to dig up the details, five specific sample letters and the midnight timing, with the product placed late and honestly: a page you could act on tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes confirmed, but two English changes weren't carried into the Spanish: \"en dos letras\" (now \"en una sola palabra\") and the basket line (now the open tab). Polish: \"old word\" in the chat tip, the Spanish Gen Z answer missing the English reason."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Five full sample letters, a method for finding the details and a length table, where the top pages give lists of generic wishes or a single open letter; the FAQ answers all four People also ask questions word for word."
+        }
+      ],
+      "applied": [
+        "ES: \"en dos letras\" -> \"en una sola palabra\"",
+        "ES: basket line -> \"Llevo toda la semana con los vuelos de abril abiertos en una pestaña\"",
+        "Polish taken to head off fixes: \"an old word\" -> \"a common word\"; ES Gen Z answer gets the English reason (\"porque casi nadie la manda\")"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a reader who needs a letter this week the five-part shape, a phone-search routine for finding the memory, five sample letters in different situations, a length table and midnight timing, where the top results offer a generic template and a list of quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round 2 fixes confirmed; every product claim checks against the code, the {note} line is true both ways, and the Spanish reads as written in Spain, line for line the same post. Polish only (\"Baja en la galería\", \"lo bastante corta\", \"Lee una versión corta\"), kept out of the post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top pages are sample lists or wish listicles with no method for finding what to say; this gives the method, five varied letters, a length table and answers all four People also ask questions, under headings that use the searched phrases."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish left out of the post (RUBRIC step 4): ES \"Baja en la galería hasta\", ES \"Lo bastante corta... lo bastante larga\", ES \"Lee una versión corta\", an optional FAQ for the heart-touching variant, an optional male-friend sample, dropping \"usually in lowercase\""
+      ]
+    }
+  ]
+}
