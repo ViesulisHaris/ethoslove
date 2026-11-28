@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-11-28: quality-time-love-language, Spanish side aimed at "tiempo de calidad en pareja"; why it matters and the 7-7-7 rule answered
+- **Page:** /es/blog/quality-time-love-language (and /blog, for the new section and FAQs)
+- **Why:** Second run of a Saturday (no weekly job). The first open backlog item, the Spanish side of every
+  post, named this post next. Its Spanish keyword "tiempo de calidad lenguaje del amor" gets 10 a month in
+  Spain; DataForSEO (Spain): "tiempo de calidad" 260, KD 0; "tiempo en pareja" 210; "tiempo de calidad en
+  pareja" 70, KD 0; "tiempo de calidad significado" 40; "que es tiempo de calidad" 30. Search Console (28 days,
+  brand left out): 17 Spanish impressions, no clicks, "tiempo de calidad" 15 at 27.3 and "tiempo de calidad en
+  pareja ejemplos" 2 at 6.0. Spain's page one for both phrases is a relationships blog on the value of quality
+  time, a "3 beneficios" page, forum threads and social posts, with psychology clinics cited in the AI
+  overview. People also ask: "¿Qué es pasar tiempo de calidad?" and "¿Qué es la regla 7 7 7 para parejas?",
+  neither with a FAQ of its own (the breakup and "darse un tiempo" questions want something else).
+- **What changed:** Spanish keyword "tiempo de calidad en pareja"; title "Tiempo de calidad en pareja: qué es,
+  ejemplos e ideas"; description, lead ("Pasar tiempo de calidad en pareja significa…"), the first h2 and the
+  examples h2 to match. A new section in both languages, "Why quality time matters in a relationship" / "Por
+  qué es importante el tiempo de calidad en pareja"; the first FAQ now asks what quality time is (and keeps
+  "is it a love language"); a 7-7-7 rule FAQ in both languages; the five-languages FAQ links the hub
+  (the-5-love-languages). `updated` 2026-11-28.
+- **Panel:** 10/10/10 after 4 rounds. Round 1 asked for a clearer Spanish lead, the why-it-matters answer and
+  the what-is question (the FAQ was at the test's six, so one went into the body and one replaced a question);
+  round 2 for its own heading and no "Why it matters:" label; round 3 for "pidió" in place of "preguntó"
+  (`docs/blog/reviews/refresh/quality-time-love-language-2026-11-28.json`)
+- **Cost:** $0.04 (Spain keyword ideas and overview for 15 phrases, two Spain SERPs with People also ask);
+  balance $37.62
+- **Check on:** 2026-12-15 whether "tiempo de calidad" (27.3) moves up for /es/blog/quality-time-love-language
+  and whether "tiempo de calidad en pareja" shows
+
 ## 2026-11-28: long-distance-relationship-games, Spanish side aimed at "juegos para parejas a distancia"; a FAQ on games over text
 - **Page:** /es/blog/long-distance-relationship-games (and /blog, for the FAQ)
 - **Why:** First run of a Saturday (no weekly job; the ranks are two days old). The first open backlog item

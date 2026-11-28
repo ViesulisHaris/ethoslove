@@ -113,6 +113,11 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     "preguntas de verdad o reto" gets 720. Next: quality-time-love-language ("tiempo de calidad en
     pareja"), then fortune-cookie-messages' Spanish ("frases para galletas de la fortuna", 42 impressions
     at 7.8; not before 28 Nov).
+  - 2026-11-28 (second run): quality-time-love-language done (Spanish keyword now "tiempo de calidad en
+    pareja", 70, KD 0, with "tiempo de calidad" 260 in the title's words; a why-it-matters section and a 7-7-7
+    FAQ in both languages). Next: fortune-cookie-messages' Spanish ("frases para galletas de la fortuna": 136
+    Spanish impressions at about 7 in 28 days, 6 clicks; free from 28 Nov), then
+    cute-things-to-say-to-your-girlfriend ("cosas bonitas para decirle a tu novia", 260).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 
