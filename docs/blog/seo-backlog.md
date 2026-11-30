@@ -68,9 +68,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
 - [x] (2026-11-14) **virtual-date-ideas-long-distance** aimed at "virtual date ideas for long distance couples" (70
   a month). People search "date ideas for long distance" (5,400) and "virtual date ideas" (1,600, UK
   140). Get both top 10s, then aim the title, description and headings at them.
-- [ ] **virtual-date-ideas-long-distance, Spanish** (not before 28 Nov): "juegos para parejas a
+- [x] (2026-11-28) **virtual-date-ideas-long-distance, Spanish** (not before 28 Nov): "juegos para parejas a
   distancia" is Spain's biggest phrase near this post (110 a month, KD 0) and the post already answers
   it (the two-phone games, the games FAQ). Work it into a Spanish heading or the games FAQ question.
+  - 2026-11-28: done on long-distance-relationship-games instead. That post (24 Nov) is about games
+    and now owns the phrase, so aiming the date post at it would repeat another post's search. Its
+    Spanish keyword is now "juegos para parejas a distancia" (110, KD 0; it was "juegos para jugar a
+    distancia con tu pareja", 30). The date post's own Spanish phrases are all small in Spain:
+    "citas virtuales" 70 at KD 50 (dating apps), and every "citas/ideas/planes a distancia" phrase 10
+    or less. Leave its Spanish as it is.
 - [x] (2026-11-14) **fortune-cookie-messages** (published 13 Nov) aims at "funny fortune cookie messages" (390).
   The head, "fortune cookie messages", gets 1,900 (UK 320): aim the title and description at it and
   keep the funny ones as a section. Link to it from the related posts.
@@ -107,6 +113,11 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     "preguntas de verdad o reto" gets 720. Next: quality-time-love-language ("tiempo de calidad en
     pareja"), then fortune-cookie-messages' Spanish ("frases para galletas de la fortuna", 42 impressions
     at 7.8; not before 28 Nov).
+  - 2026-11-28 (second run): quality-time-love-language done (Spanish keyword now "tiempo de calidad en
+    pareja", 70, KD 0, with "tiempo de calidad" 260 in the title's words; a why-it-matters section and a 7-7-7
+    FAQ in both languages). Next: fortune-cookie-messages' Spanish ("frases para galletas de la fortuna": 136
+    Spanish impressions at about 7 in 28 days, 6 clicks; free from 28 Nov), then
+    cute-things-to-say-to-your-girlfriend ("cosas bonitas para decirle a tu novia", 260).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 
@@ -183,6 +194,11 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   27 Nov): a line under "Gifts for the distance", next to the long distance relationship gifts line
   ("gifts for him, by what he's into"), in both languages ("Regalos para tu novio a distancia"). The
   blog hub, virtual-date-ideas-long-distance, links it already.
+- [ ] **Long distance group: link /blog/long-distance-gifts-for-girlfriend from /long-distance**
+  (the hub, TOPIC-GROUPS.md rule 3; "long distance gifts for girlfriend" 590, KD 0, published
+  28 Nov): a line under "Gifts for the distance", next to the boyfriend line ("gifts for her, and
+  what you can't post abroad"), in both languages ("Regalos para tu novia a distancia"). The blog
+  hub, virtual-date-ideas-long-distance, links it already.
 - [ ] **Love letters group: link /blog/paragraphs-for-him from /templates/the-letter**
   (the hub, TOPIC-GROUPS.md rule 3; "paragraphs for him" 1,900, KD 0, published 18 Nov): a line
   beside the template's ideas, in both languages ("Textos para tu novio"). The blog hub,

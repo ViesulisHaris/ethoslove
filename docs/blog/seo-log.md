@@ -2086,3 +2086,56 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-11-27T16:42Z | dataforseo_labs/google/keyword_ideas/live | 0.0192 | seo: physical-touch es ideas |
 | 2026-11-27T16:42Z | serp/google/organic/live/advanced | 0.002 | seo: physical-touch es serp |
 | 2026-11-27T16:42Z | serp/google/organic/live/advanced | 0.002 | seo: physical-touch es serp |
+| 2026-11-27T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | on_page/content_parsing/live | 0.00015 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | on_page/content_parsing/live | 0.00015 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:19Z | on_page/content_parsing/live | 0.00015 | blog: questions-to-ask-your-wife |
+| 2026-11-27T18:20Z | on_page/content_parsing/live | 0.00015 | blog: questions-to-ask-your-wife |
+| 2026-11-28T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01356 | seo: virtual-date-ideas-long-distance es |
+| 2026-11-28T04:42Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | seo: virtual-date-ideas-long-distance es |
+| 2026-11-28T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: long-distance-relationship-games es |
+| 2026-11-28T04:43Z | serp/google/organic/live/advanced | 0.002 | seo: long-distance-relationship-games |
+| 2026-11-28T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:19Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:20Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T06:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-gifts-for-girlfriend |
+| 2026-11-28T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:18Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T10:19Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-an-anniversary-card |
+| 2026-11-28T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T14:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-letter-to-best-friend |
+| 2026-11-28T16:42Z | dataforseo_labs/google/keyword_ideas/live | 0.0192 | seo: quality-time-love-language es |
+| 2026-11-28T16:42Z | serp/google/organic/live/advanced | 0.002 | seo: quality-time-love-language es |
+| 2026-11-28T16:43Z | serp/google/organic/live/advanced | 0.002 | seo: quality-time-love-language es |
+| 2026-11-28T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: quality-time-love-language es |
+| 2026-11-28T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-message-for-girlfriend |
+| 2026-11-28T18:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-message-for-girlfriend |

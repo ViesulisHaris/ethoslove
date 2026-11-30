@@ -79,7 +79,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to say at midnight" },
         {
           type: "p",
-          text: "Keep it short. He's tired and you've just sung at him. Save the long version for the card: our guide on [what to write in your boyfriend's birthday card](/blog/what-to-write-in-boyfriends-birthday-card) has that covered.",
+          text: "Keep it short. He's tired and you've just sung at him. Save the long version for the card: our guide on [what to write in your boyfriend's birthday card](/blog/what-to-write-in-boyfriends-birthday-card) has that covered. Planning one for a girlfriend? Here are [birthday messages for your girlfriend](/blog/birthday-message-for-girlfriend), sorted by how long you've been together.",
         },
         {
           type: "quote",
@@ -211,7 +211,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué decirle a medianoche" },
         {
           type: "p",
-          text: "Que sea corto. Está cansado y le acabas de cantar. Guarda la versión larga para la tarjeta: nuestra guía sobre [qué escribir en la tarjeta de cumpleaños de tu novio](/blog/what-to-write-in-boyfriends-birthday-card) te ayuda con eso.",
+          text: "Que sea corto. Está cansado y le acabas de cantar. Guarda la versión larga para la tarjeta: nuestra guía sobre [qué escribir en la tarjeta de cumpleaños de tu novio](/blog/what-to-write-in-boyfriends-birthday-card) te ayuda con eso. ¿La sorpresa de medianoche es para tu novia? Aquí tienes [mensajes de cumpleaños para tu novia](/blog/birthday-message-for-girlfriend), según el tiempo que lleváis juntos.",
         },
         {
           type: "quote",
