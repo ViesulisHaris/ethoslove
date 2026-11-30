@@ -3,6 +3,60 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-11-28: quality-time-love-language, Spanish side aimed at "tiempo de calidad en pareja"; why it matters and the 7-7-7 rule answered
+- **Page:** /es/blog/quality-time-love-language (and /blog, for the new section and FAQs)
+- **Why:** Second run of a Saturday (no weekly job). The first open backlog item, the Spanish side of every
+  post, named this post next. Its Spanish keyword "tiempo de calidad lenguaje del amor" gets 10 a month in
+  Spain; DataForSEO (Spain): "tiempo de calidad" 260, KD 0; "tiempo en pareja" 210; "tiempo de calidad en
+  pareja" 70, KD 0; "tiempo de calidad significado" 40; "que es tiempo de calidad" 30. Search Console (28 days,
+  brand left out): 17 Spanish impressions, no clicks, "tiempo de calidad" 15 at 27.3 and "tiempo de calidad en
+  pareja ejemplos" 2 at 6.0. Spain's page one for both phrases is a relationships blog on the value of quality
+  time, a "3 beneficios" page, forum threads and social posts, with psychology clinics cited in the AI
+  overview. People also ask: "¿Qué es pasar tiempo de calidad?" and "¿Qué es la regla 7 7 7 para parejas?",
+  neither with a FAQ of its own (the breakup and "darse un tiempo" questions want something else).
+- **What changed:** Spanish keyword "tiempo de calidad en pareja"; title "Tiempo de calidad en pareja: qué es,
+  ejemplos e ideas"; description, lead ("Pasar tiempo de calidad en pareja significa…"), the first h2 and the
+  examples h2 to match. A new section in both languages, "Why quality time matters in a relationship" / "Por
+  qué es importante el tiempo de calidad en pareja"; the first FAQ now asks what quality time is (and keeps
+  "is it a love language"); a 7-7-7 rule FAQ in both languages; the five-languages FAQ links the hub
+  (the-5-love-languages). `updated` 2026-11-28.
+- **Panel:** 10/10/10 after 4 rounds. Round 1 asked for a clearer Spanish lead, the why-it-matters answer and
+  the what-is question (the FAQ was at the test's six, so one went into the body and one replaced a question);
+  round 2 for its own heading and no "Why it matters:" label; round 3 for "pidió" in place of "preguntó"
+  (`docs/blog/reviews/refresh/quality-time-love-language-2026-11-28.json`)
+- **Cost:** $0.04 (Spain keyword ideas and overview for 15 phrases, two Spain SERPs with People also ask);
+  balance $37.62
+- **Check on:** 2026-12-15 whether "tiempo de calidad" (27.3) moves up for /es/blog/quality-time-love-language
+  and whether "tiempo de calidad en pareja" shows
+
+## 2026-11-28: long-distance-relationship-games, Spanish side aimed at "juegos para parejas a distancia"; a FAQ on games over text
+- **Page:** /es/blog/long-distance-relationship-games (and /blog, for the FAQ)
+- **Why:** First run of a Saturday (no weekly job; the ranks are two days old). The first open backlog item
+  was "virtual-date-ideas-long-distance, Spanish": work "juegos para parejas a distancia" (110 a month in
+  Spain, KD 0) into that post. Since 24 Nov, though, long-distance-relationship-games covers that phrase,
+  so the date post would have repeated another post's search. The phrase went to the games post instead,
+  whose Spanish keyword "juegos para jugar a distancia con tu pareja" gets 30. The date post's own Spanish
+  phrases are all small in Spain ("citas virtuales" 70 at KD 50, which is dating apps; every
+  "citas/ideas/planes a distancia" phrase 10 or less), so its Spanish stays as it is. Spain's page one for
+  the phrase is Etsy printables, Reddit threads, app listicles and "Juegos para parejas: por chat, a
+  distancia y en casa". People also ask in Spain: "¿Qué jugar a distancia por WhatsApp?", the 7-7-7 rule,
+  Play Store games. In the US ("long distance relationship games"): the 2-2-2 and 777 rules and "What are
+  some fun games to play over text messaging?". Neither language answered the texting question. The post is
+  four days old, with no Search Console impressions yet.
+- **What changed:** Spanish keyword "juegos para parejas a distancia"; title "Juegos para parejas a
+  distancia: gratis y por WhatsApp"; a description and lead with the phrase; the time-zone h2 "Juegos por
+  WhatsApp y con diferencia horaria", with one sentence in both languages on which of its games fit in a
+  chat. A new FAQ in both languages: what to play over text / por WhatsApp, linking 21-questions-for-couples.
+  `updated` 2026-11-28.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for natural Spanish in the new FAQ and WhatsApp in a
+  heading and the lead; round 2 for keeping the renamed h2 true of its list
+  (`docs/blog/reviews/refresh/long-distance-relationship-games-2026-11-28.json`).
+- **Cost:** $0.05 (Spain keyword overview for 18 phrases, keyword ideas, and the Spain and US SERPs with
+  People also ask); balance $37.75
+- **Check on:** 2026-12-14 whether /es/blog/long-distance-relationship-games shows for "juegos para parejas a
+  distancia" or "juegos a distancia por whatsapp", and whether the English post gets impressions for
+  "games to play over text" phrasings
+
 ## 2026-11-27: physical-touch-love-language, Spanish side aimed at "contacto físico"; a FAQ on a partner who keeps seeking touch
 - **Page:** /es/blog/physical-touch-love-language (and /blog, for the FAQ and two links)
 - **Why:** Second run of a Friday (no weekly job). The first open backlog item, the Spanish side of

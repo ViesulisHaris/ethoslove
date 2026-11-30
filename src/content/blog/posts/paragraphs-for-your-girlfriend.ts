@@ -90,7 +90,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "**Make it yours:** think of the small habit of hers that makes you smile when she isn't there, and put it where the shower is. A paragraph that arrives on a random afternoon often means more than the one on her birthday, because she wasn't expecting it.",
+          text: "**Make it yours:** think of the small habit of hers that makes you smile when she isn't there, and put it where the shower is. A paragraph that arrives on a random afternoon often means more than the one on her birthday, because she wasn't expecting it. For the birthday one, we have [birthday messages for your girlfriend](/blog/birthday-message-for-girlfriend), by how long you've been together.",
         },
         { type: "h2", text: "A paragraph to send her at night" },
         {
@@ -228,7 +228,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "**Hazlo tuyo:** cambia la ducha por esa pequeña costumbre suya que te hace sonreír cuando no está. Un texto que llega una tarde cualquiera suele significar más que el de su cumpleaños, porque no se lo esperaba.",
+          text: "**Hazlo tuyo:** cambia la ducha por esa pequeña costumbre suya que te hace sonreír cuando no está. Un texto que llega una tarde cualquiera suele significar más que el de su cumpleaños, porque no se lo esperaba. Para el de su cumpleaños, tienes [mensajes de cumpleaños para tu novia](/blog/birthday-message-for-girlfriend), según el tiempo que lleváis juntos.",
         },
         { type: "h2", text: "Un texto para mandarle por la noche" },
         {

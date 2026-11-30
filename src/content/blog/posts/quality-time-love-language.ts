@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "quality-time-love-language",
   published: "2026-11-19",
+  updated: "2026-11-28",
   occasion: "just-because",
   templates: ["picnic", "our-timeline"],
   content: {
@@ -46,6 +47,11 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "If you're not sure this is their language (or yours), our free [love language quiz](/tools/love-language-quiz) takes about four minutes, asks for no email, and you can send the link to your partner and compare results.",
+        },
+        { type: "h2", text: "Why quality time matters in a relationship" },
+        {
+          type: "p",
+          text: "A couple who only talk about logistics stop noticing when something is wrong. Twenty minutes of real attention is where a small misunderstanding comes up before it grows, and where the other person feels chosen rather than just kept company.",
         },
         { type: "h2", text: "Signs quality time is their love language" },
         {
@@ -189,12 +195,12 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "Is spending quality time a love language?",
-          a: "Yes. Quality time is one of the five love languages Gary Chapman described in 1992. For someone who speaks it, undivided attention is the clearest sign of love: time you chose to give them, with your phone away, listening properly. It isn't about the number of hours, and it isn't the same as just being in the same room.",
+          q: "What is quality time, and is it a love language?",
+          a: "Quality time means giving your partner your whole attention for a while: phone away, listening properly, not doing anything else at the same time. It isn't about the number of hours, and it isn't the same as just being in the same room. And yes, it's one of the five love languages Gary Chapman described in 1992: for someone who speaks it, that attention is the clearest sign of love.",
         },
         {
           q: "What are the five types of love language?",
-          a: "Words of affirmation (compliments, thanks and notes), quality time (undivided attention), receiving gifts (presents that show you were thinking of them), acts of service (doing things that make their life easier) and physical touch (hugs, holding hands, closeness). Most people value all five; their love language is the one they notice most and miss most when it stops.",
+          a: "Words of affirmation (compliments, thanks and notes), quality time (undivided attention), receiving gifts (presents that show you were thinking of them), acts of service (doing things that make their life easier) and physical touch (hugs, holding hands, closeness). Most people value all five; their love language is the one they notice most and miss most when it stops. Our guide to [the 5 love languages](/blog/the-5-love-languages) covers each with examples.",
         },
         {
           q: "What to get someone whose love language is quality time?",
@@ -208,13 +214,17 @@ export const post: BlogPost = {
           q: "What is the 3 6 9 rule in dating?",
           a: "It's an informal idea, popular on TikTok, not a research finding: the first three months of a relationship are the honeymoon, months three to six bring the first real conflicts, and around month nine you know enough to decide about the future. Its point is to wait before big decisions. That only works if you spend real, attentive time together in those months.",
         },
+        {
+          q: "What is the 7 7 7 rule for couples?",
+          a: "A popular rule of thumb, not a research finding: a date every seven days, a weekend away every seven weeks and a trip every seven months. [The Gottman Institute](https://www.gottman.com/blog/777-rule-marriage/) calls it a fine start, and adds that what happens between the dates matters more. For someone whose love language is quality time, the weekly date is the part that counts most: put it in the calendar and keep it phone-free.",
+        },
       ],
     },
     es: {
-      title: "Tiempo de calidad, lenguaje del amor: qué es e ideas",
-      description: "Qué pide el tiempo de calidad como lenguaje del amor (atención, no horas), señales de que es el suyo, ideas de diez minutos a un finde y cómo mantenerlo.",
-      keyword: "tiempo de calidad lenguaje del amor",
-      lead: "El tiempo de calidad como lenguaje del amor es el de quien se siente más querido cuando le das toda tu atención: el móvil guardado, mirándole a la cara, escuchando de verdad. Se mide en atención, no en horas. Veinte minutos de conversación de verdad cuentan más que una tarde entera en el mismo sofá con los dos mirando la pantalla, y un plan cancelado puede dolerle más que un regalo olvidado.",
+      title: "Tiempo de calidad en pareja: qué es, ejemplos e ideas",
+      description: "Qué significa pasar tiempo de calidad en pareja (atención, no horas), señales de que es su lenguaje del amor, ejemplos de diez minutos a un finde y un ritual.",
+      keyword: "tiempo de calidad en pareja",
+      lead: "Pasar tiempo de calidad en pareja significa darle a la otra persona toda tu atención: el móvil guardado, mirándole a la cara, escuchando de verdad. Como lenguaje del amor, es el de quien se siente más querido cuando le dedicas ese tiempo. Se mide en atención, no en horas. Veinte minutos de conversación de verdad cuentan más que una tarde entera en el mismo sofá con los dos mirando la pantalla, y un plan cancelado puede dolerle más que un regalo olvidado.",
       takeaways: [
         "Va de atención sin distracciones. Estar en la misma habitación mirando cada uno su pantalla no cuenta.",
         "Lo pequeño y frecuente gana a lo grande y raro: diez minutos al día sin móvil hacen más que un gran fin de semana.",
@@ -223,14 +233,14 @@ export const post: BlogPost = {
         "A distancia también funciona: una llamada en la que hacéis algo juntos vale más que una hora de novedades.",
       ],
       body: [
-        { type: "h2", text: "¿Qué es el tiempo de calidad como lenguaje del amor?" },
+        { type: "h2", text: "¿Qué es el tiempo de calidad en pareja?" },
         {
           type: "p",
           text: "Es uno de los cinco lenguajes del amor del libro de Gary Chapman de 1992, *Los 5 lenguajes del amor*, junto a las [palabras de afirmación](/blog/words-of-affirmation), [recibir regalos](/blog/gift-giving-love-language), los [actos de servicio](/blog/acts-of-service-love-language) y el [contacto físico](/blog/physical-touch-love-language). Quien lo habla se siente querido cuando decides dedicarle tu tiempo y estás presente mientras tanto. Chapman lo divide en dos partes: la conversación de calidad, en la que habláis y escuchas de verdad, y las actividades de calidad, en las que hacéis algo juntos y lo que hacéis importa menos que hacerlo con esa persona.",
         },
         {
           type: "p",
-          text: "Además, es el más común. Cuando [YouGov preguntó a los estadounidenses en 2022](https://yougov.com/en-us/articles/41009-what-are-americans-love-languages) que ordenaran los cinco, el 38% puso el tiempo de calidad en primer lugar, por delante de todos los demás. Así que, si no sabes qué necesita tu pareja, la atención es una buena primera apuesta.",
+          text: "Además, es el más común. Cuando [YouGov pidió a los estadounidenses en 2022](https://yougov.com/en-us/articles/41009-what-are-americans-love-languages) que ordenaran los cinco, el 38 % puso el tiempo de calidad en primer lugar, por delante de todos los demás. Así que, si no sabes qué necesita tu pareja, la atención es una buena primera apuesta.",
         },
         {
           type: "p",
@@ -251,6 +261,11 @@ export const post: BlogPost = {
           type: "p",
           text: "Si no tienes claro que sea su lenguaje (o el tuyo), nuestro [test de los lenguajes del amor](/tools/love-language-quiz) es gratis, dura unos cuatro minutos, no pide correo y puedes mandarle el enlace a tu pareja para comparar resultados.",
         },
+        { type: "h2", text: "Por qué es importante el tiempo de calidad en pareja" },
+        {
+          type: "p",
+          text: "Una pareja que solo habla de logística deja de notar cuándo algo va mal. En veinte minutos de atención de verdad es donde sale a la luz un malentendido pequeño antes de que crezca, y donde la otra persona se siente elegida, no solo acompañada.",
+        },
         { type: "h2", text: "Señales de que el tiempo de calidad es su lenguaje del amor" },
         {
           type: "list",
@@ -267,7 +282,7 @@ export const post: BlogPost = {
           type: "p",
           text: "Fíjate también en cómo demuestra el cariño. Solemos dar amor como nos gustaría recibirlo, así que la pareja que siempre propone un paseo, una escapada o «esta noche solo nosotros» probablemente te está diciendo lo que quiere de vuelta.",
         },
-        { type: "h2", text: "Ejemplos de tiempo de calidad, según el tiempo que tengas" },
+        { type: "h2", text: "Ejemplos de tiempo de calidad en pareja, según el tiempo que tengas" },
         {
           type: "p",
           text: "Nada de esto cuesta dinero. Lo que hace que funcione es que pase a menudo y que estés del todo.",
@@ -393,12 +408,12 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Pasar tiempo juntos es un lenguaje del amor?",
-          a: "Sí. El tiempo de calidad es uno de los cinco lenguajes del amor que Gary Chapman describió en 1992. Para quien lo habla, la atención sin distracciones es la prueba más clara de cariño: tiempo que has elegido darle, con el móvil guardado y escuchando de verdad. No va de cuántas horas, y no es lo mismo que estar en la misma habitación.",
+          q: "¿Qué es pasar tiempo de calidad en pareja?",
+          a: "Es darle a tu pareja toda tu atención durante un rato: el móvil guardado, escuchando de verdad y sin hacer otra cosa a la vez. No va de cuántas horas, y no es lo mismo que estar en la misma habitación. Además, es uno de los cinco lenguajes del amor que Gary Chapman describió en 1992: para quien lo habla, esa atención es la prueba más clara de cariño.",
         },
         {
           q: "¿Cuáles son los cinco lenguajes del amor?",
-          a: "Las palabras de afirmación (cumplidos, agradecimientos y notas), el tiempo de calidad (atención sin distracciones), recibir regalos (detalles que demuestran que pensaste en esa persona), los actos de servicio (hacer cosas que le facilitan la vida) y el contacto físico (abrazos, ir de la mano, cercanía). Casi todo el mundo valora los cinco; su lenguaje es el que más nota y el que más echa de menos cuando falta.",
+          a: "Las palabras de afirmación (cumplidos, agradecimientos y notas), el tiempo de calidad (atención sin distracciones), recibir regalos (detalles que demuestran que pensaste en esa persona), los actos de servicio (hacer cosas que le facilitan la vida) y el contacto físico (abrazos, ir de la mano, cercanía). Casi todo el mundo valora los cinco; su lenguaje es el que más nota y el que más echa de menos cuando falta. Nuestra guía de [los 5 lenguajes del amor](/blog/the-5-love-languages) explica cada uno con ejemplos.",
         },
         {
           q: "¿Qué regalar a alguien cuyo lenguaje del amor es el tiempo de calidad?",
@@ -406,11 +421,15 @@ export const post: BlogPost = {
         },
         {
           q: "¿Cuánto tiempo de calidad es suficiente?",
-          a: "No hay una cifra fija. Lo que importa es que sea frecuente y que estés del todo. Un buen punto de partida son diez minutos al día sin móvil y un rato más largo a la semana que protejáis. Si tu pareja sigue sintiéndote lejos, pregúntale qué momentos echa más de menos.",
+          a: "No hay una cifra fija. Lo que importa es que sea frecuente y que estés del todo. Un buen punto de partida son diez minutos al día sin móvil y un rato más largo a la semana que protejáis. Si tu pareja sigue sintiéndose lejos de ti, pregúntale qué momentos echa más de menos.",
         },
         {
           q: "¿Qué es la regla del 3-6-9 en las relaciones?",
           a: "Es una idea informal, popular en TikTok, no un resultado de ninguna investigación: los tres primeros meses de una relación son la luna de miel, entre el tercero y el sexto llegan los primeros conflictos de verdad, y hacia el noveno ya sabéis lo bastante para decidir sobre el futuro. Su sentido es esperar antes de tomar decisiones grandes. Solo funciona si en esos meses pasáis tiempo juntos de verdad, con atención.",
+        },
+        {
+          q: "¿Qué es la regla 7-7-7 para parejas?",
+          a: "Una pauta popular, no un resultado de ninguna investigación: una cita cada siete días, un fin de semana fuera cada siete semanas y unas vacaciones cada siete meses. [El Gottman Institute](https://www.gottman.com/blog/777-rule-marriage/) la ve como un buen comienzo, y añade que lo que pasa entre cita y cita importa más. Si el lenguaje del amor de tu pareja es el tiempo de calidad, lo que más cuenta es la cita semanal: apuntadla en el calendario y dejad los móviles fuera.",
         },
       ],
     },

@@ -1,0 +1,64 @@
+{
+  "slug": "quality-time-love-language",
+  "keyword": "tiempo de calidad en pareja",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 10, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "The Spanish lead's 'es el de quien se siente más querido así' has no clear referent: say 'cuando le dedicas ese tiempo'. 'Si tu pareja sigue sintiéndote lejos' should be 'sintiéndose lejos de ti'. Polish: a why-it-matters paragraph." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim checks out against the code or its source; the Spanish keyword reads naturally in the title, lead and headings, and the 7-7-7 FAQ is honest that it is a rule of thumb. Polish only: end the Spanish description with 'y cómo mantenerlo'." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Three of Spain's top results are about why quality time matters, which the post never says; and the People also ask '¿Qué es pasar tiempo de calidad?' has no FAQ of its own. Asked for both as new FAQs in both languages." }
+      ],
+      "applied": [
+        "Spanish lead: 'cuando le dedicas ese tiempo'",
+        "Spanish FAQ: 'sigue sintiéndose lejos de ti'",
+        "A why-it-matters paragraph in both languages after the YouGov paragraph",
+        "First FAQ rewritten as 'What is quality time, and is it a love language?' / '¿Qué es pasar tiempo de calidad en pareja?', keeping the love-language answer"
+      ],
+      "rejected": [
+        "Two new FAQs: the test caps the FAQ at six and the post had six, so the why-it-matters answer went into the body and the what-is question replaced the first FAQ's question",
+        "'y cómo mantenerlo' in the Spanish description: it would pass the 160-character limit"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both fixes made exactly; the lead answers the search at once and the table, the time ladder, the ritual and the lines to send let a reader act tonight, with the product only at the gift advice." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "The 'Why it matters:' label is a machine-written shape and its first clause repeats the ritual section; rewrite both languages to keep only the new idea (attention catches small misunderstandings; the other person feels chosen). Polish: 'el 38 %'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Give the why-it-matters paragraph its own h2 in the searchers' words, 'Por qué es importante el tiempo de calidad en pareja' / 'Why quality time matters in a relationship', after the quiz paragraph, and drop the label." }
+      ],
+      "applied": [
+        "The paragraph reworded as the editor wrote it and moved under the new h2 in both languages, after the quiz paragraph",
+        "'el 38 %' in Spanish"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It answers the search in the first sentence, then gives a does/doesn't-count table, time-sized ideas, a weekly ritual and lines to send, and brings in the product only at the gift advice." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round 2's fixes made correctly. One Spanish slip in unchanged text: 'YouGov preguntó a los estadounidenses ... que ordenaran' should be 'pidió', as the-5-love-languages words it." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Spain's page one is forum threads, social posts and generic benefit lists; none has the counts table, time-tiered examples, a weekly ritual with lines to send or a sourced 7-7-7 answer, and every People also ask question that fits is answered." }
+      ],
+      "applied": ["Spanish 'YouGov pidió a los estadounidenses en 2022 ... que ordenaran'"],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "For this search it gives the meaning, a table of what counts, ten-minute to weekend ideas, a ritual and lines to send, where the top results mostly give a definition and a list." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim checks out against the code or matches the wording of earlier-passed posts, the 'pidió' fix is in, and both languages are specific, plain and say the same thing." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The page you'd send a friend over first-page forum threads, social posts and generic advice lists: a plain-Spanish definition with a does/doesn't-count table, time-boxed examples and ready-to-send lines." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "'Es en veinte minutos de atención de verdad donde…' word order (editor)",
+        "Split the picnic note's 'and… and' chain (editor, reader in round 1)",
+        "'at least in the US' after 'the most common one' (editor)",
+        "One more benefit sentence; 'tiempo en pareja' once in the FAQ (search)",
+        "A line on what to say when you must cancel (reader)"
+      ]
+    }
+  ]
+}
