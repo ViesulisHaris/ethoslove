@@ -55,13 +55,19 @@ export function Reactions({ real, numbers = null }: { real: ShownReaction[]; num
 }
 
 /** The count of gifts opened, as one line: real data from the database, said alone where there are no reactions to show. */
-export function ProofLine({ numbers, className }: { numbers: ProofNumbers; className?: string }) {
+/**
+ * `inside` is for a place that is already a paragraph (the note under the hero on /gifts): there it
+ * is a span, because a paragraph inside a paragraph is torn apart by the browser, and the page then
+ * fails to hydrate (React error 418 on the live /gifts, 27 to 30 Nov 2026).
+ */
+export function ProofLine({ numbers, className, inside = false }: { numbers: ProofNumbers; className?: string; inside?: boolean }) {
   const t = useTranslations("home.reactions");
   const locale = useLocale();
   const count = `${new Intl.NumberFormat(locale).format(numbers.opened)}${numbers.more ? "+" : ""}`;
+  const Tag = inside ? "span" : "p";
   return (
-    <p className={className} data-testid="proof-numbers">
+    <Tag className={className} data-testid="proof-numbers">
       {numbers.opensEach ? t("openedEach", { count, times: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(numbers.opensEach) }) : t("opened", { count })}
-    </p>
+    </Tag>
   );
 }

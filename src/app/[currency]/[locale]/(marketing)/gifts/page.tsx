@@ -142,7 +142,7 @@ export default async function GiftsPage({ params }: PageProps<"/[currency]/[loca
                 {numbers && real.length === 0 ? (
                   <>
                     {" "}
-                    <ProofLine numbers={numbers} className="inline" />
+                    <ProofLine numbers={numbers} className="inline" inside />
                   </>
                 ) : null}
               </>

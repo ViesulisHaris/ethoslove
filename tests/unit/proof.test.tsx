@@ -176,6 +176,26 @@ describe("the home page's reactions section", () => {
     // With no reactions to show, the count alone, as one line (/gifts).
     expect(intl(<ProofLine numbers={{ opened: 14_000, more: true, opensEach: null }} />)).toContain("14,000+ Ethos gifts opened so far.");
   });
+
+  it("is a span where it sits inside a paragraph, so the page's HTML stays whole", () => {
+    // /gifts puts the count in the hero's note, which is a paragraph. A paragraph in a paragraph is
+    // split by the browser's parser and the page fails to hydrate (React 418 on the live page).
+    const alone = intl(<ProofLine numbers={{ opened: 14_000, more: true, opensEach: null }} />);
+    const inside = intl(
+      <p>
+        Free to start. <ProofLine numbers={{ opened: 14_000, more: true, opensEach: null }} className="inline" inside />
+      </p>,
+    );
+    expect(alone).toMatch(/^<p[ >]/);
+    expect(inside).toContain('<span class="inline" data-testid="proof-numbers">14,000+ Ethos gifts opened so far.</span>');
+    expect(inside.match(/<p[ >]/g)).toHaveLength(1);
+  });
+
+  it("the gifts page asks for the span", async () => {
+    const fs = await import("node:fs");
+    const source = fs.readFileSync("src/app/[currency]/[locale]/(marketing)/gifts/page.tsx", "utf8");
+    for (const use of source.match(/<ProofLine[^>]*>/g) ?? []) expect(use, "ProofLine in the hero note must be `inside`").toMatch(/\binside\b/);
+  });
 });
 
 describe("the pay panel", () => {
