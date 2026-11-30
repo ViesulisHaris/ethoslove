@@ -42,10 +42,13 @@ jobs:
         env:
           # The type check needs more than Node's default heap (about 2 GB on these runners) since
           # the release of 26 Nov 2026: it died with "JavaScript heap out of memory". The runner
-          # has 7 GB. Only this step gets it, so the tests and the build keep their usual footprint.
+          # has 7 GB. The build runs the same type check ("Running TypeScript"), so it gets it too;
+          # lint and the unit tests keep their usual footprint.
           NODE_OPTIONS: --max-old-space-size=5120
       - run: npm run test
       - run: npm run build
+        env:
+          NODE_OPTIONS: --max-old-space-size=5120
 
   e2e:
     name: Playwright smoke
@@ -63,6 +66,9 @@ jobs:
       # Builds its own .next instead of downloading verify's: that was a ~190 MB artifact on every
       # push, it filled the account's artifact storage, and then every run failed at the upload.
       - run: npm run build
+        env:
+          # The build's type check needs the larger heap too (see the verify job).
+          NODE_OPTIONS: --max-old-space-size=5120
       - run: npx playwright install --with-deps chromium
       # The config's CI reporter only annotates the run; the HTML report is what's uploaded below.
       - run: npm run test:e2e -- --add-reporter=html
