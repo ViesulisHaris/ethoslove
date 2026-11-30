@@ -39,6 +39,11 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
+        env:
+          # The type check needs more than Node's default heap (about 2 GB on these runners) since
+          # the release of 26 Nov 2026: it died with "JavaScript heap out of memory". The runner
+          # has 7 GB. Only this step gets it, so the tests and the build keep their usual footprint.
+          NODE_OPTIONS: --max-old-space-size=5120
       - run: npm run test
       - run: npm run build
 

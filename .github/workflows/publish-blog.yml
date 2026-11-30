@@ -81,6 +81,11 @@ jobs:
 
       - name: Blog tests and type check
         if: steps.new.outputs.ahead != '0'
+        env:
+          # The type check needs more than Node's default heap (about 2 GB here) since the release
+          # of 26 Nov 2026: without this every run died with "JavaScript heap out of memory" and
+          # no post was published from 27 to 30 Nov.
+          NODE_OPTIONS: --max-old-space-size=5120
         run: |
           npm ci --no-audit --no-fund
           npx vitest run tests/unit/blog-posts.test.ts tests/unit/messages.test.ts tests/unit/blog-guard.test.ts
