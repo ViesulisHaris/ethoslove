@@ -1,21 +1,5 @@
 [
   {
-    "slug": "birthday-letter-to-boyfriend",
-    "keyword": "birthday letter to boyfriend",
-    "keyword_es": "carta de cumpleaños para mi novio",
-    "occasion": "birthday",
-    "templates": [
-      "the-letter",
-      "birthday-cinema",
-      "midnight-countdown"
-    ],
-    "angle": "A birthday letter for him built from the year you've had, with three sample letters (new relationship, years in, long distance), how to time it for midnight, and how a letter differs from the card line (what-to-write-in-boyfriends-birthday-card covers the card).",
-    "volume": 590,
-    "difficulty": 0,
-    "volume_es": 90,
-    "group": "letters"
-  },
-  {
     "slug": "graduation-message-for-daughter",
     "keyword": "graduation message for daughter",
     "keyword_es": "mensaje de graduación para mi hija",

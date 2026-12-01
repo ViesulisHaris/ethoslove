@@ -203,6 +203,10 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   (the hub, TOPIC-GROUPS.md rule 3; "paragraphs for him" 1,900, KD 0, published 18 Nov): a line
   beside the template's ideas, in both languages ("Textos para tu novio"). The blog hub,
   how-to-write-a-love-letter, links it already.
+- [ ] **Love letters group: link /blog/birthday-letter-to-boyfriend from /templates/the-letter**
+  (the hub, TOPIC-GROUPS.md rule 3; "birthday letter to boyfriend" 590, KD 0, published 1 Dec): a line
+  beside the template's ideas, in both languages ("Carta de cumpleaños para tu novio"). The blog hub,
+  how-to-write-a-love-letter, links it already.
 - [ ] **A free virtual hug page** (8,100, UK 1,300): people searching it want something to send.
 - [ ] **6 month anniversary: the gift search has its own page now (owner decides).** Since 17 Nov the
   post 6-month-anniversary-ideas has "gift" in its title ("6 month anniversary gift and date ideas

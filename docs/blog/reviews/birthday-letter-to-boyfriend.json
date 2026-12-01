@@ -1,0 +1,95 @@
+{
+  "slug": "birthday-letter-to-boyfriend",
+  "keyword": "birthday letter to boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace UK-only \"the lifts, the bins\" in the notes prompts with wording that works in the US too. Polish: \"rang me from the car park\", \"match\", a free/paid token for the premium templates."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Length advice (200 to 400 words) contradicted the post's own samples (96 to 128 words): change to 100 to 300 in the takeaway and FAQ, both languages. Replace UK-only \"lifts, bins\". Spanish subjunctive slip (\"vas\" to \"vayas\"). Polish: the midnight post's timeline wording, \"most people\", Spanish calques (otro trabajo, que que, con un cumpleaños detrás, cada una una, cojeaba, sé más concreta)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The People-also-ask question \"What is the best message to send my boyfriend on his birthday?\" needed a direct FAQ answer; the reasons-per-year section needed an option for fewer than thirty reasons (PAA \"20 reasons why I love my boyfriend\"). Polish: title variant, shorter lead, a funny sample, a line to the general love-letter post."
+        }
+      ],
+      "applied": [
+        "Notes prompt now reads \"the rides to the airport, the chores nobody notices\" (EN) and \"Llevarte al aeropuerto, las tareas que nadie ve\" (ES); ES question reworded to \"¿Qué no le ha agradecido nunca nadie?\"",
+        "Length advice changed to 100 to 300 words in the takeaway and FAQ, both languages",
+        "\"vas\" to \"vayas\" in the Spanish new-relationship letter",
+        "New FAQ in both languages: the best message to send him on his birthday, with a short sample and when to send it",
+        "Reasons section: \"If thirty is too many, write one for each year you've been together, or twenty and call it a start\" (and Spanish)",
+        "Polish taken: \"rang me from the car park\" to \"called me from the car\"; midnight timeline \"works back from midnight\"; \"most people\" removed; Spanish calques fixed (otra función, haz que sea suya, con el cumpleaños como excusa, cada una con algo, bailaba/bailando, concreta más)"
+      ],
+      "rejected": [
+        "Polish not taken: {free:<slug>} tokens for Birthday Cinema and Midnight Countdown (both premium; \"a one-time payment\" is true and matches other posts); \"match\" to \"game\"; title variant, shorter lead, a funny sample and an extra love-letter link (new text not needed for the search)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Last round's fix is in. Better than the top results because it builds the letter from his actual year, with three full sample letters and a notes exercise, where they offer generic lines. Polish only: \"match\" to \"game\", \"film\" to \"movie\"."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes and polish are in and correct. Every template, scheduling and link claim checks out against the code, and the Spanish reads as written in Spain. Polish only: \"nombre\" for \"nombra\" in one FAQ answer, \"con veinte años\" in the table."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made. Page one offers generic tone advice and message lists, and no top result gives a structure, a notes exercise, or letters for new, long-term and long-distance couples. The post does, and it answers every on-intent People-also-ask question. Polish only: a link to love-letter-for-boyfriend, a shorter lead, a title variant."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish recorded, not applied, per the rubric (an unreviewed edit could undo a 10)."
+      ]
+    }
+  ]
+}
