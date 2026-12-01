@@ -1,0 +1,139 @@
+{
+  "slug": "fortune-cookie-messages",
+  "keyword": "frases para galletas de la fortuna",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The printing table did not fit the post's own longer lines; soften the empty-cookie FAQ ('folded by machine' unsupported) in both languages; 'No lo cogerás' reads as vulgar to the Argentine and Mexican readers Search Console shows; the first Spanish classic line was ungrammatical."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Three 6 cm columns don't fit default 2.54 cm margins: set 1 cm margins. Say a 6 cm cell holds about 70 characters over two lines, so longer lines need cutting. Polish: spares per fortune, the numbers-line wording, printing in the English description, FAQ punctuation, paragraph spacing 0."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Answer '¿Dónde se creó la galleta de la fortuna?' and '¿Qué es una galleta de la fortuna?' (with 'de la suerte'); add a recipe with quantities; fix the first Spanish classic line."
+        }
+      ],
+      "applied": [
+        "Print section: 1 cm margins, about 70 characters over two lines, paragraph spacing 0, spares of each fortune, numbers in a smaller font (both languages)",
+        "Empty-cookie FAQ softened in both languages",
+        "'No lo contestarás'; '«Alguien sigue recordando un pequeño favor que tú ya has olvidado.»'; Spanish FAQ full stops after »",
+        "English description says how to print",
+        "The origin facts moved into a new section 'Where fortune cookies come from' / 'De dónde vienen las galletas de la fortuna', which also says what a fortune cookie is, with 'o de la suerte'"
+      ],
+      "rejected": [
+        "Replacing the 'in bed' FAQ with an origin FAQ: the 'in bed' one answers a US People also ask question; the origin got its own section instead",
+        "The definition in the lead: the lead is at the test's 90-word cap; the definition went into the origin section",
+        "A recipe with quantities: nobody here can test the amounts, so they would be unverified facts, and 'cómo hacer galletas de la fortuna' wants recipe pages",
+        "The reader's 7 x 1.8 cm two-column table: the editor's margin fix solves the same problem and keeps the verified 6 x 1.5 cm slip size"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly; the print section gives exact sizes someone can follow tonight, and the origin section covers what it is and where it comes from."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'A word or two cut' undersells it (the longest lines are about 100 characters): say the longest lose half a sentence. 'Lucky numbers on a second line' contradicts a two-line fortune: 'a line of their own, under the fortune'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Tell the reader to copy the lines from the lists straight into the cells (or paste them all and convert text to table), so the print section matches a ready-made sheet. The recipe rejection holds."
+        }
+      ],
+      "applied": [
+        "Both editor fixes and the search fix, in both languages",
+        "FAQ: a real slip has room for 'a line or two' / 'caben una o dos líneas', to agree with the print section"
+      ],
+      "rejected": [
+        "Spanish title colon (61 characters, over the 60-character cap) and 'and' in the English description (over 160): polish that breaks the tests"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The print steps can be followed tonight and the round-2 edits read cleanly; lines to screenshot, the in-joke method and the lucky numbers give what no generic list does."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the template code and arithmetic; the printing steps are now consistent with each other and with the FAQ, and the Spanish reads as written, not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search that gives ready-to-copy lines and shows how to lay out and cut real slips, instead of a pile of lines or a paid download; every relevant People also ask question is answered."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

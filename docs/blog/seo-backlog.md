@@ -118,6 +118,12 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     FAQ in both languages). Next: fortune-cookie-messages' Spanish ("frases para galletas de la fortuna": 136
     Spanish impressions at about 7 in 28 days, 6 clicks; free from 28 Nov), then
     cute-things-to-say-to-your-girlfriend ("cosas bonitas para decirle a tu novia", 260).
+  - 2026-12-01 (second run): fortune-cookie-messages done. Its Spanish impressions come from Argentina (80)
+    and Mexico (30), none from Spain, so the wording came from there: "frases galletas de la fortuna" 140 in
+    Argentina, "frases de galletas de la fortuna para imprimir" 70 and 40. Spanish title "Frases para
+    galletas de la fortuna graciosas y para imprimir", a printing section and two People also ask FAQs in
+    both languages. Lesson for the next ones: look at Search Console's countries before asking Spain's
+    volumes. Next: cute-things-to-say-to-your-girlfriend ("cosas bonitas para decirle a tu novia", 260).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 
@@ -130,6 +136,9 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
 - [x] (2026-11-13) **/occasions/valentines, by early January**: "virtual valentine" (2,900 a month,
   33,100 in February). Done: title "Virtual Valentines and Digital Gifts: 12 Ideas Beyond Roses",
   heading, description and a "what is a virtual valentine" question.
+  - 2026-12-01: it worked. "virtual valentine" is at 10 in Google's US mobile results (the rank check),
+    the first phrase with thousands of searches on page one. Worth a person's look before January: what
+    the nine above it give (`docs/blog/seo-ranks.md`).
 - [x] (2026-11-13) **Long distance**: /occasions/long-distance now owns the gift searches ("Long-Distance
   Relationship Gifts That Arrive the Moment You Send"), /long-distance is the hub ("Long-Distance
   Relationship Ideas: Meet Halfway, Dates, Gifts"; Spanish "Relación a distancia: …"), and the date

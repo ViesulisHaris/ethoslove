@@ -3,6 +3,39 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-01: fortune-cookie-messages, Spanish side aimed at Latin America's "para imprimir"; a printing section and the origin in both languages
+- **Page:** /es/blog/fortune-cookie-messages (and /blog, for the new sections and FAQs)
+- **Why:** Second run of a Tuesday, the first since 28 Nov. The rank check ran (the 26 Nov section was five days
+  old, and Monday had no run), and so did Monday's link-prospect job. The first open backlog item, the Spanish side of
+  every post, named this post next: "frases para galletas de la fortuna" 53 impressions at 7.5 in Search Console
+  (28 days to 29 Nov, brand left out), the page 177 at 7.2 with 7 clicks. Its countries: Argentina 80, Mexico 30,
+  Chile 12, Colombia 11, none from Spain. So the wording came from there (DataForSEO, Argentina / Mexico): "frases
+  galletas de la fortuna" 140 / 90, "frases para galletas de la fortuna" 70 / 90, "frases de galletas de la fortuna
+  para imprimir" 70 / 40, "galletas de la fortuna origen" 70 / 50, all KD 0. Page one in both countries is Pinterest,
+  Etsy printable packs (99 and 264 lines), a Scribd PDF and Reddit: lists to print, none showing how. People also ask:
+  "¿Qué mensaje tienen las galletas de la fortuna?", "¿Qué significa regalar una galleta de la fortuna?", "¿Dónde se
+  creó…?", "¿Qué es galleta de la fortuna?", "¿Qué dicen las galletas de la suerte?". The post answered the empty
+  cookie and nothing else of those.
+- **What changed:** Spanish title "Frases para galletas de la fortuna graciosas y para imprimir"; a description and
+  lead that say printing (English too). A new section in both languages, "How to print fortune cookie messages" /
+  "Cómo imprimir frases para galletas de la fortuna": margins, a three-column table of 6 by 1.5 cm cells, copying the
+  lines in, font size, what fits, paper, cutting. The origin moved into its own short section that also says what a
+  fortune cookie is ("o de la suerte"). FAQs: "What do fortune cookie messages say?" and "What does it mean to give
+  someone a fortune cookie?" (in place of "Are you supposed to tell anyone your fortune?"); the empty-cookie answer
+  softened. Two Spanish lines fixed ("No lo cogerás" reads as vulgar in Argentina). `updated` 2026-12-01.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for a table that fits the page and the post's longer lines, the
+  origin and the definition answered, a recipe (rejected: amounts nobody here can test), and the Spanish fixes; round
+  2 for honesty about how much the longest lines must lose, the numbers on a line of their own, and copying the lists
+  straight into the cells (`docs/blog/reviews/refresh/fortune-cookie-messages-2026-12-01.json`).
+- **Weekly jobs:** rank check: in the top 30 for 13 of 324 phrases (3 on 26 Nov), top 10 for 3, with "virtual
+  valentine" (2,900 a month) at 10 for /occasions/valentines (`docs/blog/seo-ranks.md`). Link prospects: 25 new
+  followed links to the makers since 17 Nov, all directories, automatic profiles or pages in other languages; none
+  added.
+- **Cost:** $2.37 (rank check $1.96 with volumes and ranked keywords, link prospects $0.34, this change $0.07: keyword
+  ideas and suggestions for Argentina and Mexico, four SERPs); balance $33.58
+- **Check on:** 2026-12-17 whether /es/blog/fortune-cookie-messages moves from 7.2 and gains clicks for "frases para
+  galletas de la fortuna" and shows for "para imprimir" and "galletas de la fortuna origen"
+
 ## 2026-11-28: quality-time-love-language, Spanish side aimed at "tiempo de calidad en pareja"; why it matters and the 7-7-7 rule answered
 - **Page:** /es/blog/quality-time-love-language (and /blog, for the new section and FAQs)
 - **Why:** Second run of a Saturday (no weekly job). The first open backlog item, the Spanish side of every

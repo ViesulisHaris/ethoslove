@@ -4,6 +4,60 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-01
+
+A Tuesday check (the 26 Nov section was five days old; no run on Monday 30 Nov): Google's mobile top 30
+for 324 phrases (179 US, 28 UK for the product phrases, 117 Spain), built as before plus every post
+since. $1.91. Organic `url` and `domain` still come back as google.com redirects, so matches are on the
+`breadcrumb` (tryethos.io) or a title ending "- Ethos", and each page is named from its title. Five
+phrases came back with no organic results.
+
+**Top 10: 3 of 324. Top 30: 13 of 324** (26 Nov: 1 and 3).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| mensajes de pienso en ti para él | Spain | 5 | /es/blog/thinking-of-you-messages-for-him | – |
+| scratch card ideas | US | 7 | /blog/scratch-card-ideas | 90 |
+| virtual valentine | US | 10 | /occasions/valentines | 2,900 |
+| qué regalarle a mi novio si dice que no quiere nada | Spain | 12 | /es/blog/what-to-get-a-boyfriend-who-wants-nothing | – |
+| regalo digital | Spain | 15 | /es/digital-cards | 140 |
+| regalo virtual | Spain | 17 | /es/gifts/last-minute | 590 |
+| juegos para parejas a distancia | Spain | 18 | /es/blog/long-distance-relationship-games | 110 |
+| lenguaje del amor regalos | Spain | 19 | /es/blog/gift-giving-love-language | 10 |
+| send virtual flowers | UK | 21 | /blog/virtual-flowers-for-girlfriend | 90 |
+| gifft.me alternatives | US | 22 | /es/blog/gifft-me-alternatives | – |
+| regalos virtuales | Spain | 22 | /es/digital-cards | 590 |
+| preguntas para parejas | Spain | 22 | /es/blog/21-questions-for-couples | 1,600 |
+| online gift for boyfriend | US | 23 | /gifts/for-husband | 40 |
+
+**What moved since 26 Nov:** "scratch card ideas" down 1 (6 to 7); "digital gift for mom" (14) and
+"frases para galletas de la fortuna" (19) out of the top 30; new: "mensajes de pienso en ti para él"
+at 5 and "virtual valentine" (2,900) at 10, the first big phrase on page one; "juegos para parejas a
+distancia" at 18 four days after the 28 Nov refresh aimed the post at it; eight more new between 12
+and 23.
+
+`ranked_keywords` (US) now sees 52 keywords (15 on 26 Nov). Worth a look: "examples of words of
+affirmation" (6,600) at 22 for /blog/words-of-affirmation, "happy monthiversary" (590) at 20 and
+"monthly anniversary" (480) at 53 for /blog/monthiversary-ideas, "is gift giving a love language"
+(480) at 50, the five-language and quiz phrases at 70 to 94, "truth or dare online game" (2,400) at 64
+for /games/dare.
+
+**Search Console (28 days to 29 Nov, brand left out)**: 8,788 impressions, 117 clicks (5,422 and 95
+to 24 Nov). Blog pages in striking distance: "gifft me" 2,642 at 4.5 (/es/blog/gifft-me-alternatives,
+26 clicks); "monthiversary" 556 at 8.4, "month anniversary" 97 at 10.1, "monthaversary" 56 at 6.4,
+"monthiversary meaning" 38 at 8.2, "monthly anniversary" 27 at 9.6 (/blog/monthiversary-ideas: 974
+impressions at 9.9, 1 click); "deep questions to ask your boyfriend" 132 at 13.8; "sentimental gifts
+for girlfriend" 68 at 10.8; "frases para galletas de la fortuna" 53 at 7.5 (Argentina and Mexico, not
+Spain). Site pages: /templates/scratch-card ("digital scratch cards" 152 at 17.2, "digital scratch
+card maker" 96 at 18.2, "scratch cards builder" 87 at 14.9, "scratch card maker" 44 at 16.1),
+"galleta de la fortuna online" 83 at 5.9 (9 clicks), "digital snow globe" 67 at 7.4, "digital
+fortune cookie" 61 at 5.7, "regalos digitales" 60 at 8.0 (/es/templates), "ramo de flores virtual" 54
+at 9.9, "digital bouquet" 54 at 11.0, "digital anniversary gift(s)" 56 at 8.8.
+
+**Link prospects (Monday's job, run today):** followed links first seen since 17 Nov to the 13 makers
+and ouvella.com: 25 in all, every one a directory, an automatic profile (EarlyLore, CostPerSeat,
+MRRTrack), a link page or a page in Dutch, Russian or Portuguese. None to add.
+
 ## 2026-11-26
 
 The Thursday check: Google's mobile top 30 for 305 phrases (179 US, 30 UK for the product phrases,

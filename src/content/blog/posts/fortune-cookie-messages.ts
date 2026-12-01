@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "fortune-cookie-messages",
   published: "2026-11-12",
-  updated: "2026-11-14",
+  updated: "2026-12-01",
   occasion: "just-because",
   templates: ["fortune-cookie"],
   content: {
     en: {
       title: "Fortune cookie messages: funny, sweet and classic",
-      description: "Fortune cookie messages to borrow: classic ones for any table, funny ones for a partner or a friend, sayings about love, and how to write your own.",
+      description: "Fortune cookie messages to borrow: classic ones for any table, funny ones for a partner or a friend, sayings about love, how to write and print your own.",
       keyword: "fortune cookie messages",
-      lead: "A fortune cookie message is one short line in the voice of fate: a prediction, a piece of advice or a compliment, like \"The door you keep walking past is not locked.\" The funny ones aim that solemn voice at something small and true, like the snooze button or the last slice. Below are classic fortunes for any table, funny ones for a party, a partner and a friend, sayings about love to finish on, and a three-step way to turn your own in-jokes into fortunes.",
+      lead: "A fortune cookie message is one short line in the voice of fate: a prediction, a piece of advice or a compliment, like \"The door you keep walking past is not locked.\" The funny ones aim that solemn voice at something small and true, like the snooze button or the last slice. Below are classic fortunes for any table, funny ones for a party, a partner and a friend, sayings about love to finish on, three steps to turn your in-jokes into fortunes, and how to print them.",
       takeaways: [
         "Write in the solemn voice of a fortune and aim it at something tiny and specific. The gap between the two is the joke.",
         "Keep each one to a sentence or two. A slip is small, and a fortune that needs explaining isn't funny.",
@@ -41,7 +41,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Every line in this list works as it is for a children's party or a classroom. Classic fortunes are vague on purpose, because nobody knows who will crack which cookie, and the cookies themselves aren't Chinese: historians trace them to Japanese-run bakeries in California in the early 1900s, and they spread through Chinese restaurants in the US after the Second World War. In China they're still rare. Once you know who's opening it, you can be far more specific, and that's where the jokes start.",
+          text: "Every line in this list works as it is for a children's party or a classroom. Classic fortunes are vague on purpose, because nobody knows who will crack which cookie. Once you know who's opening it, you can be far more specific, and that's where the jokes start.",
+        },
+        { type: "h2", text: "Where fortune cookies come from" },
+        {
+          type: "p",
+          text: "A fortune cookie is a thin, crisp cookie folded around a paper slip while it's still warm. It isn't Chinese: historians trace it to Japanese-run bakeries in California in the early 1900s, and it spread through Chinese restaurants in the US after the Second World War. In China it's still rare.",
         },
         { type: "h2", text: "What makes a fortune cookie message funny" },
         {
@@ -181,6 +186,22 @@ export const post: BlogPost = {
           type: "p",
           text: "Keep it to five or six numbers with dots or spaces between them, like a real slip, and don't explain them on the slip. Let them ask.",
         },
+        { type: "h2", text: "How to print fortune cookie messages" },
+        {
+          type: "p",
+          text: "A sheet of slips takes about ten minutes in any word processor:",
+        },
+        {
+          type: "list",
+          ordered: true,
+          items: [
+            "**Make a table.** Set the page margins to about 1 cm (½ inch) first, then make a table of three columns, each cell about 6 by 1.5 cm (2¼ by ⅝ inches), the size of a bought slip. Give it thin grey borders: they are your cutting lines.",
+            "**One fortune per cell.** Copy the lines from the lists above and paste one into each cell, or paste them all and use your word processor's convert-text-to-table option. A small font, 9 or 10 point, centred, with the paragraph spacing set to 0 so the rows don't grow. A 6 cm cell holds about 70 characters over two lines at that size, so the longer lines above need trimming, and the longest lose half a sentence. Shorten them rather than shrinking the font.",
+            "**Lucky numbers on a line of their own,** under the fortune and a size smaller, so they read as the back of a real slip.",
+            "**Print on ordinary printer paper.** Card or photo paper is too stiff to fold inside a cookie.",
+            "**Cut with a ruler and a craft knife,** or scissors along the grey lines. Print a few spares of each fortune: a few slips always go wrong.",
+          ],
+        },
         { type: "h2", text: "How to get your fortunes into a cookie" },
         {
           type: "p",
@@ -189,7 +210,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Bake them.** Homemade fortune cookies have to be folded while they're hot from the oven, a few at a time, so print and cut the slips before you start: a small font, one fortune per strip, each strip about 6 by 1.5 cm (2¼ by ⅝ inches), the size of a bought slip. Try two or three first; the first batch rarely folds well.",
+            "**Bake them.** Homemade fortune cookies have to be folded while they're hot from the oven, a few at a time, so print and cut the slips before you start (above). Try two or three first; the first batch rarely folds well.",
             "**Swap the slips in bought ones.** Ease the paper out of the open end with tweezers and slide yours in, folded small. It's fiddly and some cookies will crack, so buy more than you need.",
             "**Send them.** If they're far away, or you'd rather spend the evening writing than baking, a [digital gift](/gifts) skips the oven completely and still has the crack-open moment.",
           ],
@@ -211,8 +232,8 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "What are some good fortune cookie messages?",
-          a: "Classic ones are a short prediction, piece of advice or compliment that fits anyone: \"The door you keep walking past is not locked.\" \"Luck is on its way to you. Be home when it arrives.\" For someone you know, write a prediction about them in particular, then end on one about love: \"A long and happy future awaits you. I would like to be in it.\"",
+          q: "What do fortune cookie messages say?",
+          a: "Most are a short prediction, piece of advice or compliment that fits anyone, with a row of lucky numbers on the back: \"The door you keep walking past is not locked.\" \"Luck is on its way to you. Be home when it arrives.\" For someone you know, write a prediction about them in particular, then end on one about love: \"A long and happy future awaits you. I would like to be in it.\"",
         },
         {
           q: "What are some funny fortune cookie messages?",
@@ -220,27 +241,27 @@ export const post: BlogPost = {
         },
         {
           q: "How long should a fortune cookie message be?",
-          a: "One or two short sentences. A real slip has room for about a line, and the joke works best when it can be read in one breath. If you're writing for the Ethos Fortune Cookie template, each fortune can be up to 140 characters.",
+          a: "One or two short sentences. A real slip has room for a line or two, and the joke works best when it can be read in one breath. If you're writing for the Ethos Fortune Cookie template, each fortune can be up to 140 characters.",
         },
         {
           q: "What do you say after you read a fortune cookie?",
           a: "In the US, the running joke is to read it out loud and add \"in bed\" to the end. It works on most real fortunes, which is why it never quite dies. If you're writing fortunes for a group, read yours through with \"in bed\" on the end before you print them.",
         },
         {
-          q: "Are you supposed to tell anyone your fortune?",
-          a: "There's no rule. Some people keep it to themselves, like a birthday wish, and a common superstition says you have to eat the cookie for the fortune to come true. At a table, most people read theirs out loud, and the fortunes in this post are written to be read out.",
+          q: "What does it mean to give someone a fortune cookie?",
+          a: "No tradition gives it a set meaning. A fortune cookie is a small wish for luck that comes with its own joke, so giving one says you hope good things for them. One with a fortune you wrote about them says more: that you know their habits well enough to predict them.",
         },
         {
           q: "What does it mean if a fortune cookie has no message?",
-          a: "Only that the slip didn't make it in: the cookies are folded by machine, and now and then one comes out empty. No tradition gives it a meaning, so the usual answer is a joke about writing your own future. If you're filling the cookies yourself, count the slips before you start.",
+          a: "Most likely just that the slip didn't make it in. No tradition gives an empty cookie a meaning, so the easy joke is that you get to write your own future. If you're filling the cookies yourself, count the slips before you start.",
         },
       ],
     },
     es: {
-      title: "Frases para galletas de la fortuna: graciosas y clásicas",
-      description: "Frases para galletas de la fortuna: clásicas para cualquier mesa, graciosas para tu pareja o un amigo, frases de amor y cómo escribir las tuyas.",
+      title: "Frases para galletas de la fortuna graciosas y para imprimir",
+      description: "Frases para galletas de la fortuna: clásicas, graciosas para tu pareja o un amigo y de amor, cómo imprimirlas en tiras y cómo escribir las tuyas.",
       keyword: "frases para galletas de la fortuna",
-      lead: "Una frase para galleta de la fortuna es una línea corta con voz de destino: una predicción, un consejo o un piropo, como «La puerta por la que siempre pasas de largo no está cerrada con llave». Las graciosas usan esa voz solemne para algo pequeño y verdadero, como el despertador o el último trozo. Aquí tienes fortunas clásicas para cualquier mesa, graciosas para una fiesta, para tu pareja y para un amigo, frases de amor para cerrar y tres pasos para convertir vuestras bromas en fortunas.",
+      lead: "Una frase para galleta de la fortuna es una línea corta con voz de destino: una predicción, un consejo o un piropo, como «La puerta por la que siempre pasas de largo no está cerrada con llave». Las graciosas usan esa voz solemne para algo pequeño y verdadero, como el despertador o el último trozo. Aquí tienes fortunas clásicas para cualquier mesa, graciosas para una fiesta, para tu pareja y para un amigo, frases de amor para cerrar, tres pasos para convertir vuestras bromas en fortunas y cómo imprimirlas.",
       takeaways: [
         "Escribe con la voz solemne de una fortuna y apunta a algo diminuto y concreto. La distancia entre las dos cosas es el chiste.",
         "Una o dos frases como mucho. La tira es pequeña, y una fortuna que hay que explicar no hace gracia.",
@@ -256,7 +277,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "«Un pequeño favor que tú ya has olvidado alguien lo sigue recordando.»",
+            "«Alguien sigue recordando un pequeño favor que tú ya has olvidado.»",
             "«La puerta por la que siempre pasas de largo no está cerrada con llave.»",
             "«Una buena noticia llegará antes de que acabe la semana.»",
             "«Ya sabes la respuesta. Espera a la pregunta adecuada.»",
@@ -270,7 +291,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Todas las frases de esta lista sirven tal cual para una fiesta infantil o una clase. Las fortunas clásicas son vagas a propósito, porque nadie sabe a quién le tocará cada galleta, y las galletas ni siquiera son chinas: los historiadores las sitúan en pastelerías japonesas de California a principios del siglo XX, y se extendieron por los restaurantes chinos de Estados Unidos después de la Segunda Guerra Mundial. En China siguen siendo raras. Cuando sabes quién la va a abrir, puedes ser mucho más concreto, y ahí empiezan los chistes.",
+          text: "Todas las frases de esta lista sirven tal cual para una fiesta infantil o una clase. Las fortunas clásicas son vagas a propósito, porque nadie sabe a quién le tocará cada galleta. Cuando sabes quién la va a abrir, puedes ser mucho más concreto, y ahí empiezan los chistes.",
+        },
+        { type: "h2", text: "De dónde vienen las galletas de la fortuna" },
+        {
+          type: "p",
+          text: "Una galleta de la fortuna, o de la suerte, es una galleta fina y crujiente que se dobla sobre una tira de papel cuando aún está caliente. No es china: los historiadores la sitúan en pastelerías japonesas de California a principios del siglo XX, y se extendió por los restaurantes chinos de Estados Unidos después de la Segunda Guerra Mundial. En China sigue siendo rara.",
         },
         { type: "h2", text: "Qué hace graciosa una frase de galleta de la fortuna" },
         {
@@ -303,7 +329,7 @@ export const post: BlogPost = {
             "«Te espera un momento emocionante. Después, una siesta.»",
             "«Alguien está pensando en ti. Es la galleta. Ya te echa de menos.»",
             "«Contestarás un correo de hace tres semanas como si nada.»",
-            "«Te llegará una buena noticia por teléfono. No lo cogerás.»",
+            "«Te llegará una buena noticia por teléfono. No lo contestarás.»",
             "«Las estrellas dicen que sí. Las estrellas no han visto tu agenda.»",
             "«Un viejo amigo reaparecerá. Es la pizza de ayer.»",
             "«Estás a punto de tomar una decisión. Elige la que tenga picoteo.»",
@@ -410,6 +436,22 @@ export const post: BlogPost = {
           type: "p",
           text: "Que sean cinco o seis números separados por puntos o espacios, como en una tira de verdad, y no los expliques en la tira. Que te pregunte.",
         },
+        { type: "h2", text: "Cómo imprimir frases para galletas de la fortuna" },
+        {
+          type: "p",
+          text: "Una hoja de tiras se hace en unos diez minutos con cualquier procesador de textos:",
+        },
+        {
+          type: "list",
+          ordered: true,
+          items: [
+            "**Haz una tabla.** Pon antes los márgenes de la página a 1 cm; luego, tres columnas y celdas de unos 6 por 1,5 cm, el tamaño de las tiras de las galletas compradas. Ponle bordes finos y grises: son tus líneas de corte.",
+            "**Una fortuna por celda.** Copia las frases de las listas de arriba y pega cada una en su celda; si prefieres, pégalas todas y convierte el texto en tabla. Letra pequeña, de 9 o 10 puntos, centrada, y el espaciado entre párrafos a 0 para que las filas no crezcan. A ese tamaño, en una celda de 6 cm caben unos 70 caracteres en dos líneas, así que habrá que recortar las frases más largas de arriba, y a las más largas de todas, quitarles media frase. Acórtalas en vez de encoger la letra.",
+            "**Los números de la suerte, en una línea aparte,** debajo de la fortuna y con la letra un punto más pequeña, para que parezca el reverso de una tira de verdad.",
+            "**Imprime en papel normal de impresora.** La cartulina o el papel fotográfico son demasiado rígidos para doblarse dentro de una galleta.",
+            "**Corta con regla y cúter,** o con tijeras siguiendo las líneas grises. Imprime alguna copia de más de cada fortuna: siempre se estropea alguna tira.",
+          ],
+        },
         { type: "h2", text: "Cómo meter tus fortunas en una galleta" },
         {
           type: "p",
@@ -418,7 +460,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Hornéalas.** Las galletas de la fortuna caseras se doblan recién salidas del horno, dos o tres cada vez, así que imprime y recorta las tiras antes de empezar: letra pequeña, una fortuna por tira y cada tira de unos 6 por 1,5 cm, el tamaño de las de las galletas compradas. Haz una tanda de prueba; la primera casi nunca sale bien.",
+            "**Hornéalas.** Las galletas de la fortuna caseras se doblan recién salidas del horno, dos o tres cada vez, así que imprime y recorta las tiras antes de empezar (arriba tienes cómo). Haz una tanda de prueba; la primera casi nunca sale bien.",
             "**Cambia las tiras de unas compradas.** Saca el papel por el extremo abierto con unas pinzas y mete el tuyo bien doblado. Es laborioso y alguna se romperá, así que compra de más.",
             "**Envíalas.** Si estáis lejos, o prefieres pasar la tarde escribiendo y no horneando, un [regalo digital](/gifts) se salta el horno y conserva el momento de partir la galleta.",
           ],
@@ -440,28 +482,28 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Qué frases bonitas puedo poner en una galleta de la fortuna?",
-          a: "Las clásicas son una predicción, un consejo o un piropo cortos que le sirven a cualquiera: «La puerta por la que siempre pasas de largo no está cerrada con llave». «La suerte viene de camino. Que te pille en casa». Para alguien a quien conoces, escribe una predicción sobre esa persona en concreto y termina con una de amor: «Te espera un futuro largo y feliz. Me gustaría estar en él».",
+          q: "¿Qué mensajes tienen las galletas de la fortuna?",
+          a: "Casi siempre una predicción, un consejo o un piropo cortos que le sirven a cualquiera, con una fila de números de la suerte en el reverso: «La puerta por la que siempre pasas de largo no está cerrada con llave». «La suerte viene de camino. Que te pille en casa». Para alguien a quien conoces, escribe una predicción sobre esa persona en concreto y termina con una de amor: «Te espera un futuro largo y feliz. Me gustaría estar en él».",
         },
         {
           q: "¿Qué frases graciosas puedo poner en una galleta de la fortuna?",
-          a: "Las buenas usan la voz grandiosa de una fortuna para algo pequeño: «Te espera un gran viaje. Es hasta la nevera.» «Encontrarás lo que buscas. Estaba en tu bolsillo.» «Cuidado con el segundo capítulo. Siempre hay un tercero.» Para alguien a quien conoces, apunta la predicción a una costumbre suya que reconozca al instante.",
+          a: "Las buenas usan la voz grandiosa de una fortuna para algo pequeño: «Te espera un gran viaje. Es hasta la nevera». «Encontrarás lo que buscas. Estaba en tu bolsillo». «Cuidado con el segundo capítulo. Siempre hay un tercero». Para alguien a quien conoces, apunta la predicción a una costumbre suya que reconozca al instante.",
         },
         {
           q: "¿Qué longitud debe tener una frase de galleta de la fortuna?",
-          a: "Una o dos frases cortas. En una tira de verdad cabe más o menos una línea, y el chiste funciona mejor si se lee de un tirón. Si escribes para la plantilla Galleta de la fortuna de Ethos, cada fortuna puede tener hasta 140 caracteres.",
+          a: "Una o dos frases cortas. En una tira de verdad caben una o dos líneas, y el chiste funciona mejor si se lee de un tirón. Si escribes para la plantilla Galleta de la fortuna de Ethos, cada fortuna puede tener hasta 140 caracteres.",
         },
         {
           q: "¿Qué se dice después de leer una galleta de la fortuna?",
           a: "En Estados Unidos, la broma de siempre es leerla en voz alta y añadir «en la cama» al final. Funciona con casi todas las fortunas de verdad, y por eso no muere nunca. Si escribes fortunas para un grupo, léelas con «en la cama» al final antes de imprimirlas.",
         },
         {
-          q: "¿Hay que contarle a alguien tu fortuna?",
-          a: "No hay ninguna regla. Hay quien se la guarda, como un deseo de cumpleaños, y una superstición muy extendida dice que tienes que comerte la galleta para que se cumpla. En la mesa, casi todo el mundo lee la suya en voz alta, y las fortunas de este artículo están escritas para leerse en voz alta.",
+          q: "¿Qué significa regalar una galleta de la fortuna?",
+          a: "Ninguna tradición le da un significado fijo. Una galleta de la fortuna es un pequeño deseo de buena suerte que trae su propio chiste, así que regalarla dice que le deseas cosas buenas. Si la fortuna la has escrito tú sobre esa persona, dice algo más: que conoces sus costumbres tan bien como para predecirlas.",
         },
         {
           q: "¿Qué significa que una galleta de la fortuna no tenga mensaje?",
-          a: "Solo que la tira no entró: las galletas se doblan a máquina y de vez en cuando sale una vacía. Ninguna tradición le da un significado, así que la respuesta habitual es una broma sobre escribir tu propio futuro. Si rellenas tú las galletas, cuenta las tiras antes de empezar.",
+          a: "Lo más probable es que la tira no entrara. Ninguna tradición le da un significado a una galleta vacía, así que el chiste fácil es que te toca escribir tu propio futuro. Si rellenas tú las galletas, cuenta las tiras antes de empezar.",
         },
       ],
     },
