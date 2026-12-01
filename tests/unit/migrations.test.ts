@@ -25,7 +25,7 @@ const migrations = readdirSync(DIR)
 
 describe("migrations from 0008 on", () => {
   it("are all found", () => {
-    expect(migrations.map((m) => m.file)).toEqual(expect.arrayContaining(["0009_commerce.sql", "0010_reminders.sql", "0011_privacy_fixes.sql", "0012_consent.sql", "0013_app_store.sql", "0022_monthly_ideas.sql", "0027_date_letter.sql"]));
+    expect(migrations.map((m) => m.file)).toEqual(expect.arrayContaining(["0009_commerce.sql", "0010_reminders.sql", "0011_privacy_fixes.sql", "0012_consent.sql", "0013_app_store.sql", "0022_monthly_ideas.sql", "0027_date_letter.sql", "0028_review_invites.sql"]));
   });
 
   for (const { file, sql } of migrations) {
@@ -169,5 +169,19 @@ describe("0027: the date letter", () => {
       expect(check.test(path), path).toBe(ok);
       expect(cleanPath(path) === path, path).toBe(ok);
     }
+  });
+});
+
+describe("0028: the review invite", () => {
+  const sql = migrations.find((m) => m.file === "0028_review_invites.sql")!.sql;
+
+  it("is one row per account, gone with the account, and the server's alone", () => {
+    expect(sql).toContain("create table if not exists public.review_invites");
+    expect(sql).toMatch(/user_id\s+uuid primary key references public\.profiles \(id\) on delete cascade/);
+    expect(sql).toMatch(/invited_at\s+timestamptz not null default now\(\)/);
+    expect(sql).not.toContain("create policy");
+    expect(sql).not.toMatch(/\bgrant\b/);
+    expect(sql).toContain("alter table public.review_invites enable row level security");
+    expect(sql).toContain("revoke all on public.review_invites from public, anon, authenticated");
   });
 });

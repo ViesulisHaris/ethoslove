@@ -238,6 +238,13 @@ export interface Database {
         Update: { locale?: "en" | "es"; wording?: string; source_path?: string; asked_at?: string; confirm_sent_at?: string | null; confirmed_at?: string | null; last_week?: number | null; held_on?: string | null; stopped_at?: string | null };
         Relationships: [];
       };
+      /** Accounts asked for a review on Trustpilot: one row each, ever, and the claim (0028). The server's alone. */
+      review_invites: {
+        Row: { user_id: string; gift_id: string | null; invited_at: string };
+        Insert: { user_id: string; gift_id?: string | null; invited_at?: string };
+        Update: { gift_id?: string | null; invited_at?: string };
+        Relationships: [];
+      };
       waitlist: {
         Row: { email: string; product: string; locale: string | null; created_at: string };
         Insert: { email: string; product?: string; locale?: string | null; created_at?: string };

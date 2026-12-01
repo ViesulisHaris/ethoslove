@@ -8,6 +8,7 @@ Two kinds of email leave the product, and they need the domain set up once.
 | Product emails | the app, via Resend | welcome, "your gift was opened", reactions, receipts, the monthly idea (off until `MONTHLY_IDEA_EMAILS` is set) |
 | Date letter: confirming email | the app, via Resend | "Confirm your date letter", once a day at most to an address typed in the box (`src/emails/date-letter.tsx`); off until `DATE_LETTER=on` |
 | Date letter: the weekly letter | the app, via Resend | one date idea every Thursday to confirmed addresses (`api/cron/date-letter`); one-click stop in each; off until `DATE_LETTER=on` |
+| Review invite | the app, via Resend | "How did your gift go?", a day after a gift goes out, once per account ever, asking for a Trustpilot review (`src/emails/review.tsx`, `api/cron/review-invites`); only to accounts with a monthly idea row not stopped; one-click unsubscribe; off until `REVIEW_INVITE_EMAILS=on`, and sends nothing before migration 0028 |
 
 Both go out as `Ethos <hello@tryethos.io>` once the steps below are done. Replies land on the
 contact address, `support@secuora.xyz` (`BRAND.supportEmail`), which is also the one shown in
