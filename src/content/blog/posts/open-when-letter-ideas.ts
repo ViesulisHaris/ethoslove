@@ -106,6 +106,7 @@ export const post: BlogPost = {
             "**For a boyfriend or girlfriend:** open when you're about to do the thing you're nervous about (the interview, the exam, the first day), open when you wish I was next to you in bed, and open when you're angry with me. That last one isn't the fight letter: it's the one that admits you can be annoying and names the habit, so they can laugh before they forgive you.",
             "**For a best friend who's moving away:** open when you've made your first friend there, open when someone's being awful to you (you're on their side, no questions), and open when you need someone to tell you you're right.",
             "**For a best friend staying where you both grew up:** open when you've walked past our old place, with the story of the night that started there.",
+            "**For a daughter or son leaving home after graduation:** open when you've had your first bad day there, open when you've cooked something you're proud of, and open when you miss home, with the house rules you secretly hope they keep. The [graduation messages for your daughter](/blog/graduation-message-for-daughter) cover the card for the day itself.",
           ],
         },
         {
@@ -298,6 +299,7 @@ export const post: BlogPost = {
             "**Para tu novio o tu novia:** ábrela cuando estés a punto de hacer eso que te pone nervioso o nerviosa (la entrevista, el examen, el primer día), ábrela cuando quieras que esté a tu lado en la cama y ábrela cuando estés enfadado o enfadada conmigo. Esa última no es la de la pelea: es la que reconoce que a veces eres insoportable y nombra la manía, para que se ría antes de perdonarte.",
             "**Para tu mejor amigo o amiga que se muda lejos:** ábrela cuando hayas hecho tu primer amigo allí, ábrela cuando alguien se esté portando fatal contigo (estás de su parte, sin preguntas) y ábrela cuando necesites que alguien te diga que tienes razón.",
             "**Para tu mejor amigo o amiga que se queda donde crecisteis:** ábrela cuando pases por delante de nuestro antiguo sitio, con la historia de la noche que empezó allí.",
+            "**Para una hija o un hijo que se va de casa después de graduarse:** ábrela cuando hayas tenido tu primer mal día allí, ábrela cuando hayas cocinado algo que te haya salido bien y ábrela cuando eches de menos casa, con las normas de la casa que en secreto esperas que siga cumpliendo. Los [mensajes de graduación para tu hija](/blog/graduation-message-for-daughter) son para la tarjeta del mismo día.",
           ],
         },
         {

@@ -2489,3 +2489,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-01T16:52Z | serp/google/organic/live/advanced | 0.004 | seo: fortune-cookie-messages es |
 | 2026-12-01T16:52Z | serp/google/organic/live/advanced | 0.004 | seo: fortune-cookie-messages es |
 | 2026-12-01T16:55Z | dataforseo_labs/google/ranked_keywords/live | 0.01824 | seo: rank check |
+| 2026-12-01T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.012 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |
+| 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |

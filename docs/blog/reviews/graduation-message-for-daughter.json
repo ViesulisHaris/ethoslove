@@ -1,0 +1,136 @@
+{
+  "slug": "graduation-message-for-daughter",
+  "keyword": "graduation message for daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for US/UK-neutral wording in sample lines (sitting exams, lecturer, term, apologising), dropping the US-only 'Mom' sign-offs, and replacing the proud line that repeated the school-gate scene from the Lily letter."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every product claim verified against the code. Asked to drop the 'Mom' sign-offs, to fix the 150-250 word guidance the sample letters didn't meet, and three Spanish calques ('no era tuyo', 'sonar a favor', 'es verdad de ella')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the first page of 70-150-line bulk lists with a card formula, lines sorted by stage, tone and parent, two full letters, what to leave out and when to give it, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [
+        "'sitting' -> 'taking', 'lecturer' -> 'teacher', 'term' -> 'year', 'apologising for asking questions' -> 'saying sorry before every question'",
+        "Removed 'Mom'/'Mom and Dad' sign-offs from the three samples (EN and ES)",
+        "Proud line about the school gate replaced with the backpack scene (EN and ES)",
+        "Letter length guidance now '250 words at most' (EN and ES)",
+        "Spanish: 'todavía no sonaba a ti', 'Nunca nos lo has hecho sentir como un favor', 'cuando habla de verdad de ella'",
+        "Polish taken to head off fixes: 'school runs' -> 'driving you to school', 'dress' -> 'gown', 'comes with photos' -> 'can come with photos' (true for the free note), Spanish stepparent line made gender-neutral, 'Dásela', stray full stop removed in a Spanish caption"
+      ],
+      "rejected": [
+        "Reader polish to add {price:single} to template notes: not needed; the /pricing link carries prices and VOICE limits product mentions"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made. Beats the top results with a formula and worked sample, lines sorted by tone and by school or degree, a who-writes-what table and two letters that read like real ones, where the usual page is a bare list of generic quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes verified in both languages and every product claim checked again against the code. Asked to replace 'finishing school' (which also names an etiquette school) in the lead and the high-school section."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that teaches a card formula with a worked example and two full letters and answers every People-also-ask question with a line a parent can send tonight; the top results are bare lists of 70 to 150 quotes."
+        }
+      ],
+      "applied": [
+        "Lead: 'for finishing school' -> 'for the end of school'",
+        "High-school section opening: 'Finishing school is...' -> 'Leaving school is..., whether she's going on to more study, to work or...'",
+        "Polish heading off fixes: 'unpeel your fingers' -> 'peel your fingers off'; ES 'Valió la pena' -> 'Ha merecido la pena'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results' long unsorted lists, it gives a three-part formula with a worked example, lines sorted by school or degree and by parent, two full letters and timing down to the minute the ceremony ends."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes made correctly; every Ethos claim is held by the code or a token, and the Spanish is localised rather than translated. Polish only, kept in the record: ES 'Ella grita al móvil' in the Cap Toss note, 'empezaron de todos modos', 'y que hable la imagen'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The first page is generic 70-150-line lists plus one essay; this post turns their shared advice into a formula with a worked example, adds two letters, a who-writes-what table, captions and timing, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
