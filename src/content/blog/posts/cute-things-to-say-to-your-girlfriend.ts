@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "cute-things-to-say-to-your-girlfriend",
   published: "2026-10-28",
+  updated: "2026-12-02",
   occasion: "just-because",
   templates: ["jar-of-reasons", "text-thread"],
   content: {
@@ -10,7 +11,7 @@ export const post: BlogPost = {
       title: "Cute things to say to your girlfriend, and when to say them",
       description: "Cute things to say to your girlfriend, sorted by when: in person, over text, when she's low, when she's done something big, and how to keep the best ones.",
       keyword: "cute things to say to your girlfriend",
-      lead: "The cute things to say to your girlfriend that land are about something she did, not just how she looks, and they're said at the right moment: \"You're the only person here I'd leave early for\" said in her ear at a party, \"Proud of you\" the minute she's out of her interview. Below are lines sorted by when to say them, and a table that shows how one detail of your own turns a borrowed line into yours.",
+      lead: "The cute things to say to your girlfriend that land are about something she did, not just how she looks, and they're said at the right moment: \"You're the only person here I'd leave early for\" said in her ear at a party, \"Proud of you\" the minute she's out of her interview. Below are lines sorted by when to say them (in person, over text, on a bad day, before bed), and a table that shows how one detail of your own turns a borrowed line into yours.",
       takeaways: [
         "Compliment what she does and chooses, not only her face. It's what she'll remember.",
         "The same line means more in the right moment, so the lists below are sorted by when.",
@@ -45,10 +46,34 @@ export const post: BlogPost = {
             "\"Saw a woman on the bus reading the book you lent me. I nearly told her it gets better.\"",
             "\"No news. Just thinking about you on purpose.\"",
             "\"What are you having for lunch? This is a romantic question.\"",
-            "\"I've told two people about you today. They're both sick of you now.\"",
+            "\"I've told two people about you today. They're both sick of hearing about you now.\"",
             "\"Your laugh is stuck in my head and I'm trying to work.\"",
             "\"I miss you, and it's only been since breakfast.\"",
           ],
+        },
+        { type: "h2", text: "10 short cute things to say to your girlfriend" },
+        {
+          type: "p",
+          text: "Ten that fit in one text or one whisper. Short works when the moment does the rest, so send one on its own and don't explain it:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"I'm glad it's you.\"",
+            "\"You're my favourite person to do nothing with.\"",
+            "\"I'd pick you again.\"",
+            "\"You make ordinary days good.\"",
+            "\"I like who I am around you.\"",
+            "\"Thanks for choosing me back.\"",
+            "\"My day got better when your name came up.\"",
+            "\"You're my calm.\"",
+            "\"I think about you more than I tell you.\"",
+            "\"Still you. Every time.\"",
+          ],
+        },
+        {
+          type: "p",
+          text: "Short lines also fit on paper. Our [love notes for her](/blog/love-notes-for-her) say where to hide them.",
         },
         { type: "h2", text: "What to say when she's had a bad day" },
         {
@@ -108,7 +133,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Sweet things to say when you mean it" },
         {
           type: "p",
-          text: "Some nights call for more than funny. Say these slowly, and only the ones that are true:",
+          text: "Some nights call for more than funny. The cutest way to say \"I love you\" is plainly, at a moment with no reason for it. Say these slowly, and only the ones that are true:",
         },
         {
           type: "list",
@@ -155,7 +180,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Keep the ones that work" },
         {
           type: "p",
-          text: "The best lines get buried in the chat. Screenshot the good ones as you go, and on her birthday or your anniversary hand them back in one go. If you want to list everything you love about her, our [100 reasons why I love you](/blog/reasons-why-i-love-you) shows how to write them. When you want to do something as well as say it, here's [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend), from five minutes to a whole day.",
+          text: "The best lines get buried in the chat. Screenshot the good ones as you go, and on her birthday or your anniversary hand them back in one go. If you want a hundred things to say to her, the best ones are your own: our [100 reasons why I love you](/blog/reasons-why-i-love-you) shows how to write them. When you want to do something as well as say it, here's [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend), from five minutes to a whole day.",
         },
         {
           type: "template",
@@ -174,11 +199,11 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "What is the cutest thing to say to your girlfriend?",
-          a: "Something small and true that only you could say, at the moment it fits. \"You do this little frown when you're thinking. Don't stop\" will mean more than anything copied from a list, because it shows you've been watching her rather than reading a website.",
+          q: "What can I say to my girlfriend that's actually cute?",
+          a: "It depends on the moment: in person, something you've noticed about her; over text, something light in the afternoon; when she's sad, ask what she needs first. The best is something small and true that only you could say, at the moment it fits. \"You do this little frown when you're thinking. Don't stop\" will mean more than anything copied from a list, because it shows you've been watching her rather than reading a website.",
         },
         {
-          q: "What can I text my girlfriend to make her smile?",
+          q: "What message can I send to make my girlfriend smile?",
           a: "Something light and specific in the middle of her day: a detail that reminded you of her, \"No news, just thinking about you on purpose\", or a question that's obviously an excuse to talk. Surprise does more than flowery words.",
         },
         {
@@ -189,13 +214,21 @@ export const post: BlogPost = {
           q: "How do I compliment my girlfriend without being cheesy?",
           a: "Compliment something she does or chooses, and tie it to a moment. \"You always know what to say to my sister\" is never cheesy, because it's specific and true. Cheesy is when the line could be about anyone.",
         },
+        {
+          q: "How do I make my girlfriend blush with words?",
+          a: "Tell her something she didn't know you'd noticed, say it close and quietly, then let it sit. \"You hum when you cook and I don't think you know\" gets further than \"you're beautiful\", because it proves you were watching. Saying something kind about her to a friend while she can hear works too.",
+        },
+        {
+          q: "How can I surprise my girlfriend with a message?",
+          a: "Send it when she isn't expecting one, like the middle of a dull afternoon, and mention something small from days ago that she didn't think you'd kept. To have it open at a set moment, such as midnight on her birthday, a premium Ethos gift can stay locked until the time you choose in her time zone. She gets the link now and sees a countdown until then. For bigger plans, see [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend).",
+        },
       ],
     },
     es: {
-      title: "Cosas bonitas para decirle a tu novia, y cuándo decirlas",
-      description: "Cosas bonitas para decirle a tu novia según el momento: en persona, por mensaje, cuando está mal, cuando ha hecho algo grande, y cómo guardar las mejores.",
+      title: "Cosas bonitas y frases cortas para decirle a tu novia",
+      description: "Cosas bonitas y frases cortas para decirle a tu novia según el momento: en persona, por mensaje, cuando está triste, antes de dormir, y cómo hacerlas tuyas.",
       keyword: "cosas bonitas para decirle a tu novia",
-      lead: "Las cosas bonitas para decirle a tu novia que de verdad llegan hablan de algo que ha hecho, no solo de lo guapa que es, y se dicen en el momento justo: «Eres la única persona por la que me iría pronto de una fiesta», dicho al oído, «Qué orgulloso estoy de ti» nada más salir de su entrevista. Aquí tienes frases ordenadas según cuándo decirlas, y una tabla que enseña cómo un detalle tuyo convierte una frase prestada en tuya.",
+      lead: "Las cosas bonitas para decirle a tu novia que llegan hablan de algo que ha hecho, no solo de lo guapa que es, y se dicen en el momento justo: «Eres la única persona por la que me iría pronto de una fiesta», dicho al oído, «Qué orgulloso estoy de ti» nada más salir de su entrevista. Aquí tienes frases de amor según cuándo decirlas (en persona, por mensaje, en un mal día, antes de dormir), y una tabla que enseña cómo un detalle tuyo hace tuya una frase prestada.",
       takeaways: [
         "Elogia lo que hace y lo que elige, no solo su cara. Es lo que va a recordar.",
         "La misma frase vale más en el momento justo, por eso las listas van ordenadas según cuándo decirlas.",
@@ -219,7 +252,7 @@ export const post: BlogPost = {
             "Después de que te haga reír: «¿Cómo puedes tener tanta gracia y que nadie te haya dado un programa?».",
           ],
         },
-        { type: "h2", text: "Cosas bonitas para escribirle a tu novia durante el día" },
+        { type: "h2", text: "Cosas bonitas y mensajes para mandarle a tu novia durante el día" },
         {
           type: "p",
           text: "Un mensaje a las tres de la tarde, cuando no pasa nada, le saca más sonrisas que uno que ya espera. Para lo primero de la mañana, nuestros [mensajes de buenos días para tu novia](/blog/good-morning-messages-for-her) tienen su propia lista.",
@@ -230,10 +263,34 @@ export const post: BlogPost = {
             "«He visto a una chica en el autobús leyendo el libro que me prestaste. Casi le digo que luego mejora».",
             "«Sin novedades. Solo estoy pensando en ti a propósito».",
             "«¿Qué vas a comer? Es una pregunta romántica».",
-            "«Hoy le he hablado de ti a dos personas. Ya te tienen un poco vista».",
+            "«Hoy le he hablado de ti a dos personas. Ya están hartas de oírte nombrar».",
             "«Tengo tu risa metida en la cabeza y estoy intentando trabajar».",
             "«Te echo de menos, y eso que te he visto en el desayuno».",
           ],
+        },
+        { type: "h2", text: "10 frases cortas de amor para tu novia" },
+        {
+          type: "p",
+          text: "Diez que caben en un mensaje o en un susurro. Lo corto funciona cuando el momento hace el resto, así que manda una sola y no la expliques:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Me alegro de que seas tú».",
+            "«Eres mi persona favorita para no hacer nada».",
+            "«Te volvería a elegir».",
+            "«Contigo los días normales son buenos».",
+            "«Me gusta quién soy cuando estoy contigo».",
+            "«Gracias por elegirme tú también».",
+            "«Mi día ha mejorado al ver tu nombre en la pantalla».",
+            "«Contigo estoy en calma».",
+            "«Pienso en ti más de lo que te digo».",
+            "«Siempre tú. Cada vez».",
+          ],
+        },
+        {
+          type: "p",
+          text: "Las frases cortas también caben en un papel. Nuestras [notas de amor para tu novia](/blog/love-notes-for-her) te dicen dónde esconderlas.",
         },
         { type: "h2", text: "Qué decirle cuando ha tenido un mal día" },
         {
@@ -293,7 +350,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cosas bonitas para cuando va en serio" },
         {
           type: "p",
-          text: "Hay noches que piden algo más que una broma. Díselas despacio, y solo las que sean verdad:",
+          text: "Hay noches que piden algo más que una broma. La forma más bonita de decir «te quiero» es la sencilla, en un momento sin motivo. Díselas despacio, y solo las que sean verdad:",
         },
         {
           type: "list",
@@ -340,7 +397,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Guarda las que funcionan" },
         {
           type: "p",
-          text: "Las mejores frases acaban enterradas en el chat. Ve haciendo captura de las buenas y, en su cumpleaños o en vuestro aniversario, dáselas todas juntas. Si quieres apuntar todo lo que te gusta de ella, nuestras [100 razones por las que te quiero](/blog/reasons-why-i-love-you) enseñan a escribirlas. Y cuando quieras hacer algo además de decirlo, aquí tienes [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend), de cinco minutos a un día entero.",
+          text: "Las mejores frases acaban enterradas en el chat. Ve haciendo captura de las buenas y, en su cumpleaños o en vuestro aniversario, dáselas todas juntas. Si quieres cien cosas bonitas que decirle, las mejores son las tuyas: nuestras [100 razones por las que te quiero](/blog/reasons-why-i-love-you) enseñan a escribirlas. Y cuando quieras hacer algo además de decirlo, aquí tienes [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend), de cinco minutos a un día entero.",
         },
         {
           type: "template",
@@ -359,11 +416,11 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Qué es lo más bonito que le puedes decir a tu novia?",
-          a: "Algo pequeño y verdadero que solo podrías decir tú, en el momento en que encaja. «Frunces un poco el ceño cuando piensas, no dejes de hacerlo» vale más que cualquier frase copiada de una lista, porque demuestra que la has estado mirando a ella y no leyendo una web.",
+          q: "¿Qué le puedo decir a mi novia?",
+          a: "Depende del momento: en persona, algo en lo que te has fijado de ella; por mensaje, algo ligero a media tarde; si está triste, primero pregúntale qué necesita. Lo más bonito es algo pequeño y verdadero que solo podrías decir tú, en el momento en que encaja. «Frunces un poco el ceño cuando piensas, no dejes de hacerlo» vale más que cualquier frase copiada de una lista, porque demuestra que la has estado mirando a ella y no leyendo una web.",
         },
         {
-          q: "¿Qué le puedo escribir a mi novia para sacarle una sonrisa?",
+          q: "¿Cómo sacarle una sonrisa a mi novia con un mensaje?",
           a: "Algo ligero y concreto en mitad de su día: un detalle que te ha recordado a ella, «Sin novedades, solo estoy pensando en ti a propósito», o una pregunta que es claramente una excusa para hablar. La sorpresa hace más que las palabras rebuscadas.",
         },
         {
@@ -373,6 +430,14 @@ export const post: BlogPost = {
         {
           q: "¿Cómo le hago un cumplido a mi novia sin ser cursi?",
           a: "Elogia algo que hace o que elige, y relaciónalo con un momento concreto. «Siempre sabes qué decirle a mi hermana» nunca es cursi, porque es concreto y verdad. Lo cursi es cuando la frase podría ser sobre cualquiera.",
+        },
+        {
+          q: "¿Qué frases bonitas le llegan al corazón?",
+          a: "Las que le dicen algo que no sabía que habías notado, dichas cerca y en voz baja, sin explicarlas después. «Tarareas cuando cocinas y creo que no lo sabes» llega más lejos que «eres preciosa», porque demuestra que la estabas mirando. Hablar bien de ella a un amigo mientras ella lo oye también funciona.",
+        },
+        {
+          q: "¿Cómo sorprender a mi novia con un mensaje?",
+          a: "Mándaselo cuando no espera ninguno, como en mitad de una tarde aburrida, y menciona algo pequeño de hace días que no creía que recordaras. Si quieres que se abra en un momento exacto, como la medianoche en que empieza su cumpleaños, un regalo premium de Ethos puede quedarse cerrado hasta la hora que elijas en su zona horaria. Le mandas el enlace ya y ella ve una cuenta atrás hasta entonces. Para planes más grandes, mira [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend).",
         },
       ],
     },

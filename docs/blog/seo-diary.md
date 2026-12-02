@@ -3,6 +3,42 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-02: cute-things-to-say-to-your-girlfriend, Spanish side aimed at Mexico's "frases cortas"; ten short lines and the People also ask answered
+- **Page:** /es/blog/cute-things-to-say-to-your-girlfriend (and /blog, for the new section and FAQs)
+- **Why:** First run of a Wednesday (no weekly job; the ranks are from 1 Dec). The first open backlog item, the Spanish
+  side of every post, named this post next. Search Console (28 days to 30 Nov, brand left out): the Spanish page 39
+  impressions at 40.3, no clicks, for "qué decirle a ella", "cosas para decirle a tu novia", "cosas bonitas para
+  decirle a tu novia" (52) and "cosas lindas para decirle a mi novia por mensaje"; by country Mexico 17, Spain 11. So
+  both markets were measured (DataForSEO, Mexico / Spain, all KD 0): "frases para mi novia" 6,600 / 480, "palabras
+  bonitas para mi novia" 6,600 / 210, "frases bonitas para mi novia" 4,400 / 480, "mensajes bonitos para mi novia"
+  2,400 / 140, "cosas bonitas para decirle a tu novia" 1,900 / 260, "cosas bonitas para decirle a mi novia" 720 / 390,
+  "frases cortas para mi novia" 590 / 50. The keyword stays (the biggest "cosas" phrase in both). Page one in both is
+  Pinterest boards, "400 cosas bonitas" and "70 mensajes" lists and, in Spain, English pins. People also ask: "¿Me
+  puedes dar 10 frases cortas de amor?", "¿Qué frases bonitas te llegan al corazón?", "¿Cómo sacarle una sonrisa a mi
+  novia con un mensaje?" (Mexico); "¿Qué le puedo decir a mi novia?", "¿Cómo sorprender a mi novia con un mensaje?",
+  "¿Qué 100 cosas bonitas…?" (Spain); in the US "How to make your girlfriend blush with words?" and "How to say love in
+  a cute way?". The post answered one of them.
+- **What changed:** Spanish title "Cosas bonitas y frases cortas para decirle a tu novia", a description to match, and
+  "frases de amor" with the moments in the lead (English lead too). A new section in both languages, "10 short cute
+  things to say to your girlfriend" / "10 frases cortas de amor para tu novia", linking love-notes-for-her. The Spanish
+  daytime heading says "mensajes". FAQs worded as people ask them (¿Qué le puedo decir a mi novia?, sacarle una sonrisa
+  con un mensaje) and two new ones in both languages: blush with words / frases que llegan al corazón, and surprising
+  her with a message (a premium gift stays locked until the time you choose, with a countdown). `updated` 2026-12-02.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for five more FAQs (the test's six-FAQ cap held, so each question was
+  answered in a heading, the body or a reworded FAQ), the scheduled gift described as locked with a countdown rather
+  than "arriving", a third use of one sample line replaced, and a Spanish line that meant "you haven't changed"; round
+  2 for «y ella ve una cuenta atrás» (`docs/blog/reviews/refresh/cute-things-to-say-to-your-girlfriend-2026-12-02.json`).
+- **Checked (due 1 Dec): virtual-date-ideas-long-distance** (changed 14 Nov). Search Console, brand left out, 14 days
+  before (31 Oct to 13 Nov) against 16 to 29 Nov: 9 impressions at 31.0 average, no clicks, against 17 at 51.2, no
+  clicks. "long distance date ideas" and "date ideas for long distance" still don't show (not in the top 30 on 1 Dec);
+  English shows only for "virtual date ideas" (73) and "virtual dates" (69); "citas virtuales" 19 (was 8.5), "citas
+  virtuales para parejas" 8. It hasn't worked yet: the 25 Nov item in the backlog (aim it at "long distance
+  relationship date ideas", 5,400, where it averages 82) is the next thing to try.
+- **Cost:** $0.11 (keyword ideas and overviews for 30 Spanish phrases in Mexico and Spain, five SERPs with People also
+  ask); balance $33.43
+- **Check on:** 2026-12-18 whether /es/blog/cute-things-to-say-to-your-girlfriend moves from 40 and shows for "frases
+  cortas para mi novia", "frases bonitas para mi novia" and "cosas bonitas para decirle a mi novia" in Mexico and Spain
+
 ## 2026-12-01: fortune-cookie-messages, Spanish side aimed at Latin America's "para imprimir"; a printing section and the origin in both languages
 - **Page:** /es/blog/fortune-cookie-messages (and /blog, for the new sections and FAQs)
 - **Why:** Second run of a Tuesday, the first since 28 Nov. The rank check ran (the 26 Nov section was five days

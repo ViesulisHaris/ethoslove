@@ -2498,3 +2498,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |
 | 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |
 | 2026-12-01T18:20Z | on_page/content_parsing/live | 0.00015 | blog: graduation-message-for-daughter |
+| 2026-12-02T04:42Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:42Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01476 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01488 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
+| 2026-12-02T04:44Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend |

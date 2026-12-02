@@ -1,0 +1,142 @@
+{
+  "slug": "cute-things-to-say-to-your-girlfriend",
+  "keyword": "cosas bonitas para decirle a tu novia",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One line could read as an insult if sent as-is: \"They are both sick of you now\" should say sick of hearing about you. Polish: British spellings for US readers; pet names."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The surprise FAQ said the gift \"arrives\" at the set time; it is shared now and stays locked with a countdown (scheduledSubtitle, ScheduledScreen). The frown line was used a third time in the blush FAQ. «Sigues siendo tú. Siempre» means \"you have not changed\", not \"still you, every time\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Answer the People also ask questions: 10 frases cortas de amor, ¿Qué le puedo decir a mi novia?, ¿Qué 100 cosas bonitas…?, How to say love in a cute way, a romantic message to make her happy; put \"mensajes\" in the Spanish daytime heading and \"frases de amor\" in the Spanish lead."
+        }
+      ],
+      "applied": [
+        "\"sick of hearing about you\"; Spanish «Ya están hartas de oírte nombrar»",
+        "Surprise FAQ: the gift stays locked until the chosen time in her time zone; she gets the link now and sees a countdown (both languages)",
+        "Blush / llegan-al-corazón FAQ uses a new hum line instead of the frown line",
+        "«Siempre tú. Cada vez»; «Mi día ha mejorado al ver tu nombre en la pantalla»",
+        "Short-lines heading \"10 short cute things to say to your girlfriend\" / \"10 frases cortas de amor para tu novia\"",
+        "First FAQ asks \"¿Qué le puedo decir a mi novia?\" (English \"What can I say to my girlfriend that is actually cute?\") and opens by moment",
+        "English FAQ 2 \"What message can I send to make my girlfriend smile?\"",
+        "\"Sweet things\" intro answers how to say I love you in a cute way",
+        "\"Keep the ones that work\" answers the hundred-things question with the 100 reasons post",
+        "Spanish h2 \"Cosas bonitas y mensajes para mandarle a tu novia durante el día\"; \"frases de amor\" and the moments in both leads (Spanish trimmed to the 90-word cap)"
+      ],
+      "rejected": [
+        "Five new FAQ items: the test caps the FAQ at six per language and both were at six, so each question was answered in a heading, the body or a reworded FAQ instead (the search reviewer accepted this in round 2)",
+        "\"frases de amor cortas y largas\" in the Spanish lead: the post has no long ones"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines sorted by the moment you would say them, plus the borrowed-versus-your-detail table, give a reader something to send tonight that the 100-line lists do not."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "«Le mandas el enlace ya y ve una cuenta atrás» switches subject and reads as if the sender watches the countdown: make it «y ella ve». Polish: «la medianoche en que empieza su cumpleaños»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People also ask question is answered where a searcher finds it, and the moment-by-moment structure beats the flat 100 to 400 line lists on page one."
+        }
+      ],
+      "applied": [
+        "«Le mandas el enlace ya y ella ve una cuenta atrás hasta entonces»",
+        "Polish: «como la medianoche en que empieza su cumpleaños» (the word es.json uses)"
+      ],
+      "rejected": [
+        "Polish «que de verdad le llegan» in the Spanish lead: it would take the lead past the test cap of 90 words"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the search at once with real lines, sorts them by when to say them, and leads into the templates as the next step rather than an ad."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Accurate against the code in both languages and natural Spanish for Mexico and Spain; real lines sorted by moment with ten short ones, where the top results pad lists of 100 to 200."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Title, lead and headings carry what Mexico and Spain type (cosas bonitas, frases cortas, mensajes), every People also ask question is answered, and no rival sorts its lines by moment or shows how to make one your own."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

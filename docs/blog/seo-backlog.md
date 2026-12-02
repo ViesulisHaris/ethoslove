@@ -124,6 +124,13 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     galletas de la fortuna graciosas y para imprimir", a printing section and two People also ask FAQs in
     both languages. Lesson for the next ones: look at Search Console's countries before asking Spain's
     volumes. Next: cute-things-to-say-to-your-girlfriend ("cosas bonitas para decirle a tu novia", 260).
+  - 2026-12-02: cute-things-to-say-to-your-girlfriend done. Its Spanish impressions are Mexico 17, Spain 11, and
+    Mexico searches far more ("cosas bonitas para decirle a tu novia" 1,900 against 260; "frases bonitas para mi
+    novia" 4,400 against 480). Spanish title "Cosas bonitas y frases cortas para decirle a tu novia", a ten-line
+    short section and the People also ask questions answered in both languages. Not yet used: "palabras bonitas
+    para mi novia" (6,600 in Mexico). Next: the Spanish post with the most Search Console impressions not yet
+    done, measuring the countries Search Console names (questions-to-ask-your-partner's "preguntas para parejas",
+    1,600 in Spain, sits at 57 to 67; truth-or-dare's "preguntas de verdad o reto", 720).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 
