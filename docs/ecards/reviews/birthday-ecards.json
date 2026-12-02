@@ -1,0 +1,69 @@
+{
+  "slug": "birthday-ecards",
+  "date": "2026-12-02",
+  "rounds": [
+    {
+      "fact": 7,
+      "searcher": 7,
+      "reader": 7,
+      "fixes": [
+        "Photos are not optional on every card: lead now says photos go where the card takes them; the free note is words and a song, no photos (in a note token)",
+        "The Letter: library music plays under the note, a real song plays on a tap",
+        "Front Page: horoscope only if written; Balloons: age numbers only if added",
+        "Sticker Bomb: after the twelfth sticker a button opens the card",
+        "The Council: five cats read the findings, not one each",
+        "Scratch Card: up to twelve photo cards, then a separate last card",
+        "Added answers: where to send a free birthday ecard, is there a virtual birthday card, what photos work best, a funny joke example",
+        "The word animated in the hero and lead",
+        "New lines: balloons bunting, council charge, Spanish text-thread and letter lines; advice matched to lines",
+        "Spanish: gendered phrases removed (juntos, de si, todo el que), revienta for balloons, capa plateada and rasca y gana for scratch card"
+      ]
+    },
+    {
+      "fact": 5,
+      "searcher": 8,
+      "reader": 8,
+      "fixes": [
+        "Balloons: a few balloons hold only confetti, so not a photo in each; the wall shows their name",
+        "Signing up: the free note needs a sign-in, a paid card makes the account from the checkout email",
+        "Spanish scratch card foil is capa metalizada (the default foil is gold)",
+        "Group chat: everyone opens it and replies, not 'sees it open at once'",
+        "Added: the 'animated cards are not videos' answer, an example of what to write, images answer reworded; make-and-send free question",
+        "Spanish: pandilla, gender-free letter line, smoother front-page, text-thread and FAQ wording; stamp names as the manifest gives them"
+      ]
+    },
+    {
+      "fact": 7,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "Balloons: with few photos most balloons are confetti, so each balloon with a photo drops it, two or three others are confetti",
+        "The Council: the stamp reads certified icon, as the template prints it",
+        "Group chat line without a hint of comments on the card",
+        "What-to-write example made specific (the week the car died); question worded as people ask it (feel special)",
+        "A child gets the balloons; videos answer says why it travels as a link",
+        "couch for sofa; Spanish hero, text-thread advice and photo answer smoothed"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 9,
+      "reader": 9,
+      "fixes": [
+        "Videos answer: how to get a clip to post (record the screen)",
+        "Joke example: Your ID disagrees / Tu DNI opina otra cosa",
+        "Spanish: echaste en cara, quien todavia es peque (no gender), conoceis, full scratch-card heading",
+        "Front-page advice matched to its line: a small failing everyone has seen"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Not published: round 5 was the last. Fixes asked for and applied to the draft only: balloons for a child (they pop the balloons and the photos fall out), The Letter advice matched to its line (their last birthday and the plan for this one), Spanish letter line in the past indicative, Spanish group-chat line for any recipient, images answer 'unposed ones from this year'"
+      ]
+    }
+  ],
+  "result": "not published: 9/10/9 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md"
+}

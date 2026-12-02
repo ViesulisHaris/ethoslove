@@ -2518,3 +2518,9 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
 | 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
 | 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T08:22Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | ecards: birthday-ecards |
+| 2026-12-02T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-02T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-02T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-02T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-02T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
