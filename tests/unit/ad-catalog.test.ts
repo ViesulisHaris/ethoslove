@@ -4,6 +4,7 @@ import sharp from "sharp";
 import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import { GOOGLE_FEED_COLUMNS, catalogCsv, catalogRows, chatgptFeedJsonl, chatgptFeedRows, googleFeedResponse, googleFeedRows, googleFeedTsv } from "@/lib/ads/catalog";
+import { channelOf, sourceOf, visitSource } from "@/lib/attribution/source";
 import { PRODUCTS } from "@/lib/pricing/products";
 import { TEMPLATE_MANIFESTS, listManifests } from "@/templates/manifests";
 
@@ -154,7 +155,7 @@ describe("the Google Merchant Center feed", () => {
       expect(row.price).toBe(`${(PRODUCTS.single.amounts.usd / 100).toFixed(2)} USD`);
       expect(row.shipping).toBe("US:::0.00 USD");
       expect(row).toMatchObject({ availability: "in_stock", condition: "new", identifier_exists: "no", brand: "Ethos" });
-      expect(row.link).toBe(`https://tryethos.io/templates/${row.id}`);
+      expect(row.link).toBe(`https://tryethos.io/templates/${row.id}?utm_source=google&utm_medium=shopping&utm_campaign=free-listings`);
       expect(row.title.length).toBeLessThanOrEqual(150);
       expect(row.description.length).toBeLessThanOrEqual(5000);
     }
@@ -169,6 +170,16 @@ describe("the Google Merchant Center feed", () => {
       const cells = line.split("\t");
       expect(cells).toHaveLength(GOOGLE_FEED_COLUMNS.length);
       expect(cells[0]).toBe(rows[i].id);
+    }
+  });
+
+  it("tags every link so a sale from a Shopping click is recorded apart, still as unpaid search", () => {
+    for (const row of rows) {
+      const url = new URL(row.link);
+      const visit = visitSource({ pathname: url.pathname, search: url.search }, "https://www.google.com/", 0);
+      expect(visit).toMatchObject({ landing: `/templates/${row.id}`, referrer: "google.com", utmSource: "google", utmMedium: "shopping", utmCampaign: "free-listings" });
+      expect(sourceOf(visit)).toBe("google");
+      expect(channelOf(visit)).toBe("search");
     }
   });
 

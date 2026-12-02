@@ -144,12 +144,19 @@ export type GoogleFeedRow = Record<(typeof GOOGLE_FEED_COLUMNS)[number], string>
 /** A tab or a line break inside a value would start a new column or row. */
 const cell = (value: string) => value.replace(/[\t\r\n]+/g, " ").trim();
 
+/**
+ * What a Shopping click carries, so checkout_sources records a sale from it apart from an ordinary
+ * Google search (lib/attribution/source.ts keeps utm tags; "shopping" is not a paid medium, so the
+ * channel stays "search"). A paid Shopping click would add Google's gclid and be counted as an ad.
+ */
+export const GOOGLE_SHOPPING_TAGS = "utm_source=google&utm_medium=shopping&utm_campaign=free-listings";
+
 export function googleFeedRows(): GoogleFeedRow[] {
   return chatgptFeedRows().map((row) => ({
     id: row.item_id,
     title: row.title,
     description: row.description,
-    link: row.url,
+    link: `${row.url}?${GOOGLE_SHOPPING_TAGS}`,
     image_link: row.image_url,
     availability: "in_stock",
     price: row.price,
