@@ -1,0 +1,137 @@
+{
+  "slug": "truth-or-dare-questions-for-couples",
+  "keyword": "verdad o reto en pareja",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The text section listed \"a screenshot\" as proof just above the new rule that nothing sent gets screenshotted; make it a short video. Polish: a copy-and-send opener for the chat rules."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "A tú/vosotros switch in the new Spanish FAQ (\"Dale… pedid\"); \"crece un poco\" is a calque of \"grows a little\"; the Spanish lead lacked the English lead's new clause on playing by message; \"with how to play by message\" is clumsy in English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Spanish takeaway says \"antes de la primera carta\" where the English says the first question, and \"carta\" reads as a letter on this site. Polish: more chat dares, \"preguntas hot\" in a heading."
+        }
+      ],
+      "applied": [
+        "Proof list: \"a short video\" / \"un vídeo corto\" in place of a screenshot",
+        "Spanish takeaway: \"antes de la primera pregunta\"",
+        "Spanish FAQ: \"Dale diez minutos a cada reto y pídele las verdades en audio.\"",
+        "\"se amplía un poco\" in place of \"crece un poco\"",
+        "Spanish lead gained the clause on rules for playing by message; English lead says \"plus three rules for playing by message\"",
+        "Polish: English FAQ question \"What are good dares for truth or dare over text?\""
+      ],
+      "rejected": [
+        "Polish only, not taken: more chat dares (would change the 74 in the title), \"(preguntas hot)\" in a heading, links to 21-questions-for-couples and long-distance-relationship-games, naming WhatsApp less (it matches Mexican \"por whatsapp\" searches)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The round-1 fix holds, and the three message rules (wait for the pick, truths as voice notes, ten minutes per dare) give a couple playing by phone something no list on page one does."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"Cógeme la mano\" reads as vulgar in Mexico, which the Spanish now targets: \"Dame la mano\". Polish: \"grows a little\" in English, \"tres reglas más\" in the Spanish lead."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The Spanish title takes Mexico's \"verdad o reto en pareja\" and no longer competes with the game page; the \"por chat\" heading, FAQ and rules answer the 880-a-month chat searches that page one meets with bare lists."
+        }
+      ],
+      "applied": [
+        "\"Dame la mano y mírame sin decir nada durante un minuto entero.\"",
+        "Polish heading off fixes: English \"goes one step further\"; Spanish lead \"con tres reglas para jugar por mensaje\""
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the search at once, sorts 74 by mood with a first line for each, and adds rules for playing by message that the top results don't have."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code (50 truths and 50 dares, twelve of each dealt, the scratch card and fortune cookie), both languages match item for item, and the Spanish reads naturally in Spain and Mexico."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "For a couple who wants something to play tonight, in person or by chat, this beats the Pinterest and Etsy printables, hot lists and apps on page one: 74 sorted by mood, house rules and chat rules."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept out of the post: Spanish \"va un paso más allá\" for parity, the flirty-questions count in the 20-questions FAQ, a second chat FAQ"
+      ]
+    }
+  ]
+}

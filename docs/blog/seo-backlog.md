@@ -131,6 +131,14 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     para mi novia" (6,600 in Mexico). Next: the Spanish post with the most Search Console impressions not yet
     done, measuring the countries Search Console names (questions-to-ask-your-partner's "preguntas para parejas",
     1,600 in Spain, sits at 57 to 67; truth-or-dare's "preguntas de verdad o reto", 720).
+  - 2026-12-02 (second run): truth-or-dare-questions-for-couples done. Its Spanish impressions are spread over Spain
+    (10), Mexico (6) and Argentina (4), and Mexico searches far more: "verdad o reto en pareja" 480, "preguntas de verdad o
+    reto para parejas" 480, "retos para verdad o reto por chat" 880. Spanish title "Verdad o reto en pareja: 74 preguntas
+    y retos" (it no longer repeats the game page's "Verdad o reto para parejas"), rules for playing by message and a chat
+    FAQ in both languages. Not yet used: "verdad o reto preguntas por chat" (480 in Mexico) as its own FAQ, and the
+    generic "preguntas de verdad o reto" (3,600 in Mexico), which wants lists for friends. Next:
+    questions-to-ask-your-partner ("preguntas para parejas", 1,600 in Spain; 26 impressions at 56), then
+    questions-to-ask-your-crush (31 at 12: "preguntas para hacerle a tu crush", mostly Mexico).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 

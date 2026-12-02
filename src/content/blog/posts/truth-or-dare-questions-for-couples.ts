@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "truth-or-dare-questions-for-couples",
   published: "2026-11-19",
+  updated: "2026-12-02",
   occasion: "just-because",
   templates: ["scratch-card", "fortune-cookie"],
   content: {
@@ -10,7 +11,7 @@ export const post: BlogPost = {
       title: "Truth or dare questions for couples: 74 by mood",
       description: "74 truth or dare questions for couples, by mood: sweet, funny, deeper, flirty and long distance, plus the four house rules that keep the game fun for both.",
       keyword: "truth or dare questions for couples",
-      lead: "The best truth or dare questions for couples are ones you'd both be glad to answer: personal enough to tell you something new, never built to trap anyone. Below are 74, sorted by mood: sweet, funny, deeper, flirty, and dares that work over text or a video call. Agree on four house rules first, start soft, and let it get bolder only if you both want it to.",
+      lead: "The best truth or dare questions for couples are ones you'd both be glad to answer: personal enough to tell you something new, never built to trap anyone. Below are 74, sorted by mood: sweet, funny, deeper, flirty, and dares that work over text or a video call, plus three rules for playing by message. Agree on four house rules first, start soft, and let it get bolder only if you both want it to.",
       takeaways: [
         "Agree on the rules before the first question: two passes each, and nothing said gets quoted back later.",
         "Start with sweet and funny rounds. Save deeper and flirty ones for when you're both relaxed.",
@@ -179,7 +180,11 @@ export const post: BlogPost = {
         { type: "h2", text: "Truth or dare over text or a video call" },
         {
           type: "p",
-          text: "Most dares need you in the same room, so long-distance couples need ones that end in proof: a photo, a voice note, a screenshot. Over text, send three or four through the day rather than twenty at once; a truth that arrives at lunchtime makes the evening call better. These work across any distance:",
+          text: "Most dares need you in the same room, so long-distance couples need ones that end in proof: a photo, a voice note, a short video. Over text, send three or four through the day rather than twenty at once; a truth that arrives at lunchtime makes the evening call better.",
+        },
+        {
+          type: "p",
+          text: "Playing by message needs three more rules. Ask \"truth or dare?\" and wait for the pick before you send anything. Truths get answered in a voice note, not typed: a typed answer can be edited until it says nothing. And a dare has ten minutes to come back with its proof. The rule that what's said in the game stays in the game goes one step further: nothing either of you sends gets forwarded or screenshotted. These work across any distance:",
         },
         {
           type: "list",
@@ -242,15 +247,19 @@ export const post: BlogPost = {
           q: "What are 20 questions for couples?",
           a: "Usually it's a guessing game: one of you thinks of a moment you shared, and the other gets up to 20 yes-or-no questions to guess it. Some people mean 21 questions instead, where you take turns asking until each of you has asked 21; the sweet and deeper truths above work well for that one. If you meant twenty flirty questions, the twelve in the flirty section plus eight sweet truths make a round. Our [questions for couples](/blog/questions-for-couples) explains both games, and four others.",
         },
+        {
+          q: "What are good dares for truth or dare over text?",
+          a: "Dares that end in proof you can send: a voice note of them singing your song, a photo of what they're wearing right now with no changing first, the five photos of you two they like best, the funniest message they got this week read aloud, or your contact name changed to one you choose for a week. Give each dare ten minutes, and ask for truths as voice notes.",
+        },
       ],
     },
     es: {
-      title: "Verdad o reto para parejas: 74 preguntas y retos",
-      description: "74 preguntas de verdad o reto para parejas según el ambiente: tiernas, divertidas, profundas, atrevidas y a distancia, y cuatro reglas para que salga bien.",
-      keyword: "verdad o reto para parejas",
-      lead: "Las mejores preguntas de verdad o reto para parejas son las que a los dos os apetece contestar: lo bastante personales para descubrir algo nuevo, nunca pensadas para pillar al otro. Aquí tienes 74, según el ambiente: tiernas, divertidas, profundas, atrevidas y retos que funcionan por mensaje o videollamada. Acordad cuatro reglas antes, empezad suave y subid el tono solo si los dos queréis.",
+      title: "Verdad o reto en pareja: 74 preguntas y retos",
+      description: "74 preguntas y retos para jugar a verdad o reto en pareja, en persona o por chat: tiernos, divertidos, profundos y atrevidos, con cuatro reglas de la casa.",
+      keyword: "verdad o reto en pareja",
+      lead: "Las mejores preguntas de verdad o reto para parejas son las que a los dos os apetece contestar: lo bastante personales para descubrir algo nuevo, nunca pensadas para pillar al otro. Aquí tienes 74 para jugar a verdad o reto en pareja, según el ambiente: tiernas, divertidas, profundas, atrevidas y retos que funcionan por chat o videollamada, con tres reglas para jugar por mensaje. Acordad cuatro reglas antes, empezad suave y subid el tono solo si los dos queréis.",
       takeaways: [
-        "Acordad las reglas antes de la primera carta: dos pases cada uno, y nada de lo que se diga se echa en cara después.",
+        "Acordad las reglas antes de la primera pregunta: dos pases cada uno, y nada de lo que se diga se echa en cara después.",
         "Empezad por rondas tiernas y divertidas. Las profundas y las atrevidas, cuando estéis relajados.",
         "Un buen reto acaba con los dos riéndoos, nunca con uno riéndose del otro.",
         "¿A distancia? Los retos que terminan en una foto, un audio o una canción funcionan en cualquier llamada.",
@@ -385,7 +394,7 @@ export const post: BlogPost = {
             "Déjame elegir tu fondo de pantalla durante una semana.",
             "Mándale a tu madre algo bonito sobre mí. Yo lo leo antes.",
             "Planea nuestra próxima cita en voz alta, de un tirón, con el presupuesto que lleves en el bolsillo.",
-            "Cógeme la mano y mírame sin decir nada durante un minuto entero.",
+            "Dame la mano y mírame sin decir nada durante un minuto entero.",
             "Canta el estribillo de la última canción que has escuchado. Mal también vale.",
             "Prepárame una bebida con lo que haya en la despensa y ponle mi nombre.",
             "Dame un masaje en los hombros de tres minutos, cronometrado.",
@@ -414,10 +423,14 @@ export const post: BlogPost = {
             "Reto: inventa una frase para ligar solo para mí y dímela.",
           ],
         },
-        { type: "h2", text: "Verdad o reto por mensaje o videollamada" },
+        { type: "h2", text: "Verdad o reto por chat o videollamada" },
         {
           type: "p",
-          text: "Casi todos los retos piden estar en la misma habitación, así que a distancia hacen falta retos que acaben en una prueba: una foto, un audio, una captura. Por mensaje, mandad tres o cuatro repartidos durante el día, no veinte seguidos; una verdad que llega a la hora de comer mejora la llamada de la noche. Estos funcionan a cualquier distancia:",
+          text: "Casi todos los retos piden estar en la misma habitación, así que a distancia hacen falta retos que acaben en una prueba: una foto, un audio, un vídeo corto. Por chat, mandad tres o cuatro repartidos durante el día, no veinte seguidos; una verdad que llega a la hora de comer mejora la llamada de la noche.",
+        },
+        {
+          type: "p",
+          text: "Por WhatsApp el juego necesita tres reglas más. Pregunta «¿verdad o reto?» y espera a que elija antes de mandar nada. Las verdades se contestan con un audio, no por escrito: una respuesta escrita se puede retocar hasta que no diga nada. Y un reto tiene diez minutos para volver con su prueba. La regla de que lo dicho en el juego se queda en el juego se amplía un poco: nada de lo que os mandéis se reenvía ni se le hace captura. Estos funcionan a cualquier distancia:",
         },
         {
           type: "list",
@@ -479,6 +492,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué es el juego de las 20 preguntas para parejas?",
           a: "Normalmente es un juego de adivinar: uno piensa en un momento que habéis vivido juntos y el otro tiene hasta 20 preguntas de sí o no para acertarlo. Hay quien se refiere a las 21 preguntas: os turnáis preguntando hasta que cada uno ha hecho 21, y para ese las verdades tiernas y profundas de arriba van muy bien. Si buscabas veinte preguntas atrevidas, las doce de la sección atrevida más ocho verdades tiernas os dan una ronda. Nuestras [preguntas para conocer a tu pareja](/blog/questions-for-couples) explican los dos juegos y cuatro más.",
+        },
+        {
+          q: "¿Qué retos puedo poner en verdad o reto por chat?",
+          a: "Retos que acaben en una prueba que se pueda mandar: un audio cantando vuestra canción, una foto de lo que lleva puesto ahora mismo sin cambiarse antes, las cinco fotos vuestras que más le gustan, el mensaje más gracioso que le han mandado esta semana leído en voz alta, o tu nombre en sus contactos cambiado por uno que elijas tú durante una semana. Dale diez minutos a cada reto y pídele las verdades en audio.",
         },
       ],
     },

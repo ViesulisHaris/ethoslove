@@ -3,6 +3,40 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-02: truth-or-dare-questions-for-couples, Spanish side aimed at "verdad o reto en pareja" and Mexico's "por chat"; rules for playing by message
+- **Page:** /es/blog/truth-or-dare-questions-for-couples (and /blog, for the new paragraph and FAQ)
+- **Why:** Second run of a Wednesday (no weekly job; the ranks are from 1 Dec). The first open backlog item, the Spanish
+  side of every post, named this post next among those not yet done. Search Console (28 days to 30 Nov, brand left
+  out): the Spanish page 40 impressions at 30.0, no clicks, spread over (average position in brackets) "verdades para verdad o reto" (41), "preguntas de
+  verdad o reto" (27), "verdad o reto en pareja" (74), "verdad o reto parejas" (81) and a dozen more; countries Spain 10,
+  Mexico 6, Argentina 4. The English page had no impressions. DataForSEO, Spain / Mexico / Argentina, all KD 0: "verdad
+  o reto en pareja" 50 / 480 / 70, "verdad o reto parejas" 170 / 210 / 70 ("pareja" 170 in Spain), "verdad o reto para
+  parejas" 70 / 260 / 140, "preguntas de verdad o reto para parejas" 30 / 480 / 20; in Mexico "retos para verdad o reto
+  por chat" 880, "verdad o reto preguntas por chat" 480, "por whatsapp" 110 + 110. The old Spanish title said "Verdad o
+  reto para parejas", which the game page /es/games/truth-or-dare already uses. Page one is Pinterest, Etsy printables,
+  Scribd PDFs, 50 to 100 question lists, hot lists and apps; none says how to play by chat. People also ask: "¿Qué
+  significa jugar verdad o reto?", "¿Qué preguntas de verdad o reto puedo jugar con mi pareja?", "¿Qué retos puedo hacer
+  con mi pareja?", "¿Qué 20 preguntas interesantes…?".
+- **What changed:** Spanish title "Verdad o reto en pareja: 74 preguntas y retos", keyword "verdad o reto en pareja", a
+  description and lead that say "en persona o por chat". The chat section's Spanish heading says "por chat"; a new
+  paragraph in both languages gives three rules for playing by message (wait for the pick, truths as voice notes, ten
+  minutes per dare) and stretches the stays-in-the-game rule to no forwarding or screenshots. A new FAQ in both
+  languages: dares over text / "¿Qué retos puedo poner en verdad o reto por chat?". "Cógeme la mano" became "Dame la
+  mano" (vulgar in Mexico). `updated` 2026-12-02.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for the proof list to stop offering a screenshot, "primera pregunta"
+  in place of "primera carta", one tú throughout the Spanish FAQ, "se amplía" for the calque "crece", and the leads to
+  match; round 2 for "Dame la mano" (`docs/blog/reviews/refresh/truth-or-dare-questions-for-couples-2026-12-02.json`).
+- **Checked (due 1 Dec): fortune-cookie-messages** (English aimed at "fortune cookie messages" on 14 Nov). Search
+  Console, brand left out: the English page had no impressions in the 14 days before (published 13 Nov) and none in
+  17 to 30 Nov for "fortune cookie messages", "fortune cookie sayings" or the funny ones (5 anonymous impressions at
+  15.6). The Spanish page carries it: 186 impressions and 7 clicks in those 14 days, "frases para galletas de la
+  fortuna" 53 at 7.1 with 3 clicks. The English aim hasn't worked yet; the 1 Dec Spanish change is the one to watch
+  (due 17 Dec). For the English, next: get the "fortune cookie messages" top 100 and see whether the post is in it.
+- **Cost:** $0.16 (keyword overviews for 18 phrases in Spain, Mexico and Argentina, five SERPs with People also ask, two
+  keyword-suggestion calls); balance $33.13
+- **Check on:** 2026-12-18 whether /es/blog/truth-or-dare-questions-for-couples moves from 30 and shows for "verdad o
+  reto en pareja", "verdad o reto parejas" and the "por chat" searches in Mexico and Spain
+
 ## 2026-12-02: cute-things-to-say-to-your-girlfriend, Spanish side aimed at Mexico's "frases cortas"; ten short lines and the People also ask answered
 - **Page:** /es/blog/cute-things-to-say-to-your-girlfriend (and /blog, for the new section and FAQs)
 - **Why:** First run of a Wednesday (no weekly job; the ranks are from 1 Dec). The first open backlog item, the Spanish

@@ -2542,3 +2542,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
 | 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
 | 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
+| 2026-12-02T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01392 | seo: truth-or-dare es |
+| 2026-12-02T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01404 | seo: truth-or-dare es |
+| 2026-12-02T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01404 | seo: truth-or-dare es |
+| 2026-12-02T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
+| 2026-12-02T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
+| 2026-12-02T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
+| 2026-12-02T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
+| 2026-12-02T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
+| 2026-12-02T16:45Z | dataforseo_labs/google/keyword_suggestions/live | 0.048 | seo: truth-or-dare es |
+| 2026-12-02T16:45Z | dataforseo_labs/google/keyword_suggestions/live | 0.048 | seo: truth-or-dare es |
