@@ -23,6 +23,16 @@ const options: SessionOptions = {
   productIds: {},
 };
 
+describe("the Checkout Session with a discount code", () => {
+  it("sends Stripe the lower amounts, the code and what it took, and still no Stripe promotion codes", () => {
+    const p = plan({ product: "single", templateSlugs: ["vinyl"], currency: "usd" }, { ...guest, creatorCode: "MARIA", creatorDiscountPct: 15 });
+    const params = sessionParams(p, { ...options, ref: "c-maria" });
+    expect(params.line_items?.map((l) => l.price_data?.unit_amount)).toEqual([1019]);
+    expect(params.metadata).toMatchObject({ creator_code: "MARIA", creator_off: "180", ref: "c-maria" });
+    expect(params.allow_promotion_codes).toBe(false);
+  });
+});
+
 describe("the Checkout Session", () => {
   it("charges exactly the planned amounts, VAT included, filed under the digital-goods tax code", () => {
     const p = plan({ product: "single", templateSlugs: ["vinyl"], addEverything: true });

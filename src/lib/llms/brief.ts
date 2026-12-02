@@ -78,8 +78,8 @@ export function briefPricing(): string[] {
       : `- Ethos for Two: ${prices("pass")} for a year, paid once and never renewed automatically (a reminder email comes 14 days before it ends). It covers two people, the buyer and a partner who joins with an invite link: unlimited saved dates and trips, shared and editable on both phones, a reminder the day before each saved date, a whole date opened in Apple or Google Maps, and every gift template and every game pack while it runs.`,
     `- Game packs: ${prices("pack")} each, or included in Ethos for Two.`,
     ...(giftCardsOnSale() ? [`- Gift card, "Give Everything": ${prices("giftcard")}. The recipient gets a code to redeem for every template, forever.`] : []),
-    `- No discount codes: the price shown is the price for everyone.`,
-    `- Creator program: creators earn ${CREATOR_COMMISSION_PCT}% of each sale that comes through their personal link, after VAT and refunds. Buyers pay the normal price. Details: ${localizedUrl("en", "/creators")}`,
+    `- Discount codes: only creators' codes, 15% off gifts and game packs, typed under "Discount code?" when paying.`,
+    `- Creator program: creators earn ${CREATOR_COMMISSION_PCT}% of each sale that comes through their personal link, after VAT and refunds; buyers who use the creator's code get 15% off. Details: ${localizedUrl("en", "/creators")}`,
   ];
 }
 

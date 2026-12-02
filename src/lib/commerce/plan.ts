@@ -24,6 +24,7 @@ import {
 import type { MembershipProvider, MembershipStatus } from "@/lib/membership/types";
 import { sellsNotePhotos } from "@/lib/gift/free-tier";
 import { getManifest, isTemplateSlug } from "@/templates/manifests";
+import { creatorDiscounts, creatorPrice } from "./creator-price";
 import { upgradeAmount, type PaidPurchase } from "./pricing";
 import { pairAllowed, type PairRefusal } from "./gift-credits";
 
@@ -69,10 +70,12 @@ export type CheckoutContext = {
   /** The buyer's purchases, for the upgrade price. */
   purchases: PaidPurchase[];
   /**
-   * The active creator whose personal link (?ref=c-<code>) brought the buyer, credited with the
-   * sale. Credit only: there is no buyer discount, so it never changes an amount.
+   * The active creator whose discount code the buyer typed, or whose personal link (?ref=c-<code>,
+   * the same code) brought them: credited with the sale.
    */
   creatorCode: string | null;
+  /** What that creator's code takes off, in percent (creator-price.ts); 0 or missing takes nothing off. */
+  creatorDiscountPct?: number;
   /** Gift cards are built but only sold while GIFT_CARDS_ENABLED is "true" (giftCardsOnSale). */
   giftCardsOnSale: boolean;
   /** STRIPE_SUBSCRIPTIONS_ENABLED (subscriptionsEnabled): Ethos for Two as a subscription, or as the one-time pass. */
@@ -120,6 +123,8 @@ export type CheckoutPlan = {
   total: number;
   /** The creator credited with the sale (purchases.creator_code), or null. */
   creatorCode: string | null;
+  /** What the creator's discount code took off the order, in minor units; 0 for none. Never with a personal price. */
+  creatorDiscount: number;
   /** The unlock rows fulfilment grants for good (a pass, a membership and a gift card have their own). */
   unlocks: string[];
   /** Ethos for Two's plan (a pass is "yearly"); null for everything else. */
@@ -147,10 +152,10 @@ function alreadyCovered(owned: string[], unlock: string): boolean {
 /**
  * Checks a checkout request against the catalogue and works out every amount. Pure: the route
  * looks things up, this decides. Amounts only ever come from the catalogue (or, for an upgrade, from
- * what the buyer really paid), never from the request. There are no discounts: a creator is paid a
- * commission by us, and a reply to a paid gift is free without checkout (lib/commerce/free-reply.ts).
- * The one exception is a personal price from an offer email (PERSONAL_PRICE), which the route has
- * checked before it gets here.
+ * what the buyer really paid), never from the request. Two discounts exist, never together: a
+ * personal price from an offer email (PERSONAL_PRICE), which the route has checked before it gets
+ * here, and a creator's discount code (creator-price.ts) on gifts and packs. A reply to a paid gift
+ * is free without checkout (lib/commerce/free-reply.ts).
  */
 export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok: true } & CheckoutPlan) | ({ ok: false } & PlanError) {
   const { currency } = req;
@@ -183,6 +188,7 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
         plan: membership.plan,
         billing: "subscription",
         personalPrice: null,
+        creatorDiscount: 0,
       };
     }
   }
@@ -274,6 +280,17 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
   // The bump takes the order to exactly Everything's price.
   if (bump) lines.push({ key: "bump", amount: bumpAmount(product, currency) });
   if (second) lines.push({ key: "second", amount: SECOND_GIFT.amounts[currency] });
+  // A creator's discount code takes its share off the gift and what rides with it (the bump, a
+  // second gift), each line rounded on its own as the pay sheet shows it; never on top of a personal
+  // price, and never off the two more gifts, which are a product of their own.
+  const pct = !personal && ctx.creatorCode && creatorDiscounts(product) ? (ctx.creatorDiscountPct ?? 0) : 0;
+  let creatorDiscount = 0;
+  if (pct > 0)
+    for (const line of lines) {
+      const off = line.amount - creatorPrice(line.amount, pct);
+      line.amount -= off;
+      creatorDiscount += off;
+    }
   if (pair) lines.push({ key: "pair", amount: PRODUCTS.pair.amounts[currency] });
 
   return {
@@ -293,6 +310,7 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
     plan: product === "pass" ? "yearly" : null,
     billing: "one_time",
     personalPrice: personal ? { id: personal.id, discount: listed - charged, kind } : null,
+    creatorDiscount,
   };
 }
 
@@ -334,6 +352,7 @@ function planPair(req: CheckoutRequest, ctx: CheckoutContext): ({ ok: true } & C
     plan: null,
     billing: "one_time",
     personalPrice: null,
+    creatorDiscount: 0,
   };
 }
 

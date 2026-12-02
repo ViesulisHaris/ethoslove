@@ -1397,7 +1397,7 @@
       },
       {
         "q": "¿Hay algún código de descuento?",
-        "a": "No, no tenemos códigos de descuento. A los creadores que comparten Ethos les pagamos una comisión a través de su propio enlace; nunca cambia lo que pagas tú."
+        "a": "Solo el de un creador. Los creadores que comparten Ethos tienen su propio código: escríbelo en «¿Código de descuento?» al pagar y los regalos cuestan un 15 % menos. No tenemos otros códigos de descuento."
       },
       {
         "q": "¿Caducan los enlaces?",
@@ -1678,7 +1678,17 @@
       "freeReplyExtras": "Devolverlo así es gratis, con el pie. Con estos extras, cuesta el precio normal de esta plantilla.",
       "treeTag": "Si lo envías hasta el 20 de diciembre, viene con la etiqueta del árbol para imprimir y colgar.",
       "treeTagUnlock": "Paga «{template}» y envía el regalo hasta el 20 de diciembre: viene con la etiqueta del árbol.",
-      "personalPrice": "Tu precio personal de nuestro correo, hasta el {ends}."
+      "personalPrice": "Tu precio personal de nuestro correo, hasta el {ends}.",
+      "codeAsk": "¿Código de descuento?",
+      "codePlaceholder": "Código",
+      "codeApply": "Aplicar",
+      "codeApplied": "Código {code}: {pct} % de descuento",
+      "codeRemove": "Quitar",
+      "codeErrors": {
+        "notFound": "Ese código no funciona. Revisa cómo está escrito.",
+        "tooMany": "Demasiados intentos. Espera unos minutos y vuelve a probar.",
+        "generic": "No hemos podido comprobar el código. Inténtalo de nuevo."
+      }
     },
     "etsy": {
       "title": "Comprado en Etsy",
@@ -2543,7 +2553,7 @@
     "creators": {
       "meta": {
         "title": "Programa de creadores: el {commission}% de cada venta",
-        "description": "Comparte tu propio enlace de Ethos y gana el {commission}% de cada venta que traiga, calculado sin IVA y descontando reembolsos. Pagos mensuales. Sin códigos, sin descuentos, sin cookies."
+        "description": "Comparte tu propio código y enlace de Ethos y gana el {commission}% de cada venta que traigan, calculado sin IVA y descontando reembolsos. Tus seguidores tienen un 15 % de descuento. Pagos mensuales."
       },
       "eyebrow": "Programa de creadores",
       "h1a": "Comparte Ethos.",
@@ -2558,7 +2568,7 @@
         },
         "link": {
           "a": "1 enlace",
-          "b": "solo tuyo: sin códigos y el mismo precio para todos"
+          "b": "tu propio código y enlace, y un 15 % de descuento para tus seguidores"
         },
         "payout": {
           "a": "Mensual",
@@ -2584,7 +2594,7 @@
           },
           "checkout": {
             "title": "Compran por tu enlace",
-            "body": "Cuando alguien que llegó por tu enlace compra, la venta es tuya: el {commission}% de lo que paga, sin contar el IVA. Paga el precio normal: no hay código que escribir ni descuento."
+            "body": "Cuando alguien escribe tu código al pagar, o llegó por tu enlace, la venta es tuya: el {commission}% de lo que paga, sin contar el IVA. Por usar tu código tiene un 15 % de descuento."
           },
           "paid": {
             "title": "Cobra cada mes",
@@ -2594,10 +2604,10 @@
       },
       "count": {
         "eyebrow": "Cómo contamos",
-        "title": "Tu enlace es lo único que cuenta. Sin cookies ni códigos.",
-        "link": "Una venta es tuya cuando quien compra llegó por tu enlace y pagó en esa misma visita. Es lo único que miramos: ni un código escrito al pagar, ni una cookie que caduca a los 30 días.",
+        "title": "Tu código y tu enlace son lo único que cuenta. Sin cookies.",
+        "link": "Una venta es tuya cuando quien compra escribió tu código en la pantalla de pago, o llegó por tu enlace y pagó en esa misma visita. Es lo único que miramos: no una cookie que caduca a los 30 días.",
         "browsers": "No se guarda nada en su móvil, así que funciona en los navegadores integrados de TikTok e Instagram y nadie tiene que aceptar un aviso de cookies para que tú cobres.",
-        "forget": "La otra cara: si alguien cierra la página y vuelve más tarde por otro camino, no podemos saber que la venta era tuya. Pon el enlace fácil de encontrar.",
+        "forget": "Tu código es lo que recoge a quien vio tu vídeo y vuelve más tarde por otro camino: dilo en voz alta y ponlo en el texto.",
         "own": "Tus propias compras no cuentan, ni siquiera por tu enlace: la comisión es por la gente que traes.",
         "base": "Tu {commission}% se calcula sobre lo que paga quien compra, sin contar el IVA. Si una venta se reembolsa o se disputa, se anula su comisión."
       },
@@ -2629,6 +2639,40 @@
       "mail": {
         "subject": "Solicitud para el programa de creadores",
         "body": "Hola, equipo de Ethos:\n\nMi usuario: \nDónde publico (TikTok, Instagram, YouTube…): \nSeguidores, más o menos: \nUn vídeo mío que me encanta: \n\n"
+      },
+      "stats": {
+        "eyebrow": "Tus ventas",
+        "title": "{name}, aquí está cada venta que has traído",
+        "sub": "Cada compra hecha con tu código {code} o a través de tu enlace aparece aquí en cuanto ocurre. Quien compra tiene un {pct} % de descuento; tú ganas el {commission} % de lo que paga.",
+        "inactive": "Tu código está desactivado ahora mismo, así que no entrarán ventas nuevas. Escríbenos si no lo esperabas.",
+        "totalSales": "Ventas en los últimos 12 meses",
+        "totalEarned": "Ganado (antes del IVA)",
+        "byMonth": "Por mes",
+        "month": "Mes",
+        "sales": "Ventas",
+        "paid": "Pagado",
+        "earned": "Tu parte",
+        "refundedCount": "(+{n} reembolsadas)",
+        "everySale": "Cada venta",
+        "everySaleNote": "Fecha, qué se compró y cuánto se pagó. Nunca quién lo compró.",
+        "refunded": "reembolsada",
+        "none": "Todavía no hay ventas. Aparecen aquí en cuanto alguien paga.",
+        "howPaid": "Tu {commission} % se calcula aquí sobre lo que pagan los compradores. El pago se calcula sin el IVA y descontando reembolsos, así que puede ser algo menor. Pagamos a principios de cada mes cuando se te deben más de {min} €. Preguntas: {email}.",
+        "badTitle": "Este enlace no abre ninguna página",
+        "badBody": "Puede que se haya copiado mal. Pídenos tu enlace de nuevo en {email}.",
+        "products": {
+          "single": "Un regalo",
+          "bump": "Un regalo + todas las plantillas",
+          "second": "Dos regalos",
+          "pick3": "Un pack de plantillas",
+          "everything": "Todas las plantillas",
+          "extras": "Hazlo especial",
+          "pack": "Un pack de juegos",
+          "pass": "Ethos for Two",
+          "membership": "Ethos for Two",
+          "giftcard": "Tarjeta regalo",
+          "upgrade": "Mejora"
+        }
       }
     }
   },
@@ -4405,7 +4449,7 @@
       },
       "prices": {
         "label": "Precios y pagos",
-        "answer": "Las plantillas se pagan una sola vez y nada se renueva: una plantilla {single}, tres a elegir {pick3}, todas las plantillas {everything} y «Hazlo especial» en una plantilla gratis {extras}. {forTwo} The Letter es gratis como nota corta; sus fotos y la carta entera vienen con «Hazlo especial». Pagas en la página de Stripe con tarjeta, Apple Pay o Google Pay, y no hay códigos de descuento.",
+        "answer": "Las plantillas se pagan una sola vez y nada se renueva: una plantilla {single}, tres a elegir {pick3}, todas las plantillas {everything} y «Hazlo especial» en una plantilla gratis {extras}. {forTwo} The Letter es gratis como nota corta; sus fotos y la carta entera vienen con «Hazlo especial». Pagas en la página de Stripe con tarjeta, Apple Pay o Google Pay. El código de descuento de un creador quita un 15 % a los regalos; no hay otros códigos de descuento.",
         "forTwoPass": "Ethos for Two cuesta {pass} por un año para los dos, en un solo pago, y no se renueva solo.",
         "forTwoSubscription": "Ethos for Two cuesta {monthly} al mes o {yearly} al año para los dos, y se renueva hasta que lo canceles en tu página de Cuenta."
       },

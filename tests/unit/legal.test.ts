@@ -3,6 +3,7 @@ import { LEGAL_DOCS, LETTER_ANCHOR, LETTER_LEGAL, WITHDRAW_DOCS, legalDocs, type
 import { CONTRIBUTION_LIMITS } from "@/lib/gift/schema";
 import { GROUP_RETENTION } from "@/lib/group/limits";
 import { CREATOR_COMMISSION_PCT, CREATOR_PAYOUT_MIN_EUR } from "@/lib/commerce/creators";
+import { CREATOR_DISCOUNT_PCT } from "@/lib/commerce/creator-price";
 import { FREE_SAVED_DATES, PRODUCTS, formatAmount, groupAmount, membershipAmount } from "@/lib/pricing/products";
 import { consentSentence } from "@/lib/stripe/line-items";
 import { ROOMS_KEY } from "@/lib/analytics/rooms-marker";
@@ -363,7 +364,9 @@ describe("the monthly idea in the documents", () => {
       for (const locale of ["en", "es"] as const) {
         expect(section(docs.privacy[locale], 12)).not.toMatch(/offer emails, until|correos de ofertas, hasta/);
         for (const kind of ["terms", "privacy"] as const) {
-          expect(all(docs[kind][locale])).not.toMatch(/\d+ ?%[^)]*(off|de descuento)|a third off|un tercio/i);
+          // A creator's discount code is the one percentage the documents state (2 Dec): taken out before the check.
+          const text = all(docs[kind][locale]).replaceAll(`${CREATOR_DISCOUNT_PCT}% off`, "").replaceAll(`${CREATOR_DISCOUNT_PCT} % de descuento`, "");
+          expect(text).not.toMatch(/\d+ ?%[^)]*(off|de descuento)|a third off|un tercio/i);
           expect(all(docs[kind][locale])).not.toMatch(/Spain|España|Madrid/);
         }
       }

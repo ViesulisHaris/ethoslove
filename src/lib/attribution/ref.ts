@@ -49,6 +49,14 @@ export function rememberRef(search: string, now: number = Date.now()): void {
 }
 
 /**
+ * Sets the ref by hand: a creator's discount code typed on the pay sheet becomes that creator's
+ * ref ("c-maria"), and taking the code off again clears it. Held in memory, like a ref from a link.
+ */
+export function setRef(ref: string | undefined): void {
+  current = ref && REF_PATTERN.test(ref) ? ref : undefined;
+}
+
+/**
  * Brings the stored ad ref in line with the visitor's cookie choice: the ad they arrived through is
  * kept once they say yes (from the moment they do, if they land first and answer after), and
  * removed the moment the answer is no. Called on every ref and on every change of the choice.

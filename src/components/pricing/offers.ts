@@ -1,4 +1,5 @@
 import { INVITE_CODE_PATTERN } from "@/lib/commerce/codes";
+import { creatorDiscounts, creatorPrice } from "@/lib/commerce/creator-price";
 import { UPGRADE_CREDITED } from "@/lib/commerce/pricing";
 import type { PublishDecision } from "@/lib/gift/publish";
 import type { MembershipSummary } from "@/lib/membership/types";
@@ -13,8 +14,8 @@ import { membershipState, needsPayment } from "@/components/membership/status";
 
 /**
  * The body POST /api/stripe/checkout takes. Amounts never travel: the server reads its catalogue.
- * No codes either: a creator is credited through the ref of their personal link, and a reply to a
- * paid gift is free without checkout.
+ * A discount code travels as its creator's ref ("c-<code>"), and the server works out what it takes
+ * off itself; a reply to a paid gift is free without checkout.
  */
 export type CheckoutRequest = {
   product: ProductId;
@@ -159,6 +160,17 @@ export function secondOffered(plan: PaywallPlan, bumpOn: boolean): boolean {
 export function payTotal(plan: PaywallPlan, planAmount: number, bumpOn: boolean, currency: Currency, secondOn = false): number {
   if (bumpOn && BUMP.onto.includes(plan)) return planAmount + bumpAmount(plan, currency);
   return planAmount + (secondOn && secondOffered(plan, bumpOn) ? SECOND_GIFT.amounts[currency] : 0);
+}
+
+/**
+ * What the pay button says with a discount code in force: each line with the code's share off,
+ * rounded on its own, exactly as checkout charges it (lib/commerce/plan.ts). A plan the code doesn't
+ * cover (the upgrade) keeps its price.
+ */
+export function payTotalWithCode(plan: PaywallPlan, planAmount: number, bumpOn: boolean, currency: Currency, secondOn: boolean, pct: number): number {
+  if (pct <= 0 || !creatorDiscounts(plan)) return payTotal(plan, planAmount, bumpOn, currency, secondOn);
+  if (bumpOn && BUMP.onto.includes(plan)) return creatorPrice(planAmount, pct) + creatorPrice(bumpAmount(plan, currency), pct);
+  return creatorPrice(planAmount, pct) + (secondOn && secondOffered(plan, bumpOn) ? creatorPrice(SECOND_GIFT.amounts[currency], pct) : 0);
 }
 
 /** The checkout body for a paywall choice. The bump goes with the template rows only, the second gift with a single. */

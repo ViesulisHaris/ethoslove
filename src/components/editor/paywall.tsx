@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import dynamic from "next/dynamic";
 import { ArrowRight, Check, Gift, Loader2, Lock } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -16,6 +16,8 @@ import { TEMPLATE_MANIFESTS } from "@/templates/manifests";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { startCheckout, useCheckoutError } from "@/components/pricing/checkout";
+import { applyCreatorCode, removeCreatorCode, useCreatorCode } from "@/components/pricing/creator-code";
+import { creatorDiscounts, creatorPrice } from "@/lib/commerce/creator-price";
 import { currentRef } from "@/lib/attribution/ref";
 import { personalPriceEnds, usePersonalPrice } from "@/components/pricing/use-personal-price";
 import { IdeaWhereNote } from "./idea-where-note";
@@ -26,7 +28,7 @@ import {
   defaultPaywallPlan,
   everythingPlan,
   paywallRequest,
-  payTotal,
+  payTotalWithCode,
   pick3Href,
   pick3Offered,
   templatePlan,
@@ -45,7 +47,8 @@ const OneTapPay = dynamic(() => import("./one-tap-pay").then((m) => m.OneTapPay)
  * show), then what each paid part does for them. Two rows to choose between (this template, or every
  * template), the add-on below them, unticked (every other template), the pay
  * button, then one-tap Apple Pay / Google Pay where the phone has it. Every amount comes from the catalogue, and is what checkout
- * charges: there are no codes or discounts to apply on the way.
+ * charges. A discount code (a creator's, lib/commerce/creator-price.ts) takes its share off every
+ * price it covers, as checkout will.
  */
 export function Paywall({
   manifest,
@@ -136,6 +139,11 @@ export function Paywall({
   const personalFor =
     offered === null ? null : personal?.kind === "monthly" ? (offered < listedForTemplate ? offered : null) : Math.min(listedForTemplate, offered);
   const forTemplateAmount = personalFor ?? listedForTemplate;
+  // A discount code (a creator's, lib/commerce/creator-price.ts) takes its share off what it covers,
+  // as checkout charges it; never on top of a personal price.
+  const code = useCreatorCode();
+  const withCode = (minor: number, product: PaywallPlan) => (code && creatorDiscounts(product) ? creatorPrice(minor, code.pct) : minor);
+  const shownForTemplate = personalFor ?? withCode(listedForTemplate, forTemplate);
   // Null until the sender picks a row: the default can change when the upgrade quote arrives.
   const [plan, setPlan] = useState<PaywallPlan | null>(null);
   // A plan that stopped existing (the upgrade quote arrived, or went) falls back to its row.
@@ -193,7 +201,7 @@ export function Paywall({
   // "A second gift" is no longer offered here: two more gifts are, after payment, on the share
   // screen (components/editor/two-more-gifts.tsx). Checkout still takes one from a page opened before.
   const second: string | null = null;
-  const total = payTotal(chosen, planAmount, bumpOn, currency);
+  const total = payTotalWithCode(chosen, planAmount, bumpOn, currency, false, personalOn || !code ? 0 : code.pct);
   // "Or this one and your next two": this gift with two more, for a reader a reminder e-mail brought
   // here, on this gift's own price only. Everyone else's panel is exactly as it was.
   const [fromReminder] = useState(() => currentRef()?.startsWith("email-reminder") === true);
@@ -213,7 +221,7 @@ export function Paywall({
     };
   }, [fromReminder]);
   const pairOn = addPair && fromReminder && chosen === forTemplate && !personalOn && !bumpOn;
-  const withPairTotal = forTemplateAmount + PRODUCTS.pair.amounts[currency];
+  const withPairTotal = withCode(forTemplateAmount, forTemplate) + PRODUCTS.pair.amounts[currency];
 
   useEffect(() => {
     if (manifest.tier === "free") track("extras_offer_shown", { template: slug, guest });
@@ -271,14 +279,15 @@ export function Paywall({
       id: forTemplate,
       name: forTemplate === "extras" ? tm("extras") : t("planSingle"),
       blurb: forTemplate === "extras" ? tm(note ? "extrasBlurbNote" : "extrasBlurb") : t("planSingleBlurb"),
-      price: money(forTemplateAmount),
-      ...(personalFor !== null ? { was: money(listedForTemplate) } : {}),
+      price: money(shownForTemplate),
+      ...(shownForTemplate !== listedForTemplate ? { was: money(listedForTemplate) } : {}),
     },
     {
       id: all.plan,
       name: all.plan === "upgrade" ? tm("upgrade") : t("planEverything"),
       blurb: all.plan === "upgrade" ? tm("upgradeBlurb", { full: money(PRODUCTS.everything.amounts[currency]) }) : t("planEverythingBlurb", { n: TEMPLATE_MANIFESTS.length }),
-      price: money(all.amount),
+      price: money(withCode(all.amount, all.plan)),
+      ...(withCode(all.amount, all.plan) !== all.amount ? { was: money(all.amount) } : {}),
     },
   ];
 
@@ -359,7 +368,7 @@ export function Paywall({
                 <span className="min-w-0 flex-1">
                   <span className="flex items-baseline justify-between gap-3 text-sm leading-5">
                     <span className="min-w-0 font-medium">{tm("bump")}</span>
-                    <span className="shrink-0 font-semibold">{tm("bumpPrice", { price: money(bumpAmount(chosen, currency)) })}</span>
+                    <span className="shrink-0 font-semibold">{tm("bumpPrice", { price: money(withCode(bumpAmount(chosen, currency), chosen)) })}</span>
                   </span>
                   <span className="block text-xs text-muted-foreground">{tm("bumpBlurb")}</span>
                 </span>
@@ -415,8 +424,8 @@ export function Paywall({
             {panel.headline}
           </p>
           <p className="mt-2 text-base" data-testid="pay-note-price">
-            {personalFor !== null ? <s className="mr-1.5 text-muted-foreground">{money(listedForTemplate)}</s> : null}
-            <span className="font-semibold">{money(forTemplateAmount)}</span> <span className="text-ink-soft">{tm("noteOnce")}</span>
+            {shownForTemplate !== listedForTemplate ? <s className="mr-1.5 text-muted-foreground">{money(listedForTemplate)}</s> : null}
+            <span className="font-semibold">{money(shownForTemplate)}</span> <span className="text-ink-soft">{tm("noteOnce")}</span>
           </p>
           <ul className="mt-3 grid gap-1.5 text-sm text-ink" data-testid="pay-note-checks">
             {panel.checks.map((text) => (
@@ -475,6 +484,8 @@ export function Paywall({
           {tm("personalPrice", { ends: personalPriceEnds(personal.endsAt, locale, currency, personal.kind) })}
         </p>
       ) : null}
+
+      {personalOn ? null : <CreatorCodeField disabled={paying} applied={code} />}
 
       <Button
         className="mt-4 h-12 w-full rounded-full text-base"
@@ -563,6 +574,83 @@ export function Paywall({
         </a>
       ) : null}
     </section>
+  );
+}
+
+/**
+ * "Discount code?": a quiet link until it is tapped, then one field. Applied, it says which
+ * code and what it takes off, with a way to take it off again.
+ */
+function CreatorCodeField({ disabled, applied }: { disabled: boolean; applied: { code: string; pct: number } | null }) {
+  const tm = useTranslations("money.paywall");
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState("");
+  const [checking, setChecking] = useState(false);
+  const [error, setError] = useState<"notFound" | "tooMany" | "generic" | null>(null);
+
+  if (applied)
+    return (
+      <p className="mt-3 flex items-center justify-between gap-3 rounded-lg bg-moss/10 px-3 py-2 text-sm" data-testid="creator-code-applied">
+        <span className="font-medium">{tm("codeApplied", { code: applied.code, pct: applied.pct })}</span>
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={removeCreatorCode}
+          className="min-h-9 text-xs text-muted-foreground underline-offset-4 hover:text-ink hover:underline"
+        >
+          {tm("codeRemove")}
+        </button>
+      </p>
+    );
+
+  if (!open)
+    return (
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className="mt-2 min-h-11 text-sm text-ink-soft underline-offset-4 hover:text-ink hover:underline"
+        data-testid="creator-code-open"
+      >
+        {tm("codeAsk")}
+      </button>
+    );
+
+  const apply = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!value.trim() || checking) return;
+    setChecking(true);
+    setError(null);
+    const result = await applyCreatorCode(value);
+    setChecking(false);
+    if (!result.ok) setError(result.error);
+  };
+
+  return (
+    <form onSubmit={apply} className="mt-3" data-testid="creator-code-form">
+      <div className="flex gap-2">
+        <input
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          disabled={disabled || checking}
+          placeholder={tm("codePlaceholder")}
+          aria-label={tm("codeAsk")}
+          autoCapitalize="characters"
+          autoComplete="off"
+          spellCheck={false}
+          maxLength={30}
+          className="h-11 min-w-0 flex-1 rounded-lg border border-line bg-card px-3 text-base uppercase placeholder:normal-case focus:border-ink focus:outline-none"
+          data-testid="creator-code-input"
+        />
+        <Button type="submit" variant="outline" className="h-11 rounded-lg px-4" disabled={disabled || checking || !value.trim()}>
+          {checking ? <Loader2 aria-hidden="true" className="size-4 animate-spin" /> : tm("codeApply")}
+        </Button>
+      </div>
+      {error ? (
+        <p role="alert" className="mt-1.5 text-xs text-coral">
+          {tm(`codeErrors.${error}`)}
+        </p>
+      ) : null}
+    </form>
   );
 }
 

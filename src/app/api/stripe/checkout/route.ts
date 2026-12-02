@@ -18,6 +18,7 @@ import { clientIp } from "@/lib/request-ip";
 import { siteOrigin } from "@/lib/commerce/db";
 import { readBuyer } from "@/lib/commerce/buyer";
 import { creditedCreator } from "@/lib/commerce/creators";
+import { CREATOR_DISCOUNT_PCT } from "@/lib/commerce/creator-price";
 import { saveGiftCardDetails } from "@/lib/commerce/gift-cards";
 import { readyGifts, settlePairSessions } from "@/lib/commerce/gift-credits";
 import { planCheckout } from "@/lib/commerce/plan";
@@ -131,7 +132,8 @@ export async function POST(request: NextRequest) {
     : undefined;
   const plan = planCheckout(
     { product, templateSlugs: body.templateSlugs, packId: body.packId, addEverything: body.addEverything, secondSlug: body.secondSlug, currency, plan: body.plan, personalPrice: body.personalPrice, addPair: body.addPair },
-    { signedIn: Boolean(user), creatorCode, giftCardsOnSale: giftCardsOnSale(), subscriptions: subscriptionsEnabled(), membership, personalPrice, groupOnSale: groupGiftsEnabled(), ...owned, ...(pair ? { pair } : {}), ...(addPair ? { addPair } : {}) },
+    // A creator's discount code, typed on the pay sheet or carried by their link, takes its share off (creator-price.ts).
+    { signedIn: Boolean(user), creatorCode, creatorDiscountPct: creatorCode ? CREATOR_DISCOUNT_PCT : 0, giftCardsOnSale: giftCardsOnSale(), subscriptions: subscriptionsEnabled(), membership, personalPrice, groupOnSale: groupGiftsEnabled(), ...owned, ...(pair ? { pair } : {}), ...(addPair ? { addPair } : {}) },
   );
   if (!plan.ok) return NextResponse.json({ error: plan.error, ...(plan.needed ? { needed: plan.needed } : {}) }, { status: plan.status });
   // Before any purchase row: a one-tap session only for what the buttons sell, and only ticked.
@@ -162,7 +164,7 @@ export async function POST(request: NextRequest) {
         kind: plan.kind,
         creator_code: plan.creatorCode,
         ref: body.ref ?? null,
-        discount_amount: plan.personalPrice?.discount ?? null,
+        discount_amount: plan.personalPrice?.discount ?? (plan.creatorDiscount > 0 ? plan.creatorDiscount : null),
       })
       .select("id")
       .single();

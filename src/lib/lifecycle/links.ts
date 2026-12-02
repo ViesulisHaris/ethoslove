@@ -28,7 +28,8 @@ export type TokenPurpose =
   | "group-confirm"
   | "date-letter-confirm"
   | "date-letter-stop"
-  | "unsent-open";
+  | "unsent-open"
+  | "creator-stats";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
@@ -80,6 +81,8 @@ const VALUE: Record<TokenPurpose, RegExp> = {
   // "Finish and send", in the email about a gift left unsent (lib/lifecycle/unsent-gift.ts): the
   // draft's id and when the link stops signing anyone in (Unix seconds), as the publish reminder's does.
   "unsent-open": /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}:\d{10}$/,
+  // A creator's own sales page (/creators/stats): their code, in lower case (creators.code's shape).
+  "creator-stats": /^[a-z0-9]{3,20}$/,
 };
 
 const encoder = new TextEncoder();

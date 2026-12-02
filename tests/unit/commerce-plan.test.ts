@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { planCheckout, type CheckoutContext, type CheckoutRequest } from "@/lib/commerce/plan";
 import { PRODUCTS } from "@/lib/pricing/products";
+import { payTotalWithCode } from "@/components/pricing/offers";
 
 const guest: CheckoutContext = { signedIn: false, ownedForever: [], purchases: [], creatorCode: null, giftCardsOnSale: true };
 const req = (r: Partial<CheckoutRequest> & Pick<CheckoutRequest, "product">): CheckoutRequest => ({ templateSlugs: [], currency: "eur", ...r });
@@ -129,6 +130,46 @@ describe("checkout plan: creators", () => {
     const withBump = ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"], addEverything: true }), { ...guest, creatorCode: "MARIA" }));
     expect(withBump.total).toBe(2499);
     expect(ok(planCheckout(req({ product: "pass" }), { ...guest, creatorCode: "MARIA" })).total).toBe(2999);
+  });
+
+  const coded: CheckoutContext = { ...guest, creatorCode: "MARIA", creatorDiscountPct: 15 };
+
+  it("takes a discount code's 15% off every line of a gift, each rounded on its own, and records what it took", () => {
+    expect(ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"] }), coded))).toMatchObject({ total: 849, creatorDiscount: 150, creatorCode: "MARIA" });
+    expect(ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"], currency: "usd" }), coded))).toMatchObject({ total: 1019, creatorDiscount: 180 });
+    const withBump = ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"], addEverything: true }), coded));
+    expect(withBump.lines.map((l) => l.amount)).toEqual([849, 1275]);
+    expect(withBump).toMatchObject({ total: 2124, creatorDiscount: 375 });
+    expect(ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"], secondSlug: "xoxo" }), coded)).total).toBe(849 + 424);
+    expect(ok(planCheckout(req({ product: "everything" }), coded)).total).toBe(2124);
+    expect(ok(planCheckout(req({ product: "pack", packId: "deep" }), coded)).total).toBe(254);
+  });
+
+  it("leaves Ethos for Two, gift cards and upgrades at their price, still crediting the creator", () => {
+    expect(ok(planCheckout(req({ product: "pass" }), coded))).toMatchObject({ total: 2999, creatorDiscount: 0, creatorCode: "MARIA" });
+    expect(ok(planCheckout(req({ product: "giftcard" }), coded))).toMatchObject({ total: 2499, creatorDiscount: 0 });
+  });
+
+  it("never stacks on a personal price", () => {
+    const plan = ok(planCheckout(req({ product: "single", templateSlugs: ["vinyl"], personalPrice: true }), { ...coded, personalPrice: { id: "00000000-0000-4000-8000-000000000000", kind: "offer" } }));
+    expect(plan.personalPrice).not.toBeNull();
+    expect(plan.creatorDiscount).toBe(0);
+  });
+
+  it("shows on the pay sheet exactly what checkout charges with the code", () => {
+    for (const currency of ["eur", "usd", "gbp"] as const) {
+      const cases = [
+        { plan: "single" as const, body: { product: "single" as const, templateSlugs: ["vinyl"] }, amount: PRODUCTS.single.amounts[currency], bump: false, second: false },
+        { plan: "single" as const, body: { product: "single" as const, templateSlugs: ["vinyl"], addEverything: true }, amount: PRODUCTS.single.amounts[currency], bump: true, second: false },
+        { plan: "single" as const, body: { product: "single" as const, templateSlugs: ["vinyl"], secondSlug: "xoxo" }, amount: PRODUCTS.single.amounts[currency], bump: false, second: true },
+        { plan: "everything" as const, body: { product: "everything" as const }, amount: PRODUCTS.everything.amounts[currency], bump: false, second: false },
+      ];
+      for (const c of cases) expect(payTotalWithCode(c.plan, c.amount, c.bump, currency, c.second, 15)).toBe(ok(planCheckout(req({ ...c.body, currency }), coded)).total);
+    }
+  });
+
+  it("takes nothing off without a creator, whatever the percentage says", () => {
+    expect(ok(planCheckout(req({ product: "everything" }), { ...guest, creatorDiscountPct: 15 }))).toMatchObject({ total: 2499, creatorDiscount: 0 });
   });
 });
 

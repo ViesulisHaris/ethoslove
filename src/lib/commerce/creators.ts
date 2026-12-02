@@ -2,11 +2,12 @@ import { normaliseCreatorCode } from "./codes";
 import type { Db } from "./db";
 
 /**
- * The creator programme: a creator shares their personal link, `?ref=c-<code>`, and earns their
- * commission on the sales that arrive through it (scripts/creator-payouts.mjs). There is no buyer
- * discount and no code to type anywhere: a code shown to every viewer is a public price cut, and a
- * typed code leaks (LOVE did). The ref is held in memory only (lib/attribution/ref.ts), so nothing is
- * stored on the visitor's device and no consent is needed.
+ * The creator programme: a creator shares their code (said in a video, or carried by their personal
+ * link, `?ref=c-<code>`), the buyer gets CREATOR_DISCOUNT_PCT off (creator-price.ts), and the creator
+ * earns their commission on the sale (scripts/creator-payouts.mjs). A code is a public price cut by
+ * design (the owner's call, 2 Dec 2026): it only works for an active creator, and a creator who is
+ * dropped is set inactive, which ends their code. The code rides to checkout as the ref, held in
+ * memory only (lib/attribution/ref.ts), so nothing is stored on the visitor's device.
  */
 
 /** The standard deal: what creators.commission_pct defaults to (migration 0009). */
@@ -23,6 +24,14 @@ export const creatorRef = (code: string) => `${CREATOR_REF_PREFIX}${code.toLower
 export function creatorCodeFromRef(ref: string | null | undefined): string | null {
   if (!ref?.startsWith(CREATOR_REF_PREFIX)) return null;
   return normaliseCreatorCode(ref.slice(CREATOR_REF_PREFIX.length));
+}
+
+/** An active creator's code as stored ("maria 10" → "MARIA10"), or null when nobody active has it. */
+export async function activeCreatorCode(db: Db, typed: string | null | undefined): Promise<string | null> {
+  const code = normaliseCreatorCode(typed);
+  if (!code) return null;
+  const { data } = await db.from("creators").select("code, active").eq("code", code).maybeSingle();
+  return data?.active ? data.code : null;
 }
 
 /**

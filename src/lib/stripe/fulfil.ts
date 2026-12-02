@@ -128,6 +128,8 @@ export type Sold = {
   personalPrice: string | null;
   /** What the personal price took off the catalogue price, in minor units; null at full price. */
   personalPriceOff: number | null;
+  /** What a creator's discount code took off (metadata `creator_off`), in minor units; absent for none. */
+  creatorOff?: number | null;
   /** Which personal price it was: an offer email's, or the first monthly idea email's; null without one. */
   personalPriceKind: PersonalPriceKind | null;
 };
@@ -171,6 +173,7 @@ export function readSession(session: Stripe.Checkout.Session): Sold | null {
     plan,
     personalPrice: m.personal_price || null,
     personalPriceOff: Number.parseInt(m.personal_price_off ?? "", 10) > 0 ? Number.parseInt(m.personal_price_off!, 10) : null,
+    ...(Number.parseInt(m.creator_off ?? "", 10) > 0 ? { creatorOff: Number.parseInt(m.creator_off!, 10) } : {}),
     personalPriceKind: m.personal_price ? (m.personal_price_kind === "monthly" ? "monthly" : "offer") : null,
   };
 }
@@ -466,7 +469,7 @@ const asLocale = (value: string | null | undefined, fallback: Locale): Locale =>
 
 /** The fields that say what a purchase was and who brought it (migration 0009). */
 function commerceColumns(sold: Sold) {
-  return { kind: sold.kind, creator_code: sold.creatorCode, ref: sold.ref, ...(sold.personalPriceOff ? { discount_amount: sold.personalPriceOff } : {}) };
+  return { kind: sold.kind, creator_code: sold.creatorCode, ref: sold.ref, ...((sold.personalPriceOff ?? sold.creatorOff) ? { discount_amount: sold.personalPriceOff ?? sold.creatorOff } : {}) };
 }
 
 /**

@@ -1397,7 +1397,7 @@
       },
       {
         "q": "Is there a discount code?",
-        "a": "No, we don’t run discount codes. Creators who share Ethos are paid a commission by us through their own link; it never changes what you pay."
+        "a": "Only a creator’s. Creators who share Ethos have their own code: type it under “Discount code?” when you pay and gifts cost 15% less. We don’t run any other discount codes."
       },
       {
         "q": "Do gift links expire?",
@@ -1678,7 +1678,17 @@
       "freeReplyExtras": "Sending it back is free as it is, with the footer on. With these extras, it’s this template’s normal price.",
       "treeTag": "Send it by 20 December and it comes with The Tree Tag to print and hang on the tree.",
       "treeTagUnlock": "Pay for {template} and send it by 20 December, and it comes with The Tree Tag.",
-      "personalPrice": "Your personal price from our email, until {ends}."
+      "personalPrice": "Your personal price from our email, until {ends}.",
+      "codeAsk": "Discount code?",
+      "codePlaceholder": "Code",
+      "codeApply": "Apply",
+      "codeApplied": "Code {code}: {pct}% off",
+      "codeRemove": "Remove",
+      "codeErrors": {
+        "notFound": "That code doesn't work. Check the spelling.",
+        "tooMany": "Too many tries. Wait a few minutes and try again.",
+        "generic": "We couldn't check the code. Try again."
+      }
     },
     "etsy": {
       "title": "Bought on Etsy",
@@ -2543,7 +2553,7 @@
     "creators": {
       "meta": {
         "title": "Creator program: {commission}% of every sale",
-        "description": "Share your own Ethos link and earn {commission}% of every sale it brings, worked out after VAT and refunds. Paid monthly. No codes, no discounts, no cookies."
+        "description": "Share your own Ethos code and link and earn {commission}% of every sale they bring, worked out after VAT and refunds. Your followers get 15% off. Paid monthly."
       },
       "eyebrow": "Creator program",
       "h1a": "Share Ethos.",
@@ -2558,7 +2568,7 @@
         },
         "link": {
           "a": "1 link",
-          "b": "yours alone: no codes, and the same price for everyone"
+          "b": "your own code and link, and 15% off for your followers"
         },
         "payout": {
           "a": "Monthly",
@@ -2584,7 +2594,7 @@
           },
           "checkout": {
             "title": "They buy through your link",
-            "body": "When someone who came through your link buys, the sale is yours: {commission}% of what they pay, not counting VAT. They pay the normal price. There’s no code to type and no discount."
+            "body": "When someone types your code at checkout, or came through your link, the sale is yours: {commission}% of what they pay, not counting VAT. They get 15% off for using your code."
           },
           "paid": {
             "title": "Get paid every month",
@@ -2594,7 +2604,7 @@
       },
       "count": {
         "eyebrow": "How we count",
-        "title": "Your link is the whole count. No cookies, no codes.",
+        "title": "Your code and your link are the whole count. No cookies.",
         "link": "A sale is yours when the buyer arrived through your link and paid in that same visit. That’s all we look at: not a code typed at checkout, and not a cookie that runs out after 30 days.",
         "browsers": "Nothing is stored on their phone, so it works in TikTok’s and Instagram’s in-app browsers and nobody has to accept a cookie banner for you to get paid.",
         "forget": "The flip side: if someone closes the page and comes back another way later, we can’t tell the sale was yours. Keep the link easy to find.",
@@ -2629,6 +2639,40 @@
       "mail": {
         "subject": "Creator program application",
         "body": "Hi Ethos,\n\nMy handle: \nWhere I post (TikTok, Instagram, YouTube…): \nFollowers, roughly: \nA video of mine I love: \n\n"
+      },
+      "stats": {
+        "eyebrow": "Your sales",
+        "title": "{name}, here is every sale you brought",
+        "sub": "Every purchase made with your code {code} or through your link shows up here as it happens. Buyers get {pct}% off; you earn {commission}% of what they pay.",
+        "inactive": "Your code is switched off at the moment, so new sales won't come in. Write to us if that's a surprise.",
+        "totalSales": "Sales in the last 12 months",
+        "totalEarned": "Earned (before VAT)",
+        "byMonth": "By month",
+        "month": "Month",
+        "sales": "Sales",
+        "paid": "Buyers paid",
+        "earned": "Your share",
+        "refundedCount": "(+{n} refunded)",
+        "everySale": "Every sale",
+        "everySaleNote": "Date, what was bought and what was paid. Never who bought it.",
+        "refunded": "refunded",
+        "none": "No sales yet. They appear here the moment someone pays.",
+        "howPaid": "Your {commission}% shown here is worked out on what buyers paid. The payout itself is worked out after VAT and refunds, so it can be a little lower. We pay early each month once you are owed over €{min}. Questions: {email}.",
+        "badTitle": "This link doesn't open a page",
+        "badBody": "It may be copied wrong. Ask us for your link again at {email}.",
+        "products": {
+          "single": "A gift",
+          "bump": "A gift + every template",
+          "second": "Two gifts",
+          "pick3": "A bundle of templates",
+          "everything": "Every template",
+          "extras": "Make it special",
+          "pack": "A game pack",
+          "pass": "Ethos for Two",
+          "membership": "Ethos for Two",
+          "giftcard": "Gift card",
+          "upgrade": "Upgrade"
+        }
       }
     }
   },
@@ -4405,7 +4449,7 @@
       },
       "prices": {
         "label": "Prices and paying",
-        "answer": "Templates are paid once and nothing renews: one template {single}, any three {pick3}, every template {everything}, and “Make it special” on a free template {extras}. {forTwo} The Letter is free as a short note; its photos and full letter come with “Make it special”. You pay on Stripe’s page with a card, Apple Pay or Google Pay, and there are no discount codes.",
+        "answer": "Templates are paid once and nothing renews: one template {single}, any three {pick3}, every template {everything}, and “Make it special” on a free template {extras}. {forTwo} The Letter is free as a short note; its photos and full letter come with “Make it special”. You pay on Stripe’s page with a card, Apple Pay or Google Pay. A creator’s discount code takes 15% off gifts; there are no other discount codes.",
         "forTwoPass": "Ethos for Two is {pass} for a year for both of you, paid once, and it doesn’t renew by itself.",
         "forTwoSubscription": "Ethos for Two is {monthly} a month or {yearly} a year for both of you, renewing until you cancel it on your Account page."
       },
