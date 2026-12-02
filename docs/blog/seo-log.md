@@ -2552,3 +2552,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: truth-or-dare es |
 | 2026-12-02T16:45Z | dataforseo_labs/google/keyword_suggestions/live | 0.048 | seo: truth-or-dare es |
 | 2026-12-02T16:45Z | dataforseo_labs/google/keyword_suggestions/live | 0.048 | seo: truth-or-dare es |
+| 2026-12-02T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-dad-from-daughter |
+| 2026-12-02T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-dad-from-daughter |
+| 2026-12-02T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-dad-from-daughter |
+| 2026-12-02T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-dad-from-daughter |
+| 2026-12-02T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-dad-from-daughter |

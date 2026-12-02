@@ -1,0 +1,95 @@
+{
+  "slug": "letter-to-dad-from-daughter",
+  "keyword": "letter to dad from daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The sample letter is 187 words, not 'about 230': fix the stated length in both languages. Polish: 'lift' and 'by post' read as UK."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error, in both languages: the sample letter is said to be 'about 230 words' ('unas 230 palabras'), but it is 187 words in English and 186 in Spanish (counted with wc -w on the quote blocks, lines 49 and 245)."
+          ],
+          "summary": "Fix the sample's word count; say the Keepsake locket engraving is a date or word you choose (it defaults to initials); Spanish: 'es más fácil de encajar', 'Habla su idioma', and a natural anchor in the Christmas-letter link. Polish on several Spanish wordings and the Christmas-post anchor in English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "10: the page to send a friend instead of the first-page lists, because it teaches how to write the letter, gives a worked sample built from specific memories, and covers the quiet dad, the hard relationship and the father who has died, none of which the generic sample lists do."
+        }
+      ],
+      "applied": [
+        "Sample length now 'just under 200 words' / 'algo menos de 200 palabras'",
+        "Keepsake locket: 'a date or a word you choose engraved opposite' (es too)",
+        "Spanish: 'es más fácil de encajar', 'Habla su idioma'",
+        "christmas-letter-to-mom anchors: 'letter to your dad' / 'Nuestra guía para escribir una carta a tu padre'",
+        "Polish taken: 'lift' -> 'ride'/'school runs', 'By post' -> 'With a stamp', Spanish 'demuestran el cariño', 'Vuelca', 'aun así', 'Cuando eres madre', guillemet punctuation, FAQ 2 wording"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fix verified (sample counted at 188 words). The page to send a friend: a full letter to borrow tonight, plus the quiet dad, the hard relationship and the dad who has died, which the generic top results skip."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made correctly; every product claim verified against the code. Sample letters built from small, specific memories beat the generic 'always there' samples, in Spanish that reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page found that gives a method, a full sample, letters for a quiet dad, a complicated relationship and a father who has died, a table by moment and ways to hand it over, under a title that matches the query; every PAA question is answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Final-round polish stays in the record, not the post (RUBRIC, loop step 4): Spanish full stop after closing guillemets in the remaining lines; 'Si lo suyo son los coches' to avoid 'habla' twice; 'estos últimos diez años'; 'right then' and 'crumble' read British; word range '150 to 300'; optional FAQ on a difficult father."
+      ]
+    }
+  ]
+}
