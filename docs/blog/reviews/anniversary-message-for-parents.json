@@ -1,0 +1,136 @@
+{
+  "slug": "anniversary-message-for-parents",
+  "keyword": "anniversary message for parents",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to square 'four parts, a sentence or two each' with the two-to-four-sentence advice. Polish: the UK spelling 'favourite' in a line meant to be copied."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The sample toast's '1989' doesn't add up to fifty years; a takeaway contradicted step 1 (lead with the number); nested double quotes in a funny line; six Spanish fixes (« » inside « », 'seguís' aimed at the reader, 'veros cuidaros', a calqued question, 'atascados', 'algo verdad'). All template, scheduling, free-note and link claims verified against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Use 'quotes' in the short-lines heading to answer the PAA 'What are some good anniversary quotes?', and say the lines can be borrowed as they are."
+        }
+      ],
+      "applied": [
+        "Four parts now 'a short sentence each', adding up to two to four sentences (both languages)",
+        "Short-lines heading now 'Short anniversary quotes and wishes for parents', with a line saying they can be borrowed as they are (both languages)",
+        "Toast sample: 'The summer after their wedding' in place of '1989' (both languages)",
+        "Takeaway: name the milestone once, then spend the rest on a memory (both languages)",
+        "Inner quotes in the shortcut line: single quotes in English, “ ” in Spanish",
+        "Spanish: 'siguen juntos', 'ver cómo os cuidáis', the family-chat question rewritten, 'se quedaran tirados', 'algo cierto'",
+        "Polish taken to head off fixes: 'Still the couple I'd pick first' in place of the UK spelling (Spanish aligned); 'papá y mamá, papi y mami'; 'lo siguen cargando juntos'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because it teaches a four-part message about their marriage with a worked example, then gives milestone lines, a sibling-collection routine, a timed toast and the hard cases; round one's fix is in."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made correctly and every product claim re-verified. One Spanish fix: the dishwasher line mixed singular 'la única pareja… sigue' with plural 'lo siguen cargando'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results (Lovepop, LoveToKnow, Cardology) are long lists of generic lines; this gives a method for a message about their marriage plus milestone lines, a group-message process, a toast and the hard cases, and answers every relevant People-also-ask question."
+        }
+      ],
+      "applied": [
+        "Spanish dishwasher line rewritten with consistent plural agreement: «a los únicos que conozco que siguen discutiendo… y aun así lo cargan juntos»"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives a structure plus ready-to-send lines by year and by situation, a gathering plan for siblings and a full toast, where the ranking pages are flat lists of generic wishes. Polish only (clarify the 'woke up every night' line)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fix correct; every product claim verified against the code. Beats the top results with a habit-based structure, milestone lines, a full sample toast, a way to collect the whole family's lines and lines for hard years, in Spain-native Spanish. Polish only (a few Spanish wordings, 'keep choosing each other' also in the card post)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Today's top results are quote dumps of 70 to 400 lines; this teaches how to write a message about them as a couple, then covers family-collected lines, a toast and hard years, and answers every relevant People-also-ask question. Polish only (the thermostat joke appears twice; optional 35th/45th rows)."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Final-round polish stays in the record, not the post (RUBRIC, loop step 4): clarify 'I was the one who woke up'; Spanish 'os elegiría a vosotros', 'salas de espera de hospital', 'amigo de los dos', 'Ríete de'; swap the second thermostat joke; optional 35th/45th rows."
+      ]
+    }
+  ]
+}

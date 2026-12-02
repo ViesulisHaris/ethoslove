@@ -147,7 +147,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If there are siblings, pass the card around and have each of you write one line only you could write. Four short, different lines read better than one long one signed by everyone.",
+          text: "If there are siblings, pass the card around and have each of you write one line only you could write. Four short, different lines read better than one long one signed by everyone. For more lines by milestone year, and a toast for their party, see our [anniversary messages for parents](/blog/anniversary-message-for-parents).",
         },
         { type: "h2", text: "Anniversary wishes for friends or another couple" },
         {
@@ -400,7 +400,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si tienes hermanos, pasaos la tarjeta y que cada uno escriba una frase que solo podría escribir él. Cuatro frases cortas y distintas quedan mejor que una larga firmada por todos.",
+          text: "Si tienes hermanos, pasaos la tarjeta y que cada uno escriba una frase que solo podría escribir él. Cuatro frases cortas y distintas quedan mejor que una larga firmada por todos. Para más frases por años de casados y un brindis para su fiesta, mira nuestros [mensajes de aniversario para tus padres](/blog/anniversary-message-for-parents).",
         },
         { type: "h2", text: "Felicitaciones de aniversario para amigos u otra pareja" },
         {

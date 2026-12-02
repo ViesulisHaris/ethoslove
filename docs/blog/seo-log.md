@@ -2534,3 +2534,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
 | 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
 | 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
+| 2026-12-02T14:20Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-message-for-parents |
