@@ -3,7 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
-import { catalogCsv, catalogRows, chatgptFeedJsonl, chatgptFeedRows } from "@/lib/ads/catalog";
+import { GOOGLE_FEED_COLUMNS, catalogCsv, catalogRows, chatgptFeedJsonl, chatgptFeedRows, googleFeedResponse, googleFeedRows, googleFeedTsv } from "@/lib/ads/catalog";
 import { PRODUCTS } from "@/lib/pricing/products";
 import { TEMPLATE_MANIFESTS, listManifests } from "@/templates/manifests";
 
@@ -138,5 +138,44 @@ describe("the ChatGPT shopping feed", () => {
     const lines = chatgptFeedJsonl().split("\n");
     expect(lines.pop()).toBe("");
     expect(lines.map((line) => JSON.parse(line))).toEqual(rows);
+  });
+});
+
+describe("the Google Merchant Center feed", () => {
+  const rows = googleFeedRows();
+
+  it("is the ChatGPT feed's rows, one per premium template, by slug", () => {
+    expect(rows.map((r) => r.id)).toEqual(chatgptFeedRows().map((r) => r.item_id));
+    expect([...rows.map((r) => r.id)].sort()).toEqual([...premium].sort());
+  });
+
+  it("gives Google what a US free listing needs: the dollar price, free delivery, no GTIN", () => {
+    for (const row of rows) {
+      expect(row.price).toBe(`${(PRODUCTS.single.amounts.usd / 100).toFixed(2)} USD`);
+      expect(row.shipping).toBe("US:::0.00 USD");
+      expect(row).toMatchObject({ availability: "in_stock", condition: "new", identifier_exists: "no", brand: "Ethos" });
+      expect(row.link).toBe(`https://tryethos.io/templates/${row.id}`);
+      expect(row.title.length).toBeLessThanOrEqual(150);
+      expect(row.description.length).toBeLessThanOrEqual(5000);
+    }
+  });
+
+  it("writes a tab-separated file whose every line has the header's columns", () => {
+    const lines = googleFeedTsv().split("\n");
+    expect(lines.pop()).toBe("");
+    expect(lines[0].split("\t")).toEqual([...GOOGLE_FEED_COLUMNS]);
+    expect(lines).toHaveLength(rows.length + 1);
+    for (const [i, line] of lines.slice(1).entries()) {
+      const cells = line.split("\t");
+      expect(cells).toHaveLength(GOOGLE_FEED_COLUMNS.length);
+      expect(cells[0]).toBe(rows[i].id);
+    }
+  });
+
+  it("answers as a tab-separated file that search engines don't index", async () => {
+    const res = googleFeedResponse();
+    expect(res.headers.get("content-type")).toBe("text/tab-separated-values; charset=utf-8");
+    expect(res.headers.get("x-robots-tag")).toBe("noindex");
+    expect(await res.text()).toBe(googleFeedTsv());
   });
 });

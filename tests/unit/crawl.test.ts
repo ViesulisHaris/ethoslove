@@ -78,6 +78,13 @@ describe("robots.txt", () => {
       expect(crawlable(rules, path), path).toBe(false);
     }
   });
+
+  it("lets Google fetch Merchant Center's product feed, and no other address under /api", () => {
+    expect(crawlable(rules, "/api/catalog/google.tsv")).toBe(true);
+    for (const path of ["/api/catalog/meta.csv", "/api/catalog/chatgpt.jsonl", "/api/catalog/google.tsv.bak", "/api/catalog/google.tsvx", "/api/checkout"]) {
+      expect(crawlable(rules, path), path).toBe(false);
+    }
+  });
 });
 
 describe("sitemap dates", () => {

@@ -128,3 +128,48 @@ export function chatgptFeedResponse(): Response {
     headers: { "content-type": "application/x-ndjson; charset=utf-8", "cache-control": FEED_CACHE },
   });
 }
+
+/**
+ * Google Merchant Center (the Ethos account, made 2 Dec 2026 under its own Google login, since one
+ * login holds one Merchant Center account and the usual one holds HALDEN's): the same rows as
+ * ChatGPT's feed, as the tab-separated file Merchant Center fetches each day. US only, in dollars,
+ * each linked to the template's public page, whose structured data gives the same price, no
+ * shipping and no returns (lib/seo.ts). A file Merchant Center was only handed once goes stale: it
+ * drops products not refreshed in 30 days, so the account reads this address instead.
+ */
+export const GOOGLE_FEED_COLUMNS = ["id", "title", "description", "link", "image_link", "availability", "price", "brand", "condition", "identifier_exists", "shipping", "product_type"] as const;
+
+export type GoogleFeedRow = Record<(typeof GOOGLE_FEED_COLUMNS)[number], string>;
+
+/** A tab or a line break inside a value would start a new column or row. */
+const cell = (value: string) => value.replace(/[\t\r\n]+/g, " ").trim();
+
+export function googleFeedRows(): GoogleFeedRow[] {
+  return chatgptFeedRows().map((row) => ({
+    id: row.item_id,
+    title: row.title,
+    description: row.description,
+    link: row.url,
+    image_link: row.image_url,
+    availability: "in_stock",
+    price: row.price,
+    brand: row.brand,
+    condition: "new",
+    // Made to order, so there is no GTIN or part number to give.
+    identifier_exists: "no",
+    shipping: `US:::${row.shipping_price}`,
+    product_type: "Digital gifts",
+  }));
+}
+
+export function googleFeedTsv(): string {
+  const lines = [GOOGLE_FEED_COLUMNS, ...googleFeedRows().map((row) => GOOGLE_FEED_COLUMNS.map((c) => cell(row[c])))];
+  return `${lines.map((line) => line.join("\t")).join("\n")}\n`;
+}
+
+export function googleFeedResponse(): Response {
+  return new Response(googleFeedTsv(), {
+    // Read by Merchant Center, not a page for search: robots.txt lets Google fetch it, this keeps it out of results.
+    headers: { "content-type": "text/tab-separated-values; charset=utf-8", "cache-control": FEED_CACHE, "x-robots-tag": "noindex" },
+  });
+}

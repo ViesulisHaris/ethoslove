@@ -10,12 +10,19 @@ import { SITE } from "@/config/site";
  */
 const PREFETCH_DISALLOW = ["/*_rsc=", "/*.rsc$"];
 
+/**
+ * The one file under /api that Google has to fetch: Merchant Center's product feed (lib/ads/catalog.ts
+ * googleFeedTsv), read each day. It answers with noindex, so it never shows in search. The `$` ends the
+ * match there, so nothing else that merely starts with the same letters is let through.
+ */
+const FEED_ALLOW = ["/api/catalog/google.tsv$"];
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
+        allow: ["/", ...FEED_ALLOW],
         disallow: ["/dashboard", "/account", "/create", "/api", "/auth", "/g/", "/campaign", "/es/dashboard", "/es/account", "/es/create", "/es/campaign", ...PREFETCH_DISALLOW],
       },
     ],
