@@ -2507,3 +2507,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
 | 2026-12-02T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend es |
 | 2026-12-02T04:44Z | serp/google/organic/live/advanced | 0.004 | seo: cute-things-to-say-to-your-girlfriend |
+| 2026-12-02T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: love-letter-to-wife |
+| 2026-12-02T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: love-letter-to-wife |
+| 2026-12-02T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: love-letter-to-wife |
+| 2026-12-02T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |
+| 2026-12-02T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-letter-to-wife |

@@ -1,0 +1,99 @@
+{
+  "slug": "love-letter-to-wife",
+  "keyword": "love letter to wife",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to make the title count match the five samples the lead promises, and to fix the hard-year line 'I'd rather not know it with you', which read as the opposite of what it meant."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Title count is wrong in both languages: \"with 4 examples\" / \"y 4 ejemplos\", but the post has 5 sample texts. The lead itself says \"three full letters ... two short notes\", and there are 5 quote blocks per language (anniversary, hard year, no reason, mirror note, receipt note). One-word fix below."
+          ],
+          "summary": "Every product claim and link verified against the code. Asked for 5 in both titles and for five Spanish fixes: the 'se fuera un año fuera' echo, 'el papel lo guardará', an English-style gerund in The Letter card, and the calques 'escribirte una de vuelta' and 'desde su lado' here and in the husband post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for 5 in the title and for the People-also-ask question 'What is a good morning letter I can write to my wife?' to be answered in the FAQ in its own words."
+        }
+      ],
+      "applied": [
+        "Titles say 5 examples in both languages",
+        "Hard-year letter: 'I'd rather face it with you than with anyone else' (es: 'prefiero afrontarlo contigo')",
+        "Spanish: 'se marchara un año', 'ella guardará el papel', The Letter card without the gerund, 'contestarte con otra' in this post and in love-letter-to-husband ('la misma idea, escrita por él')",
+        "Good-morning PAA: merged into the sweet-note FAQ question ('a sweet note or good morning letter'), whose answer is the morning note, in both languages",
+        "Polish taken: 'the game' for 'the match'; love-notes-for-her described as 'many sorted by where she'll find them'; the P.S. line framed as advice, in both languages"
+      ],
+      "rejected": [
+        "Search: a sixth FAQ entry for the good-morning question. The playbook caps the FAQ at five, so the question was merged into the existing sweet-note entry instead."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes confirmed. Beats the generic top results: the lead answers in its first sentence, then prompts you could answer tonight, five letters and notes, a length-by-occasion table, what to leave out and where to leave it."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly. The only page for this search with prompts from married life now, three complete letters including one for after a hard year, and where to leave it, with every product line checked against the template code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes verified. Beats StyleCraze's interchangeable letters and the bulk lists with prompts, a length table, a hard-year letter none of them cover, what to leave out and where to leave it; the FAQ answers every on-topic People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: a line suggesting to swap the kids detail in the anniversary letter",
+        "Editor: keepsake card 'el billete le da entrada a lo que tú elijas'; husband post 'desde su lado'",
+        "Search: a line for a wife who is far away (the table's 'You're away' row covers it)"
+      ]
+    }
+  ]
+}

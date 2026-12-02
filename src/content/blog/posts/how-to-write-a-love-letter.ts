@@ -60,7 +60,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Notice what it doesn't do: it never says \"you're amazing\" or \"I can't live without you\". The memory says it for you. For more on turning moments into lines, our [100 reasons why I love you](/blog/reasons-why-i-love-you) uses the same method on a list, and if you're writing after years of marriage, here are examples of a [love letter to your husband](/blog/love-letter-to-husband).",
+          text: "Notice what it doesn't do: it never says \"you're amazing\" or \"I can't live without you\". The memory says it for you. For more on turning moments into lines, our [100 reasons why I love you](/blog/reasons-why-i-love-you) uses the same method on a list, and if you're writing after years of marriage, here are examples of a [love letter to your husband](/blog/love-letter-to-husband) and of a [love letter to your wife](/blog/love-letter-to-wife), with one for after a hard year.",
         },
         { type: "h2", text: "Love letter format" },
         {
@@ -292,7 +292,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Fíjate en lo que no hace: nunca dice «eres increíble» ni «no puedo vivir sin ti». El recuerdo lo dice por ti. Para convertir momentos en frases, nuestras [100 razones por las que te quiero](/blog/reasons-why-i-love-you) usan el mismo método en una lista, y si escribes después de años casada, aquí tienes ejemplos de [carta de amor para tu marido](/blog/love-letter-to-husband).",
+          text: "Fíjate en lo que no hace: nunca dice «eres increíble» ni «no puedo vivir sin ti». El recuerdo lo dice por ti. Para convertir momentos en frases, nuestras [100 razones por las que te quiero](/blog/reasons-why-i-love-you) usan el mismo método en una lista, y si escribes después de años de matrimonio, aquí tienes ejemplos de [carta de amor para tu marido](/blog/love-letter-to-husband) y de [carta de amor para tu esposa](/blog/love-letter-to-wife), con una para después de un año difícil.",
         },
         { type: "h2", text: "Las partes de una carta de amor" },
         {

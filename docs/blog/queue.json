@@ -1,21 +1,5 @@
 [
   {
-    "slug": "love-letter-to-wife",
-    "keyword": "love letter to wife",
-    "keyword_es": "carta de amor para mi esposa",
-    "occasion": "anniversary",
-    "templates": [
-      "keepsake",
-      "the-letter",
-      "music-box"
-    ],
-    "angle": "A love letter to your wife years in, about the ordinary married life you share rather than the wedding, with prompts, three sample letters (an anniversary, a hard year, no reason) and how to give it.",
-    "volume": 590,
-    "volume_es": 40,
-    "difficulty": 0,
-    "group": "letters"
-  },
-  {
     "slug": "pregnancy-announcement-to-husband",
     "keyword": "how to tell your husband you're pregnant",
     "keyword_es": "cómo decirle a mi marido que estoy embarazada",
