@@ -60,7 +60,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Pregnancy and gender reveal scratch card ideas" },
         {
           type: "p",
-          text: "For telling a partner, the grandparents-to-be, or everyone at once for a gender reveal. Keep the early cards about them, so the news lands on the people reading:",
+          text: "For telling a partner, the grandparents-to-be, or everyone at once for a gender reveal. If it's your husband, [how to tell your husband you're pregnant](/blog/pregnancy-announcement-to-husband) has other ways and what to say. Keep the early cards about them, so the news lands on the people reading:",
         },
         {
           type: "list",
@@ -250,7 +250,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Ideas de rasca y gana para anunciar un embarazo o el sexo del bebé" },
         {
           type: "p",
-          text: "Para contárselo a tu pareja, a los futuros abuelos o a todos a la vez para revelar el sexo del bebé. Que las primeras tarjetas vayan sobre ellos, para que la noticia caiga sobre quien la lee:",
+          text: "Para contárselo a tu pareja, a los futuros abuelos o a todos a la vez para revelar el sexo del bebé. Si es a tu marido, en [cómo decirle a tu marido que estás embarazada](/blog/pregnancy-announcement-to-husband) tienes otras formas y qué decirle. Que las primeras tarjetas vayan sobre ellos, para que la noticia caiga sobre quien la lee:",
         },
         {
           type: "list",

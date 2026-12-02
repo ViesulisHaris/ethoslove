@@ -2524,3 +2524,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-02T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
 | 2026-12-02T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
 | 2026-12-02T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-02T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.012 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |
+| 2026-12-02T10:20Z | on_page/content_parsing/live | 0.00015 | blog: pregnancy-announcement-to-husband |

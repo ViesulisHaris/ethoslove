@@ -1,0 +1,101 @@
+{
+  "slug": "pregnancy-announcement-to-husband",
+  "keyword": "how to tell your husband you're pregnant",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The lead and the FAQ promise 'one plain sentence' and then quote two; fix the wording. Polish: 'both' in the quiet heading, the price of the scheduled gift, the father FAQ, 'who else knows (no one)'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Product facts all check out against the code, but the reaction button is a sender setting (on by default), not on every gift, and 'as long as you like' clashed with the 12-photo cap. 'practise' reads UK-only; the link-in sentence in scratch-card-ideas had a 'him' with no antecedent. Many Spanish fixes: 'les funciona', 'como mucho' for 'within', 'son mejores', 'encerrona', 'bolsa con cierre zip', the profile screen, couples as 'juntos', 'número 16', 'para copiar', 'sales de cuentas', 'no esté conduciendo', 'hora de donde esté él', 'premium', 'Si la mandas gratis', 'consulta', 'cuando eras bebé'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results (Pampers, Focus on the Family, The Bump, marriage.com, Romper), which are prop lists with no wording: this post helps you choose by the kind of husband, covers loss, long waits and unplanned pregnancies, and gives sentences to say and what to do next. Polish: 'practise' for US readers, a table-for-three idea, name 'ultrasound' once, a PAA-worded FAQ on explaining how hard pregnancy is."
+        }
+      ],
+      "applied": [
+        "Reader: the lead and FAQ now say 'two plain sentences' (and 'dos frases sencillas') for the two-sentence quote",
+        "Editor: the reaction button described as on unless the sender switches it off; the 12-photo line no longer says 'as long as you like'; 'practise' replaced; the link-in sentence in scratch-card-ideas rewritten in both languages",
+        "Editor: all Spanish fixes (les funciona / como mucho, mejores, encerrona, bolsa con cierre zip, pantalla de elegir perfil, juntos, número 16, para copiar, sales de cuentas, no esté conduciendo, hora de donde esté él, premium, Si la mandas gratis, consulta, cuando eras bebé)",
+        "Polish taken: 'around the house'; 'montaje' for 'atrezo'; 'Ninguno'; 'un embarazo que no buscabais'; the duplicate parents line after the scratch card idea cut; a table-for-three idea; 'the first ultrasound' named once; the last h2 names explaining the first weeks (a People-also-ask question)"
+      ],
+      "rejected": [],
+      "polish_not_applied": [
+        "Editor: mention 'A note with your photos' in The Letter's note (VOICE.md doesn't list that product, so left out)",
+        "Reader: '{price:single}' next to the scheduling line (the template card and /pricing link already cover cost)",
+        "Reader: drop the father FAQ (it is a People-also-ask question for a close variant)",
+        "Reader: 'say no one, if that's true'",
+        "Search: a sixth FAQ on explaining how hard pregnancy is (covered by the retitled last section; five is the FAQ maximum)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made in the lead and the FAQ. Better than the top results because it sorts the ideas by the kind of couple, gives lines to say aloud and a set-up table, tells her to skip the pranks after a long wait or an unplanned test, and brings Ethos in only for the far-away case."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made word for word. It sorts the reveal by the kind of couple, including the long-wait and unplanned cases that list posts skip, gives the exact first sentences and the questions he'll ask next, and every Ethos claim checks out against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only page found that pairs the reveal ideas with the exact words to say, separate advice for loss, long-wait and unplanned couples, and a far-away plan, where the top results are flat lists of props. Round-1 polish handled."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'nobody yet' for 'no one'; a note on sharing the streaming account; trim the father FAQ",
+        "Editor: 'the first ultrasound scan' for the repeated 'first'; 'Reserva mesa'; the first-scan point made three times",
+        "Search: 'explaining how hard the first weeks are' in the last h2; one more example of a job for him"
+      ]
+    }
+  ]
+}
