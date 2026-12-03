@@ -2932,3 +2932,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T04:57Z | serp/google/organic/live/advanced | 0.002 | seo: questions-for-couples es |
 | 2026-12-03T04:57Z | serp/google/organic/live/advanced | 0.002 | seo: questions-for-couples es |
 | 2026-12-03T04:57Z | serp/google/organic/live/advanced | 0.002 | seo: questions-for-couples es |
+| 2026-12-03T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |

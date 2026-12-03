@@ -117,7 +117,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Sentimental gifts for a girlfriend who has everything" },
         {
           type: "p",
-          text: "If she buys herself what she wants, an object is the hardest thing to get right and the easiest to skip. Give her the things money doesn't buy: a written account of your year together, a planned day of her favourite things in order, a skill learned for her (her language, her recipe, her song on the guitar), or time, written down as a promise with a date. A sentimental gift is one of the few that still works for someone who has everything, because it can only come from you.",
+          text: "If she buys herself what she wants, an object is the hardest thing to get right and the easiest to skip. Give her the things money doesn't buy: a written account of your year together, a planned day of her favourite things in order, a skill learned for her (her language, her recipe, her song on the guitar), or time, written down as a promise with a date. A sentimental gift is one of the few that still works for someone who has everything, because it can only come from you. For experiences, upgrades and Christmas ideas that suit her too, see [what to get a girlfriend who has everything](/blog/what-to-get-a-girlfriend-who-has-everything).",
         },
         { type: "h2", text: "The 5 gift rule and the 7 gift rule" },
         {
@@ -292,7 +292,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Regalos sentimentales para una novia que lo tiene todo" },
         {
           type: "p",
-          text: "Si ella misma se compra lo que quiere, un objeto es lo más difícil de acertar y lo más fácil de saltarse. Regálale lo que no se compra: un relato escrito de vuestro año juntos, un día con sus cosas favoritas planeado en orden, algo que hayas aprendido por ella (su idioma, su receta, su canción en la guitarra) o tiempo, escrito como una promesa con fecha. Un regalo sentimental es de los pocos que siguen funcionando con alguien que lo tiene todo, porque solo puede venir de ti.",
+          text: "Si ella misma se compra lo que quiere, un objeto es lo más difícil de acertar y lo más fácil de saltarse. Regálale lo que no se compra: un relato escrito de vuestro año juntos, un día con sus cosas favoritas planeado en orden, algo que hayas aprendido por ella (su idioma, su receta, su canción en la guitarra) o tiempo, escrito como una promesa con fecha. Un regalo sentimental es de los pocos que siguen funcionando con alguien que lo tiene todo, porque solo puede venir de ti. Para experiencias, mejoras e ideas de Navidad que también le encajan, mira [qué regalar a una novia que lo tiene todo](/blog/what-to-get-a-girlfriend-who-has-everything).",
         },
         { type: "h2", text: "La regla de los 5 regalos y la de los 7" },
         {

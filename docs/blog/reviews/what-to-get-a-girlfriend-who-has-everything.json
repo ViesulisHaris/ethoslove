@@ -1,0 +1,144 @@
+{
+  "slug": "what-to-get-a-girlfriend-who-has-everything",
+  "keyword": "what to get a girlfriend who has everything",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The sentence before the table promised three kinds and said pick one, but the table has five rows: explain the two extra rows."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The Museum plaque was described as title, year and line; Template.tsx prints the caption, one shared years field and the room number. Spanish: the jar card addressed the giver, 'un estudio' clashed with 'cuatro estudios', 'ideas para sin motivo especial' was ungrammatical, 'Cámbiala' had no noun to agree with. English: 'ideas for no particular reason' misread."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Top results name concrete consumables and the post named none; the body never used 'wife', which a People also ask question asks about."
+        }
+      ],
+      "applied": [
+        "Sentence after the table explains the two extra rows (EN, ES)",
+        "Concrete consumables added to the upgrade section (EN, ES)",
+        "Christmas section mentions a wife (EN, ES)",
+        "Museum plaque described from Template.tsx (EN, ES); gallery idea no longer promises a title per photo",
+        "Spanish fixes: 'Ella agita el móvil', 'Esto está respaldado por la investigación', 'ideas para regalar', 'Cámbialo por uno bueno'",
+        "'ideas for a gift for no particular reason'",
+        "Polish: research line no longer claims an unwrapping contrast the source doesn't state; Museum card uses {free:museum}; 'Our list of reasons'; 'de todas formas'; 'Mira qué ha tenido que reponer'; 'más generosa'"
+      ],
+      "rejected": [
+        "Reader polish to drop 'wife' from the Christmas FAQ: kept, because the search reviewer showed the People also ask question is about a wife",
+        "Search polish to name a trending gift in the hottest-gift answer: no source we could verify"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Fix made. A girlfriend-specific answer sorted by her type, with captions and card lines to send tonight, a way to find out what she wants without asking and a short skip list, where the top results are shopping lists of objects."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'The same three rules' points back to rules the post never sets out; Spanish 'una mujer' reads as 'a woman'; the last-minute link sentence agreed with the link text; 'algo que ya se le termina' is unnatural."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made. The only page on the first page that sorts by what kind of woman she is, cites the Chan and Mogilner finding with its source, and gives dated, copy-ready lines, against shop listicles, forum threads and social posts."
+        }
+      ],
+      "applied": [
+        "'the same ideas hold for a girlfriend or a wife' (EN) and 'las mismas ideas valen igual para tu novia que para tu mujer' (ES)",
+        "Spanish last-minute link sentence reworded",
+        "'algo que ya gasta'",
+        "Polish: consumables sentence ends at the wine (a cooked meal is an experience); scheduling line says it comes with a paid template; Spanish Christmas FAQ question uses 'tu novia o tu mujer'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 edits made nothing worse. The lead answers in its first sentence, the table sorts a phone reader in seconds, and the lines and the chat-search trick can be used tonight, where the top results are product lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All fixes made and every claim checked against the code. It answers the search in its first line, backs the experiences advice with a correctly reported study and gives specific lines and a way to find out what she wants, where the top results are product lists she has already seen."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People also ask question is answered, and it gives a pick-by-her-type table, borrowable lines, a what-to-skip list and a cited study against a first page of shop listicles, social posts and an old forum thread."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Editor: avoid 'such as' twice in the scheduling sentence and split off the demo clause (EN, ES)",
+        "Editor: 'que la has escuchado', 'Para esto hay estudios', 'algo que ya consume'",
+        "Reader: a book-this-week line in the Christmas section"
+      ]
+    }
+  ]
+}
