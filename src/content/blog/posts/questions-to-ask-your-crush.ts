@@ -3,14 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "questions-to-ask-your-crush",
   published: "2026-11-19",
+  updated: "2026-12-03",
   occasion: "just-because",
   templates: ["fortune-cookie", "text-thread"],
   content: {
     en: {
       title: "Questions to ask your crush: 60, from hello to a date",
-      description: "60 questions to ask your crush, sorted by how well you know them: in person, over text, funny, deep and flirty, plus how to tell if they like you back.",
+      description: "60 questions to ask your crush and things to talk about when you run out: in person, over text, funny, deep and flirty, and how to tell if they like you.",
       keyword: "questions to ask your crush",
-      lead: "The best questions to ask your crush are easy to answer and easy to ask back: \"What are you into at the moment that you could talk about for an hour?\" beats \"What do you do?\" every time. Below are 60, sorted by how well you know each other, from the first hello to the question that turns it into a date, with the answers that tell you whether they like you too.",
+      lead: "The best questions to ask your crush are easy to answer and easy to ask back: \"What are you into at the moment that you could talk about for an hour?\" beats \"What do you do?\" every time. Below are 60, sorted by how well you know each other, from the first hello to the question that turns it into a date, then things to talk about when the questions run out, and the answers that tell you whether they like you too.",
       takeaways: [
         "Match the question to the stage: light ones while you barely know them, deeper ones after a few real conversations.",
         "Answer your own question too. Two answers make a conversation; one makes an interview.",
@@ -103,6 +104,32 @@ export const post: BlogPost = {
           type: "tip",
           title: "Playing 20 questions over text",
           text: "Take turns, ten questions each, and both of you answer every one, including the asker. A good set of twenty: the twelve text questions above, then the first eight flirty ones below. Stop early if the replies get shorter.",
+        },
+        { type: "h2", text: "Things to talk about with your crush: conversation starters for when you run out" },
+        {
+          type: "p",
+          text: "When a chat stalls, a topic works better than another question: it gives you both something to add to, not something to answer. Eight that suit someone you don't know well yet:",
+        },
+        {
+          type: "list",
+          items: [
+            "**Something you're both around.** The class, the office, the group chat, the wait for coffee. \"Is it just me, or did that meeting never end?\" Neither of you has to explain anything, which is why it's the easiest place to start.",
+            "**What they're into right now.** A show, a game, a team, a hobby they've just picked up. Ask for the beginner's version: \"If I watched one episode, which one?\"",
+            "**Food.** Everyone has an opinion and nobody gets hurt. \"Where's the best cheap meal around here?\" turns into a plan without any extra step.",
+            "**Music.** Swap one song each. Then actually listen to theirs and say what you thought.",
+            "**The weekend, or a trip coming up.** Plans weigh less than the past, and they tell you when they're free.",
+            "**Childhood things.** The cartoon, the snack, the toy everyone had. It's easy and a little nostalgic, and where they grew up tends to come out of it.",
+            "**A small opinion.** The best season, the right way to load a dishwasher, whether pineapple belongs on pizza. Low stakes, and disagreeing is half the fun.",
+            "**Something they told you last time.** The exam, the interview, the bread. Asking how it went is the one topic that proves you were listening.",
+          ],
+        },
+        {
+          type: "p",
+          text: "If even the topics run dry, turn it into a small dare: answer the next three messages with voice notes only, guess each other's usual coffee order, or play two truths and a lie. Keep to dares you'd be happy to suggest in front of their friends.",
+        },
+        {
+          type: "p",
+          text: "Exes, money and their body can wait until you know each other well: the list of what not to ask yet, further down, says why.",
         },
         { type: "h2", text: "Funny questions to ask your crush" },
         {
@@ -273,16 +300,20 @@ export const post: BlogPost = {
           a: "Juicy means revealing, not explicit: questions they'd only answer honestly if they trusted you a little. Ten to start: Who was your first crush? What's the most embarrassing thing you've done to impress someone? What's a rumour about you that's actually true? What was the last thing that made you blush? What's something you only tell people you trust? What's the most spontaneous thing you've done? What was your worst date? What's a text you regret sending? Who would you call at 3am? What's your type, honestly? For ten more, take the first ten from the flirty list above. Ask one, answer it yourself, and let them ask one back.",
         },
         {
+          q: "What do you talk about with your crush so it doesn't get boring?",
+          a: "Talk about things they can add to, not just answer: what they're into right now, a food or music opinion, the weekend, a childhood cartoon or snack, or something they told you last time. If a topic gets a one-word reply, let it go and try the next: nobody owes you a paragraph. When the replies start getting shorter, end on a good note (\"I have to go, but I want the rest of that story tomorrow\") instead of pushing on: it leaves you somewhere to start next time.",
+        },
+        {
           q: "How do you flirt with your crush over text, or rizz them up?",
           a: "Ask questions they can answer with a photo, a song or a recommendation, and report back when you've tried what they suggested. Bring up something they said days ago. Tease a little about something they've already joked about. Make compliments specific: \"You explained that really well\" lands better than \"you're cool\". Keep to one question per message, and match their length and pace. That's all rizz is: attention, not memorised lines. When the conversation is good, suggest meeting: a text exchange that never becomes a plan tends to fade.",
         },
       ],
     },
     es: {
-      title: "Preguntas para hacerle a tu crush: 60, del hola a la cita",
-      description: "60 preguntas para hacerle a tu crush según lo que os conozcáis: en persona, por WhatsApp, divertidas, profundas y para ligar, y cómo saber si le gustas.",
+      title: "Preguntas para hacerle a tu crush y temas de conversación",
+      description: "60 preguntas para hacerle a tu crush y temas de conversación para cuando no sabes qué decir: por WhatsApp, divertidas, para ligar y cómo saber si le gustas.",
       keyword: "preguntas para hacerle a tu crush",
-      lead: "Las mejores preguntas para hacerle a tu crush son fáciles de contestar y fáciles de devolver: «¿Qué te tiene enganchado ahora mismo, eso de lo que podrías hablar una hora?» funciona mucho mejor que «¿A qué te dedicas?». Aquí tienes 60, ordenadas según lo que os conozcáis, desde el primer hola hasta la pregunta que lo convierte en una cita, y las respuestas que te dicen si tú también le gustas.",
+      lead: "Las mejores preguntas para hacerle a tu crush son fáciles de contestar y fáciles de devolver: «¿Qué te tiene enganchado ahora mismo, eso de lo que podrías hablar una hora?» funciona mucho mejor que «¿A qué te dedicas?». Aquí tienes 60, ordenadas según lo que os conozcáis, desde el primer hola hasta la pregunta que lo convierte en una cita; luego, temas de conversación para cuando se acaban las preguntas, y al final, las respuestas que te dicen si tú también le gustas.",
       takeaways: [
         "Ajusta la pregunta al momento: ligeras cuando apenas os conocéis, más profundas tras unas cuantas conversaciones de verdad.",
         "Contesta tú también. Dos respuestas son una conversación; una sola es una entrevista.",
@@ -375,6 +406,32 @@ export const post: BlogPost = {
           type: "tip",
           title: "Jugar a las 20 preguntas por WhatsApp",
           text: "Por turnos, diez preguntas cada uno, y los dos contestáis todas, también quien pregunta. Una buena tanda de veinte: las doce de WhatsApp de arriba y las ocho primeras de ligar de más abajo. Si las respuestas se van acortando, parad antes.",
+        },
+        { type: "h2", text: "Temas de conversación con tu crush cuando no sabes qué decir" },
+        {
+          type: "p",
+          text: "Cuando el chat se queda sin tema, un tema funciona mejor que otra pregunta: os da a los dos algo a lo que sumar, no algo que contestar. Ocho que van bien con alguien a quien aún no conoces mucho:",
+        },
+        {
+          type: "list",
+          items: [
+            "**Algo que tengáis alrededor.** La clase, la oficina, el grupo de WhatsApp, la cola del café. «¿Soy yo, o esa reunión no se acababa nunca?» Ninguno tiene que explicar nada, y por eso es el sitio más fácil para empezar.",
+            "**Lo que le tiene enganchado ahora.** Una serie, un juego, un equipo, una afición que acaba de empezar. Pídele la versión para principiantes: «Si solo viera un capítulo, ¿cuál?»",
+            "**La comida.** Todo el mundo tiene opinión y nadie sale herido. «¿Dónde se come bien y barato por aquí?» se convierte en plan sin dar ningún paso más.",
+            "**La música.** Pasaos una canción cada uno. Luego escucha la suya de verdad y dile qué te ha parecido.",
+            "**El finde, o un viaje que tenga pronto.** Los planes pesan menos que el pasado, y de paso te dicen cuándo tiene un hueco.",
+            "**Cosas de cuando erais pequeños.** Los dibujos, la merienda, el juguete que tenía todo el mundo. Es fácil y un poco nostálgico, y suele salir dónde creció.",
+            "**Una opinión pequeña.** La mejor estación del año, cómo se carga bien el lavavajillas, si la piña va en la pizza. No hay nada en juego, y discutirlo es la mitad de la gracia.",
+            "**Algo que te contó la última vez.** El examen, la entrevista, el pan. Preguntarle qué tal salió es el único tema que demuestra que estabas atento.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Si ni así sale tema, proponle un reto pequeño: contestar los tres próximos mensajes solo con audios, adivinar cómo toma el café el otro, o jugar a dos verdades y una mentira. Quédate en retos que le propondrías también delante de sus amigos.",
+        },
+        {
+          type: "p",
+          text: "Los ex, el dinero y su cuerpo pueden esperar a que os conozcáis bien: más abajo, la lista de lo que no conviene preguntar todavía explica por qué.",
         },
         { type: "h2", text: "Preguntas divertidas para tu crush" },
         {
@@ -543,6 +600,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué 20 preguntas comprometidas le puedo hacer a mi crush?",
           a: "Comprometidas quiere decir reveladoras, no subidas de tono: preguntas que solo contestaría con sinceridad si confía un poco en ti. Diez para empezar: ¿Quién fue tu primer crush? ¿Qué es lo más vergonzoso que has hecho para impresionar a alguien? ¿Qué rumor sobre ti es verdad? ¿Qué fue lo último que te hizo ponerte rojo? ¿Qué solo les cuentas a las personas de confianza? ¿Qué es lo más espontáneo que has hecho? ¿Cuál fue tu peor cita? ¿Qué mensaje te arrepientes de haber mandado? ¿A quién llamarías a las tres de la mañana? ¿Cuál es tu tipo, de verdad? Para otras diez, usa las diez primeras de la lista para ligar de arriba. Haz una, contéstala tú y deja que te haga otra.",
+        },
+        {
+          q: "¿De qué hablar con tu crush para no aburrir?",
+          a: "De cosas a las que pueda sumar algo, no solo contestar: lo que le tiene enganchado ahora, una opinión sobre comida o música, el finde, los dibujos o la merienda de cuando era pequeño, o algo que te contó la última vez. Si un tema se queda en una palabra, déjalo y pasa al siguiente: nadie te debe un párrafo. Cuando las respuestas se vayan acortando, despídete mientras todavía va bien («Me tengo que ir, pero mañana quiero el final de esa historia») en vez de alargar la conversación: así os queda un sitio por donde empezar la próxima vez.",
         },
         {
           q: "¿Cómo ligar con tu crush por WhatsApp?",
