@@ -13,6 +13,36 @@ link prospect (`docs/blog/link-prospects.md`).
 - `página para hacer una carta digital para mi novio` (Mexico 2484, `es`)
 - `site para fazer carta digital para namorado` (Brazil 2076, `pt`)
 
+## 2026-12-03
+
+ChatGPT with web search, the ten questions as a US user and the three "Also ask" questions in their own
+country and language ($0.05). Brands read from the answers' text and links. **Ethos named or cited in 3 of
+10** (3 on 26 Nov); 0 of 3 for the "Also ask" questions.
+
+| Question | Ethos named? | Brands named | Pages cited |
+|---|---|---|---|
+| best digital gift for a long distance boyfriend | no | none: asks for a budget first | ourgiftverse.com and its blog post, fiverr.com, teleparty.com, canva.com, ouvella.com's long-distance comparison, longdistance.net's gift guide |
+| how to send a digital love letter | no | none: five kinds of letter, no makers | lettersbyheart.com, mailmycard.com, letterhugs.com, ouvella.com's 15 compared |
+| digital gift ideas for an anniversary | no | none: twelve ideas | partnerpresents.com, anniversarysurprise.me, seeingwords.love's guide, basedonus.com's blog |
+| best sites to make a digital gift | **cited** (not named as a maker) | Canva, Forevermore, GiftFeels, SendVirtualGift, GiftsQR, JibJab | the makers' home pages, ouvella.com's 10 compared, **tryethos.io/blog/digital-gift-websites-compared**, greenvelope.com |
+| how to make a digital bouquet for my girlfriend | no | Virtual Bouquet Maker, Dayflower | virtualbouquetmaker.com's guide, a GitHub project, mydayflower.com |
+| personalized digital gift for my girlfriend | no | none: six ideas | lovepanda.co, heyloveletters.com, madeforyouhub.com, seeingwords.love, partnerpresents.com, iloveyou.gift |
+| what can I send my boyfriend online for his birthday | **cited** (not named) | none as makers | canva.com, partnerpresents.com, Spotify, longdistance.net's gift guide, yourlovewrapped.com's guide, **tryethos.io/gifts/for-boyfriend** |
+| last minute digital christmas gift for my girlfriend | no | MasterClass, Calm, Audible, Airbnb, Bookshop.org, Spotify (gift cards and memberships) | their gift pages, stylecharade.com, jotlume.com's last-minute guide, lovepanda.co's blog |
+| website to make a love letter with photos and music | no | Lovelet, Emocia, OpenYourLetter, LovePaper | their pages, lovepaper.app's "best digital love letter websites" |
+| best alternatives to gifft.me | **yes, 6th** | aiskyla, Surprises.Gift, GiftsQR, GiftFeels, 2luv, Ethos, Canva | the makers' home pages, **tryethos.io/blog/gifft-me-alternatives** and **/blog/digital-gift-websites-compared** |
+| what website do people on tiktok use ... (US) | no | 2luv, Wish4Love, LoveLetter.digital, ilovi | their home pages |
+| página para hacer una carta digital para mi novio (Mexico) | no | LovePaper, Dedikame, Tu Carta Eterna, ShareLove Letters | the makers' Spanish pages |
+| site para fazer carta digital para namorado (Brazil) | no | Qartinha, Love Cards, Afetim, Inamorei, Sweet Love Letter | the makers' pages |
+
+**What changed:** the gift-websites comparison is now cited for "best sites to make a digital gift" (it wasn't
+on 26 Nov), and /gifts/for-boyfriend for the birthday question; the love-letter comparison is no longer cited
+for "how to send a digital love letter", and /gifts/for-girlfriend no longer for the girlfriend question.
+Ethos is still 6th for gifft.me alternatives. The Christmas answer is now gift cards and memberships, with one
+"personalized digital love letter" at 10th. Two answers ask for a budget before naming anything. LovePaper's
+own comparison now feeds the love-letter answer and leaves Ethos out (listed in `link-prospects.md`, low
+priority, a maker's own page).
+
 ## 2026-11-26
 
 ChatGPT with web search, the ten questions as a US user and the three "Also ask" questions in their

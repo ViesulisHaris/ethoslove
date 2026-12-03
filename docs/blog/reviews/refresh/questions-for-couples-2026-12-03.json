@@ -1,0 +1,138 @@
+{
+  "slug": "questions-for-couples",
+  "keyword": "preguntas para parejas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new 10-questions FAQ gives a ready-to-use ten lifted from the post's own rounds, and the time table plus the six games with rules let a reader start tonight, which no list-only top result does. Polish: a skip-to-round-one line in the lead."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Spanish lead mixed vosotros with a one-way \"conocer a tu pareja\"; make it \"para conoceros mejor\". Polish: \"lighter\" for \"easy\" (the compliment question is from round two), \"dan pie a historias\" for \"traen historias\". Verified the ten quoted questions word for word, the templates, the games and every link."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Answer the People also ask questions \"¿Qué son 36 preguntas para enamorar?\" and \"¿Qué preguntas hacer para no aburrir?\" (and, optionally, a question roulette) in both languages."
+        }
+      ],
+      "applied": [
+        "Spanish lead: \"para conoceros mejor\"",
+        "10-questions FAQ: \"lighter\" / \"más ligeras que dan pie a historias\", and its end now answers how to keep a conversation from getting boring (ask for a story, follow up with \"Then what happened?\")",
+        "The FAQ \"Can you fall back in love?\" (covered by the body section of that name) replaced by \"What are the 36 questions to fall in love?\" in both languages: the test caps FAQs at six"
+      ],
+      "rejected": [
+        "A \"ruleta de preguntas\" FAQ: the free question-cards game doesn't spin, so the answer would be untrue (the reviewer marked it optional)",
+        "The editor's optional title \"64 para responder los dos\": \"conoceros\" carries the searched \"conocer\" wording"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives two people a whole evening (a mood-and-time table, the three-round climb and six games with rules) where the usual page is an unsorted list for one person to answer; both new FAQs are correct and lose nothing."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead fix is in; the 36-questions FAQ agrees with the body and with Aron et al. 1997, and the ten quoted questions match the rounds word for word in both languages. Polish: \"Questions like these\" for the loose \"That's\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The \"no aburrir\" answer is buried under a question that never names it: name it in the FAQ question. Put \"conoceros mejor\" and \"juegos de preguntas\" in the Spanish description."
+        }
+      ],
+      "applied": [
+        "10-questions FAQ question now ends \"without it getting boring?\" / \"sin aburrir?\"",
+        "Its tail starts \"Questions like these keep a conversation from getting boring\" / \"Preguntas así evitan que la conversación se haga aburrida\" (the editor's polish, so the sentence reads clearly under the new question)",
+        "Spanish description: \"64 para conoceros mejor … y seis juegos de preguntas\" (143 characters)"
+      ],
+      "rejected": [
+        "Adding \"novios\" to the Spanish lead (polish; it would dilute the lead)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It's the page to send a friend because it gives a full evening plan (table, three rounds, rules, games) rather than a bare list."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product, game, template and study claim checks out against the code or its source, the 64 add up, and both languages say the same in natural Spain Spanish. Polish (not applied): \"con reglas sencillas\" back in the Spanish description."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against long undifferentiated lists and app pages, it gives 64 original questions sorted by what you want tonight, a table with times, a light-to-personal arc sourced to the 36 questions study, big-decision questions about ordinary days and six games with rules. Polish: a \"ruleta\" mention, the \"10 preguntas hot\" question if an FAQ slot frees up."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish goes in the record, not the post"
+      ]
+    }
+  ]
+}

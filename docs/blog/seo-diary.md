@@ -3,6 +3,41 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-03: questions-for-couples, Spanish side aimed at "preguntas para parejas" (12,100 in Mexico); 10-questions and 36-questions FAQs
+- **Page:** /es/blog/questions-for-couples (and /blog, for the two FAQs)
+- **Why:** First run of a Thursday: rank check and AI answers ran (`seo-ranks.md`, `ai-answers.md`). The first open backlog
+  item, the Spanish side of every post, named questions-to-ask-your-partner next for "preguntas para parejas" (1,600 in
+  Spain). Measured in Spain / Mexico (all KD 0, informational): "preguntas para parejas" 1,600 / 12,100, "preguntas para
+  conocer a tu pareja" 1,600 / 3,600, "preguntas para hacerle a tu pareja" 2,900 / 1,300, "preguntas para parejas
+  divertidas" 480 / 1,600, "juegos de preguntas para parejas" 720 / 880, "preguntas de pareja" 590 / 1,300. The partner
+  post already targets "preguntas para hacerle a tu pareja", Spain's biggest wording, so it needed no change; "preguntas
+  para parejas" is the Spanish of this post's own "questions for couples", which targeted the smaller "preguntas para
+  conocer a tu pareja". Search Console (28 days to 1 Dec): the Spanish page 10 impressions, scattered over Latin America;
+  not in the top 30 for any of these phrases. Page one in Spain and Mexico is Pinterest, bonobology, boo.world,
+  vivatok, visu.network and 20 to 300 question lists; "juegos de preguntas para parejas" is all Pinterest. People also
+  ask: 21 preguntas, the 7-7-7 rule, "¿Qué preguntas hacer para no aburrir?", "¿Cuáles son 10 preguntas interesantes para
+  conocer a una pareja?", "¿Qué son 36 preguntas para enamorar?", the 20-questions game.
+- **What changed:** Spanish title "Preguntas para parejas: 64 para conoceros y 6 juegos", keyword "preguntas para
+  parejas", a description with "conoceros mejor" and "juegos de preguntas", a lead that says "preguntas para parejas".
+  Two FAQs in both languages: ten questions to get to know your partner "without it getting boring" (from the post's
+  rounds) and "What are the 36 questions to fall in love?", which replaced "Can you fall back in love?" (the body
+  section of that name stays; the test caps FAQs at six). `updated` 2026-12-03.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for "conoceros mejor" in the Spanish lead and answers to the 36-questions
+  and no-aburrir questions; round 2 for the no-aburrir wording in the FAQ question and the variants in the description
+  (`docs/blog/reviews/refresh/questions-for-couples-2026-12-03.json`).
+- **Checked (due 3 Dec): open-when-letter-ideas** (aimed at "open when letters" on 15 Nov). Search Console, brand left out:
+  the English page 6 impressions at 79 in 1 to 14 Nov, none in 18 Nov to 1 Dec; the Spanish 2 at 8 then 6 at 9 ("cartas
+  abrir cuando"). Not in the rank check's top 30. It hasn't worked: 3,600-a-month phrases with Pinterest and apps on top
+  need links. Next: answer "open when letters for boyfriend" (390) in the title or a heading, and pitch it to the
+  long-distance gift guides in `link-prospects.md`.
+- **Checked (due 3 Dec): reasons-why-i-love-you** (aimed at "things I love about you" on 15 Nov). No impressions in either
+  14-day window, in either language; not in the top 30. Not working. Next: get the top 100 for "reasons why i love you" to see
+  whether Google ranks the post at all.
+- **Cost:** $2.23 (rank check of 351 phrases $2.09 with volumes and ranked_keywords; AI answers $0.05; four cited pages read;
+  this change's keyword overviews in Spain and Mexico and four SERPs); balance $30.87
+- **Check on:** 2026-12-18 whether /es/blog/questions-for-couples shows for "preguntas para parejas" and "preguntas para
+  conocer a tu pareja" in Mexico and Spain, and moves into the top 30
+
 ## 2026-12-02: truth-or-dare-questions-for-couples, Spanish side aimed at "verdad o reto en pareja" and Mexico's "por chat"; rules for playing by message
 - **Page:** /es/blog/truth-or-dare-questions-for-couples (and /blog, for the new paragraph and FAQ)
 - **Why:** Second run of a Wednesday (no weekly job; the ranks are from 1 Dec). The first open backlog item, the Spanish

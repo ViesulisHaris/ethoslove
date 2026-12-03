@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "questions-for-couples",
   published: "2026-11-17",
+  updated: "2026-12-03",
   occasion: "just-because",
   templates: ["fortune-cookie", "scratch-card"],
   content: {
@@ -269,20 +270,24 @@ export const post: BlogPost = {
           a: "The twenty in the juicy and flirty list above, such as \"When did you first want to kiss me, and why didn't you?\", \"What's the flirtiest message you've almost sent me?\" and \"If we met for the first time tonight, what line would you use on me?\" Flirty questions tease without being explicit. Ask them on a date night, one at a time, and both answer each one.",
         },
         {
+          q: "What are 10 good questions to get to know your partner, without it getting boring?",
+          a: "Start with five lighter ones that bring out stories: \"What's a smell that takes you straight back to your grandparents' house?\", \"What did you want to be at eight, and how close did you get?\", \"What's the best meal you've ever eaten, and who were you with?\", \"What's something you're quietly good at?\" and \"What's a compliment you've never forgotten?\" Then five that go deeper: \"What did you need more of growing up?\", \"When did you last change your mind about someone?\", \"What have you stopped telling people because they don't get it?\", \"What did you notice about me before you liked me?\" and \"What would you like me to ask you about more often?\" Questions like these keep a conversation from getting boring: ask for a story, not a yes or no, and follow up with \"Then what happened?\" Answer each one yourself too.",
+        },
+        {
           q: "What is the 7 7 7 rule for couples?",
           a: "It's a rule of thumb that spread online, not a finding from research: a date every 7 days, a night or weekend away every 7 weeks, and a longer trip together every 7 months. The habit matters more than the numbers. A weekly date is a good place for questions: one round from this page each time.",
         },
         {
-          q: "Can you fall back in love?",
-          a: "Plenty of couples say they have, and there's no guaranteed way. What helps is doing again what you did when you were new: asking real questions, answering them yourself and listening to the replies. The 36 questions study showed that taking turns with gradually more personal questions brings two people closer, which is a good start.",
+          q: "What are the 36 questions to fall in love?",
+          a: "They're the questions the psychologist Arthur Aron and his colleagues gave pairs of strangers in 1997: 36 of them, in three sets, each more personal than the last, answered in turn. The pairs who did them felt closer afterwards than pairs who made small talk. They don't guarantee anyone falls in love, but the shape works: start light and get personal slowly. The three rounds on this page follow the same order, with new questions for two people who already know each other.",
         },
       ],
     },
     es: {
-      title: "Preguntas para conocer a tu pareja: 64 para los dos",
-      description: "64 preguntas para conocer a tu pareja que respondéis los dos: para estar más cerca, reíros, ligar y antes de una gran decisión, más seis juegos de preguntas.",
-      keyword: "preguntas para conocer a tu pareja",
-      lead: "Las mejores preguntas para conocer a tu pareja son las que respondéis los dos, por turnos, para descubrir algo del otro y de lo que sois juntos. Aquí tienes 64, ordenadas según lo que os apetezca esta noche: estar más cerca, reíros, ligar o hablar de una gran decisión, como iros a vivir juntos. Y después, seis maneras de convertirlas en un juego, con reglas y puntos.",
+      title: "Preguntas para parejas: 64 para conoceros y 6 juegos",
+      description: "Preguntas para parejas que respondéis los dos: 64 para conoceros mejor, reíros, ligar y antes de una gran decisión, y seis juegos de preguntas.",
+      keyword: "preguntas para parejas",
+      lead: "Las buenas preguntas para parejas son las que respondéis los dos, por turnos, para conoceros mejor y descubrir algo de lo que sois juntos. Aquí tienes 64, ordenadas según lo que os apetezca esta noche: estar más cerca, reíros, ligar o hablar de una gran decisión, como iros a vivir juntos. Y después, seis maneras de convertirlas en un juego, con reglas y puntos.",
       takeaways: [
         "Respondéis los dos a cada pregunta. En las difíciles, quien pregunta responde primero.",
         "Id de lo ligero a lo personal en una misma noche: esa subida lenta es lo que probó el estudio de las 36 preguntas.",
@@ -293,7 +298,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo usar estas preguntas para parejas" },
         {
           type: "p",
-          text: "La diferencia entre una lista de preguntas para hacerle a tu pareja y unas preguntas para conocerla es quién responde. Aquí respondéis los dos. Eso cambia la noche: no es un interrogatorio, es un intercambio de historias, y lo mejor llega al oír dos respuestas distintas a la misma pregunta. Si buscas listas pensadas para una persona, nuestras [preguntas para mi novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para mi novia](/blog/questions-to-ask-your-girlfriend) tienen 160 cada una, y las [preguntas para hacerle a tu pareja](/blog/questions-to-ask-your-partner) ordenan 104 según la etapa en la que estéis.",
+          text: "La diferencia entre una lista de preguntas para hacerle a tu pareja y unas preguntas para parejas es quién responde. Aquí respondéis los dos. Eso cambia la noche: no es un interrogatorio, es un intercambio de historias, y lo mejor llega al oír dos respuestas distintas a la misma pregunta. Si buscas listas pensadas para una persona, nuestras [preguntas para mi novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para mi novia](/blog/questions-to-ask-your-girlfriend) tienen 160 cada una, y las [preguntas para hacerle a tu pareja](/blog/questions-to-ask-your-partner) ordenan 104 según la etapa en la que estéis.",
         },
         {
           type: "table",
@@ -541,12 +546,16 @@ export const post: BlogPost = {
           a: "Las veinte de la lista de preguntas atrevidas de arriba, como \"¿Cuándo te entraron ganas de besarme por primera vez, y por qué no lo hiciste?\", \"¿Cuál es el mensaje más atrevido que casi me mandas?\" y \"Si nos conociéramos esta noche, ¿qué me dirías para ligar conmigo?\". Las preguntas para ligar tontean sin ser explícitas. Hacedlas en una cita, de una en una, y responded los dos a cada una.",
         },
         {
+          q: "¿Cuáles son 10 preguntas interesantes para conocer a tu pareja, sin aburrir?",
+          a: "Empieza por cinco más ligeras que dan pie a historias: \"¿Qué olor te lleva de golpe a casa de tus abuelos?\", \"¿Qué querías ser a los ocho años, y cuánto te has acercado?\", \"¿Cuál es la mejor comida de tu vida, y con quién estabas?\", \"¿Qué se te da bien sin que nadie lo sepa?\" y \"¿Qué halago no has olvidado nunca?\". Luego cinco que van más hondo: \"¿Qué te hizo falta de pequeño?\", \"¿Cuándo fue la última vez que cambiaste de opinión sobre alguien?\", \"¿Qué has dejado de contar porque la gente no lo entiende?\", \"¿Qué te llamó la atención de mí antes de que te gustara?\" y \"¿Sobre qué te gustaría que te preguntara más a menudo?\". Preguntas así evitan que la conversación se haga aburrida: pide una historia, no un sí o un no, y tira del hilo con \"¿Y luego qué pasó?\". Responde tú también a cada una.",
+        },
+        {
           q: "¿Qué es la regla 7-7-7 en pareja?",
           a: "Es una costumbre que se ha extendido por internet, no un resultado de ninguna investigación: una cita cada 7 días, una noche o un fin de semana fuera cada 7 semanas y un viaje más largo juntos cada 7 meses. Importa más el hábito que los números. Una cita a la semana es un buen momento para las preguntas: una ronda de esta página cada vez.",
         },
         {
-          q: "¿Puedes volver a enamorarte de tu pareja?",
-          a: "Muchas parejas dicen que sí, y no hay ningún método garantizado. Ayuda volver a hacer lo que hacíais al principio: preguntar de verdad, responder vosotros también y escuchar las respuestas. El estudio de las 36 preguntas mostró que turnarse con preguntas cada vez más personales acerca a dos personas, y eso ya es un buen comienzo.",
+          q: "¿Qué son las 36 preguntas para enamorar?",
+          a: "Son las preguntas que el psicólogo Arthur Aron y sus colegas dieron en 1997 a parejas de desconocidos: 36, en tres bloques, cada uno más personal que el anterior, respondidas por turnos. Quienes las hicieron se sintieron más cercanos después que quienes solo tuvieron una charla trivial. No garantizan que nadie se enamore, pero la forma funciona: empezar por lo ligero e ir a lo personal poco a poco. Las tres rondas de esta página siguen ese mismo orden, con preguntas nuevas para dos personas que ya se conocen.",
         },
       ],
     },

@@ -139,6 +139,12 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     generic "preguntas de verdad o reto" (3,600 in Mexico), which wants lists for friends. Next:
     questions-to-ask-your-partner ("preguntas para parejas", 1,600 in Spain; 26 impressions at 56), then
     questions-to-ask-your-crush (31 at 12: "preguntas para hacerle a tu crush", mostly Mexico).
+  - 2026-12-03: questions-for-couples done instead of questions-to-ask-your-partner. The partner post already targets
+    "preguntas para hacerle a tu pareja" (2,900 in Spain, Spain's biggest wording), so it needs nothing; "preguntas para
+    parejas" (1,600 in Spain, 12,100 in Mexico) is the Spanish of "questions for couples", so the couples post took it
+    (it was "preguntas para conocer a tu pareja", 1,600 / 3,600), with FAQs for the "10 preguntas" / "sin aburrir" and
+    "36 preguntas para enamorar" People also ask. Next: questions-to-ask-your-crush ("preguntas para hacerle a tu crush":
+    36 impressions at 11.6, mostly Mexico; striking distance).
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 

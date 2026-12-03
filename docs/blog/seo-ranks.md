@@ -4,6 +4,58 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-03
+
+The Thursday check: Google's mobile top 30 for 351 phrases (192 US, 41 UK for the product phrases, 118
+Spain), built as before plus every post since. $2.09. Matched on the `breadcrumb` (tryethos.io) or a title
+ending "- Ethos"; three phrases came back with no organic results.
+
+**Top 10: 3 of 351. Top 30: 15 of 351** (1 Dec: 3 and 13).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| alternativas a gifft.me | Spain | 2 | /es/blog/gifft-me-alternatives | – |
+| frases para galletas de la fortuna | Spain | 9 | /es/blog/fortune-cookie-messages | 10 |
+| carta de aniversario para mi novio | Spain | 10 | /es/blog/anniversary-letter-to-boyfriend | 50 |
+| scratch card maker | US | 12 | /templates/scratch-card | 110 |
+| scratch card ideas | UK | 12 | /blog/scratch-card-ideas | 30 |
+| ideas para pedir matrimonio en navidad | Spain | 13 | /es/blog/christmas-proposal-ideas | 10 |
+| regalo digital | Spain | 14 | /es/digital-cards | 140 |
+| regalo virtual | Spain | 14 | /es/gifts/last-minute | 590 |
+| scratch card ideas | US | 16 | /blog/scratch-card-ideas | 90 |
+| regalo de navidad de última hora para mi novia | Spain | 16 | /es/blog/last-minute-christmas-gift-for-girlfriend | – |
+| ramo de flores virtual | Spain | 17 | /es/templates/bouquet | 70 |
+| digital scratch card | UK | 19 | /templates/scratch-card | 50 |
+| flores virtuales para mi novia | Spain | 20 | /blog/virtual-flowers-for-girlfriend (the English page) | – |
+| christmas letter to mom | US | 26 | /blog/christmas-letter-to-mom | 140 |
+| regalos virtuales | Spain | 26 | /es/digital-cards | 590 |
+
+**What moved since 1 Dec:** new on page one: "alternativas a gifft.me" at 2, "frases para galletas de la
+fortuna" back at 9 (out on 1 Dec, 19 on 26 Nov), "carta de aniversario para mi novio" at 10. "scratch card
+ideas" (US) down 9 (7 to 16). Out of the top 30: "mensajes de pienso en ti para él" (5), "virtual valentine"
+(10), "qué regalarle a mi novio si dice que no quiere nada" (12), "juegos para parejas a distancia" (18),
+"lenguaje del amor regalos" (19), "send virtual flowers" UK (21), "gifft.me alternatives" US (22), "preguntas
+para parejas" (22), "online gift for boyfriend" (23). Most of these were new on 1 Dec and sit near the edge,
+so day-to-day movement is expected; the two-check pattern says the Spanish blog posts are the ones that hold.
+New: "scratch card maker" at 12, "ideas para pedir matrimonio en navidad" at 13, the last-minute Christmas
+post at 16, the bouquet template at 17, "christmas letter to mom" at 26.
+
+`ranked_keywords` (US) still sees 52 keywords: "examples of words of affirmation" (6,600) at 22 for
+/blog/words-of-affirmation, "deep questions to ask your boyfriend" (4,400) at 63 to 85, "quality time love
+language" (3,600) at 70, the love-language-test phrases at 71 to 94, "truth or dare online game" (2,400) at 64.
+
+**Search Console (28 days to 1 Dec, brand left out)**: 10,968 impressions, 140 clicks (8,788 and 117 to 29
+Nov). Blog pages in striking distance: "gifft me" 3,294 at 4.5 (/es/blog/gifft-me-alternatives, 32 clicks);
+"monthiversary" 615 at 8.3, "month anniversary" 116 at 9.7, "monthaversary" 66 at 6.3, "monthiversary
+meaning" 40 at 8.3, "monthly anniversary" 34 at 8.6 (/blog/monthiversary-ideas: 1,122 impressions at 9.7, 2
+clicks: seen but not clicked); "deep questions to ask your boyfriend" 184 at 12.8 (1 click); "sentimental gifts
+for girlfriend" 122 at 11.1 and "sentimental gift for girlfriend" 27 at 9.2; "frases para galletas de la
+fortuna" 60 at 7.3 (3 clicks). Site pages: /templates/scratch-card ("digital scratch cards" 165 at 17.7,
+"digital scratch card" 119 at 19.6, "digital scratch card maker" 97 at 17.7, "scratch cards builder" 96 at
+15.4), "regalos digitales" 90 at 8.8 (/es/templates), "galleta de la fortuna online" 89 at 5.9 (10 clicks),
+"digital snow globe" 74 at 7.5, "ramo de flores virtual" 62 at 10.3 (5 clicks), "digital fortune cookie" 60
+at 5.4, "digital bouquet" 52 at 11.2.
+
 ## 2026-12-01
 
 A Tuesday check (the 26 Nov section was five days old; no run on Monday 30 Nov): Google's mobile top 30
