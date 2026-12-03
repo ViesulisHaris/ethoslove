@@ -2971,3 +2971,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T16:45Z | serp/google/organic/live/advanced | 0.004 | seo: crush es serp |
 | 2026-12-03T16:45Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: crush en |
 | 2026-12-03T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: crush en serp |
+| 2026-12-03T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
