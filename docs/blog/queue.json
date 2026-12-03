@@ -1,399 +1,623 @@
 [
-  {
-    "slug": "merry-christmas-wishes",
-    "keyword": "merry christmas wishes",
-    "keyword_es": "frases de navidad",
-    "occasion": "christmas",
-    "templates": [
-      "frosted-window",
-      "snow-globe",
-      "nice-list"
-    ],
-    "angle": "Christmas wishes sorted by who they are for (partner, mom, dad, sister, friends, coworkers, someone far away), short enough to text and longer ones for a card, and how to send one that opens like a frosted window instead of another forwarded GIF.",
-    "volume": 90500,
-    "peak": "December 1,220,000",
-    "volume_es": 22200,
-    "peak_es": "December 246,000 (Mexico)",
-    "difficulty": 0,
-    "rd": 4,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "what-to-write-in-a-christmas-card",
-    "keyword": "what to write in a christmas card",
-    "keyword_es": "mensajes de navidad",
-    "occasion": "christmas",
-    "templates": [
-      "frosted-window",
-      "fireside",
-      "snow-globe"
-    ],
-    "angle": "What to write in a Christmas card for each person on the list, from one-liners to a full paragraph, with the openings and sign-offs that don't sound copied, and what to write when the year was hard.",
-    "volume": 12100,
-    "peak": "December 135,000",
-    "volume_es": 14800,
-    "peak_es": "December 165,000 (Mexico)",
-    "difficulty": 9,
-    "rd": 16,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-new-year-wishes",
-    "keyword": "happy new year wishes",
-    "keyword_es": "frases de año nuevo",
-    "occasion": "just-because",
-    "templates": [
-      "midnight-countdown",
-      "fortune-cookie",
-      "the-letter"
-    ],
-    "angle": "New Year wishes for a partner, family and friends, the midnight text and the longer look back at the year, plus fortune-cookie style wishes for the year ahead and how to time a message to arrive at their midnight.",
-    "volume": 27100,
-    "peak": "December 201,000, January 135,000",
-    "volume_es": 5400,
-    "peak_es": "December 40,500 (Mexico)",
-    "difficulty": 3,
-    "rd": 14,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-sister",
-    "keyword": "happy birthday sister",
-    "keyword_es": "feliz cumpleaños hermana",
-    "occasion": "birthday",
-    "templates": [
-      "popup-card",
-      "birthday-cinema",
-      "balloons"
-    ],
-    "angle": "Birthday wishes for a sister: funny ones only a sibling can send, soft ones, for an older or younger sister, from a brother, and a few lines to put inside a card she opens on her phone.",
-    "volume": 60500,
-    "volume_es": 49500,
-    "difficulty": 1,
-    "rd": 15,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "birthday-wishes-for-a-friend",
-    "keyword": "birthday wishes for a friend",
-    "keyword_es": "feliz cumpleaños amiga",
-    "occasion": "birthday",
-    "templates": [
-      "party-animals",
-      "balloons",
-      "popup-card"
-    ],
-    "angle": "Birthday wishes for a friend: best friend, old friend, a friend far away, funny and heartfelt, and what to write when you share years of inside jokes.",
-    "volume": 60500,
-    "volume_es": 90500,
-    "difficulty": 9,
-    "rd": 12,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-mom",
-    "keyword": "happy birthday mom",
-    "keyword_es": "feliz cumpleaños mamá",
-    "occasion": "birthday",
-    "templates": [
-      "birthday-cinema",
-      "popup-card",
-      "the-letter"
-    ],
-    "angle": "Birthday wishes for a mom, from a son or a daughter, short texts and a longer letter, funny and tearful, for a mom far away and for a first birthday as a grandma.",
-    "volume": 33100,
-    "volume_es": 27100,
-    "difficulty": 0,
-    "rd": 3,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-brother",
-    "keyword": "happy birthday brother",
-    "keyword_es": "feliz cumpleaños hermano",
-    "occasion": "birthday",
-    "templates": [
-      "party-animals",
-      "balloons",
-      "popup-card"
-    ],
-    "angle": "Birthday wishes for a brother: older, younger, from a sister, the teasing ones he'll actually read, and a few that say the thing you never say out loud.",
-    "volume": 33100,
-    "volume_es": 27100,
-    "difficulty": 5,
-    "rd": 3,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-belated-birthday",
-    "keyword": "happy belated birthday",
-    "keyword_es": "feliz cumpleaños atrasado",
-    "occasion": "birthday",
-    "templates": [
-      "popup-card",
-      "balloons",
-      "party-animals"
-    ],
-    "angle": "Happy belated birthday messages that own the lateness with grace or a joke, for a partner, friend, family or coworker, and how to make a late wish feel like more than an afterthought.",
-    "volume": 49500,
-    "difficulty": 0,
-    "rd": 1,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-son",
-    "keyword": "happy birthday son",
-    "keyword_es": "feliz cumpleaños hijo",
-    "occasion": "birthday",
-    "templates": [
-      "birthday-cinema",
-      "popup-card",
-      "party-animals"
-    ],
-    "angle": "Birthday wishes for a son from a mom or a dad, by age (little boy, teenager, grown man), proud, funny and short, and what to write when he's far from home.",
-    "volume": 33100,
-    "volume_es": 27100,
-    "difficulty": 0,
-    "rd": 25,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-daughter",
-    "keyword": "happy birthday daughter",
-    "keyword_es": "feliz cumpleaños hija",
-    "occasion": "birthday",
-    "templates": [
-      "birthday-cinema",
-      "popup-card",
-      "balloons"
-    ],
-    "angle": "Birthday wishes for a daughter from a mom or a dad, by age, the proud ones and the funny ones, and a short letter she'll keep.",
-    "volume": 27100,
-    "difficulty": 9,
-    "rd": 6,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-birthday-dad",
-    "keyword": "happy birthday dad",
-    "keyword_es": "feliz cumpleaños papá",
-    "occasion": "birthday",
-    "templates": [
-      "birthday-cinema",
-      "popup-card",
-      "the-letter"
-    ],
-    "angle": "Birthday wishes for a dad from a son or a daughter: the funny dad-joke ones, the thank-you ones, and what to write to a dad who says he wants nothing.",
-    "volume": 22200,
-    "difficulty": 0,
-    "rd": 13,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "quotes-about-love",
-    "keyword": "quotes about love",
-    "keyword_es": "frases de amor",
-    "occasion": "valentines",
-    "templates": [
-      "the-letter",
-      "jar-of-reasons",
-      "xoxo"
-    ],
-    "angle": "Love quotes worth sending, sorted by what you want to say (new love, long love, missing someone, after a fight), with who said them, and how to turn a few into a jar of notes they open one by one.",
-    "volume": 33100,
-    "peak": "February 60,500",
-    "volume_es": 110000,
-    "peak_es": "February 246,000 (Mexico)",
-    "difficulty": 2,
-    "rd": 14,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "happy-anniversary-wishes",
-    "keyword": "happy anniversary wishes",
-    "keyword_es": "feliz aniversario amor",
-    "occasion": "anniversary",
-    "templates": [
-      "our-timeline",
-      "the-letter",
-      "evergreen"
-    ],
-    "angle": "Happy anniversary wishes for a partner by year (first, fifth, tenth), short texts and longer card messages, funny and romantic, and for couples you know.",
-    "volume": 14800,
-    "volume_es": 5400,
-    "difficulty": 3,
-    "rd": 7,
-    "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
-  },
-  {
-    "slug": "thank-you-message-for-boyfriend",
-    "keyword": "thank you message for boyfriend",
-    "keyword_es": "mensaje de agradecimiento para mi novio",
-    "occasion": "just-because",
-    "templates": [
-      "the-letter",
-      "jar-of-reasons",
-      "text-thread"
-    ],
-    "angle": "Thank-you messages for a boyfriend that name the specific thing: after a hard month, for a gift, for the small daily stuff, with how to say it so it does not sound like a work email.",
-    "volume": 110,
-    "volume_es": 10,
-    "difficulty": 0
-  },
-  {
-    "slug": "long-distance-messages-for-him",
-    "keyword": "long distance messages for him",
-    "keyword_es": "mensajes para mi novio a distancia",
-    "occasion": "long-distance",
-    "templates": [
-      "text-thread",
-      "halfway"
-    ],
-    "angle": "Messages for the hard hours of a long-distance week (his morning, your night, the day before a visit, the airport after), short enough to send, and how to schedule one to arrive as he wakes.",
-    "volume": 90,
-    "volume_es": 10,
-    "difficulty": 24,
-    "group": "long-distance"
-  },
-  {
-    "slug": "new-year-message-for-girlfriend",
-    "keyword": "new year message for girlfriend",
-    "keyword_es": "mensaje de año nuevo para mi novia",
-    "occasion": "just-because",
-    "templates": [
-      "midnight-countdown",
-      "fortune-cookie",
-      "the-letter"
-    ],
-    "angle": "New Year messages for a girlfriend sorted by moment: the midnight text, the one for when you're apart, the look back at your year and the plans for the next, with how to time it to the minute.",
-    "volume": 50,
-    "volume_es": 0,
-    "difficulty": 4
-  },
-  {
-    "slug": "one-year-anniversary-message-for-girlfriend",
-    "keyword": "1 year anniversary message for girlfriend",
-    "keyword_es": "mensaje de un año de novios para mi novia",
-    "occasion": "anniversary",
-    "templates": [
-      "our-timeline",
-      "the-letter",
-      "museum"
-    ],
-    "angle": "One-year anniversary messages built on the year's real moments, with a month-by-month prompt list to find them, sample messages at three lengths, and how to send it on the day.",
-    "volume": 30,
-    "volume_es": 0,
-    "difficulty": 5
-  },
-  {
-    "slug": "graduation-message-for-boyfriend",
-    "keyword": "graduation message for boyfriend",
-    "keyword_es": "mensaje de graduación para mi novio",
-    "occasion": "graduation",
-    "templates": [
-      "cap-toss",
-      "front-page",
-      "the-letter"
-    ],
-    "angle": "Graduation messages that name what he actually did to get there (the late nights, the exam he nearly quit over), for the card, the text on the day and the speech at dinner, instead of 200 interchangeable lines.",
-    "volume": 20,
-    "volume_es": 0,
-    "difficulty": 0
-  },
-  {
-    "slug": "what-to-say-to-your-boyfriend-when-hes-stressed",
-    "keyword": "what to say to your boyfriend when he's stressed",
-    "keyword_es": "qué decirle a tu novio cuando está estresado",
-    "occasion": "just-because",
-    "templates": [
-      "text-thread",
-      "the-letter",
-      "paper-crane"
-    ],
-    "angle": "What to say depending on whether he wants to talk, wants fixing or wants distraction, texts for when you're apart, what not to say, and small things to do instead of saying anything.",
-    "volume": 10,
-    "volume_es": 0,
-    "difficulty": 38
-  },
-  {
-    "slug": "countdown-until-we-meet-ideas",
-    "keyword": "long distance countdown",
-    "keyword_es": "ideas de cuenta atrás para vernos",
-    "occasion": "long-distance",
-    "templates": [
-      "midnight-countdown",
-      "halfway",
-      "pack-your-bags"
-    ],
-    "angle": "Long-distance countdown ideas that are more than an app number: something to open each day, a shared list, plans for the first hour together, and what to do with the last night before the flight.",
-    "volume": 10,
-    "volume_es": 0,
-    "difficulty": null,
-    "group": "long-distance"
-  },
-  {
-    "slug": "what-to-write-in-a-valentines-card",
-    "keyword": "what to write in a valentine's card",
-    "keyword_es": "qué escribir en una tarjeta de san valentín",
-    "occasion": "valentines",
-    "templates": [
-      "the-letter",
-      "xoxo"
-    ],
-    "angle": "Lines for every stage, from three dates in to twenty years married, funny or soft, how long a card message should be, and what to write when you can't say it out loud.",
-    "not_before": "2026-12-06",
-    "volume": 3600,
-    "volume_es": 0,
-    "difficulty": 0
-  },
-  {
-    "slug": "love-coupons",
-    "keyword": "love coupons",
-    "keyword_es": "vales de amor",
-    "occasion": "valentines",
-    "templates": [
-      "scratch-card",
-      "fortune-cookie",
-      "the-letter"
-    ],
-    "angle": "Love coupon ideas they will actually redeem (by budget, for long distance, funny ones), how to word the fine print so it's a promise and not a joke, and how to hide each one under a scratch card so every coupon is a reveal. 1,300 searches a month, 4,400 in February.",
-    "volume": 1300,
-    "difficulty": 7,
-    "not_before": "2026-12-06",
-    "volume_es": 50
-  },
-  {
-    "slug": "long-distance-valentines-day-ideas",
-    "keyword": "long distance valentines day ideas",
-    "keyword_es": "ideas de san valentín a distancia",
-    "occasion": "valentines",
-    "templates": [
-      "xoxo",
-      "bouquet",
-      "halfway"
-    ],
-    "angle": "Valentine's apart: flowers that arrive on the day, a midnight letter in their time zone, and a shared evening.",
-    "not_before": "2026-12-06",
-    "volume": 590,
-    "volume_es": 0,
-    "difficulty": 0,
-    "group": "long-distance"
-  },
-  {
-    "slug": "valentines-letter-to-boyfriend",
-    "keyword": "valentines letter to boyfriend",
-    "keyword_es": "carta de san valentín para mi novio",
-    "occasion": "valentines",
-    "templates": [
-      "xoxo",
-      "the-letter",
-      "bouquet"
-    ],
-    "angle": "A Valentine's letter to a boyfriend that skips greeting-card lines: prompts by stage of the relationship, sample letters, and how to give it on the day if you are apart.",
-    "not_before": "2026-12-06",
-    "volume": 70,
-    "volume_es": 140,
-    "difficulty": 5,
-    "group": "letters"
-  }
+ {
+  "slug": "merry-christmas-wishes",
+  "keyword": "merry christmas wishes",
+  "keyword_es": "frases de navidad",
+  "occasion": "christmas",
+  "templates": [
+   "frosted-window",
+   "snow-globe",
+   "nice-list"
+  ],
+  "angle": "Christmas wishes sorted by who they are for (partner, mom, dad, sister, friends, coworkers, someone far away), short enough to text and longer ones for a card, and how to send one that opens like a frosted window instead of another forwarded GIF.",
+  "volume": 90500,
+  "peak": "December 1,220,000",
+  "volume_es": 22200,
+  "peak_es": "December 246,000 (Mexico)",
+  "difficulty": 0,
+  "rd": 4,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "what-to-write-in-a-christmas-card",
+  "keyword": "what to write in a christmas card",
+  "keyword_es": "mensajes de navidad",
+  "occasion": "christmas",
+  "templates": [
+   "frosted-window",
+   "fireside",
+   "snow-globe"
+  ],
+  "angle": "What to write in a Christmas card for each person on the list, from one-liners to a full paragraph, with the openings and sign-offs that don't sound copied, and what to write when the year was hard.",
+  "volume": 12100,
+  "peak": "December 135,000",
+  "volume_es": 14800,
+  "peak_es": "December 165,000 (Mexico)",
+  "difficulty": 9,
+  "rd": 16,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-new-year-wishes",
+  "keyword": "happy new year wishes",
+  "keyword_es": "frases de año nuevo",
+  "occasion": "just-because",
+  "templates": [
+   "midnight-countdown",
+   "fortune-cookie",
+   "the-letter"
+  ],
+  "angle": "New Year wishes for a partner, family and friends, the midnight text and the longer look back at the year, plus fortune-cookie style wishes for the year ahead and how to time a message to arrive at their midnight.",
+  "volume": 27100,
+  "peak": "December 201,000, January 135,000",
+  "volume_es": 5400,
+  "peak_es": "December 40,500 (Mexico)",
+  "difficulty": 3,
+  "rd": 14,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "golden-birthday",
+  "keyword": "golden birthday",
+  "keyword_es": "cumpleaños dorado",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "balloons",
+   "popup-card"
+  ],
+  "angle": "What a golden birthday is (turning the age of the day you were born on), a table to find yours, what a double golden and a diamond birthday are, and ideas and wishes for someone whose golden birthday is this year.",
+  "volume": 40500,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-heavenly-birthday",
+  "keyword": "happy heavenly birthday",
+  "keyword_es": "feliz cumpleaños hasta el cielo",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "keepsake",
+   "constellations"
+  ],
+  "angle": "Happy heavenly birthday messages for a mom, dad, grandparent, sibling, friend or child who has died: short ones to post, longer ones to say at the grave or keep, and gentle ways to mark the day.",
+  "volume": 33100,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-niece",
+  "keyword": "happy birthday niece",
+  "keyword_es": "feliz cumpleaños sobrina",
+  "occasion": "birthday",
+  "templates": [
+   "party-animals",
+   "balloons",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a niece from an aunt or uncle, by age (little, teenager, grown), funny and proud, and a few for the niece who is more like a daughter or a friend.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 0,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-beautiful",
+  "keyword": "happy birthday beautiful",
+  "keyword_es": "feliz cumpleaños hermosa",
+  "occasion": "birthday",
+  "templates": [
+   "xoxo",
+   "birthday-cinema",
+   "bloom"
+  ],
+  "angle": "Ways to say happy birthday, beautiful: for a girlfriend, a wife, a crush, a best friend and a daughter, flirty, sweet and short, and what to add so it doesn't read like a copied line.",
+  "volume": 27100,
+  "difficulty": 0,
+  "rd": 1,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "birthday-card-ideas",
+  "keyword": "birthday card ideas",
+  "keyword_es": "ideas para tarjetas de cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "birthday-cinema",
+   "scratch-card"
+  ],
+  "angle": "Birthday card ideas you can make tonight: handmade ones with paper and pens, ones for kids to make, funny ones, and cards that open on a phone, with what to write inside each.",
+  "volume": 27100,
+  "difficulty": 0,
+  "rd": 1,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-in-french",
+  "keyword": "happy birthday in french",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "birthday-cinema",
+   "passport"
+  ],
+  "angle": "How to say happy birthday in French (joyeux anniversaire, bon anniversaire, bonne fête in Quebec), how to pronounce each, the song's words, and ready wishes in French with their English meaning for a friend, a partner and a colleague.",
+  "volume": 27100,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "i-love-you-in-french",
+  "keyword": "i love you in french",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "passport",
+   "xoxo"
+  ],
+  "angle": "How to say I love you in French: je t'aime and what changes it (je t'aime bien, je t'adore, je suis amoureux de toi), pronunciation, pet names, and short French love lines with their meaning to put in a letter.",
+  "volume": 40500,
+  "difficulty": 0,
+  "rd": 3,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "i-love-you-in-german",
+  "keyword": "i love you in german",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "passport",
+   "halfway"
+  ],
+  "angle": "How to say I love you in German: ich liebe dich against ich hab dich lieb, how to pronounce them, pet names Germans use, and short German love lines with their meaning for a card or a text.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 1,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "good-morning-beautiful",
+  "keyword": "good morning beautiful",
+  "keyword_es": "buenos días hermosa",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bloom",
+   "text-thread"
+  ],
+  "angle": "Good morning beautiful texts for her: short ones for a weekday, long-distance ones for a different time zone, funny ones, and ones for after a fight, plus how not to send the same line every day.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "valentines-day-quotes",
+  "keyword": "valentine's day quotes",
+  "keyword_es": "frases de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "xoxo",
+   "jar-of-reasons"
+  ],
+  "angle": "Valentine's Day quotes worth sending, sorted by who they are for (a partner of years, a new love, a friend, yourself), with who said each, and how to add one line of your own so it isn't only a quote.",
+  "volume": 22200,
+  "difficulty": 3,
+  "rd": 15,
+  "peak": "February",
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "galentines-day",
+  "keyword": "galentines day",
+  "keyword_es": "galentine's day",
+  "occasion": "valentines",
+  "templates": [
+   "party-animals",
+   "coquette",
+   "photo-booth"
+  ],
+  "angle": "What Galentine's Day is and when (13 February), where it came from, ideas for a night in or out with friends, and messages and cards to send a best friend.",
+  "volume": 40500,
+  "difficulty": 7,
+  "rd": 16,
+  "peak": "February",
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-quotes",
+  "keyword": "happy birthday quotes",
+  "keyword_es": "frases de cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "popup-card",
+   "balloons"
+  ],
+  "angle": "Happy birthday quotes sorted by who they are for and by mood (funny, wise, short enough for a caption), with who said each and a line of your own to add under it.",
+  "volume": 22200,
+  "difficulty": 5,
+  "rd": 23,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-message",
+  "keyword": "happy birthday message",
+  "keyword_es": "mensaje de cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "birthday-cinema",
+   "the-letter"
+  ],
+  "angle": "Happy birthday messages by how close you are (partner, family, friend, coworker, someone you haven't spoken to in a while), short, long and funny, and a three-line pattern for writing your own.",
+  "volume": 27100,
+  "difficulty": 10,
+  "rd": 23,
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "make-a-mothers-day-card",
+  "keyword": "make a mother's day card",
+  "keyword_es": "tarjeta para el día de la madre",
+  "occasion": "mothers-day",
+  "templates": [
+   "recipe-box",
+   "bloom",
+   "the-letter"
+  ],
+  "angle": "How to make a Mother's Day card: five handmade cards with paper and pens (some a child can make), what to write inside for a mom, grandma, wife and mother-in-law, and a card she opens on her phone when you can't be there.",
+  "volume": 368000,
+  "difficulty": 2,
+  "rd": 6,
+  "peak": "May; publish by March",
+  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
+ },
+ {
+  "slug": "happy-birthday-sister",
+  "keyword": "happy birthday sister",
+  "keyword_es": "feliz cumpleaños hermana",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "birthday-cinema",
+   "balloons"
+  ],
+  "angle": "Birthday wishes for a sister: funny ones only a sibling can send, soft ones, for an older or younger sister, from a brother, and a few lines to put inside a card she opens on her phone.",
+  "volume": 60500,
+  "volume_es": 49500,
+  "difficulty": 1,
+  "rd": 15,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "birthday-wishes-for-a-friend",
+  "keyword": "birthday wishes for a friend",
+  "keyword_es": "feliz cumpleaños amiga",
+  "occasion": "birthday",
+  "templates": [
+   "party-animals",
+   "balloons",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a friend: best friend, old friend, a friend far away, funny and heartfelt, and what to write when you share years of inside jokes.",
+  "volume": 60500,
+  "volume_es": 90500,
+  "difficulty": 9,
+  "rd": 12,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-birthday-mom",
+  "keyword": "happy birthday mom",
+  "keyword_es": "feliz cumpleaños mamá",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "popup-card",
+   "the-letter"
+  ],
+  "angle": "Birthday wishes for a mom, from a son or a daughter, short texts and a longer letter, funny and tearful, for a mom far away and for a first birthday as a grandma.",
+  "volume": 33100,
+  "volume_es": 27100,
+  "difficulty": 0,
+  "rd": 3,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-birthday-brother",
+  "keyword": "happy birthday brother",
+  "keyword_es": "feliz cumpleaños hermano",
+  "occasion": "birthday",
+  "templates": [
+   "party-animals",
+   "balloons",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a brother: older, younger, from a sister, the teasing ones he'll actually read, and a few that say the thing you never say out loud.",
+  "volume": 33100,
+  "volume_es": 27100,
+  "difficulty": 5,
+  "rd": 3,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-belated-birthday",
+  "keyword": "happy belated birthday",
+  "keyword_es": "feliz cumpleaños atrasado",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "balloons",
+   "party-animals"
+  ],
+  "angle": "Happy belated birthday messages that own the lateness with grace or a joke, for a partner, friend, family or coworker, and how to make a late wish feel like more than an afterthought.",
+  "volume": 49500,
+  "difficulty": 0,
+  "rd": 1,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-birthday-son",
+  "keyword": "happy birthday son",
+  "keyword_es": "feliz cumpleaños hijo",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "popup-card",
+   "party-animals"
+  ],
+  "angle": "Birthday wishes for a son from a mom or a dad, by age (little boy, teenager, grown man), proud, funny and short, and what to write when he's far from home.",
+  "volume": 33100,
+  "volume_es": 27100,
+  "difficulty": 0,
+  "rd": 25,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-birthday-daughter",
+  "keyword": "happy birthday daughter",
+  "keyword_es": "feliz cumpleaños hija",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "popup-card",
+   "balloons"
+  ],
+  "angle": "Birthday wishes for a daughter from a mom or a dad, by age, the proud ones and the funny ones, and a short letter she'll keep.",
+  "volume": 27100,
+  "difficulty": 9,
+  "rd": 6,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-birthday-dad",
+  "keyword": "happy birthday dad",
+  "keyword_es": "feliz cumpleaños papá",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "popup-card",
+   "the-letter"
+  ],
+  "angle": "Birthday wishes for a dad from a son or a daughter: the funny dad-joke ones, the thank-you ones, and what to write to a dad who says he wants nothing.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 13,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "quotes-about-love",
+  "keyword": "quotes about love",
+  "keyword_es": "frases de amor",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "jar-of-reasons",
+   "xoxo"
+  ],
+  "angle": "Love quotes worth sending, sorted by what you want to say (new love, long love, missing someone, after a fight), with who said them, and how to turn a few into a jar of notes they open one by one.",
+  "volume": 33100,
+  "peak": "February 60,500",
+  "volume_es": 110000,
+  "peak_es": "February 246,000 (Mexico)",
+  "difficulty": 2,
+  "rd": 14,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "happy-anniversary-wishes",
+  "keyword": "happy anniversary wishes",
+  "keyword_es": "feliz aniversario amor",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter",
+   "evergreen"
+  ],
+  "angle": "Happy anniversary wishes for a partner by year (first, fifth, tenth), short texts and longer card messages, funny and romantic, and for couples you know.",
+  "volume": 14800,
+  "volume_es": 5400,
+  "difficulty": 3,
+  "rd": 7,
+  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
+ },
+ {
+  "slug": "thank-you-message-for-boyfriend",
+  "keyword": "thank you message for boyfriend",
+  "keyword_es": "mensaje de agradecimiento para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "jar-of-reasons",
+   "text-thread"
+  ],
+  "angle": "Thank-you messages for a boyfriend that name the specific thing: after a hard month, for a gift, for the small daily stuff, with how to say it so it does not sound like a work email.",
+  "volume": 110,
+  "volume_es": 10,
+  "difficulty": 0
+ },
+ {
+  "slug": "long-distance-messages-for-him",
+  "keyword": "long distance messages for him",
+  "keyword_es": "mensajes para mi novio a distancia",
+  "occasion": "long-distance",
+  "templates": [
+   "text-thread",
+   "halfway"
+  ],
+  "angle": "Messages for the hard hours of a long-distance week (his morning, your night, the day before a visit, the airport after), short enough to send, and how to schedule one to arrive as he wakes.",
+  "volume": 90,
+  "volume_es": 10,
+  "difficulty": 24,
+  "group": "long-distance"
+ },
+ {
+  "slug": "new-year-message-for-girlfriend",
+  "keyword": "new year message for girlfriend",
+  "keyword_es": "mensaje de año nuevo para mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "midnight-countdown",
+   "fortune-cookie",
+   "the-letter"
+  ],
+  "angle": "New Year messages for a girlfriend sorted by moment: the midnight text, the one for when you're apart, the look back at your year and the plans for the next, with how to time it to the minute.",
+  "volume": 50,
+  "volume_es": 0,
+  "difficulty": 4
+ },
+ {
+  "slug": "one-year-anniversary-message-for-girlfriend",
+  "keyword": "1 year anniversary message for girlfriend",
+  "keyword_es": "mensaje de un año de novios para mi novia",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter",
+   "museum"
+  ],
+  "angle": "One-year anniversary messages built on the year's real moments, with a month-by-month prompt list to find them, sample messages at three lengths, and how to send it on the day.",
+  "volume": 30,
+  "volume_es": 0,
+  "difficulty": 5
+ },
+ {
+  "slug": "graduation-message-for-boyfriend",
+  "keyword": "graduation message for boyfriend",
+  "keyword_es": "mensaje de graduación para mi novio",
+  "occasion": "graduation",
+  "templates": [
+   "cap-toss",
+   "front-page",
+   "the-letter"
+  ],
+  "angle": "Graduation messages that name what he actually did to get there (the late nights, the exam he nearly quit over), for the card, the text on the day and the speech at dinner, instead of 200 interchangeable lines.",
+  "volume": 20,
+  "volume_es": 0,
+  "difficulty": 0
+ },
+ {
+  "slug": "what-to-say-to-your-boyfriend-when-hes-stressed",
+  "keyword": "what to say to your boyfriend when he's stressed",
+  "keyword_es": "qué decirle a tu novio cuando está estresado",
+  "occasion": "just-because",
+  "templates": [
+   "text-thread",
+   "the-letter",
+   "paper-crane"
+  ],
+  "angle": "What to say depending on whether he wants to talk, wants fixing or wants distraction, texts for when you're apart, what not to say, and small things to do instead of saying anything.",
+  "volume": 10,
+  "volume_es": 0,
+  "difficulty": 38
+ },
+ {
+  "slug": "countdown-until-we-meet-ideas",
+  "keyword": "long distance countdown",
+  "keyword_es": "ideas de cuenta atrás para vernos",
+  "occasion": "long-distance",
+  "templates": [
+   "midnight-countdown",
+   "halfway",
+   "pack-your-bags"
+  ],
+  "angle": "Long-distance countdown ideas that are more than an app number: something to open each day, a shared list, plans for the first hour together, and what to do with the last night before the flight.",
+  "volume": 10,
+  "volume_es": 0,
+  "difficulty": null,
+  "group": "long-distance"
+ },
+ {
+  "slug": "what-to-write-in-a-valentines-card",
+  "keyword": "what to write in a valentine's card",
+  "keyword_es": "qué escribir en una tarjeta de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "xoxo"
+  ],
+  "angle": "Lines for every stage, from three dates in to twenty years married, funny or soft, how long a card message should be, and what to write when you can't say it out loud.",
+  "not_before": "2026-12-06",
+  "volume": 3600,
+  "volume_es": 0,
+  "difficulty": 0
+ },
+ {
+  "slug": "love-coupons",
+  "keyword": "love coupons",
+  "keyword_es": "vales de amor",
+  "occasion": "valentines",
+  "templates": [
+   "scratch-card",
+   "fortune-cookie",
+   "the-letter"
+  ],
+  "angle": "Love coupon ideas they will actually redeem (by budget, for long distance, funny ones), how to word the fine print so it's a promise and not a joke, and how to hide each one under a scratch card so every coupon is a reveal. 1,300 searches a month, 4,400 in February.",
+  "volume": 1300,
+  "difficulty": 7,
+  "not_before": "2026-12-06",
+  "volume_es": 50
+ },
+ {
+  "slug": "long-distance-valentines-day-ideas",
+  "keyword": "long distance valentines day ideas",
+  "keyword_es": "ideas de san valentín a distancia",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "bouquet",
+   "halfway"
+  ],
+  "angle": "Valentine's apart: flowers that arrive on the day, a midnight letter in their time zone, and a shared evening.",
+  "not_before": "2026-12-06",
+  "volume": 590,
+  "volume_es": 0,
+  "difficulty": 0,
+  "group": "long-distance"
+ },
+ {
+  "slug": "valentines-letter-to-boyfriend",
+  "keyword": "valentines letter to boyfriend",
+  "keyword_es": "carta de san valentín para mi novio",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "the-letter",
+   "bouquet"
+  ],
+  "angle": "A Valentine's letter to a boyfriend that skips greeting-card lines: prompts by stage of the relationship, sample letters, and how to give it on the day if you are apart.",
+  "not_before": "2026-12-06",
+  "volume": 70,
+  "volume_es": 140,
+  "difficulty": 5,
+  "group": "letters"
+ }
 ]
