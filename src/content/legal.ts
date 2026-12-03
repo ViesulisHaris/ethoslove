@@ -23,13 +23,13 @@ export const LEGAL_ENTITY = {
  * (always in the terms) and the group cards' (in both documents while group cards are on: GROUP below).
  * The terms and the withdrawal page print it.
  */
-export const LEGAL_UPDATED = "2026-12-02";
+export const LEGAL_UPDATED = "2026-12-03";
 
 /**
  * The privacy policy's own date, so the terms don't move when only it changes: 27 Nov 2026, for the two unsent-gift emails (UNSENT_LEGAL); before that 25 Nov, for the
  * rooms entry in section 12. Never earlier than LEGAL_UPDATED (it holds the group cards' paragraphs too).
  */
-export const PRIVACY_UPDATED = "2026-12-02";
+export const PRIVACY_UPDATED = "2026-12-03";
 
 /**
  * The box every buyer ticks on Stripe's checkout page, word for word without its link. Terms s.9
@@ -297,6 +297,7 @@ const termsEn = (g: boolean): LegalDoc => ({
       heading: "14. Our intellectual property",
       paragraphs: [
         `The Service, its templates, animations, code, design, brand, illustrations and library music belong to ${E.name} or its licensors. Publishing a gift doesn't give you any ownership of a template. You may not copy templates, or resell or sublicense access to the Service. The “${BRAND.watermark.en}” footer on free gifts and free replies may be removed only by unlocking the template.`,
+        "You may not use an automated tool, including an AI system, a scraper or a bot, or have one used for you, to copy, extract or reproduce the Service's templates, animations, design, code, text or other content; to work out how they are built; or to build, train or improve a product or service that competes with the Service or imitates it. We reserve our rights against text and data mining of the Service under Article 4(3) of Directive (EU) 2019/790. Search engines and AI assistants may read our public pages to list them in results, to answer a question about Ethos and to link to us; nothing more is allowed by that.",
         "Map data is © OpenStreetMap contributors and available under the Open Database License; photographs of places belong to their authors and are used under the licenses shown with them.",
       ],
     },
@@ -497,6 +498,7 @@ const termsEs = (g: boolean): LegalDoc => ({
       heading: "14. Nuestra propiedad intelectual",
       paragraphs: [
         `El Servicio, sus plantillas, animaciones, código, diseño, marca, ilustraciones y música de biblioteca pertenecen a ${E.name} o a sus licenciantes. Publicar un regalo no te da ninguna propiedad sobre una plantilla. No puedes copiar plantillas ni revender o sublicenciar el acceso al Servicio. El pie «${BRAND.watermark.es}» de los regalos gratuitos y de las respuestas gratuitas solo puede quitarse desbloqueando la plantilla.`,
+        "No puedes usar una herramienta automatizada, incluido un sistema de IA, un programa de extracción de datos o un bot, ni hacer que alguien la use por ti, para copiar, extraer o reproducir las plantillas, las animaciones, el diseño, el código, los textos u otro contenido del Servicio; para averiguar cómo están hechos; ni para crear, entrenar o mejorar un producto o servicio que compita con el Servicio o lo imite. Nos reservamos nuestros derechos frente a la minería de textos y datos del Servicio conforme al artículo 4.3 de la Directiva (UE) 2019/790. Los buscadores y los asistentes de IA pueden leer nuestras páginas públicas para mostrarlas en sus resultados, responder a una pregunta sobre Ethos y enlazarnos; eso no permite nada más.",
         "Los datos del mapa son © colaboradores de OpenStreetMap y están disponibles bajo la Open Database License; las fotografías de los sitios pertenecen a sus autores y se usan con las licencias que las acompañan.",
       ],
     },

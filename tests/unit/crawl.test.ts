@@ -135,9 +135,10 @@ describe("sitemap dates", () => {
     const legal = pages.filter((p) => new URL(p.url).pathname.includes("/legal/"));
     expect(legal.length).toBeGreaterThan(0);
     for (const p of legal) expect(p.lastModified, p.url).toBe(new URL(p.url).pathname.endsWith("/legal/privacy") ? PRIVACY_UPDATED : LEGAL_UPDATED);
-    // 2 Dec: both changed for creators' discount codes.
-    expect(legal.some((p) => p.url.endsWith("/legal/terms") && p.lastModified === "2026-12-02")).toBe(true);
-    expect(legal.some((p) => p.url.endsWith("/legal/privacy") && p.lastModified === "2026-12-02")).toBe(true);
+    // 3 Dec: the terms gained the paragraph on automated copying (section 14); the privacy policy's date is never
+    // earlier than the terms'. 2 Dec before that: both changed for creators' discount codes.
+    expect(legal.some((p) => p.url.endsWith("/legal/terms") && p.lastModified === "2026-12-03")).toBe(true);
+    expect(legal.some((p) => p.url.endsWith("/legal/privacy") && p.lastModified === "2026-12-03")).toBe(true);
     expect(PRIVACY_UPDATED >= LEGAL_UPDATED).toBe(true);
   });
 
