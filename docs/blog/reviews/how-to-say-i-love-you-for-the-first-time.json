@@ -1,0 +1,194 @@
+{
+  "slug": "how-to-say-i-love-you-for-the-first-time",
+  "keyword": "how to say i love you for the first time",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One fix: the line on what to do if they go quiet read as if you should say \"thank you\" yourself; it needed an \"or\" to list their reactions."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Text Thread's last message arrives, it isn't opened; the theSkimm reason should be our own line; the same ambiguous 'thank you' list; Spanish: gendered 'mírale', 'sobrio', 'orgullosa', calques ('tomar prestadas', 'lo siguiente mejor', 'salisteis bien') and subjectless template notes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People also ask questions and gives a three-part formula, ready lines, a where/where-not table and both aftermath branches, against forum threads, a Pinterest pin and thin script lists."
+        }
+      ],
+      "applied": [
+        "Text Thread notes: the last message arrives last (EN, ES)",
+        "theSkimm sentence: time frame attributed, the reason made our own (EN, ES)",
+        "'If they go quiet, or say...' (EN, ES)",
+        "Spanish: 'búscale la mirada', 'Mírale a los ojos', 'sin haber bebido', 'qué orgullo me das', 'frases que puedes usar tal cual', new takeaway wording, 'Habéis tenido algún desacuerdo y lo habéis llevado bien... enfadaros', 'lo mejor es una llamada', subjects in both template notes",
+        "Polish taken: 'researchers'/'investigadores', 'a sign at a game', 'Si buscas frases', 'para que la lea', 'lo abre cuando quiere'"
+      ],
+      "rejected": [],
+      "polish": [
+        "Reader: note on same-sex couples for the study; 'breakfast' for 'toast'; 3-6-9 varies by source",
+        "Search: 1:30 for half past one; credits roll for film ends",
+        "Editor: {free:text-thread} token; US spelling 'realized'"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The round-1 fix is in. It answers in the first sentence, then gives readiness signs, a three-part formula, five sendable lines and both aftermath branches, which the forum threads and script lists ranking now don't."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes are in. 'Therapists' should be 'relationship experts', the word the source notes support. The Spanish still has two 'decir de vuelta' calques (the description and 'No lo digas de vuelta')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing got worse. Every People also ask question is answered, and the where/where-not table and the 'if they say it first' section are things no top result has."
+        }
+      ],
+      "applied": [
+        "'Relationship experts' / 'Los expertos en pareja' for theSkimm",
+        "ES description: 'si no te dice lo mismo'",
+        "ES: 'No se lo digas tú también solo por educación.'",
+        "Polish taken (heads off fixes): 'elige un momento', 'una chica que espera', 'Dilo cuando lo tengas claro y lo dirías igual'"
+      ],
+      "rejected": [],
+      "polish": [
+        "Reader: mixed-sex scope for the study; 'breakfast'; 3-6-9 varies by source",
+        "Search: '1:30'; 'credits roll'; an optional typical-timing line",
+        "Editor: 'llega a su móvil como un enlace'"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Exact words, a when-and-where table, a text version and recovery lines for both 'they don't say it back' and 'they say it first', all on one page, against forum threads and generic lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes are in. One Spanish grammar fix: in 'Dilo cuando lo tengas claro y lo dirías igual', the conditional sits under 'cuando'; it needs 'y sepas que lo dirías igual'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People also ask questions with a direct lead, a sourced study the top results don't use, a where/where-not table and two reply scripts. Nothing got worse."
+        }
+      ],
+      "applied": [
+        "ES FAQ: 'y sepas que lo dirías igual'",
+        "Polish taken (heads off an accuracy fix): 3-6-9 'circulates online' / 'circula por internet'; ES 'concluyó'"
+      ],
+      "rejected": [],
+      "polish": [
+        "Reader: mixed-sex scope; 'breakfast'; versions of 3-6-9 vary",
+        "Search: 'under a minute' line; 'Don't repeat it to fill the silence'"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers in one sentence, then gives a line worth screenshotting ('say it when you'd still mean it if they didn't say it back'), sample lines, a where/where-not table and scripts for both no-reply and not-ready, which the top results skip."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code and sources, the Spanish adapts rather than translates ('dos palabras', te quiero vs te amo), and it gives specific, sourced, usable advice where the top results are forum threads and generic lists."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People also ask questions and adds a moments table, sample lines, the text case and the reverse case, which no current top result combines."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Editor: 'Míralo/Mírala' instead of 'Mírale' (optional)",
+        "Search: a line on pressure or pulling away after a declaration"
+      ]
+    }
+  ]
+}

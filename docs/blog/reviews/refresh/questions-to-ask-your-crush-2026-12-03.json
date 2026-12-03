@@ -1,0 +1,48 @@
+{
+  "slug": "questions-to-ask-your-crush",
+  "keyword": "preguntas para hacerle a tu crush",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The stage table, the warm-versus-lukewarm answers and the new topics section, each with a line to borrow, let a reader act tonight, which no 75-to-225-question list on page one does. Polish: an opener for when there's no thread yet, a pointer from the section to the leave-on-a-good-note FAQ." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "The new FAQ repeated the next FAQ's text advice almost word for word, in both languages («la pruebes» also had no antecedent); «despídete en lo alto» was a calque and «forzarla» had no antecedent. Polish: drop 'each with a way in', US 'line', leísmo, the clipped Spanish description, the Spanish lead's apposition, «cargar» the dishwasher." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Answer Spain's People also ask «¿Qué retos ponerle a tu crush?», answer the US counts (5 flirty, 21, 50) as FAQs, and name chat in the Spanish topics intro for «¿Qué temas hablar por chat?». Polish: 'conversation starters' in the English H2." }
+      ],
+      "applied": [
+        "Editor's three fixes: the new FAQ now says to drop a topic that gets a one-word reply; the Spanish ending says «despídete mientras todavía va bien ... en vez de alargar la conversación»",
+        "A small-dares paragraph in the topics section, both languages, answers «¿Qué retos ponerle a tu crush?»",
+        "Spanish topics intro opens «Cuando el chat se queda sin tema»",
+        "Polish: 'each with a way in' dropped, 'the wait for coffee', «estabas atento», the Spanish description and lead, «se carga», English H2 'Things to talk about with your crush: conversation starters for when you run out'"
+      ],
+      "rejected": [
+        "Two new FAQs (retos, 5 flirty questions): the test caps FAQs at six and both languages are at six; retos is answered in the body, and the 5/21/50 counts by the 12-question flirty list, the 60 in all and the 20-questions tip. Dropping an existing FAQ would lose a question that also has People also ask demand."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round 1's changes are in; the topics section with dares and the good-note FAQ make it the page to send a friend. Polish: name the not-to-ask section in the pointer." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round 1 fixes made correctly. Two of the three new dares repeated the music topic and a text question, 'set in front of' was awkward; in Spanish «ponle» clashed with «elijáis» and one dare lacked a verb; the Spanish lead read as if the answers run out too. Exact replacements given." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The dares paragraph answers the Spain PAA, the chat wording is in, and the FAQ rejection is fair under the six-FAQ cap; no top result offers the stage table, the answer table, the not-to-ask list or the ask-out lines." }
+      ],
+      "applied": [
+        "Editor's three fixes exactly as written: new dares in both languages (voice notes only for three messages, guess each other's coffee order, two truths and a lie), and the Spanish lead's «, y al final,»"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Lead answers at once, the stage table and topics section with borrowable lines and dares give something to do tonight, and the product sits late and honestly; a sorted, usable page against page one's question dumps." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round 2 fixes made exactly; every claim checks against the manifests, play.ts and the linked posts, and the Spanish reads native. Polish: «se atasca» for «se queda sin tema» (echo), a dare not about coffee." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both Spanish targets in the title and an H2, the People also ask answered (no aburrir, sin tema, retos, si le gusto), and structure no ranking page has: stage table, answer table, not-to-ask list, ask-out lines. Polish: 'por chat' in the Spanish lead, a 'what to text your crush' pointer, a truth-or-dare link." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "«Cuando el chat se atasca» for «se queda sin tema»; a non-coffee dare; 'por chat' in the Spanish lead; a 'what to text your crush' pointer; a /games/truth-or-dare link; naming the not-to-ask section"
+      ]
+    }
+  ]
+}

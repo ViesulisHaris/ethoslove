@@ -2941,3 +2941,44 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01356 | seo: crush es |
+| 2026-12-03T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01332 | seo: crush es |
+| 2026-12-03T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: crush es |
+| 2026-12-03T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: crush es serp |
+| 2026-12-03T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: crush es serp |
+| 2026-12-03T16:44Z | serp/google/organic/live/advanced | 0.004 | seo: crush es serp |
+| 2026-12-03T16:45Z | serp/google/organic/live/advanced | 0.004 | seo: crush es serp |
+| 2026-12-03T16:45Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: crush en |
+| 2026-12-03T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: crush en serp |
+| 2026-12-03T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |

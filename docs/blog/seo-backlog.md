@@ -145,6 +145,18 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     (it was "preguntas para conocer a tu pareja", 1,600 / 3,600), with FAQs for the "10 preguntas" / "sin aburrir" and
     "36 preguntas para enamorar" People also ask. Next: questions-to-ask-your-crush ("preguntas para hacerle a tu crush":
     36 impressions at 11.6, mostly Mexico; striking distance).
+  - 2026-12-03 (second run): questions-to-ask-your-crush done. Its Spanish impressions are spread over Latin America (Chile
+    6, Colombia 5, Mexico 5, Ecuador 5, Venezuela 4; Spain 2), and the biggest wording there is "temas de conversación con
+    tu crush" (260 in Mexico, 50 in Spain, 40 in Colombia, KD 1), ahead of the post's own "preguntas para hacerle a tu
+    crush" (170 / 50 / 50). Spanish title "Preguntas para hacerle a tu crush y temas de conversación", a topics section with
+    small dares, and a "para no aburrir" FAQ in both languages (the English side for "things to talk about with your
+    crush", 2,400, KD 0). Next: the Spanish post with the most Search Console impressions not yet done, measured in the
+    countries Search Console names.
+- [ ] **monthiversary-ideas: seen but not clicked** (not before 11 Dec: its Spanish changed 27 Nov). Search Console, 28
+  days to 1 Dec, brand left out: 1,129 impressions at 9.7 with 2 clicks; "monthiversary" 618 at 8.3 with none, "month
+  anniversary" 117 at 9.7, "monthaversary" 66 at 6.3, "monthiversary meaning" 40 at 8.3. Rewrite the English title and
+  description so they say what those searchers typed (the meaning, the spelling, what to do), get the top 10 for
+  "monthiversary" to see what the five above it promise, and keep the keyword.
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 

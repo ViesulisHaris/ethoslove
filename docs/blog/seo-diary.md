@@ -3,6 +3,34 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-03: questions-to-ask-your-crush, Spanish side aimed at "temas de conversación con tu crush"; topics section and a no-aburrir FAQ in both languages
+- **Page:** /es/blog/questions-to-ask-your-crush (and /blog, for the new section and FAQ)
+- **Why:** Second run of a Thursday (the weekly jobs ran this morning). The first open backlog item, the Spanish side of
+  every post, named this post next: Search Console (28 days to 1 Dec, brand left out) has the Spanish page at 36
+  impressions, about position 9, no clicks: "preguntas para hacerle a tu crush" 13 at 9.3, "preguntas para mi crush" 4 at
+  15, "temas de conversación con tu crush" 3 at 5.3; countries Chile 6, Colombia 5, Mexico 5, Ecuador 5, Venezuela 4, Spain
+  2. Measured in Mexico / Spain / Colombia (all KD 0 to 1, informational): "temas de conversación con tu crush" 260 / 50 /
+  40, "preguntas para tu crush" 210 / 30 / 50, "preguntas para hacerle a tu crush" 170 / 50 / 50. In the US, "things to
+  talk about with your crush" 2,400 (KD 0), "what to talk about with your crush" 1,600, "conversation starters with your
+  crush" 1,300; the English page shows for it at 26.7. Page one in Mexico and Spain is Reddit, Scribd PDFs and 40 to 168
+  item lists; People also ask: "¿Qué hablar para no aburrir?", "¿Qué hablar cuando no hay tema?", "¿Qué temas hablar por
+  chat?", "¿Qué retos ponerle a tu crush?", "¿Qué temas de conversación interesantes puedo tener con mi crush?".
+- **What changed:** Spanish title "Preguntas para hacerle a tu crush y temas de conversación"; both descriptions and leads
+  say "things to talk about" / "temas de conversación". A new section in both languages, "Things to talk about with your
+  crush: conversation starters for when you run out" / "Temas de conversación con tu crush cuando no sabes qué decir":
+  eight topics with a line to borrow, then three small dares. A new FAQ in both languages: "What do you talk about with
+  your crush so it doesn't get boring?" / "¿De qué hablar con tu crush para no aburrir?". `updated` 2026-12-03.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for the new FAQ not to repeat the next one, a native Spanish ending,
+  and the retos and por-chat People also ask; round 2 for dares that don't repeat the topics above and a comma in the
+  Spanish lead (`docs/blog/reviews/refresh/questions-to-ask-your-crush-2026-12-03.json`). Two extra FAQs the search
+  reviewer asked for were left out: both languages are at the test's cap of six.
+- **Also found:** monthiversary-ideas is seen but not clicked: 1,129 impressions at 9.7 with 2 clicks ("monthiversary" 618
+  at 8.3, none clicked). Added to the backlog for 11 Dec (14 days after its last change).
+- **Cost:** $0.07 (keyword overviews in Mexico, Spain, Colombia and the US, five SERPs); balance $30.70
+- **Check on:** 2026-12-18 whether /es/blog/questions-to-ask-your-crush shows for "temas de conversación con tu crush" in
+  Mexico and moves from about 9 into the top five for "preguntas para hacerle a tu crush", and whether the English page
+  shows for "things to talk about with your crush"
+
 ## 2026-12-03: questions-for-couples, Spanish side aimed at "preguntas para parejas" (12,100 in Mexico); 10-questions and 36-questions FAQs
 - **Page:** /es/blog/questions-for-couples (and /blog, for the two FAQs)
 - **Why:** First run of a Thursday: rank check and AI answers ran (`seo-ranks.md`, `ai-answers.md`). The first open backlog

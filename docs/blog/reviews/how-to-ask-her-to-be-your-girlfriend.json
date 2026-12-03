@@ -1,0 +1,146 @@
+{
+  "slug": "how-to-ask-her-to-be-your-girlfriend",
+  "keyword": "how to ask her to be your girlfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives a nervous reader the whole decision on one page: timing logic, four lines to say, copy-ready texts and a script for not yet and no, with the product optional and honestly described, where the top results are generic tip lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to describe the Valentine's page as gift ideas, to use the word 'girlfriend' in the photo-booth idea, to drop 'de pareja' from Kevin Nahai's title in Spanish, to fix a tú/vosotros slip, a missing subjunctive ('Cuando te diga que sí') and an awkward FAQ phrase, and to confirm the wikiHow claims it could not open."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Pairs readiness signs and a when-and-where table with copy-ready in-person and text lines, a 'not yet' reply and honest answers to the 3-3-3 and 3-6-9 questions, which the forums, listicles, LoveToKnow and wikiHow don't combine."
+        }
+      ],
+      "applied": [
+        "Valentine's page line now says it holds gift ideas, including light ones for someone just started seeing (EN and ES)",
+        "Photo-booth strip spells 'Will you / be my / girlfriend?' and leaves the last frame for her answer (EN and ES)",
+        "Kevin Nahai is 'co-author of a wikiHow guide' / 'coautor de una guía de wikiHow'; the writer re-read the wikiHow page through DataForSEO's page reader: co-authored by Kevin Nahai, 'Life coach and couples counselor', ask after 2-3 months, waiting much longer than three months may look uninterested",
+        "Spanish: 'Vuelve con ella', 'Cuando te diga que sí', FAQ friends line",
+        "Polish taken: Scratch Card note says the last card holds the headline, not a photo; 'Ella frota'; Spanish word order; 'momentos para hacer balance'"
+      ],
+      "rejected": [],
+      "polish": [
+        "Reader: car row, 'starters' image, 'Saturday' in a takeaway",
+        "Search: trim the description; 'Can we make it official?' echo; a later post for 'how to ask someone to be your girlfriend'",
+        "Editor: 'dignity intact' (kept)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to change 'The table matters more than the venue', which reads as a restaurant table and differs from the Spanish."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed all round-one fixes; asked for the same 'table' line to become 'The moment matters more than the place'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the current first page of listicles and forum threads with a readiness checklist, a when-and-where table, exact lines for in person and text, a scripted reply to 'not yet' and direct answers to the 3-3-3 and 3-6-9 questions."
+        }
+      ],
+      "applied": [
+        "'The moment matters more than the place:'",
+        "Polish taken: 'Go back to where you had your first date' (EN) and 'al sitio de vuestra primera cita' (ES), since where you met isn't always where the first date was"
+      ],
+      "rejected": [],
+      "polish": [
+        "Editor: 'incluidas algunas', 'lo calcula por ti', 'starters' wording, 'un paso más cerca'",
+        "Search: description length, 'make it official' echo"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers the search in the first sentence with the exact words to say, then covers signs, timing, text, cute ideas and the not-yet case with lines you could send tonight; the top results are generic idea lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the templates, pricing files, occasion page and the recorded wikiHow source, and the Spanish reads like Spain (me rajo, entrantes, quedar, por WhatsApp) while matching the English; better than the top results because it is specific and sourced where they are forums and generic lists."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Leads with the direct answer, then readiness signs, a timing table, lines for in person and text, a 'not yet' script and the 3-3-3 and 3-6-9 answers, so a friend would get more from it than from any current top result."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'Saturday' in a takeaway; car row",
+        "Editor: 'starters' wording; 'lo calcula por ti'; 'incluidas algunas'; 'dignity intact'",
+        "Search: trim description; a seventh cute idea; separate post for 'how to ask someone to be your girlfriend' (1,900/month, difficulty 6)"
+      ]
+    }
+  ]
+}

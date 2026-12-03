@@ -123,7 +123,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Not sure yet whether it's mutual? Start with a few of our [questions to ask your crush](/blog/questions-to-ask-your-crush) and write the letter once the answers are warm.",
+          text: "Not sure yet whether it's mutual? Start with a few of our [questions to ask your crush](/blog/questions-to-ask-your-crush) and write the letter once the answers are warm. If this letter is where you'll say \"I love you\" for the first time, read [how to say I love you for the first time](/blog/how-to-say-i-love-you-for-the-first-time) before you send it.",
         },
         { type: "h2", text: "How to start a love letter" },
         {
@@ -355,7 +355,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Aún no sabes si es mutuo? Empieza por unas cuantas de nuestras [preguntas para hacerle a tu crush](/blog/questions-to-ask-your-crush) y escribe la carta cuando las respuestas vengan con interés.",
+          text: "¿Aún no sabes si es mutuo? Empieza por unas cuantas de nuestras [preguntas para hacerle a tu crush](/blog/questions-to-ask-your-crush) y escribe la carta cuando las respuestas vengan con interés. Si con esta carta vas a decir «te quiero» por primera vez, lee antes [cómo decir te quiero por primera vez](/blog/how-to-say-i-love-you-for-the-first-time).",
         },
         { type: "h2", text: "Cómo empezar una carta de amor" },
         {
