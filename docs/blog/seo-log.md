@@ -2941,3 +2941,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
 | 2026-12-03T06:21Z | on_page/content_parsing/live | 0.00015 | blog: what-to-get-a-girlfriend-who-has-everything |
+| 2026-12-03T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
