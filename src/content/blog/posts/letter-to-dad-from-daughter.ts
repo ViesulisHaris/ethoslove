@@ -91,7 +91,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Father's Day falls on the third Sunday of June in the US and the UK, and on other dates elsewhere, so check his before you plan around it. For his and your mother's wedding anniversary, write to them as a couple instead: our guide to an [anniversary message for parents](/blog/anniversary-message-for-parents) has lines for that.",
+          text: "Father's Day falls on the third Sunday of June in the US and the UK, and on other dates elsewhere, so check his before you plan around it. For his and your mother's wedding anniversary, write to them as a couple instead: our guide to an [anniversary message for parents](/blog/anniversary-message-for-parents) has lines for that. Writing to your mother too? Our [letter to mom from daughter](/blog/letter-to-mom-from-daughter) follows the same idea, with what changes for her.",
         },
         { type: "h2", text: "A letter to your dad when the relationship is complicated" },
         {
@@ -287,7 +287,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "El Día del Padre no cae el mismo día en todos los países, así que mira cuándo es el suyo antes de organizarte. Para el aniversario de boda de tus padres, escríbeles como pareja: nuestra guía de [mensajes de aniversario para tus padres](/blog/anniversary-message-for-parents) tiene frases para eso.",
+          text: "El Día del Padre no cae el mismo día en todos los países, así que mira cuándo es el suyo antes de organizarte. Para el aniversario de boda de tus padres, escríbeles como pareja: nuestra guía de [mensajes de aniversario para tus padres](/blog/anniversary-message-for-parents) tiene frases para eso. ¿Le escribes también a tu madre? Nuestra [carta para tu madre de su hija](/blog/letter-to-mom-from-daughter) sigue la misma idea, con lo que cambia para ella.",
         },
         { type: "h2", text: "Una carta a tu padre cuando la relación es complicada" },
         {

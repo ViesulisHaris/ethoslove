@@ -55,6 +55,7 @@ export const post: BlogPost = {
           type: "quote",
           text: "I'm writing this at your kitchen table while you're out buying the cream you forgot, which you forget every year. I've been thinking about the Christmas I was seven, when you stayed up until three finishing the dollhouse because the instructions were in a language neither of us spoke. I didn't know that until this year, when you mentioned it like it was nothing. It wasn't nothing. In June you gave up two weekends to help me move and never once said you were tired. I make my gravy the way you do, with too much pepper. I'm keeping it that way. Come to me in April. I'll do the cooking. Love you, more than I say on the phone.",
         },
+        { type: "p", text: "For a letter that isn't tied to Christmas, our [letter to mom from daughter](/blog/letter-to-mom-from-daughter) has a structure, a full sample and lines for her birthday, Mother's Day or a hard year." },
         { type: "h2", text: "Christmas letter to your mother from a son" },
         {
           type: "quote",
@@ -258,6 +259,7 @@ export const post: BlogPost = {
           type: "quote",
           text: "Te escribo esto en la mesa de tu cocina mientras estás fuera comprando la nata que se te ha olvidado, como cada año. He estado pensando en la Navidad en que yo tenía siete años y te quedaste hasta las tres terminando la casa de muñecas, porque las instrucciones venían en un idioma que no hablábamos ninguna de las dos. No lo supe hasta este año, cuando lo mencionaste como si nada. No fue poca cosa. En junio te pasaste dos fines de semana ayudándome con la mudanza y ni una vez dijiste que estabas cansada. Hago la salsa como tú, con demasiada pimienta. La voy a dejar así. Ven a verme en abril. Cocino yo. Te quiero, más de lo que digo por teléfono.",
         },
+        { type: "p", text: "Para una carta que no dependa de la Navidad, nuestra [carta para tu madre de su hija](/blog/letter-to-mom-from-daughter) tiene una estructura, un ejemplo completo y frases para su cumpleaños, el Día de la Madre o un año difícil." },
         { type: "h2", text: "Carta de Navidad para tu madre, de un hijo" },
         {
           type: "quote",

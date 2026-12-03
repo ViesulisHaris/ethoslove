@@ -2952,3 +2952,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
 | 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
 | 2026-12-03T10:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-say-i-love-you-for-the-first-time |
+| 2026-12-03T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |
+| 2026-12-03T14:21Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-mom-from-daughter |

@@ -1,0 +1,138 @@
+{
+  "slug": "letter-to-mom-from-daughter",
+  "keyword": "letter to mom from daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top results give generic thank-you-for-your-sacrifices templates, this post gives a five-part structure, a full specific sample, a table of first lines by occasion, and sections for a hard year and for a mother who has died."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error (es): «en el Reino Unido es tres semanas antes de Semana Santa». Mothering Sunday is three weeks before Easter Sunday (28 March 2027 → 7 March). Semana Santa begins on Palm Sunday (21 March 2027), and three weeks before that is 28 February."
+          ],
+          "summary": "Fix the Spanish Mothering Sunday line (Domingo de Resurrección, not Semana Santa); make the English Easter sentence unambiguous; the English sample is about 200 words, not 220; replace the ambiguous Spanish «Para cuando…» with an imperative in the body and FAQ; make the Spanish lead list the same items as the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Answer the People-also-ask question \"What is a good message to send my adult daughter on Mother's Day?\" under its own FAQ question, in both languages."
+        }
+      ],
+      "applied": [
+        "es: Mothering Sunday is now «tres semanas antes del Domingo de Resurrección»",
+        "en: \"three weeks before Easter Sunday: 7 March in 2027\"",
+        "en: sample letter described as about 200 words",
+        "es: «Deja de escribir cuando se te acaben las verdaderas» in body and FAQ",
+        "es lead now lists the same items as the English",
+        "FAQ: the adult-daughter Mother's Day question replaces the length question (FAQ is capped at five; length is already covered in the takeaways and the FAQ on what to write), in both languages",
+        "Polish that heads off fixes: rung/ring → called/call, matches → games, «para todo», clearer Spanish table cell for the argument row, tip title and the leaving-home row reworded so they no longer repeat the dad post word for word"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 points handled; a five-part structure, a full ~200-word sample, cute short letters, a 40-things method, first lines by moment and sections for a hard year, a mother who has died and the mother's side give the searcher more than any top result."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly. Cut the adult-daughter sentence from the \"How do I write a letter to my daughter?\" FAQ answer in both languages, since the next FAQ answers it in full."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four People-also-ask questions now have answers, and the structure, full sample and sections for a hard year, a mother who has died and the mother's side cover what the generic letter lists skip."
+        }
+      ],
+      "applied": [
+        "Removed the duplicated adult-daughter sentence from the letter-to-my-daughter FAQ answer, in English and Spanish"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, which are generic thank-you-for-your-sacrifices samples, this page gives a repeatable five-part method, a full sample, short funny letters, a 40-things table, first lines for six moments and honest sections for a hard relationship and a mother who has died."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes made; every claim checks against the templates and pricing files, the 2027 dates are right, and the Spanish reads as written in Spanish, so it beats the generic sample lists in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top results are lists of generic letters and the AI overview is one stock template, this post teaches a structure with a sample and answers all four People-also-ask questions, plus the hard-year, bereaved and from-the-mother angles."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "es: «cuánto tiempo va algo en el horno» → «cuánto tiempo tiene que estar algo en el horno» (optional; final-round polish stays out of the post)"
+      ]
+    }
+  ]
+}
