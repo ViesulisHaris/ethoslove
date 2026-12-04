@@ -2989,3 +2989,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-04T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
 | 2026-12-04T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
 | 2026-12-04T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
+| 2026-12-04T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: merry-christmas-wishes |
+| 2026-12-04T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: merry-christmas-wishes |
+| 2026-12-04T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: merry-christmas-wishes |
+| 2026-12-04T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: merry-christmas-wishes |
+| 2026-12-04T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: merry-christmas-wishes |
+| 2026-12-04T06:20Z | on_page/content_parsing/live | 0.00015 | blog: merry-christmas-wishes |
+| 2026-12-04T06:20Z | on_page/content_parsing/live | 0.00015 | blog: merry-christmas-wishes |
+| 2026-12-04T06:20Z | on_page/content_parsing/live | 0.00015 | blog: merry-christmas-wishes |
+| 2026-12-04T06:20Z | on_page/content_parsing/live | 0.00015 | blog: merry-christmas-wishes |

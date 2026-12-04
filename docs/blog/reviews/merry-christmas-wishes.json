@@ -1,0 +1,91 @@
+{
+  "slug": "merry-christmas-wishes",
+  "keyword": "merry christmas wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead gives a complete wish in two lines, the who/where/how-long table and the hard-Christmas section go beyond the top results, and the template blocks say plainly what each does."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All template, scheduling and link claims verified. Asked to say Grammarphobia searched corpora (not only written English), and fixed two Spanish phrasings ('la planta que te cuidó', 'lo lea de descanso'). Polish: US/UK-neutral wording, Spanish tense and takeaway, Reina-Valera 1960."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Hallmark, Quillbot and Vistaprint all give funny wishes their own section; asked for one. Polish: answer 'What are Christmas sayings?' more directly, add belated wishes, consider a more distinct title."
+        }
+      ],
+      "applied": [
+        "Grammarphobia line now says 'two large collections of American and British English' (EN and ES)",
+        "Spanish: 'la planta que no dejó que se muriera', 'lo lea ya de vacaciones'",
+        "Added a 'Funny Christmas wishes' section with four lines (EN and ES)",
+        "Polish taken: 'ride' for 'lift', 'last day to send', Spanish 'te haya traído', 'cuando ya no te llame nadie', Spanish takeaway matches the English, Reina-Valera de 1960, a belated-wish line in the timing list, and an FAQ answering 'What are some Christmas sayings?'"
+      ],
+      "rejected": [
+        "Title change to 'Merry Christmas wishes to text or write in a card, for everyone on your list': over 60 characters; the description already names texts and cards."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top lists because it teaches the three-part wish and the who/where/how-long table, then gives specific lines for every person, including a hard Christmas, with the product in one honest place."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, the scheduling code and the Grammarphobia source, and the Spanish reads as written in Spanish. Polish left in the record: 'antes de las fiestas', 'mucho más frecuente', 'nunca a esa persona', and naming grandparents in the family heading."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all seven People-also-ask questions and adds what Hallmark, Quillbot and Vistaprint lack: how to write the wish, a length table, timing and hard-Christmas lines. Polish left in the record: 'felicitaciones' in the Spanish description, a neighbours and teachers section."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

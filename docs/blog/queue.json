@@ -1,24 +1,5 @@
 [
  {
-  "slug": "merry-christmas-wishes",
-  "keyword": "merry christmas wishes",
-  "keyword_es": "frases de navidad",
-  "occasion": "christmas",
-  "templates": [
-   "frosted-window",
-   "snow-globe",
-   "nice-list"
-  ],
-  "angle": "Christmas wishes sorted by who they are for (partner, mom, dad, sister, friends, coworkers, someone far away), short enough to text and longer ones for a card, and how to send one that opens like a frosted window instead of another forwarded GIF.",
-  "volume": 90500,
-  "peak": "December 1,220,000",
-  "volume_es": 22200,
-  "peak_es": "December 246,000 (Mexico)",
-  "difficulty": 0,
-  "rd": 4,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "what-to-write-in-a-christmas-card",
   "keyword": "what to write in a christmas card",
   "keyword_es": "mensajes de navidad",

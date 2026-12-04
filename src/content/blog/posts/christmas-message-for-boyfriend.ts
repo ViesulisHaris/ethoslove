@@ -48,7 +48,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one.",
+          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one. Wishing his family and your friends too? Our [merry Christmas wishes](/blog/merry-christmas-wishes) have lines for everyone else on your list.",
         },
         { type: "h2", text: "A Christmas Eve text for your boyfriend" },
         {
@@ -208,7 +208,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla.",
+          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla. ¿Felicitas también a su familia y a tus amigos? Nuestras [frases de Navidad](/blog/merry-christmas-wishes) tienen líneas para todos los demás.",
         },
         { type: "h2", text: "Un mensaje de Nochebuena para tu novio" },
         {
