@@ -224,7 +224,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Cards:** early enough to arrive before the 24th. The last day to send differs by country, so check your postal service's.",
+            "**Cards:** early enough to arrive before the 24th. The last day to send differs by country. Our guide to [what to write in a Christmas card](/blog/what-to-write-in-a-christmas-card) has this year's US and UK dates.",
             "**Texts:** the evening of the 24th or the morning of the 25th. After lunch, a message lands under a pile of others.",
             "**Someone in another time zone:** their morning, not yours. Schedule it if you'll be asleep.",
             "**Coworkers:** the last working day before the break, so nobody reads it on holiday.",
@@ -498,7 +498,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Tarjetas:** con tiempo para que lleguen antes del 24. El último día para enviar cambia según el país, así que consúltalo en tu servicio de correos.",
+            "**Tarjetas:** con tiempo para que lleguen antes del 24. El último día para enviar cambia según el país. Nuestras [dedicatorias de Navidad](/blog/what-to-write-in-a-christmas-card) tienen las fechas de este año en Estados Unidos y el Reino Unido.",
             "**Mensajes:** la noche del 24 o la mañana del 25. Después de comer, un mensaje queda enterrado bajo un montón de otros.",
             "**Alguien en otra zona horaria:** a la hora de su mañana, no de la tuya. Prográmalo si vas a estar dormido.",
             "**Compañeros de trabajo:** el último día de trabajo antes de las vacaciones, para que nadie lo lea ya de vacaciones.",

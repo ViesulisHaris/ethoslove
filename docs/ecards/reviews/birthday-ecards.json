@@ -1,69 +1,130 @@
 {
   "slug": "birthday-ecards",
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "rounds": [
     {
-      "fact": 7,
-      "searcher": 7,
-      "reader": 7,
-      "fixes": [
-        "Photos are not optional on every card: lead now says photos go where the card takes them; the free note is words and a song, no photos (in a note token)",
-        "The Letter: library music plays under the note, a real song plays on a tap",
-        "Front Page: horoscope only if written; Balloons: age numbers only if added",
-        "Sticker Bomb: after the twelfth sticker a button opens the card",
-        "The Council: five cats read the findings, not one each",
-        "Scratch Card: up to twelve photo cards, then a separate last card",
-        "Added answers: where to send a free birthday ecard, is there a virtual birthday card, what photos work best, a funny joke example",
-        "The word animated in the hero and lead",
-        "New lines: balloons bunting, council charge, Spanish text-thread and letter lines; advice matched to lines",
-        "Spanish: gendered phrases removed (juntos, de si, todo el que), revienta for balloons, capa plateada and rasca y gana for scratch card"
-      ]
-    },
-    {
-      "fact": 5,
+      "fact": 8,
       "searcher": 8,
       "reader": 8,
       "fixes": [
-        "Balloons: a few balloons hold only confetti, so not a photo in each; the wall shows their name",
-        "Signing up: the free note needs a sign-in, a paid card makes the account from the checkout email",
-        "Spanish scratch card foil is capa metalizada (the default foil is gold)",
-        "Group chat: everyone opens it and replies, not 'sees it open at once'",
-        "Added: the 'animated cards are not videos' answer, an example of what to write, images answer reworded; make-and-send free question",
-        "Spanish: pandilla, gender-free letter line, smoother front-page, text-thread and FAQ wording; stamp names as the manifest gives them"
-      ]
-    },
-    {
-      "fact": 7,
-      "searcher": 9,
-      "reader": 8,
-      "fixes": [
-        "Balloons: with few photos most balloons are confetti, so each balloon with a photo drops it, two or three others are confetti",
-        "The Council: the stamp reads certified icon, as the template prints it",
-        "Group chat line without a hint of comments on the card",
-        "What-to-write example made specific (the week the car died); question worded as people ask it (feel special)",
-        "A child gets the balloons; videos answer says why it travels as a link",
-        "couch for sofa; Spanish hero, text-thread advice and photo answer smoothed"
+        "Balloons: they float up into the room under the gold age numbers; the page said a ceiling of balloons drifted in over them (dealbreaker)",
+        "Sign-up answer: 'the free note' moved into a note token",
+        "Added 'Where can I find free birthday wishes?' (current People also ask); FAQ 1 'Are there really free birthday ecards here?'; 'How do I make a virtual birthday card for free?'",
+        "Lines: running-shoes joke for the 29 cliché, Sunday breakfast for dinner at eight (valentines had it), keys headline for the fitted sheet; balloons advice matched to its line",
+        "Letter description and midnight section reworded away from the valentines page"
       ]
     },
     {
       "fact": 10,
       "searcher": 9,
-      "reader": 9,
+      "reader": 8,
       "fixes": [
-        "Videos answer: how to get a clip to post (record the screen)",
-        "Joke example: Your ID disagrees / Tu DNI opina otra cosa",
-        "Spanish: echaste en cara, quien todavia es peque (no gender), conoceis, full scratch-card heading",
-        "Front-page advice matched to its line: a small failing everyone has seen"
+        "Midnight answer: any card arrives when the link is sent; a paid one opens by itself at midnight (it read as if the free one couldn't arrive on the day)",
+        "'Can you send a birthday ecard by email or text?' answered with Yes",
+        "The free note's real song is a 30-second preview, in a note token",
+        "Midnight answer and section, Letter advice and the 'by the person' section reworded away from both sibling pages; Spanish 'que nadie más sabe'"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "The free answer names the small Made with Ethos footer (both token sides)",
+        "A wish to copy in the free-wishes answer; The Letter is free in the hero; 'newspaper front page' in the descriptions; Spanish h1 adds animadas",
+        "Description, hero, lead, first FAQ, app answer and QR lines reworded so no long run repeats the valentines page",
+        "Tests: description to 160 characters; the paid answer says what a purchase buys (a design for good), not a per-gift payment"
+      ]
+    },
+    {
+      "fact": 8,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "The extra wish was introduced as if it were a card's line ('for example'); now 'here are three more' with three wishes",
+        "First FAQ paid sentence reworded again away from valentines",
+        "Letter: 'carrying the date they open it'",
+        "'with no subscription needed', since Ethos for Two can be a subscription"
       ]
     },
     {
       "fact": 9,
-      "searcher": 10,
-      "reader": 9,
+      "searcher": 9,
+      "reader": 8,
       "fixes": [
-        "Not published: round 5 was the last. Fixes asked for and applied to the draft only: balloons for a child (they pop the balloons and the photos fall out), The Letter advice matched to its line (their last birthday and the plan for this one), Spanish letter line in the past indicative, Spanish group-chat line for any recipient, images answer 'unposed ones from this year'"
+        "Not published: round 5 was the last. Applied to the draft only: 'free' early in both descriptions; the no-sign-up answer starts 'Not quite'; a generic wish replaced (pizza and a rematch); funny example no longer starts like the third wish; Spanish 'debajo' twice; 'se me murió el coche'; with the free note off, The Letter needs at least one photo before it publishes (manifest photos.min 1), now in the B side of the free-card answer"
       ]
     }
   ],
-  "result": "not published: 9/10/9 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md"
+  "result": "not published: 9/9/8 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md",
+  "earlier": [
+    {
+      "date": "2026-12-02",
+      "rounds": [
+        {
+          "fact": 7,
+          "searcher": 7,
+          "reader": 7,
+          "fixes": [
+            "Photos are not optional on every card: lead now says photos go where the card takes them; the free note is words and a song, no photos (in a note token)",
+            "The Letter: library music plays under the note, a real song plays on a tap",
+            "Front Page: horoscope only if written; Balloons: age numbers only if added",
+            "Sticker Bomb: after the twelfth sticker a button opens the card",
+            "The Council: five cats read the findings, not one each",
+            "Scratch Card: up to twelve photo cards, then a separate last card",
+            "Added answers: where to send a free birthday ecard, is there a virtual birthday card, what photos work best, a funny joke example",
+            "The word animated in the hero and lead",
+            "New lines: balloons bunting, council charge, Spanish text-thread and letter lines; advice matched to lines",
+            "Spanish: gendered phrases removed (juntos, de si, todo el que), revienta for balloons, capa plateada and rasca y gana for scratch card"
+          ]
+        },
+        {
+          "fact": 5,
+          "searcher": 8,
+          "reader": 8,
+          "fixes": [
+            "Balloons: a few balloons hold only confetti, so not a photo in each; the wall shows their name",
+            "Signing up: the free note needs a sign-in, a paid card makes the account from the checkout email",
+            "Spanish scratch card foil is capa metalizada (the default foil is gold)",
+            "Group chat: everyone opens it and replies, not 'sees it open at once'",
+            "Added: the 'animated cards are not videos' answer, an example of what to write, images answer reworded; make-and-send free question",
+            "Spanish: pandilla, gender-free letter line, smoother front-page, text-thread and FAQ wording; stamp names as the manifest gives them"
+          ]
+        },
+        {
+          "fact": 7,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "Balloons: with few photos most balloons are confetti, so each balloon with a photo drops it, two or three others are confetti",
+            "The Council: the stamp reads certified icon, as the template prints it",
+            "Group chat line without a hint of comments on the card",
+            "What-to-write example made specific (the week the car died); question worded as people ask it (feel special)",
+            "A child gets the balloons; videos answer says why it travels as a link",
+            "couch for sofa; Spanish hero, text-thread advice and photo answer smoothed"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 9,
+          "reader": 9,
+          "fixes": [
+            "Videos answer: how to get a clip to post (record the screen)",
+            "Joke example: Your ID disagrees / Tu DNI opina otra cosa",
+            "Spanish: echaste en cara, quien todavia es peque (no gender), conoceis, full scratch-card heading",
+            "Front-page advice matched to its line: a small failing everyone has seen"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Not published: round 5 was the last. Fixes asked for and applied to the draft only: balloons for a child (they pop the balloons and the photos fall out), The Letter advice matched to its line (their last birthday and the plan for this one), Spanish letter line in the past indicative, Spanish group-chat line for any recipient, images answer 'unposed ones from this year'"
+          ]
+        }
+      ],
+      "result": "not published: 9/10/9 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md"
+    }
+  ]
 }
