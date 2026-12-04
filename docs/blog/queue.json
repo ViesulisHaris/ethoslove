@@ -139,6 +139,7 @@
  {
   "slug": "happy-birthday-in-french",
   "keyword": "happy birthday in french",
+  "keyword_es": "feliz cumpleaños en francés",
   "occasion": "birthday",
   "templates": [
    "popup-card",
@@ -154,6 +155,7 @@
  {
   "slug": "i-love-you-in-french",
   "keyword": "i love you in french",
+  "keyword_es": "te quiero en francés",
   "occasion": "just-because",
   "templates": [
    "the-letter",
@@ -169,6 +171,7 @@
  {
   "slug": "i-love-you-in-german",
   "keyword": "i love you in german",
+  "keyword_es": "te quiero en alemán",
   "occasion": "just-because",
   "templates": [
    "the-letter",

@@ -1,0 +1,47 @@
+{
+  "slug": "christmas-letter-to-mom",
+  "keyword": "carta de navidad para mi mamá",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Beats the card-message lists and Pinterest pins at the top: a four-part structure, three full letters with real details, a table of opening lines by type of mother, 17 sorted short messages and how to hand it over; the Spanish now uses the mamá wording people type. Polish: mamá in one more heading." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Every template, free-note, scheduling and link claim checked against the code. Fix: the Spanish description had drifted from the English (no card, no how to give it, and it promised 17 «feliz Navidad, mamá» lines when 4 say it). Polish: the FAQ answer's \"short message\" pointed back to the old question." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fixes: the first Spanish FAQ should use Spain's People also ask wording «¿Qué carta puedo escribirle a mi mamá en Navidad?»; the first H2 should say «para tu mamá»; «cogerme el teléfono» reads crude in Mexico, Colombia and Peru, most of the impressions." }
+      ],
+      "applied": [
+        "es description back in step with the English: «Qué escribir en una carta o tarjeta de Navidad para tu mamá: qué agradecerle, tres cartas de ejemplo, 17 frases cortas para felicitarla y cómo dársela.»",
+        "es FAQ «¿Qué pongo en una carta de Navidad para mi madre?» -> «¿Qué carta puedo escribirle a mi mamá en Navidad?»",
+        "es first H2 «…para tu madre» -> «…para tu mamá»; the later H2s keep «madre», so both spellings are covered",
+        "«Gracias por cogerme el teléfono» -> «Gracias por contestarme el teléfono»",
+        "Polish: \"A short message works when it's specific\" / «Una frase corta funciona cuando es concreta» -> \"What you say works when it's specific\" / «Lo que le digas funciona cuando es concreto»"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round-1 fixes all in place; a four-part method, three complete letters, a card line and sorted messages on one page, where the top results are template letters or one-liners." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round-1 fixes made correctly. Fix: after the polish, «La que valdría para la madre de cualquiera» had lost its noun; «Una frase que valdría…» restores it and matches the English." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both People also ask questions answered in the searchers' words, mamá in the title, first H2 and phrases H2, madre kept in the later H2s; no top result tells you how to build the letter or gives full examples." }
+      ],
+      "applied": ["es FAQ answer «La que valdría…» -> «Una frase que valdría…»"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead gives the recipe at once and the post covers letters by sender, cards, 17 short lines and delivery, which the generic top results don't; the product appears only near the end, honest about premium." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "The only page for this search with three full letters on concrete details, 17 lines by situation and a plan for handing it over; the Spanish is a faithful Spain-Spanish version with «mamá» only where search sees it." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Page one for «carta de navidad para mi mamá» is Pinterest, iFormularios, stock images and generic gratitude pieces; this post gives situation-based letters, 17 sorted lines, a what-to-thank-her-for table, what to leave out and a scheduled Christmas-morning option." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": [
+        "«contestar al teléfono» instead of «contestarme el teléfono» (editor)",
+        "«¿Qué le pongo en una carta de Navidad a mi mamá?» for the first FAQ (editor)",
+        "mamá in one or two of the later H2s; «crema» for «nata» for Mexican readers (reader; the search reviewer advised keeping madre for both spellings, and VOICE.md sets Spain Spanish)"
+      ]
+    }
+  ]
+}

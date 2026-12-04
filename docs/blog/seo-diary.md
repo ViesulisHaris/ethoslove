@@ -3,6 +3,35 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-04: christmas-letter-to-mom, Spanish side aimed at "carta de navidad para mi mamá"; mamá in the title, headings and two People also ask FAQs
+- **Page:** /es/blog/christmas-letter-to-mom (and /blog, for one FAQ question)
+- **Why:** First run of a Friday (no weekly job; the ranks are from 3 Dec). The first open backlog item, the Spanish side
+  of every post, asks for the Spanish post with the most Search Console impressions not yet done: this one, and in season.
+  Search Console (28 days to 2 Dec, brand left out): the Spanish page 47 impressions at about 8, no clicks: "carta de
+  navidad para mi madre" 23 at 9.3, "carta de navidad para mama" 11 at 7.0, "cartas de navidad para mama" 5 at 7.2;
+  countries Mexico 19, Peru 7, Colombia 6, Spain 5, Venezuela 5. Measured (average / December, KD 0, informational):
+  Mexico "carta de navidad para mi mamá" 90 / 880 against "…mi madre" 30 / 320, "feliz navidad mamá" 390 / 4,400, "frases
+  de navidad para mamá" 70 / 720; Spain "carta de navidad para mi mamá" 10 / 170 against "…mi madre" 10 / 90, "feliz
+  navidad mamá" 140 / 1,300; Colombia "feliz navidad mamá" 170 / 1,900. Page one in Mexico and Spain is Pinterest pins,
+  eBay, Etsy, stock images and iFormularios forms; the AI overview cites no web page. People also ask: "¿Qué le puedo
+  decir a mi mamá en Navidad?" (Mexico), "¿Qué carta puedo escribirle a mi mamá en Navidad?" (Spain).
+- **What changed:** Spanish keyword "carta de navidad para mi mamá" (was "…mi madre"); title "Carta de Navidad para mi
+  mamá y frases de feliz Navidad"; description, lead, the first H2 and the phrases H2 say "mamá" (the body and later
+  H2s keep "madre", so both spellings are covered). Two FAQs in the People also ask wording: "¿Qué carta puedo escribirle
+  a mi mamá en Navidad?" and "¿Qué le puedo decir a mi mamá en Navidad?" (English matched: "What can I say to my mother on
+  Christmas Day?"). "cogerme el teléfono" became "contestarme el teléfono" for Latin American readers. `updated` 2026-12-04.
+- **Panel:** 10/10/10 after 3 rounds. Round 1 asked for the Spanish description to match the English again, the Spain
+  People also ask wording, "mamá" in the first H2 and no "coger"; round 2 for a noun the FAQ answer had lost
+  (`docs/blog/reviews/refresh/christmas-letter-to-mom-2026-12-04.json`).
+- **Also fixed:** the owner's queue commit of 3 Dec left three entries (happy-birthday-in-french, i-love-you-in-french,
+  i-love-you-in-german) without `keyword_es`, which failed `tests/unit/blog-posts.test.ts` and so would have stopped
+  every publish. Added "feliz cumpleaños en francés", "te quiero en francés", "te quiero en alemán".
+- **Also found:** "carta de navidad para mi hija" gets 260 a month in Mexico, 2,900 in December (Colombia 170 / 1,600),
+  KD 0, and no post answers it. Added to the backlog.
+- **Cost:** $0.05 (keyword overviews in Mexico, Spain and Colombia, four SERPs); balance $29.53
+- **Check on:** 2026-12-18 whether /es/blog/christmas-letter-to-mom moves from about 8 into the top five for "carta de
+  navidad para mi mamá" / "carta de navidad para mamá" in Mexico, and starts showing for "feliz navidad mamá"
+
 ## 2026-12-03: questions-to-ask-your-crush, Spanish side aimed at "temas de conversación con tu crush"; topics section and a no-aburrir FAQ in both languages
 - **Page:** /es/blog/questions-to-ask-your-crush (and /blog, for the new section and FAQ)
 - **Why:** Second run of a Thursday (the weekly jobs ran this morning). The first open backlog item, the Spanish side of

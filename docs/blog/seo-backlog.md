@@ -152,6 +152,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     small dares, and a "para no aburrir" FAQ in both languages (the English side for "things to talk about with your
     crush", 2,400, KD 0). Next: the Spanish post with the most Search Console impressions not yet done, measured in the
     countries Search Console names.
+  - 2026-12-04: christmas-letter-to-mom done. Its Spanish impressions are Mexico 19, Peru 7, Colombia 6, Spain 5, and both
+    Mexico and Spain search "mamá" more than "madre" ("carta de navidad para mi mamá" 880 in December in Mexico against 320).
+    Spanish keyword now "carta de navidad para mi mamá", "mamá" in the title, two H2s and two People also ask FAQs. Next:
+    the Spanish post with the most Search Console impressions not yet done (anniversary-letter-to-boyfriend: "carta de
+    aniversario" 19 at 9.5; digital-gift-websites-compared: "regalos digitales" 16 at 7.9), measured in the countries Search
+    Console names.
+- [ ] **A Christmas letter to a daughter, before 20 Dec** (for the queue): "carta de navidad para mi hija" gets 260 a month in
+  Mexico and 2,900 in December (Colombia 170 / 1,600), KD 0, informational (measured 4 Dec). No post answers it. Measure the
+  English side ("christmas letter to my daughter") and add it to the top of `docs/blog/queue.json` while there's time.
 - [ ] **monthiversary-ideas: seen but not clicked** (not before 11 Dec: its Spanish changed 27 Nov). Search Console, 28
   days to 1 Dec, brand left out: 1,129 impressions at 9.7 with 2 clicks; "monthiversary" 618 at 8.3 with none, "month
   anniversary" 117 at 9.7, "monthaversary" 66 at 6.3, "monthiversary meaning" 40 at 8.3. Rewrite the English title and

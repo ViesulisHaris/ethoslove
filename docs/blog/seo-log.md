@@ -2982,3 +2982,10 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
 | 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
 | 2026-12-03T18:20Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-04T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |
+| 2026-12-04T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-letter-to-mom es |

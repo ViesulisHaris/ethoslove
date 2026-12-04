@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-letter-to-mom",
   published: "2026-11-10",
-  updated: "2026-11-25",
+  updated: "2026-12-04",
   occasion: "christmas",
   templates: ["fireside", "recipe-box", "the-letter"],
   content: {
@@ -202,8 +202,8 @@ export const post: BlogPost = {
           a: "Give it after the meal when the kitchen is quiet, slip it into the pocket of the apron she cooks in, or hand it over as you leave and say \"read it later\".",
         },
         {
-          q: "What is a good short Christmas message for my mother?",
-          a: "One thing you noticed this year and one plan, in two lines: \"Thank you for the two weekends in June. Lunch in January, my treat. Merry Christmas.\" A short message works when it's specific. A line that could go to anyone's mother is the one she'll forget.",
+          q: "What can I say to my mother on Christmas Day?",
+          a: "One thing you noticed this year and one plan, in two lines: \"Thank you for the two weekends in June. Lunch in January, my treat. Merry Christmas.\" What you say works when it's specific. A line that could go to anyone's mother is the one she'll forget.",
         },
         {
           q: "What do I give my mother for Christmas if she says she wants nothing?",
@@ -212,10 +212,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Carta de Navidad para tu madre y frases de feliz Navidad",
-      description: "Qué escribir en una carta o tarjeta de Navidad para tu madre: qué agradecerle, tres cartas de ejemplo, 17 frases cortas para felicitarla y cómo dársela.",
-      keyword: "carta de navidad para mi madre",
-      lead: "Una carta de Navidad para tu madre llega de verdad cuando le agradece algo que ella no espera que nadie note: la lista en la nevera, la silla de más, el año en que consiguió que todo saliera bien. Elige una Navidad de tu infancia, una cosa que haya hecho este año y una costumbre suya que te has quedado. Aquí tienes cómo ponerlo en una página, con tres cartas de ejemplo, y frases cortas de Navidad para su tarjeta si una carta es más de lo que necesitas.",
+      title: "Carta de Navidad para mi mamá y frases de feliz Navidad",
+      description: "Qué escribir en una carta o tarjeta de Navidad para tu mamá: qué agradecerle, tres cartas de ejemplo, 17 frases cortas para felicitarla y cómo dársela.",
+      keyword: "carta de navidad para mi mamá",
+      lead: "Una carta de Navidad para tu mamá llega de verdad cuando le agradece algo que ella no espera que nadie note: la lista en la nevera, la silla de más, el año en que consiguió que todo saliera bien. Elige una Navidad de tu infancia, una cosa que haya hecho este año y una costumbre suya que te has quedado. Aquí tienes cómo ponerlo en una página, con tres cartas de ejemplo, y frases cortas de Navidad para su tarjeta si una carta es más de lo que necesitas.",
       takeaways: [
         "Agradécele el trabajo que hay detrás del día, no que sea «la mejor madre del mundo».",
         "Elige una Navidad de tu infancia y cuéntala bien, con el año y lo que hizo ella.",
@@ -223,7 +223,7 @@ export const post: BlogPost = {
         "Dásela cuando la cocina esté tranquila, y deja que la lea a solas si lo prefiere.",
       ],
       body: [
-        { type: "h2", text: "Qué escribir en una carta de Navidad para tu madre" },
+        { type: "h2", text: "Qué escribir en una carta de Navidad para tu mamá" },
         {
           type: "p",
           text: "Casi todas las cartas a una madre dicen lo mismo: gracias, te quiero, eres increíble. Todo es verdad, y ya lo ha oído. Lo que no ha oído es que te fijaste en los detalles. Con cuatro detalles concretos se sostiene toda la carta:",
@@ -283,7 +283,7 @@ export const post: BlogPost = {
           type: "quote",
           text: "Gracias por los dos fines de semana de junio y por cada caja que cargaste. En abril cocino yo y tú descansas. Feliz Navidad.",
         },
-        { type: "h2", text: "Frases de feliz Navidad para tu madre" },
+        { type: "h2", text: "Frases de feliz Navidad para tu mamá" },
         {
           type: "p",
           text: "Si prefieres partir de una frase, estas siguen la misma idea. Cambia el detalle de cada una por uno tuyo: un mensaje funciona porque es verdad de ella, no porque esté bien dicho.",
@@ -328,7 +328,7 @@ export const post: BlogPost = {
           type: "list",
           items: [
             "«Tenías todos los motivos para tirar la toalla este año, y aun así has llegado a la Navidad. No sabes cuánto te admiro».",
-            "«Gracias por cogerme el teléfono todas las veces que te he llamado este año. Esta Navidad, los platos los friega otro».",
+            "«Gracias por contestarme el teléfono todas las veces que te he llamado este año. Esta Navidad, los platos los friega otro».",
           ],
         },
         { type: "h3", text: "De una hija o de un hijo" },
@@ -390,7 +390,7 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Qué pongo en una carta de Navidad para mi madre?",
+          q: "¿Qué carta puedo escribirle a mi mamá en Navidad?",
           a: "Cuatro partes cortas: una tarea que hace cada Navidad y que nadie le agradece, una Navidad de tu infancia contada con detalle, algo que haya hecho este año y una costumbre suya que te has quedado. Termina con la fecha de tu próxima visita.",
         },
         {
@@ -406,8 +406,8 @@ export const post: BlogPost = {
           a: "Dásela después de comer, cuando la cocina esté tranquila, métela en el bolsillo del delantal con el que cocina o entrégasela al despedirte y dile «léela luego».",
         },
         {
-          q: "¿Qué frase corta de Navidad le escribo a mi madre?",
-          a: "Una cosa que hayas visto este año y un plan, en dos líneas: «Gracias por los dos fines de semana de junio. Comida en enero, invito yo. Feliz Navidad». Una frase corta funciona cuando es concreta. La que valdría para la madre de cualquiera es la que se le olvida.",
+          q: "¿Qué le puedo decir a mi mamá en Navidad?",
+          a: "Una cosa que hayas visto este año y un plan, en dos líneas: «Gracias por los dos fines de semana de junio. Comida en enero, invito yo. Feliz Navidad». Lo que le digas funciona cuando es concreto. Una frase que valdría para la madre de cualquiera es la que se le olvida.",
         },
         {
           q: "¿Qué le regalo a mi madre en Navidad si dice que no quiere nada?",
