@@ -1,0 +1,140 @@
+{
+ "slug": "what-to-write-in-a-christmas-card",
+ "keyword": "what to write in a christmas card",
+ "rounds": [
+  {
+   "round": 1,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Unlike the top results, which are mostly lists of generic verses, this post gives a how-much-to-write table by recipient, the personal-line-first method for a long list, plain sample lines, hard-year wording, sign-off etiquette and current posting dates in one page you could use tonight."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 9,
+      "voice": 9,
+      "spanish": 8
+     },
+     "overall": 8,
+     "dealbreakers": [],
+     "summary": "Template, scheduling, link and posting-date claims verified. Asked for the Spanish takeaway to give the two dates instead of a general rule, the missing 'old etiquette guides' sentence in Spanish, Spanish angle quotes, and fixes to four Spanish calques ('nómbrales lo que notaste', 'ha sido mucho', 'Pensando en ti', 'Jesús nacido', 'seguir diciéndolas en serio'); cut the near-duplicate 'peace and joy' short line."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Better than the top results (recipient table, personal-line-first trick, posting dates, signing). Asked for direct answers to three People-also-ask questions: how should I write a Christmas card, how to write merry Christmas in a beautiful way, what is a good Christmas line."
+    }
+   ],
+   "applied": [
+    "Spanish takeaway now gives the US and UK dates",
+    "Spanish 'old etiquette guides' sentence added; English softened to 'few people notice the order now' (polish from reader and editor)",
+    "Spanish inline quotations in « »",
+    "Spanish calques fixed: 'diles qué has notado en concreto', 'ha sido muy duro', 'Me acuerdo mucho de ti en estas fechas', 'la paz del Niño Jesús', 'sin que dejen de ser sinceras'",
+    "Cut 'Wishing you peace and joy this Christmas' and its Spanish line",
+    "FAQ: the unique-way question now also answers 'beautiful way'; added 'What is a good Christmas line?'; 'How should I write a Christmas card?' is answered by the first h2 and the lead",
+    "Polish taken: coworker renamed (Chris/Carlos) so no name repeats, 'whatever the weather', 'this year so far' instead of UK 'term', 'el horno que va a su aire'"
+   ],
+   "rejected": [
+    "Search fix to add three FAQ entries as written: the playbook caps the FAQ at five, so two of the questions were folded into existing entries and the grieving FAQ (fully covered in its own section) made room for 'What is a good Christmas line?'; 'How should I write a Christmas card?' is the first h2 and is answered by the lead"
+   ]
+  },
+  {
+   "round": 2,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Unlike the top results, which are mostly lists of generic verses, this page gives a how-much-to-write table by recipient, a method for a long list, lines specific enough to screenshot, hard-year wording and current posting dates, all usable tonight."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "All nine round-1 fixes made correctly; facts re-verified. One fix: the Spanish 'thoughtful card' question had become '¿Cómo escribir una dedicatoria bonita?', overlapping the next question's 'bonita'; ask it as the English does. Polish: don't reuse Ana as a signer in the Spanish friends line."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Every People-also-ask question now has a direct, snippet-ready answer in both languages, plus a who-gets-how-much table, hard-year wording and current posting dates, where each top result offers only a list of lines."
+    }
+   ],
+   "applied": [
+    "Spanish FAQ question now '¿Qué escribir en una tarjeta para que se note que la has pensado?', matching the English 'thoughtful card'",
+    "Polish taken: the Spanish friends line is signed Marta instead of Ana (Ana is the recipient elsewhere)"
+   ],
+   "rejected": []
+  },
+  {
+   "round": 3,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "It gives full, sendable cards by recipient (including coworkers, teachers and a hard year) with a length table, signing rules and posting dates, where typical results are bare lists of generic one-liners."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Round-2 fix and polish made; every claim true to the code. The top results are mostly lists of verses, and this page gives the four-part shape, a table by recipient, specific lines to borrow, hard-year wording, how to sign and this year's checked posting dates, in natural Spanish from Spain too."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "The how-much-to-write table by recipient, which no top result has, plus FAQ entries in the People-also-ask wording, signing etiquette and 2026 posting dates linked to the official pages."
+    }
+   ],
+   "applied": [],
+   "rejected": [],
+   "polish_not_applied": [
+    "Reader: brackets or a colon in the partner paragraph's list; optional 'Write all the cards in one sitting'",
+    "Search: a sixth FAQ for 'What are nice things to say in a card?' if the cap allowed"
+   ]
+  }
+ ]
+}
