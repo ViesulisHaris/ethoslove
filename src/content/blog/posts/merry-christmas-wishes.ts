@@ -232,6 +232,10 @@ export const post: BlogPost = {
             "**Running late:** a wish on the 26th still counts. Say so, and name something from their day: \"Belated merry Christmas. Did the turkey survive?\"",
           ],
         },
+        {
+          type: "p",
+          text: "A week later comes the next round. Our [happy New Year wishes](/blog/happy-new-year-wishes) have lines for the same people, and a table of when midnight reaches someone in another time zone.",
+        },
         { type: "h2", text: "A Christmas wish that opens on their phone" },
         {
           type: "p",
@@ -505,6 +509,10 @@ export const post: BlogPost = {
             "**Alguien que está de duelo:** el 26 o el 27 puede ser más amable que el propio día, cuando dejan de llamar.",
             "**Si llegas tarde:** una felicitación el 26 todavía cuenta. Dilo, y pregunta por su día: «Feliz Navidad con un día de retraso. ¿Sobrevivió el pavo?».",
           ],
+        },
+        {
+          type: "p",
+          text: "Una semana después llega la siguiente ronda. Nuestras [felicitaciones de Año Nuevo](/blog/happy-new-year-wishes) tienen frases para las mismas personas, y una tabla de cuándo llegan las doce a alguien que vive en otra zona horaria.",
         },
         { type: "h2", text: "Una felicitación de Navidad que se abre en su móvil" },
         {

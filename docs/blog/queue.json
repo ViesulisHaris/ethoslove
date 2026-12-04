@@ -1,24 +1,5 @@
 [
  {
-  "slug": "happy-new-year-wishes",
-  "keyword": "happy new year wishes",
-  "keyword_es": "frases de año nuevo",
-  "occasion": "just-because",
-  "templates": [
-   "midnight-countdown",
-   "fortune-cookie",
-   "the-letter"
-  ],
-  "angle": "New Year wishes for a partner, family and friends, the midnight text and the longer look back at the year, plus fortune-cookie style wishes for the year ahead and how to time a message to arrive at their midnight.",
-  "volume": 27100,
-  "peak": "December 201,000, January 135,000",
-  "volume_es": 5400,
-  "peak_es": "December 40,500 (Mexico)",
-  "difficulty": 3,
-  "rd": 14,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "golden-birthday",
   "keyword": "golden birthday",
   "keyword_es": "cumpleaños dorado",

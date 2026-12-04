@@ -1,0 +1,143 @@
+{
+  "slug": "happy-new-year-wishes",
+  "keyword": "happy new year wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No fixes. Beats the top lists with a three-part wish formula, a who/where/how-long table, lines you could send tonight and a correct midnight-by-time-zone table. Polish only: the just-because link is weak; a group-chat line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All claims checked against the templates, extras.tsx, scheduling and pricing copy; time-zone arithmetic correct. Fixes: 'miles'/'kilómetros' (VOICE), three adjectives in 'warm, short and safe', the Spanish description ending 'y horas', the calque 'es escocés para', and lunch on the 6th (Reyes) moved to the 8th."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an answer to the People-also-ask 'How do I wish my Happy New Year?'. Polish: a formal or mixed-group work line, a year-stamped title, a link to merry-christmas-wishes."
+        }
+      ],
+      "applied": [
+        "miles/kilómetros -> distance/distancia",
+        "'warm, short and safe to forward' -> 'short and safe to forward' (EN, ES)",
+        "Spanish description rewritten",
+        "'es escocés para' -> 'significa en escocés'",
+        "lunch on the 6th -> the 8th (EN, ES)",
+        "fifth FAQ 'When should you send New Year wishes?' replaced by 'How do I wish someone a Happy New Year?' covering how and when (EN, ES)",
+        "polish: a line for a mixed or formal group at work; Spanish mother quote, 'he hecho la cuenta atrás', a note for readers an hour ahead of Lisbon"
+      ],
+      "rejected": [
+        "search: a sixth FAQ, because posts hold three to five (PLAYBOOK step 3 and the test); the question went in as the fifth instead",
+        "search polish: a year-stamped title, which would date the post"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 changes read naturally; the hard-year section, the formula and the midnight table make it the page to send a friend instead of the 100-line lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made correctly. Spanish fixes: Spain's pretérito perfecto for 'este año' and tonight in five sample lines and two table cells, and the calque 'esto es cuándo te llegan sus doce'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question is now answered; the who/where table, the sourced midnight table and the hard-year section are things no ranking page offers, and nothing overlaps an existing post."
+        }
+      ],
+      "applied": [
+        "Spanish: pretérito perfecto in the five sample lines and two table cells",
+        "'esta es la hora a la que te llegan sus doce'",
+        "polish: 'parecen más de verdad', 'a por el próximo proyecto', 'Amigos que están de fiesta', FAQ '¿Cuáles son cinco buenos deseos para el año nuevo?'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The English is unchanged and complete: a formula with a sendable line in the lead, lines for every person including a hard year, and the midnight table other pages leave out, with the product honest and at the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code and the Britannica and National Geographic sources, the arithmetic is exact, and the Spanish now reads as written from Spain; better than the top results because every wish names a concrete moment and it adds a correct per-city midnight table."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page worth sending a friend instead of the page-one list sites: a three-part formula with lines for each audience, a who/where table and a sourced time-zone midnight table, answering every People-also-ask question with an undated title."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: drop or reword the just-because link; one voice-note mention",
+        "editor: 'debería haber sido un mensaje', 'Este es el nuestro', singular 'ha hecho' in the parents row",
+        "search: a New Year greeting in another language"
+      ]
+    }
+  ]
+}
