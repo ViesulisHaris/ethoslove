@@ -42,7 +42,8 @@ import {
 import { MembershipEndedEmail, MembershipPaymentEmail, MembershipRenewalEmail, MembershipWelcomeEmail, membershipSubject } from "@/emails/membership";
 import { KeepConfirmEmail, KeepLinkEmail, keepConfirmSubject, keepLinkSubject, type KeptDay } from "@/emails/keep";
 import { DateLetterEmail, LetterConfirmEmail, letterConfirmSubject } from "@/emails/date-letter";
-import { ReviewInviteEmail, reviewInviteSubject } from "@/emails/review";
+import { ReviewTriggerEmail, reviewSnippet, reviewTriggerSubject } from "@/emails/review";
+import { trustpilotAddress } from "@/lib/lifecycle/review-flag";
 import { letterEntry, letterWords } from "@/content/date-letter";
 import { LETTER_REF } from "@/lib/lifecycle/date-letter";
 import { GroupConfirmEmail, GroupNudgeEmail, GroupSignedEmail, groupConfirmSubject, groupNudgeSubject, groupSignedSubject } from "@/emails/group";
@@ -268,24 +269,24 @@ export async function sendUnsentGift({ to, locale, url, templateSlug, deletedOn,
 }
 
 /**
- * "How did your gift go?": the one request for a review on Trustpilot, a day after a gift goes out
- * (lib/lifecycle/review-invite.ts). An optional email: the opt-out list is checked again here, beside
- * the way out it carries, and when either can't be done it isn't sent. Once per account on Resend's
- * side too (`onceKey`). It carries nothing about the person or the gift.
+ * The request for a review: tells Trustpilot about one buyer, a day after their gift goes out
+ * (lib/lifecycle/review-invite.ts), and Trustpilot sends them its own invitation. The email goes to
+ * the business's Trustpilot address, never to the buyer (`to` is who Trustpilot should invite). The
+ * invitation is optional mail, so the opt-out list is checked again here; when that can't be done, or
+ * the address isn't set, nothing is sent. Once per account on Resend's side too (`onceKey`).
  */
-export async function sendReviewInvite({ to, locale, onceKey }: { to: string; locale: L; onceKey: string }): Promise<boolean> {
+export async function sendReviewInvite({ to, locale, name, referenceId, onceKey }: { to: string; locale: L; name: string | null; referenceId: string; onceKey: string }): Promise<boolean> {
   return safely("review invite", async () => {
     const admin = getSupabaseAdminClient();
-    const secret = linkSecret();
-    if (!admin || !secret) return false;
-    const key = await emailKey(to);
-    if (await optedOut(admin, key)) return false;
-    const unsubscribeUrl = `${siteUrl()}/api/email/unsubscribe?t=${await signToken("email-optout", key, secret)}&l=${locale}`;
+    const trustpilot = trustpilotAddress();
+    if (!admin || !linkSecret() || !trustpilot || !to) return false;
+    // A test account's address can never get mail: Trustpilot isn't told about it, and the claim is kept.
+    if (isUndeliverable(to)) return true;
+    if (await optedOut(admin, await emailKey(to))) return false;
     return deliver("review invite", {
-      to,
-      subject: reviewInviteSubject(locale),
-      react: ReviewInviteEmail({ locale, unsubscribeUrl }),
-      headers: unsubscribeHeaders(unsubscribeUrl),
+      to: trustpilot,
+      subject: reviewTriggerSubject(referenceId),
+      react: ReviewTriggerEmail({ snippet: reviewSnippet({ to, name, locale, referenceId }) }),
       idempotencyKey: onceKey,
     });
   });

@@ -6,17 +6,21 @@ import { missingTable } from "@/lib/lifecycle/date-letter-store";
 import type { Db } from "@/lib/commerce/db";
 
 /**
- * "How did your gift go?" (api/cron/review-invites, every hour): a day after someone's gift goes out,
- * one email asks them for a review of Ethos on Trustpilot (emails/review.tsx). Once per account, ever:
- * the row in review_invites (migration 0028) is the claim, taken before the email goes and given back
- * when it doesn't.
+ * The request for a review (api/cron/review-invites, every hour): a day after a buyer's gift goes out,
+ * Trustpilot is told about them once, and Trustpilot sends its own invitation to review Ethos. Told
+ * how: one email to the business's Trustpilot address carrying the buyer's address, name, language and
+ * purchase reference (emails/review.tsx; Trustpilot's "Automatic Feedback Service"). An invitation
+ * Trustpilot sends itself is the only free kind whose reviews it marks verified. Once per account,
+ * ever: the row in review_invites (migration 0028) is the claim, taken before the email goes and given
+ * back when it doesn't.
  *
- * Who gets it: the account that owns the gift, when it has a monthly_ideas row that isn't stopped
- * (off_at null). That row is the site's record that this person was told on the send screen (or ticked
- * a box) that Ethos emails them after a gift; no row, or a stopped one, means no review email either.
- * Never to an address on the unsubscribe list, or to a profile without an address.
+ * Who is named: the account that owns the gift, when it has paid for something (a purchase with
+ * status paid: the invitation thanks them for a purchase) and has a monthly_ideas row that isn't
+ * stopped (off_at null). That row is the site's record that this person was told on the send screen
+ * (or ticked a box) that Ethos emails them after a gift; no row, or a stopped one, means no invitation
+ * either. Never an address on the unsubscribe list, or a profile without an address.
  *
- * The email carries nothing about the person or the gift: the same five star links go to everyone.
+ * Every eligible buyer is named, whatever their gift or their mood: Trustpilot forbids choosing.
  * It ships switched off: the switch is in ./review-flag.ts.
  */
 
@@ -29,7 +33,9 @@ export const REVIEW_BATCH = 200;
 
 type Locale = "en" | "es";
 export type ReviewGift = { id: string; userId: string; status: string; publishedAt: number | null; unlockAt: number | null };
-export type ReviewContact = { email: string; locale: Locale };
+export type ReviewContact = { email: string; locale: Locale; name: string | null };
+/** What Trustpilot is told about one buyer. */
+export type ReviewAsk = { to: string; locale: Locale; name: string | null; referenceId: string; onceKey: string };
 
 /** When a gift went out: when it was published, or when it opens if it was scheduled for later. Null: never published. */
 export function wentOutAt(gift: Pick<ReviewGift, "publishedAt" | "unlockAt">): number | null {
@@ -48,6 +54,8 @@ export interface ReviewInviteStore {
   gifts(from: number, to: number, limit: number): Promise<ReviewGift[]>;
   /** Of these accounts, the ones with a monthly_ideas row that isn't stopped. Throws when it can't be told. */
   told(userIds: string[]): Promise<Set<string>>;
+  /** Of these accounts, the ones that have paid for something, each with its latest paid purchase's id. Throws when it can't be told. */
+  bought(userIds: string[]): Promise<Map<string, string>>;
   /** Of these accounts, the ones already asked (a review_invites row). Throws when it can't be told. */
   asked(userIds: string[]): Promise<Set<string>>;
   contact(userId: string): Promise<ReviewContact | null>;
@@ -63,8 +71,8 @@ export type ReviewInviteRun = {
   store: ReviewInviteStore;
   /** The switch (reviewInvitesOn): off, nothing is read. */
   on: boolean;
-  /** `onceKey` names the email for Resend, per account, so it can only go once. */
-  send: (args: { to: string; locale: Locale; onceKey: string }) => Promise<boolean>;
+  /** Tells Trustpilot. `onceKey` names the email for Resend, per account, so it can only go once. */
+  send: (args: ReviewAsk) => Promise<boolean>;
   now: number;
   inTime: () => boolean;
   pause: () => Promise<void>;
@@ -85,10 +93,11 @@ export async function sendReviewInvites(run: ReviewInviteRun): Promise<{ sent: n
     if (!held || wentOutAt(row)! < wentOutAt(held)!) first.set(row.userId, row);
   }
   const users = [...first.keys()];
-  const [told, asked] = await Promise.all([run.store.told(users), run.store.asked(users)]);
+  const [told, asked, bought] = await Promise.all([run.store.told(users), run.store.asked(users), run.store.bought(users)]);
 
   for (const gift of first.values()) {
-    if (!told.has(gift.userId) || asked.has(gift.userId)) continue;
+    const referenceId = bought.get(gift.userId);
+    if (!referenceId || !told.has(gift.userId) || asked.has(gift.userId)) continue;
     if (!run.inTime()) {
       deferred += 1;
       continue;
@@ -97,7 +106,7 @@ export async function sendReviewInvites(run: ReviewInviteRun): Promise<{ sent: n
     if (!contact) continue;
     if (await run.store.optedOut(contact.email)) continue;
     if (!(await run.store.claim(gift.userId, gift.id))) continue;
-    const ok = await run.send({ to: contact.email, locale: contact.locale, onceKey: `review-invite/${gift.userId}` });
+    const ok = await run.send({ to: contact.email, locale: contact.locale, name: contact.name, referenceId, onceKey: `review-invite/${gift.userId}` });
     if (ok) sent += 1;
     else {
       failed += 1;
@@ -140,14 +149,22 @@ export function supabaseReviewInviteStore(admin: Db): ReviewInviteStore {
       if (error) throw new Error(`monthly ideas query failed: ${error.message}`);
       return new Set((data ?? []).map((r) => r.user_id));
     },
+    async bought(userIds) {
+      // Oldest first, so the map ends on each account's latest paid purchase.
+      const { data, error } = await admin.from("purchases").select("id, user_id").in("user_id", userIds).eq("status", "paid").order("created_at", { ascending: true });
+      if (error) throw new Error(`purchases query failed: ${error.message}`);
+      const byUser = new Map<string, string>();
+      for (const r of data ?? []) if (r.user_id) byUser.set(r.user_id, r.id);
+      return byUser;
+    },
     async asked(userIds) {
       const { data, error } = await admin.from("review_invites").select("user_id").in("user_id", userIds);
       if (error) throw new Error(`review invites query failed: ${error.message}`);
       return new Set((data ?? []).map((r) => r.user_id));
     },
     async contact(userId) {
-      const { data } = await admin.from("profiles").select("email, locale").eq("id", userId).maybeSingle();
-      return data?.email ? { email: data.email, locale: data.locale === "es" ? "es" : "en" } : null;
+      const { data } = await admin.from("profiles").select("email, locale, name").eq("id", userId).maybeSingle();
+      return data?.email ? { email: data.email, locale: data.locale === "es" ? "es" : "en", name: data.name?.trim() || null } : null;
     },
     optedOut: async (email) => optedOut(admin, await emailKey(email)),
     async claim(userId, giftId) {

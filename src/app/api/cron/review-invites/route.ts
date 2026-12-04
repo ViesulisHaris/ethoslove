@@ -17,8 +17,9 @@ const SEND_GAP_MS = 500;
 const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 /**
- * Every hour at :50: one email, once per account ever, asking for a review on Trustpilot a day after
- * a gift went out (lib/lifecycle/review-invite.ts). Switched off unless REVIEW_INVITE_EMAILS=on: then
+ * Every hour at :50: a day after a buyer's gift went out, Trustpilot is told about them, once per
+ * account ever, and sends its own invitation to review Ethos (lib/lifecycle/review-invite.ts).
+ * Switched off unless REVIEW_INVITE_EMAILS=on and TRUSTPILOT_AFS_EMAIL is set (review-flag.ts): then
  * it reads nothing and sends nothing. Without migration 0028 it answers `skipped: "no_table"`.
  */
 export async function GET(request: NextRequest) {

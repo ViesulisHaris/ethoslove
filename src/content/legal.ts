@@ -26,11 +26,11 @@ export const LEGAL_ENTITY = {
 export const LEGAL_UPDATED = "2026-12-03";
 
 /**
- * The privacy policy's own date, so the terms don't move when only it changes: 1 Dec 2026, for the request for a review (REVIEW_LEGAL);
+ * The privacy policy's own date, so the terms don't move when only it changes: 4 Dec 2026, for the request for a review (REVIEW_LEGAL);
  * before that 27 Nov 2026, for the two unsent-gift emails (UNSENT_LEGAL); before that 25 Nov, for the
  * rooms entry in section 12. Never earlier than LEGAL_UPDATED (it holds the group cards' paragraphs too).
  */
-export const PRIVACY_UPDATED = "2026-12-03";
+export const PRIVACY_UPDATED = "2026-12-04";
 
 /**
  * The box every buyer ticks on Stripe's checkout page, word for word without its link. Terms s.9
@@ -1184,7 +1184,7 @@ function withUnsent(doc: LegalDoc, locale: GiftLocale, on: UnsentLegal): LegalDo
 }
 
 /**
- * What the privacy policy says about the email that asks for a review on Trustpilot
+ * What the privacy policy says about the request for a review that Trustpilot sends for us
  * (lib/lifecycle/review-invite.ts). It ships switched off (REVIEW_INVITE_EMAILS, lib/lifecycle/review-flag.ts),
  * and a document must not describe an email nobody gets: like the unsent-gift emails', these changes
  * are part of the policy only while the switch is on (the privacy page asks legalDocs for them). Off,
@@ -1195,20 +1195,22 @@ function withUnsent(doc: LegalDoc, locale: GiftLocale, on: UnsentLegal): LegalDo
  */
 export const REVIEW_LEGAL: Record<GiftLocale, LetterEdit[]> = {
   en: [
-    { section: 1, paragraphBefore: "Offer emails: ", text: "The request for a review: a day after a gift of yours goes out (for a gift you scheduled, the day it opens), we email you once to ask for a review of Ethos on Trustpilot, an independent review site. It is one email for each account, ever, and we send it only if we told you on the screen you sent a gift from that we email you after a gift (or you ticked a box saying so), and you haven't turned those emails off. The email is the same for everyone: it names nobody and nothing from the gift. We keep that we asked you, when, and which gift it followed, until you delete your account, so that we never ask twice. We don't give Trustpilot your address: the email only links to Trustpilot's page, and a review you write there is under Trustpilot's own privacy policy. It has an unsubscribe link (your mail app may also show its own unsubscribe button); if you use it, we keep a one-way hash of your address (not the address itself) on the list we check before sending, the same one as for the checkout reminder, and send no more of them." },
+    { section: 1, paragraphBefore: "Offer emails: ", text: "The request for a review: a day after a gift of yours goes out (for a gift you scheduled, the day it opens), if you have bought something from us, we ask Trustpilot, an independent review site, to email you once to ask for a review of Ethos. For that we give Trustpilot your email address, the name on your account if it has one, the language of your account and the reference of your purchase, and nothing from the gift. Trustpilot sends the invitation for us and uses those details only for that; a review you write there is under Trustpilot's own privacy policy. It is one request for each account, ever, and we make it only if we told you on the screen you sent a gift from that we email you after a gift (or you ticked a box saying so), and you haven't turned those emails off or unsubscribed from our optional emails. Every buyer that is true of is asked, whatever their gift. We keep that we asked, when, and which gift it followed, until you delete your account, so that we never ask twice." },
     { section: 8, find: "send offer emails to our customers in the United States,", after: " ask you once for a review of Ethos a day after a gift of yours goes out," },
-    { section: 8, find: "and to offer emails at any time with the unsubscribe link in each one.", after: " The request for a review carries the same link." },
+    { section: 8, find: "and to offer emails at any time with the unsubscribe link in each one.", after: " Trustpilot's request for a review has its own unsubscribe link." },
+    { section: 9, find: "Mailchimp (sending our offer emails);", after: " Trustpilot (sending the request for a review);" },
     { section: 11, find: "Reminders: until you remove them or delete your account.", after: " The request for a review: that we asked, when, and after which gift, until you delete your account." },
     { section: 11, find: "for as long as we send the checkout reminder,", after: " the request for a review," },
-    { section: 13, find: "gift cards you bought,", after: " the request for a review we sent you," },
+    { section: 13, find: "gift cards you bought,", after: " the request for a review we made for you," },
   ],
   es: [
-    { section: 1, paragraphBefore: "Correos de ofertas: ", text: "La petición de una reseña: un día después de que salga un regalo tuyo (si lo programaste, el día en que se abre), te escribimos una vez para pedirte una reseña de Ethos en Trustpilot, un sitio de reseñas independiente. Es un solo correo por cuenta, una sola vez, y solo te lo enviamos si en la pantalla desde la que enviaste un regalo te dijimos que te escribimos después de un regalo (o marcaste una casilla que lo decía) y no has desactivado esos correos. El correo es igual para todos: no nombra a nadie ni incluye nada del regalo. Guardamos que te la pedimos, cuándo y después de qué regalo, hasta que eliminas tu cuenta, para no pedírtela nunca dos veces. No damos tu dirección a Trustpilot: el correo solo enlaza a la página de Trustpilot, y una reseña que escribas allí queda sujeta a la política de privacidad de Trustpilot. Incluye un enlace para darte de baja (puede que tu app de correo también muestre su propio botón para darte de baja); si lo usas, guardamos un hash unidireccional de tu dirección (no la dirección) en la lista que consultamos antes de enviar, la misma que para el aviso de un pago sin terminar, y no te enviamos más." },
+    { section: 1, paragraphBefore: "Correos de ofertas: ", text: "La petición de una reseña: un día después de que salga un regalo tuyo (si lo programaste, el día en que se abre), si nos has comprado algo, pedimos a Trustpilot, un sitio de reseñas independiente, que te escriba una vez para pedirte una reseña de Ethos. Para eso damos a Trustpilot tu dirección de correo, el nombre de tu cuenta si lo tiene, el idioma de tu cuenta y la referencia de tu compra, y nada del regalo. Trustpilot envía la invitación por encargo nuestro y solo usa esos datos para eso; una reseña que escribas allí queda sujeta a la política de privacidad de Trustpilot. Es una sola petición por cuenta, una sola vez, y solo la hacemos si en la pantalla desde la que enviaste un regalo te dijimos que te escribimos después de un regalo (o marcaste una casilla que lo decía) y no has desactivado esos correos ni te has dado de baja de nuestros correos opcionales. Se la pedimos a todas las personas que han comprado y cumplen eso, sea cual sea su regalo. Guardamos que te la pedimos, cuándo y después de qué regalo, hasta que eliminas tu cuenta, para no pedírtela nunca dos veces." },
     { section: 8, find: "enviar correos de ofertas a nuestros clientes en Estados Unidos", after: ", pedirte una vez una reseña de Ethos un día después de que salga un regalo tuyo" },
-    { section: 8, find: "y a los correos de ofertas en cualquier momento con el enlace para darte de baja de cada uno.", after: " La petición de una reseña trae el mismo enlace." },
+    { section: 8, find: "y a los correos de ofertas en cualquier momento con el enlace para darte de baja de cada uno.", after: " La petición de una reseña de Trustpilot trae su propio enlace para darte de baja." },
+    { section: 9, find: "Mailchimp (envío de nuestros correos de ofertas);", after: " Trustpilot (envío de la petición de una reseña);" },
     { section: 11, find: "Recordatorios: hasta que los quitas o eliminas tu cuenta.", after: " La petición de una reseña: que te la pedimos, cuándo y después de qué regalo, hasta que eliminas tu cuenta." },
     { section: 11, find: "mientras enviemos avisos de pagos sin terminar,", after: " la petición de una reseña," },
-    { section: 13, find: "tarjetas regalo que has comprado,", after: " la petición de una reseña que te enviamos," },
+    { section: 13, find: "tarjetas regalo que has comprado,", after: " la petición de una reseña que hicimos por ti," },
   ],
 };
 
@@ -1217,7 +1219,7 @@ function withReview(doc: LegalDoc, locale: GiftLocale): LegalDoc {
   const sections = doc.sections.map((sec) => ({ ...sec, paragraphs: [...sec.paragraphs] }));
   for (const edit of REVIEW_LEGAL[locale]) {
     const section = sections.find((sec) => sec.heading.startsWith(`${edit.section}. `));
-    if (!section) throw new Error(`review invite: no section ${edit.section} in the ${locale} privacy policy`);
+    if (!section) throw new Error(`review request: no section ${edit.section} in the ${locale} privacy policy`);
     const where = (needle: string) => {
       const i = section.paragraphs.findIndex((p) => p.includes(needle));
       if (i < 0) throw new Error(`review invite: “${needle}” not found in ${locale} privacy ${edit.section}`);
