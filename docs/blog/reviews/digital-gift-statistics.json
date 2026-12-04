@@ -1,0 +1,173 @@
+{
+  "slug": "digital-gift-statistics",
+  "keyword": "digital gift statistics",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 8, "usable": 9, "trust": 7 },
+          "overall": 7,
+          "dealbreakers": ["Percentages were given without saying what they were a share of."],
+          "summary": "The numbers answer the search and each comes with something to do, but several shares had no stated base, so a reader could not tell whether 57% meant all gifts or opened gifts."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 6, "voice": 9, "spanish": 10 },
+          "overall": 6,
+          "dealbreakers": [
+            "Percentages mixed bases: some counted all gifts, some only opened gifts, some only older gifts.",
+            "The post treated the viewer code as a device. It is made from the connection, browser, gift and UTC date, so it changes every day and the post cannot say who came back."
+          ],
+          "summary": "Checked the figures against the count and the code. The come-back claims said the receiver reread the gift, which the data cannot show; newer gifts had no time to be reopened and since 20 November a signed-in sender's own view is not recorded. Statcounter and the 2022 study checked and correct. English-only post, Spanish not applicable."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 9, "search": 7 },
+          "overall": 7,
+          "dealbreakers": ["Headline figures in the title area and lead had no base."],
+          "summary": "Pages ranking for the search give gift-card market sizes or vendor ecard open rates with no method; this is the only counted behaviour. Lead ran long and the snippet figures needed their base; 'ecard' was missing for the variant search."
+        }
+      ],
+      "applied": [
+        "Recounted on older gifts: opening and reaction figures on gifts at least 30 days old (13,311), come-back figures on gifts at least 60 days old (8,333)",
+        "Every percentage now names its base; added a paragraph under the table saying which group each figure uses",
+        "Rewrote the come-back section: 'we cannot tell who came back'",
+        "Rewrote 'How we counted' with the sender and receiver rule, why older gifts only, and the limits",
+        "Trimmed the lead; added an ecard open-rate question to the FAQ"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 9, "usable": 9, "trust": 8 },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Bases are now stated in the body. The lead and takeaways still let the 41% read as a share of all gifts, and the Birthday Cinema claim needed a caveat about its small number."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 8, "voice": 10, "spanish": 10 },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Recounted figures match the data. Remaining: the 77% errs high because a sender on another connection counts as a second person, and the post did not say so; the Birthday Cinema comparison needed its minimum of 60 opened gifts stated."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 9 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Clearly better than what ranks. The description still gave the 77% with no base."
+        }
+      ],
+      "applied": [
+        "Said the 77% is probably a little high and why; said a gift opened by two people on one phone is undercounted",
+        "Birthday Cinema: 127 gifts, 'a hint, not a law', compared only among templates with at least 60 opened gifts",
+        "Lead and takeaways carry the bases"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 10, "usable": 10, "trust": 9 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One trust point left: the post did not say Birthday Cinema is a paid gift, which may explain why it is reopened more; the description's 77% still lacked its base."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 9, "voice": 10, "spanish": 10 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All figures match. The template card said 'reopened more than any other gift' without the 60-gift qualifier the paragraph carries."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 9 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Description needed the base for the 77%; the lead's 41% should be tied to opened gifts at least 60 days old; 'ecard' belongs in a heading."
+        }
+      ],
+      "applied": [
+        "Description gives the 77% its base",
+        "Lead gives the 41% its own sentence with the 60-day base",
+        "'Birthday Cinema is a paid gift, and people who pay may simply care more'",
+        "Card note carries the 60-gift qualifier",
+        "Table rows say 'opened gifts'; added the 27-minute row; a sentence on which figures use the full 19,154; the same-day sentence in the method notes",
+        "Heading now 'How fast a digital gift or ecard gets opened'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 10, "usable": 10, "trust": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 3's fixes are made and nothing has to change. Polish: 'at least 30 days old' in the description, the 77% base stated twice in three sentences, 'by 4 November' instead of 'before'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 9, "voice": 10, "spanish": 10 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every figure matches the count and the code facts hold (viewer code, view dedupe, own-view skip, Birthday Cinema is premium). One claim said more than the count proves: 'the daily change of code accounts for little of that'. 78% same-day only caps the effect at the other 22%."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search with counted behaviour, bases and method. Polish: 'at least' in the description; the 60-day base in the second takeaway."
+        }
+      ],
+      "applied": [
+        "'The daily change of code cannot explain most of it ... the same calendar day as the first (in universal time)'",
+        "Description: '77% of those at least 30 days old'",
+        "Second takeaway: '41% of opened gifts at least 60 days old'",
+        "Base paragraph states the 77% base once",
+        "'gifts sent by 4 November'",
+        "Card note: 'any other kind of gift with at least 60 opened'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 5,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 10, "usable": 10, "trust": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All changes are in and read well. The lead answers the search with real counts and dates, says early there are no market-size figures, and each figure comes with something to do. The product appears honestly. Nothing must change."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 10, "voice": 10, "spanish": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-4 fixes are in and match the count. On a full re-read no figure says more than the count proves: every share names its base, the come-back figures are tied to the 60-day gifts, and the sender and receiver limits are stated where the 77% is explained. Non-blocking note: the FAQ's 'three quarters of those reactions' uses the share of all 5,718 reactions; the body states that base. English-only post, Spanish not applicable."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search giving counted behaviour of personal digital gifts with a base on every figure, a method, limits and a citation line. Title about 54 characters with the keyword and year, description about 147. No new web search this round; the comparison rests on round 1's results. Nothing must change."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

@@ -163,7 +163,16 @@ Create `src/content/blog/posts/<slug>.ts` (one `export const post: BlogPost`) an
     matching `/gifts/for-<who>` page (boyfriend, girlfriend, husband, wife, best-friend, mom, dad)
     when the post is about one of them. `/gifts` is the page meant to be found for "digital gift".
   - When an older post is relevant, link to it.
-  - Up to three external links, https only, to sources you actually read.
+  - Two or three external links, https only, to sources you actually read, on at least two
+    different sites (the owner, 4 Dec 2026: 64 of 98 posts linked to nothing outside the site, and
+    a page that shows where its facts come from is trusted more by readers, Google and the AI
+    answers). A source is where a custom, a number, a quote, a rule of etiquette or a piece of
+    advice comes from: a study, a dictionary, a museum or archive, a named expert, a reference
+    work. State the fact in the sentence and link the words that name the source. Never a
+    competitor's sales page, a content farm, or a link added only to have one: if the post has no
+    fact worth a source yet, find one that makes the post better (where the custom began, what a
+    study found, how the word is defined) and write it in. The test refuses a post published
+    from 6 Dec 2026 with fewer than two.
   - Site paths never carry `/es`: the link adds the language.
 - **Images**: the template posters are the images (the header and each template block). Add a
   screenshot only if it shows something the poster doesn't: save it as

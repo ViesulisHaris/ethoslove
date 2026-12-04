@@ -1256,7 +1256,11 @@
     "seeIt": "Ver la plantilla",
     "templateFree": "Plantilla gratis",
     "templatePremium": "Plantilla premium",
-    "englishOnly": "De momento, esta guía solo está en inglés."
+    "englishOnly": "De momento, esta guía solo está en inglés.",
+    "by": "Por {name}",
+    "writtenBy": "Escrito por",
+    "authorBio": "Haralds es cofundador de Ethos. Crea los regalos de este sitio y cuida sus guías.",
+    "authorMore": "Sobre Ethos"
   },
   "pricing": {
     "eyebrow": "Precios",

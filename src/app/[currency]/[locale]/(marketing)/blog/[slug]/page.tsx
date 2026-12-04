@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { SITE } from "@/config/site";
 import { BLOG_POSTS, getPost, postContent, postLocales, postModified, relatedPosts } from "@/content/blog";
 import { plainText, postSections, readingMinutes } from "@/content/blog/text";
-import { blogPostingNode, breadcrumbNode, faqNode, localizedUrl, ogImageUrl, organizationNode, pageMetadata } from "@/lib/seo";
+import { BLOG_AUTHOR, authorNode, blogPostingNode, breadcrumbNode, faqNode, localizedUrl, ogImageUrl, organizationNode, pageMetadata } from "@/lib/seo";
 import { getManifest } from "@/templates/manifests";
 import { chargedCurrency } from "@/lib/pricing/products";
 import { JsonLd } from "@/components/shared/json-ld";
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Omit<PageProps<"/[currency]/[
     description: content.description,
     image: ogImageUrl(translated ? locale : "en", post.templates[0]),
     locales: postLocales(post),
-    article: { publishedTime: post.published, modifiedTime: postModified(post) },
+    article: { publishedTime: post.published, modifiedTime: postModified(post), authors: [BLOG_AUTHOR] },
   });
   return translated ? meta : { ...meta, robots: { index: false, follow: true } };
 }
@@ -58,6 +58,7 @@ export default async function BlogPostPage({ params }: PageProps<"/[currency]/[l
       <JsonLd
         nodes={[
           organizationNode(),
+          authorNode(contentLocale),
           blogPostingNode({
             locale: contentLocale,
             path,
@@ -86,6 +87,10 @@ export default async function BlogPostPage({ params }: PageProps<"/[currency]/[l
                 {t("blog.eyebrow")}
               </Link>
               <span aria-hidden="true">{" · "}</span>
+              <Link href="/about" rel="author" className="whitespace-nowrap hover:text-ink">
+                {t("blog.by", { name: BLOG_AUTHOR })}
+              </Link>
+              <span aria-hidden="true">{" · "}</span>
               <time dateTime={post.published} className="whitespace-nowrap">
                 {format.dateTime(new Date(`${post.published}T12:00:00Z`), { dateStyle: "long" })}
               </time>
@@ -170,6 +175,20 @@ export default async function BlogPostPage({ params }: PageProps<"/[currency]/[l
                 ))}
               </div>
             </section>
+
+            {/* Who stands behind the post: a name and what he does here, linked to the page about us. */}
+            <aside className="mt-12 rounded-[26px] border border-line bg-card px-6 py-6 sm:px-8" aria-labelledby="author">
+              <p id="author" className="text-eyebrow text-ink-soft">
+                {t("blog.writtenBy")}
+              </p>
+              <p className="mt-2 text-lg font-medium text-ink">{BLOG_AUTHOR}</p>
+              <p className="mt-1.5 leading-relaxed text-ink-soft">
+                {t("blog.authorBio")}{" "}
+                <Link href="/about" className="underline underline-offset-4 hover:text-ink">
+                  {t("blog.authorMore")}
+                </Link>
+              </p>
+            </aside>
           </div>
         </div>
       </article>

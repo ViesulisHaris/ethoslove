@@ -109,6 +109,11 @@ function checkContent(post: BlogPost, locale: "en" | "es", c: BlogContent) {
   const links = texts.flatMap(linksIn);
   const internal = new Set(links.filter((l) => l.startsWith("/")).map((l) => l.split(/[?#]/)[0]));
   expect(internal.size, `${label} links to fewer than three pages on the site`).toBeGreaterThanOrEqual(3);
+  // A post shows where its facts come from (PLAYBOOK.md, Links). Older posts get theirs through the SEO backlog.
+  if (post.published >= "2026-12-06") {
+    const outside = new Set(links.filter((l) => l.startsWith("https://")).map((l) => new URL(l).host));
+    expect(outside.size, `${label} links to fewer than two outside sources`).toBeGreaterThanOrEqual(2);
+  }
   for (const href of links) {
     expect(href.startsWith("/") || href.startsWith("https://"), `${label}: ${href} is neither a site path nor https`).toBe(true);
     expect(/^\/(en|es)(\/|$)/.test(href), `${label}: ${href} carries a locale; the Link adds it`).toBe(false);

@@ -1256,7 +1256,11 @@
     "seeIt": "See the template",
     "templateFree": "Free template",
     "templatePremium": "Premium template",
-    "englishOnly": "This guide is only in English for now."
+    "englishOnly": "This guide is only in English for now.",
+    "by": "By {name}",
+    "writtenBy": "Written by",
+    "authorBio": "Haralds is a co-founder of Ethos. He builds the gifts on this site and looks after its guides.",
+    "authorMore": "About Ethos"
   },
   "pricing": {
     "eyebrow": "Pricing",

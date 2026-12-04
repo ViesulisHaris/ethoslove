@@ -52,7 +52,7 @@ export function pageMetadata({
   /** The locales the page exists in, when not all of them (a blog post not yet in Spanish). */
   locales?: readonly string[];
   /** An article's dates; they also make the share card an article rather than a website. */
-  article?: { publishedTime: string; modifiedTime: string };
+  article?: { publishedTime: string; modifiedTime: string; authors?: string[] };
 }): Metadata {
   // Search results show about seventy characters of a title; past that, the brand is what goes.
   const branded = `${title} · ${SITE.name}`;
@@ -97,6 +97,9 @@ export function jsonLd(nodes: Node[]): string {
 }
 
 const ORGANIZATION_ID = `${SITE.url}/#organization`;
+/** Who signs the blog: a named person, which readers and search engines both trust more than a logo. */
+export const BLOG_AUTHOR = "Haralds L.";
+const AUTHOR_ID = `${SITE.url}/#haralds`;
 /** The site's address as a name: how people who have seen tryethos.io ask for it. */
 const TRYETHOS = "Tryethos";
 const price = (minor: number) => (minor / 100).toFixed(2);
@@ -143,6 +146,18 @@ export function organizationNode(): Node {
     email: BRAND.supportEmail,
     sameAs: Object.values(BRAND.socials),
     hasMerchantReturnPolicy: NO_RETURNS,
+  };
+}
+
+/** The blog's author, tied to the company he co-founded. His page is /about. */
+export function authorNode(locale: string): Node {
+  return {
+    "@type": "Person",
+    "@id": AUTHOR_ID,
+    name: BLOG_AUTHOR,
+    jobTitle: "Co-founder",
+    worksFor: { "@id": ORGANIZATION_ID },
+    url: localizedUrl(locale, "/about"),
   };
 }
 
@@ -282,7 +297,7 @@ export function blogPostingNode({
     datePublished: published,
     dateModified: modified,
     image: image.startsWith("http") ? image : `${SITE.url}${image}`,
-    author: { "@id": ORGANIZATION_ID },
+    author: { "@id": AUTHOR_ID },
     publisher: { "@id": ORGANIZATION_ID },
     isPartOf: { "@id": `${localizedUrl(locale, "/blog")}#blog` },
   };

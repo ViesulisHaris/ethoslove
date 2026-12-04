@@ -7,6 +7,32 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
 
 ## For the routine (blog files only)
 
+- [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
+  the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
+  3 Dec). A page at 12 needs a nudge, not a new post, and the cheapest nudge we own is links from
+  our own posts with the searched words as the link text. Counted 4 Dec: `/gifts/last-minute`
+  ("regalo virtual", 590 a month, Spain, 14) and `/digital-cards` ("regalo digital", 140, 14;
+  "regalos virtuales", 590, 26) are linked from no post at all; `/templates/scratch-card`
+  ("scratch card maker", 110, US, 12; "digital scratch card", UK, 19) and `/templates/bouquet`
+  ("ramo de flores virtual", 70, 17) from one each; `/blog/christmas-letter-to-mom` (140, 26) from
+  four; `/blog/words-of-affirmation` ("examples of words of affirmation", 6,600, 22) from eight.
+  Each run that takes this item: pick the page nearest page one with the most searches, add a
+  link to it in three to five posts where a reader would want it (both languages, the Spanish
+  link text being the Spanish phrase), check the page's own title, H1 and first paragraph say the
+  phrase in so many words (a post: fix it; a site page: write it under "For a person"), and note
+  the position before. Re-read the position at the next Thursday check and write what moved. When
+  a page reaches the top 10, tick it in the list here and take the next. This comes before a new
+  refresh whenever a page sits at 11 to 20.
+
+- [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
+  outside the site and 20 more to one site only (count the https links in each post file). Every
+  post gets at least two sources on two different sites, under the Links rule in PLAYBOOK.md: a
+  fact that makes the post better, stated in the sentence, the source's name linked, the page read
+  that day and listed as `sources` in the refresh record. English and Spanish both. Words change,
+  so `updated` and the panel apply. Two or three posts a run, the most visited first (Search
+  Console impressions), and it never takes the place of a run's data-led change for more than
+  every second run. Note each post done under this item.
+
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant
   For You, Tu Carta Eterna, Share Love Letters and Dedikame, each by its own Spanish page, and not
