@@ -164,6 +164,8 @@ export async function generateMetadata({
       other: {
         // Pinterest's claim of tryethos.io for @tryethosgifts; the code is public by design.
         "p:domain_verify": "365627a4783c20f4c4ea4821ce074e28",
+        // Trustpilot's claim of tryethos.io for the Ethos business profile (4 Dec 2026); public by design too.
+        "trustpilot-one-time-domain-verification-id": "31eb6144-936b-4f17-91b0-681521793593",
         ...(env.bingSiteVerification ? { "msvalidate.01": env.bingSiteVerification } : {}),
       },
     },
