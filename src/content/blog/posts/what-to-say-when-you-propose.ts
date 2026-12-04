@@ -173,7 +173,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Want it to feel original? That comes from what you say more than the setting, but a few ways work well: where you first met, the last card of a scratch card, or the film you always watch, paused at the scene you both know by heart. Our [Christmas proposal ideas](/blog/christmas-proposal-ideas) cover more places and timing, and the [wedding](/occasions/wedding) page has more for what comes next.",
+          text: "Want it to feel original? That comes from what you say more than the setting, but a few ways work well: where you first met, the last card of a [scratch card](/templates/scratch-card), or the film you always watch, paused at the scene you both know by heart. Our [Christmas proposal ideas](/blog/christmas-proposal-ideas) cover more places and timing, and the [wedding](/occasions/wedding) page has more for what comes next.",
         },
       ],
       faq: [
@@ -387,7 +387,7 @@ export const post: BlogPost = {
         },
         {
           q: "¿Cómo pedir matrimonio de una forma original?",
-          a: "Lo original no es el decorado, es lo que dices: un sitio que significa algo para los dos y una frase que nadie más podría decir. Algunas formas que funcionan: en el sitio donde os conocisteis, con la pregunta en la última tarjeta de un rasca y gana, o pausando la película que siempre veis en la escena que os sabéis de memoria. Si estáis lejos, también funciona una videollamada con algo que se abra mientras hablas. Para más ideas de sitio y momento, mira nuestras [ideas para pedir matrimonio en Navidad](/blog/christmas-proposal-ideas). Las palabras se mantienen: su nombre, por qué aquí (o por qué ahora), qué tienes claro y la pregunta.",
+          a: "Lo original no es el decorado, es lo que dices: un sitio que significa algo para los dos y una frase que nadie más podría decir. Algunas formas que funcionan: en el sitio donde os conocisteis, con la pregunta en la última tarjeta de un [rasca y gana](/templates/scratch-card), o pausando la película que siempre veis en la escena que os sabéis de memoria. Si estáis lejos, también funciona una videollamada con algo que se abra mientras hablas. Para más ideas de sitio y momento, mira nuestras [ideas para pedir matrimonio en Navidad](/blog/christmas-proposal-ideas). Las palabras se mantienen: su nombre, por qué aquí (o por qué ahora), qué tienes claro y la pregunta.",
         },
       ],
     },

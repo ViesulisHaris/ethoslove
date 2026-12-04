@@ -3,6 +3,41 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-04: /templates/scratch-card linked from three posts with the searched words ("digital scratch card", "rasca y gana digital")
+- **Page:** /templates/scratch-card, from /blog/scratch-card-ideas, /blog/what-to-say-when-you-propose and
+  /blog/pregnancy-announcement-to-husband (both languages)
+- **Why:** Second run of a Friday (no weekly job; ranks from 3 Dec). The first open backlog item, the owner's of today
+  ("push the pages that sit just off page one"), says to pick the page nearest page one with the most searches and link
+  it from our posts with the searched words. Search Console (28 days to 2 Dec, brand left out) shows the scratch-card
+  template most of the candidates: 1,009 impressions, 3 clicks, at 15 to 21 ("digital scratch cards" 170 at 17.5,
+  "digital scratch card" 123 at 19.3, "scratch cards builder" 99 at 15.2, "digital scratch card maker" 97 at 17.7,
+  "scratch card maker" 46 at 16.0; Spain "rasca y gana personalizados online" 22 at 11.8). The 3 Dec rank check has it
+  at 12 for "scratch card maker" (US, 110 a month) and 19 for "digital scratch card" (UK). Only one post linked it in
+  its text (the-5-love-languages, as "Scratch Card"). Against it: /gifts/last-minute has "regalo virtual" (590, Spain)
+  at 14 but only 9 impressions in Search Console; it is next.
+- **What changed:** Three in-text links to /templates/scratch-card on words already there: the scratch-card-ideas FAQ
+  on sending one far away ("digital scratch card" / "rasca y gana digital"), what-to-say-when-you-propose's original-ways
+  paragraph and Spanish FAQ ("scratch card" / "rasca y gana"), and pregnancy-announcement-to-husband's unique-way FAQ
+  ("scratch cards" / "rasca y gana"). No words changed, so no `updated`. The template page's title already says
+  "Digital Scratch Card Maker" (Spanish "Rasca y gana digital personalizado"): nothing for a person.
+- **Panel:** links only, no panel. Tests, lint, type check and build pass; the built pages carry the links in both
+  languages.
+- **Checks due today:** Search Console, the 14 days before each change against 19 Nov to 2 Dec (page totals; most
+  searches are too rare to show by query):
+  - christmas-letter-to-boyfriend (17 Nov): Spanish 40 impressions at 5.7 → 48 at 6.3 with 1 click; English 1 → 21 at
+    6.8. In season and growing, but "christmas love letter" and "christmas letter to boyfriend" are still outside the
+    top 30 (3 Dec). Next: links to it from the other Christmas posts with "Christmas love letter" as the words.
+  - 6-month-anniversary-ideas (17 Nov): Spanish 70 at 6.4 → 205 at 5.7 (1 click, 2 before); English 7 → 4. The Spanish
+    page nearly tripled; "6 month anniversary gift" did not show. Its click rate is the thing to fix next.
+  - how-to-apologize-to-your-boyfriend (16 Nov): Spanish 115 at 34.6 → 11 at 8.9; English 23 → 6. Fewer and better
+    placed: the deep, loose matches ("cómo disculparse con tu novio" at 60 to 75) went, and "pedir perdón a mi novio"
+    did not reach page one. Not worked yet; worth a fresh look at the Spanish phrases in the new year.
+  - how-to-write-a-love-letter (16 Nov): 7 impressions → 2. Not worked: "how to write a love letter" (4,400, KD 1)
+    still isn't in the top 30. It needs links: a candidate for the item above once the site pages are done.
+- **Cost:** $0.00 (Search Console and the balance only); balance $29.35
+- **Check on:** 2026-12-18 whether /templates/scratch-card moves from 15 to 20 into the top 10 for "digital scratch card",
+  "digital scratch cards" and "scratch card maker" (Search Console, and the Thursday rank check of 10 Dec)
+
 ## 2026-12-04: christmas-letter-to-mom, Spanish side aimed at "carta de navidad para mi mamá"; mamá in the title, headings and two People also ask FAQs
 - **Page:** /es/blog/christmas-letter-to-mom (and /blog, for one FAQ question)
 - **Why:** First run of a Friday (no weekly job; the ranks are from 3 Dec). The first open backlog item, the Spanish side

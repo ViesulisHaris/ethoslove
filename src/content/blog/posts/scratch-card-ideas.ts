@@ -189,7 +189,7 @@ export const post: BlogPost = {
         },
         {
           q: "Can I send a scratch card to someone far away?",
-          a: "Yes. A digital scratch card arrives as a link and they scratch it on their phone with a finger. Be on a video call while they do, so you see the last card land.",
+          a: "Yes. A [digital scratch card](/templates/scratch-card) arrives as a link and they scratch it on their phone with a finger. Be on a video call while they do, so you see the last card land.",
         },
         {
           q: "What can I use instead of a coin to scratch off a card?",
@@ -379,7 +379,7 @@ export const post: BlogPost = {
         },
         {
           q: "¿Puedo mandarle un rasca y gana a alguien que está lejos?",
-          a: "Sí. Un rasca y gana digital llega como un enlace y lo rasca en el móvil con el dedo. Estate en videollamada mientras lo hace, para verle la cara con la última tarjeta.",
+          a: "Sí. Un [rasca y gana digital](/templates/scratch-card) llega como un enlace y lo rasca en el móvil con el dedo. Estate en videollamada mientras lo hace, para verle la cara con la última tarjeta.",
         },
         {
           q: "¿Con qué se puede rascar un rasca y gana si no tengo una moneda?",
