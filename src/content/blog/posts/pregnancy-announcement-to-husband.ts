@@ -154,7 +154,7 @@ export const post: BlogPost = {
         },
         {
           q: "How do I announce my pregnancy to my husband in a unique way?",
-          a: "Use something only the two of you share: add a \"Baby\" profile to your streaming account, slip diapers or nappies into his grocery list, or make a set of scratch cards with your own photos that build up to \"You're going to be a dad\" on the last one. A reveal built from your life together feels more personal than anything copied from a list.",
+          a: "Use something only the two of you share: add a \"Baby\" profile to your streaming account, slip diapers or nappies into his grocery list, or make a set of [scratch cards](/templates/scratch-card) with your own photos that build up to \"You're going to be a dad\" on the last one. A reveal built from your life together feels more personal than anything copied from a list.",
         },
         {
           q: "What if my husband doesn't react the way I hoped?",
@@ -314,7 +314,7 @@ export const post: BlogPost = {
         },
         {
           q: "¿Cómo darle la noticia del embarazo a mi marido de forma original?",
-          a: "Usa algo que solo compartís vosotros: añade un perfil «Bebé» a vuestra plataforma de series, cuela «pañales» en su lista de la compra o haz unas tarjetas de rasca y gana con vuestras fotos que vayan subiendo hasta «Vas a ser papá» en la última. Una sorpresa hecha con vuestra vida juntos es más personal que cualquier idea copiada de una lista.",
+          a: "Usa algo que solo compartís vosotros: añade un perfil «Bebé» a vuestra plataforma de series, cuela «pañales» en su lista de la compra o haz unas tarjetas de [rasca y gana](/templates/scratch-card) con vuestras fotos que vayan subiendo hasta «Vas a ser papá» en la última. Una sorpresa hecha con vuestra vida juntos es más personal que cualquier idea copiada de una lista.",
         },
         {
           q: "¿Y si mi marido no reacciona como esperaba?",

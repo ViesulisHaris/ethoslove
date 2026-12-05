@@ -23,6 +23,18 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
   the position before. Re-read the position at the next Thursday check and write what moved. When
   a page reaches the top 10, tick it in the list here and take the next. This comes before a new
   refresh whenever a page sits at 11 to 20.
+  - 2026-12-04 (second run): `/templates/scratch-card` first, the page Search Console shows most
+    (1,009 impressions in 28 days to 2 Dec, brand left out, at 15 to 21: "digital scratch cards"
+    170 at 17.5, "digital scratch card" 123 at 19.3, "scratch cards builder" 99 at 15.2, "digital
+    scratch card maker" 97 at 17.7, "scratch card maker" 46 at 16.0; Spain "rasca y gana
+    personalizados online" 22 at 11.8). Rank check 3 Dec: "scratch card maker" US 12, "digital
+    scratch card" UK 19. Linked from scratch-card-ideas ("digital scratch card" / "rasca y gana
+    digital"), what-to-say-when-you-propose ("scratch card" / "rasca y gana") and
+    pregnancy-announcement-to-husband ("scratch cards" / "rasca y gana"). The page's title already
+    says "Digital Scratch Card Maker" and the Spanish "Rasca y gana digital personalizado", so
+    nothing for a person. how-to-ask-her-to-be-your-girlfriend's "**A scratch card**" is bold, and
+    the post text can't hold a link inside bold: left out. Next run on this item:
+    `/gifts/last-minute` ("regalo virtual", 590, Spain, 14), then `/digital-cards`.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
