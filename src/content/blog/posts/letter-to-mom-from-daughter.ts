@@ -140,7 +140,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Keep the letters together in one box or one folder. After a few years they become the story of everything she'd have wanted to know.",
+          text: "Keep the letters together in one box or one folder. After a few years they become the story of everything she'd have wanted to know. On her birthday, our [happy heavenly birthday messages](/blog/happy-heavenly-birthday) have shorter lines to post or say at the grave.",
         },
         { type: "h2", text: "If you're the mother: a letter to your daughter" },
         {
@@ -336,7 +336,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Guarda las cartas juntas, en una caja o en una carpeta. Con los años acaban siendo la historia de todo lo que ella habría querido saber.",
+          text: "Guarda las cartas juntas, en una caja o en una carpeta. Con los años acaban siendo la historia de todo lo que ella habría querido saber. Para su cumpleaños, nuestros [mensajes de feliz cumpleaños hasta el cielo](/blog/happy-heavenly-birthday) tienen frases más cortas para publicar o decir ante su tumba.",
         },
         { type: "h2", text: "Si eres la madre: una carta para tu hija" },
         {
