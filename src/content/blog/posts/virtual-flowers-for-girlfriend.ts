@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "virtual-flowers-for-girlfriend",
   published: "2026-11-13",
-  updated: "2026-11-25",
+  updated: "2026-12-05",
   occasion: "just-because",
   templates: ["bouquet", "bloom"],
   content: {
@@ -11,7 +11,7 @@ export const post: BlogPost = {
       title: "Virtual flowers for your girlfriend that don't feel generic",
       description: "Virtual flowers for your girlfriend: how to find out her flower without asking, what each one says, how to build the bouquet, and short card lines.",
       keyword: "virtual flowers for girlfriend",
-      lead: "Virtual flowers for your girlfriend work when they look chosen for her, not grabbed from a list: her flower, in colours she'd wear, with a short card that only you could write. You build the bouquet online and she gets a link that opens on her phone, now or at a time you set. Here's how to find out which flower is hers without asking, what the common ones say, how to put a bouquet together, and lines for the card.",
+      lead: "Virtual flowers for your girlfriend work when they look chosen for her, not grabbed from a list: her flower, in colours she'd wear, with a short card that only you could write. You build the [digital bouquet](/templates/bouquet) online and she gets a link that opens on her phone, now or at a time you set. Here's how to find out which flower is hers without asking, what the common ones say, how to put a bouquet together, and lines for the card.",
       takeaways: [
         "Pick her flower first and its meaning second. Most people don't know the language of flowers; everyone knows what they like.",
         "One flower she loves, two or three that suit it, and something green is enough for a bouquet that looks deliberate.",
@@ -175,7 +175,7 @@ export const post: BlogPost = {
       title: "Flores virtuales para mi novia que no parezcan de catálogo",
       description: "Flores virtuales para tu novia: cómo saber cuál es su flor sin preguntar, qué dice cada una, cómo montar el ramo y frases cortas para la tarjeta.",
       keyword: "flores virtuales para mi novia",
-      lead: "Las flores virtuales para tu novia funcionan cuando se nota que las has elegido para ella y no sacado de una lista: su flor, en colores que ella llevaría, con una tarjeta corta que solo podrías escribir tú. Montas el ramo online y a ella le llega un enlace que se abre en su móvil, al momento o a la hora que elijas. Aquí tienes cómo averiguar cuál es su flor sin preguntar, qué dicen las más comunes, cómo montar el ramo y frases para la tarjeta.",
+      lead: "Las flores virtuales para tu novia funcionan cuando se nota que las has elegido para ella y no sacado de una lista: su flor, en colores que ella llevaría, con una tarjeta corta que solo podrías escribir tú. Montas el [ramo de flores virtual](/templates/bouquet) y a ella le llega un enlace que se abre en su móvil, al momento o a la hora que elijas. Aquí tienes cómo averiguar cuál es su flor sin preguntar, qué dicen las más comunes, cómo montar el ramo y frases para la tarjeta.",
       takeaways: [
         "Elige primero su flor y después su significado. Casi nadie conoce el lenguaje de las flores; todo el mundo sabe lo que le gusta.",
         "Una flor que le encante, dos o tres que le vayan bien y algo de verde bastan para un ramo que parezca pensado.",

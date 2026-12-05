@@ -3018,3 +3018,7 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-04T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-new-year-wishes |
 | 2026-12-04T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-new-year-wishes |
 | 2026-12-04T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-new-year-wishes |
+| 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
+| 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
+| 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
+| 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |

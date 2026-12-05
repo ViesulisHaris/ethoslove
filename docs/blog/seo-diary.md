@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-05: /templates/bouquet linked from three posts with the searched words ("digital bouquet", "ramo de flores virtual")
+- **Page:** /templates/bouquet, from /blog/virtual-flowers-for-girlfriend, /blog/long-distance-gifts-for-girlfriend and
+  /blog/digital-gift-websites-compared (both languages)
+- **Why:** First run of a Saturday (no weekly job; ranks from 3 Dec). The first open backlog item ("push the pages that
+  sit just off page one") named /gifts/last-minute next, but Search Console (28 days to 3 Dec, brand left out) gives
+  /es/gifts/last-minute only 9 impressions ("regalo virtual" 2 at 17.5), while the bouquet template is the page nearest
+  page one with real searches: /es/templates/bouquet 275 impressions, 15 clicks ("ramo de flores virtual" 79 at 10.2,
+  "flores virtual" 32 at 5.9, "flores digitales" 26 at 7.4, "crear ramo de flores online" 19 at 6.9) and
+  /templates/bouquet "digital bouquet" 34 at 10.6 (880 a month in the US, KD 0, 3,600 in February). Rank check 3 Dec:
+  "ramo de flores virtual" Spain 17. Only digital-bouquet-makers-compared linked it in its text; the rest only through
+  template cards.
+- **What changed:** virtual-flowers-for-girlfriend's lead ("You build the [digital bouquet] online" / "Montas el [ramo
+  de flores virtual]") and long-distance-gifts-for-girlfriend's flowers item ("A [digital bouquet] can't wilt…" / "Un
+  [ramo de flores virtual] no se marchita…"), both `updated` 2026-12-05; digital-gift-websites-compared's Ethos row links
+  its existing words ("bouquet built stem by stem" / "ramo que se monta flor a flor"), links only. The template page's
+  own title already says the phrase (checked 4 Dec under the same item): nothing for a person.
+- **Panel:** 10/10/10 after 1 round for both changed posts
+  (`docs/blog/reviews/refresh/virtual-flowers-for-girlfriend-2026-12-05.json`,
+  `docs/blog/reviews/refresh/long-distance-gifts-for-girlfriend-2026-12-05.json`). Tests, lint, type check and build
+  pass; the built pages carry the links in both languages.
+- **Checks due today:** Search Console, the 14 days before each 18 Nov change against 20 Nov to 3 Dec:
+  - scratch-card-ideas: 8 impressions at 12.9 → 34 at 12.1, no clicks; "scratch card ideas" 17 at 10.6, and the new
+    DIY phrases now show ("diy scratch card" 3 at 7.3, "how to make a scratch card" 4 at 18.3). Worked in reach; the rank
+    check has "scratch card ideas" US at 16 (3 Dec). Next: it now links /templates/scratch-card, so watch both together.
+  - how-to-make-a-digital-scrapbook: 6 impressions at 38.7 → 4 at 23.0. Better placed, still almost unseen: not worked.
+    It needs links from other posts with "digital scrapbook" as the words; a candidate for the backlog's first item.
+- **Cost:** $0.01 (four SERPs for the panel); balance $29.34
+- **Check on:** 2026-12-19 whether /templates/bouquet moves into the top 10 for "digital bouquet" and "ramo de flores
+  virtual" (Search Console, and the rank checks of 7 and 10 Dec)
+
 ## 2026-12-04: /templates/scratch-card linked from three posts with the searched words ("digital scratch card", "rasca y gana digital")
 - **Page:** /templates/scratch-card, from /blog/scratch-card-ideas, /blog/what-to-say-when-you-propose and
   /blog/pregnancy-announcement-to-husband (both languages)

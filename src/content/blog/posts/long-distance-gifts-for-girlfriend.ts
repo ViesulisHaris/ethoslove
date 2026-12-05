@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "long-distance-gifts-for-girlfriend",
   published: "2026-11-28",
+  updated: "2026-12-05",
   occasion: "long-distance",
   templates: ["halfway", "bouquet", "passport"],
   content: {
@@ -64,7 +65,7 @@ export const post: BlogPost = {
           type: "list",
           items: [
             "**A florist in her city.** Search for florists near her address, not a national site that passes the order on, and call or message them if you can. Ask for a delivery slot in her time zone and check she'll be home: flowers left outside a door in winter or summer don't last the afternoon.",
-            "**A bouquet on her phone.** It can't wilt, it arrives the minute you choose, and you pick every stem. Our post on [virtual flowers for your girlfriend](/blog/virtual-flowers-for-girlfriend) explains how they work and what to write on the card.",
+            "**A bouquet on her phone.** A [digital bouquet](/templates/bouquet) can't wilt, it arrives the minute you choose, and you pick every stem. Our post on [virtual flowers for your girlfriend](/blog/virtual-flowers-for-girlfriend) explains how they work and what to write on the card.",
           ],
         },
         { type: "h2", text: "Gifts by when she'll open them" },
@@ -226,7 +227,7 @@ export const post: BlogPost = {
           type: "list",
           items: [
             "**Una floristería de su ciudad.** Busca floristerías cerca de su dirección, no una web nacional que pasa el pedido a otra, y llama o escríbeles si puedes. Pide una franja de entrega en su zona horaria y comprueba que estará en casa: unas flores dejadas en la puerta en invierno o en verano no duran la tarde.",
-            "**Un ramo en su móvil.** No se marchita, llega en el minuto que elijas y tú escoges cada flor. Nuestro artículo sobre [flores virtuales para tu novia](/blog/virtual-flowers-for-girlfriend) explica cómo funcionan y qué escribir en la tarjeta.",
+            "**Un ramo en su móvil.** Un [ramo de flores virtual](/templates/bouquet) no se marchita, llega en el minuto que elijas y tú escoges cada flor. Nuestro artículo sobre [flores virtuales para tu novia](/blog/virtual-flowers-for-girlfriend) explica cómo funcionan y qué escribir en la tarjeta.",
           ],
         },
         { type: "h2", text: "Regalos según cuándo los abrirá" },
