@@ -1,0 +1,92 @@
+{
+  "slug": "happy-birthday-beautiful",
+  "keyword": "happy birthday beautiful",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the top lists of interchangeable wishes because it teaches the one move (follow the greeting with something only you would know), gives sendable lines for each relationship, and says who can and can't be called beautiful. Polish only: smoother wording in two sample lines."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The compliment study sentence pointed the feeling back at the givers and said 'awkward' where the source says the receiver's discomfort; credit Boothby and Bohns and drop 'studies at Cornell'. Spanish: 'Sopla' read as an order to the reader, 'algo verdad' was clumsy, 'orgulloso' assumed a male reader."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The PAA 'How do you say happy birthday beautiful?' and the 'happy birthday gorgeous' variant's 'Is it correct?' had no direct FAQ answer; three audience headings left out the searched phrase."
+        }
+      ],
+      "applied": [
+        "Compliment study sentence rewritten in both languages: Boothby and Bohns, the stranger's feelings, 'uncomfortable', no 'studies at Cornell'.",
+        "Spanish: 'Ella sopla al móvil', 'algo que sea verdad', 'Di qué es lo que te enorgullece de ella'.",
+        "FAQ: added 'How do you say happy birthday beautiful?' (with the other languages) and 'Is happy birthday, gorgeous correct?' (folding in the comma answer); Spanish equivalents.",
+        "Headings for the crush, best friend and family sections now carry the searched phrase, in both languages.",
+        "Polish taken: 'Warm and a little British' (three adjectives), 'mi sol' instead of 'solecito', plural 'copiadas' in the Spanish description."
+      ],
+      "rejected": [
+        "Adding the two FAQ questions on top of the five: the post format allows at most five, so they replace 'Who sings Happy Birthday Beautiful?' and the separate comma question; the song stays answered in the body."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the ranking lists because it teaches the greeting-plus-one-detail move, groups lines by relationship with real voices, and its new FAQs answer the exact search and the 'gorgeous' question with lines to borrow."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four round-1 fixes made correctly; every template, scheduling and link claim checks out against the code, and the Spanish reads native. Polish recorded, not applied: tidy 'funny and long' in the girlfriend-post pointer, and use a different example line in the 'How do you say' FAQ than in the lead."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Matches four live PAA questions word for word and covers the 'gorgeous' variant; it gives a method, sourced facts, an alternatives table and a four-language table where the ranking pages give bare lists. Polish recorded, not applied: trim the description, and add 'How do you wish a gorgeous girl?' if an FAQ slot frees up."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

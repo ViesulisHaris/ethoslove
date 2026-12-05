@@ -210,7 +210,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For ideas beyond the message, see [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend), and our page of [digital gifts for your girlfriend](/gifts/for-girlfriend). Writing for a best friend instead? Try our [birthday letter to a best friend](/blog/birthday-letter-to-best-friend).",
+          text: "For ideas beyond the message, see [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend), and our page of [digital gifts for your girlfriend](/gifts/for-girlfriend). Writing for a best friend instead? Try our [birthday letter to a best friend](/blog/birthday-letter-to-best-friend). If you like to open with \"happy birthday, beautiful\", here is [how to make happy birthday, beautiful sound like you](/blog/happy-birthday-beautiful).",
         },
         {
           type: "template",
@@ -459,7 +459,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para ideas más allá del mensaje, mira [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend) y nuestra página de [regalos digitales para tu novia](/gifts/for-girlfriend). ¿Le escribes a tu mejor amiga? Prueba con nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend).",
+          text: "Para ideas más allá del mensaje, mira [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend) y nuestra página de [regalos digitales para tu novia](/gifts/for-girlfriend). ¿Le escribes a tu mejor amiga? Prueba con nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend). Si te gusta empezar con «feliz cumpleaños, guapa», aquí tienes [cómo hacer que feliz cumpleaños, guapa suene a ti](/blog/happy-birthday-beautiful).",
         },
         {
           type: "template",
