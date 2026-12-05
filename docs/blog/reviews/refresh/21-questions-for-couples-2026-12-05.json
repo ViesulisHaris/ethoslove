@@ -1,0 +1,88 @@
+{
+  "slug": "21-questions-for-couples",
+  "keyword": "21 questions for couples",
+  "change": "One sentence closing the Set 3 intro linking /blog/deep-questions-to-ask-your-boyfriend and /blog/deep-questions-to-ask-your-girlfriend with the searched words, both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Rules, three audience-specific sets and copy-and-send text openers beat a bare list of 21. Fix: say after the templates note that the game needs neither template."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Five levels checked in both linked posts, no repeated questions; template and game claims checked. Fix: Spanish \"Cuando las hayáis gastado todas\" is a calque; \"hecho todas\" and \"en cinco niveles, de ligeras a valientes\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Rules, format table, the 7/7/7 structure and the 36-questions explanation are missing from the top results, which are long lists. The new link sits where a reader has used all 21. Polish: put the sentence first; link flirty questions in the juicy FAQ."
+        }
+      ],
+      "applied": [
+        "The editor's Spanish fix (\"hecho todas\", \"en cinco niveles, de ligeras a valientes\").",
+        "The reader's fix: \"You don't need either to play: the questions above work as they are.\" / \"No hace falta ninguna para jugar: las preguntas de arriba funcionan tal cual.\""
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fix in word for word. Rules that explain why the game works, three ordered sets of 21 for different stages, text-ready lines, and a gift section that says you need not buy anything: the page to send a friend over any top result."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 Spanish fix made correctly and matches the girlfriend post; the new no-purchase line is honest and idiomatic. Template, game and link claims checked against schemas, manifests and the games code. Polish: \"para mi novio\" anchors for consistency."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search that teaches the rules and the order that make the game work, then gives three ready sets of exactly 21 and text-play lines, where the top results are unstructured lists of 158 to 200. Polish: link flirty questions in the juicy FAQ."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

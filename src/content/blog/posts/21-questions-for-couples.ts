@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "21-questions-for-couples",
   published: "2026-11-25",
+  updated: "2026-12-05",
   occasion: "just-because",
   templates: ["fortune-cookie", "text-thread"],
   content: {
@@ -129,7 +130,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Set 3: 21 deep questions for couples" },
         {
           type: "p",
-          text: "For a night with no plans and no phones on the table. These take longer to answer, so it's fine to stop at 14 and finish another evening.",
+          text: "For a night with no plans and no phones on the table. These take longer to answer, so it's fine to stop at 14 and finish another evening. When you've used them all, our [deep questions to ask your boyfriend](/blog/deep-questions-to-ask-your-boyfriend) and [deep questions to ask your girlfriend](/blog/deep-questions-to-ask-your-girlfriend) have more, in five levels from light to brave.",
         },
         {
           type: "list",
@@ -209,7 +210,7 @@ export const post: BlogPost = {
         {
           type: "template",
           slug: "text-thread",
-          note: "A conversation they watch arrive one bubble at a time, with typing dots, like the chat you already have. Write the rules as the first bubbles and make question 1 your closing message, so the game starts the moment the thread ends. Both are premium templates, a one-time payment ([pricing](/pricing)), and each has a free demo to try first.",
+          note: "A conversation they watch arrive one bubble at a time, with typing dots, like the chat you already have. Write the rules as the first bubbles and make question 1 your closing message, so the game starts the moment the thread ends. Both are premium templates, a one-time payment ([pricing](/pricing)), and each has a free demo to try first. You don't need either to play: the questions above work as they are.",
         },
       ],
       faq: [
@@ -358,7 +359,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Ronda 3: 21 preguntas profundas para parejas" },
         {
           type: "p",
-          text: "Para una noche sin planes y sin móviles encima de la mesa. Se tarda más en responderlas, así que no pasa nada si paráis en la 14 y termináis otro día.",
+          text: "Para una noche sin planes y sin móviles encima de la mesa. Se tarda más en responderlas, así que no pasa nada si paráis en la 14 y termináis otro día. Cuando las hayáis hecho todas, nuestras [preguntas profundas para tu novio](/blog/deep-questions-to-ask-your-boyfriend) y [preguntas profundas para tu novia](/blog/deep-questions-to-ask-your-girlfriend) tienen más, en cinco niveles, de ligeras a valientes.",
         },
         {
           type: "list",
@@ -438,7 +439,7 @@ export const post: BlogPost = {
         {
           type: "template",
           slug: "text-thread",
-          note: "Una conversación que ve llegar burbuja a burbuja, con los puntitos de «escribiendo», como el chat que ya tenéis. Escribe las reglas en las primeras burbujas y deja la pregunta 1 para tu mensaje final, para que el juego empiece justo cuando acaba el hilo. Las dos son plantillas premium, de pago único ([precios](/pricing)), y cada una tiene una demo gratis para probarla antes.",
+          note: "Una conversación que ve llegar burbuja a burbuja, con los puntitos de «escribiendo», como el chat que ya tenéis. Escribe las reglas en las primeras burbujas y deja la pregunta 1 para tu mensaje final, para que el juego empiece justo cuando acaba el hilo. Las dos son plantillas premium, de pago único ([precios](/pricing)), y cada una tiene una demo gratis para probarla antes. No hace falta ninguna para jugar: las preguntas de arriba funcionan tal cual.",
         },
       ],
       faq: [

@@ -3,6 +3,28 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-05: deep-questions-to-ask-your-boyfriend linked from two question posts with the searched words
+- **Page:** /blog/deep-questions-to-ask-your-boyfriend (and /blog/deep-questions-to-ask-your-girlfriend beside it), from
+  /blog/questions-to-ask-your-partner and /blog/21-questions-for-couples (both languages)
+- **Why:** Second run of a Saturday (no weekly job; ranks from 3 Dec). The first open backlog item ("push the pages that
+  sit just off page one") named `/digital-cards` next, but the post test doesn't know that path, so no post can link
+  it: tried in three card posts ("digital card" 6,600 US, KD 43; "tarjeta digital" 1,600 Spain, KD 12), reverted, and
+  written under "For a person". `/gifts/last-minute` has 10 impressions in Search Console (28 days to 3 Dec, brand left
+  out). The post at 11 to 20 with the most searches is deep-questions-to-ask-your-boyfriend: 4,400 a month (US), "deep
+  questions to ask your boyfriend" 208 impressions at 15.3 with 1 click, 403 for the page (variants at 9 to 18). Its
+  title, H1 and lead already say the phrase. Page one is listicles (82, 85, 50 questions), a hypothetical-questions page,
+  a page titled as a question, and an AI overview.
+- **What changed:** One sentence in the deep section of each post linking "deep questions to ask your boyfriend" and
+  "deep questions to ask your girlfriend" / "preguntas profundas para tu novio" and "…novia", with what they hold (five
+  levels, light to brave); 21-questions-for-couples also says the game needs neither template (the panel's fix). Both
+  `updated` 2026-12-05.
+- **Panel:** 10/10/10 after 2 rounds for both posts (`docs/blog/reviews/refresh/questions-to-ask-your-partner-2026-12-05.json`,
+  `docs/blog/reviews/refresh/21-questions-for-couples-2026-12-05.json`); round 1 fixed the new Spanish (tú throughout,
+  "hecho todas"). Tests, lint, type check and build pass.
+- **Cost:** $0.04 (two keyword overviews, six SERPs); balance $29.20
+- **Check on:** 2026-12-19 whether "deep questions to ask your boyfriend" moves from 15 into the top 10 (Search Console,
+  and the rank checks of 7 and 10 Dec)
+
 ## 2026-12-05: /templates/bouquet linked from three posts with the searched words ("digital bouquet", "ramo de flores virtual")
 - **Page:** /templates/bouquet, from /blog/virtual-flowers-for-girlfriend, /blog/long-distance-gifts-for-girlfriend and
   /blog/digital-gift-websites-compared (both languages)

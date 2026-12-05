@@ -3060,3 +3060,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-05T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-niece |
 | 2026-12-05T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-niece |
 | 2026-12-05T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-niece |
+| 2026-12-05T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: /digital-cards link words |
+| 2026-12-05T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: /digital-cards link words |
+| 2026-12-05T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-05T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-05T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-05T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: deep-questions links panel |
+| 2026-12-05T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: deep-questions links panel |
+| 2026-12-05T16:46Z | serp/google/organic/live/advanced | 0.002 | seo: deep-questions links panel |

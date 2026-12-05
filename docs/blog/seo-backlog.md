@@ -41,6 +41,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     (lead), long-distance-gifts-for-girlfriend (flowers item) and digital-gift-websites-compared (Ethos
     row). Next on this item: `/digital-cards` ("regalo digital", 140, 14), then how-to-make-a-digital-scrapbook
     (4 impressions at 23 in Search Console) with "digital scrapbook" as the words.
+  - 2026-12-05 (second run): `/digital-cards` can't be linked from a post: `tests/unit/blog-posts.test.ts`
+    doesn't know the path ("/digital-cards goes nowhere"), so it waits on the "For a person" item below.
+    `/gifts/last-minute` has 10 impressions in Search Console (28 days to 3 Dec, brand left out), none in
+    English. Took `/blog/deep-questions-to-ask-your-boyfriend` instead, the post at 11 to 20 with the
+    most searches: 4,400 a month (US), "deep questions to ask your boyfriend" 208 impressions at 15.3,
+    403 for the page. Its title, H1 and lead already say the phrase. Linked, with
+    deep-questions-to-ask-your-girlfriend beside it, from the deep sections of questions-to-ask-your-partner
+    and 21-questions-for-couples ("deep questions to ask your boyfriend" / "preguntas profundas para tu
+    novio"). Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
@@ -240,6 +249,14 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   /occasions/anniversary ("Anniversary Gift Ideas", 9,900), /occasions/birthday ("Digital and
   Virtual Birthday Gifts"), /es/games/couple-questions-game ("Preguntas para parejas", 1,600 in Spain), /es/games.
   Check on 4 Dec whether each moved (the weekly rank check covers them).
+- [ ] **Let posts link /digital-cards (found 5 Dec 2026).** `STATIC_PATHS` in
+  `tests/unit/blog-posts.test.ts` lacks `/digital-cards`, so a post that links it fails ("goes
+  nowhere") and no post links the page. Its searches are big and cheap: "tarjeta digital" 1,600 a
+  month in Spain (KD 12), "tarjetas digitales" 1,600 (KD 8), "digital card" 6,600 US (KD 43), "digital
+  christmas card" 3,600 (KD 31); /es/digital-cards sits at 17.5 for "tarjetas digitales" and 14 for
+  "regalo digital" (rank check 3 Dec). Add `"/digital-cards"` to `STATIC_PATHS`; the routine then links
+  it from what-to-write-in-a-christmas-card, merry-christmas-wishes and what-to-write-in-an-anniversary-card
+  ("digital card" / "tarjeta digital").
 - [ ] **/pricing's FAQ still describes the old free tier** (found 20 Nov 2026 while refreshing
   digital-love-letter-websites-compared): "What does the free tier actually include?" says "two full
   templates (The Letter and Constellations) ... up to 10 photos per gift", in both languages, while the

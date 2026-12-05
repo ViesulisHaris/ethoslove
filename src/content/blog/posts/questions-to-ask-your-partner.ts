@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "questions-to-ask-your-partner",
   published: "2026-11-15",
+  updated: "2026-12-05",
   occasion: "just-because",
   templates: ["fortune-cookie", "scratch-card"],
   content: {
@@ -130,7 +131,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Deep questions to ask your partner" },
         {
           type: "p",
-          text: "For a long evening with nowhere to be. Ask one, and give it the whole evening if it needs it:",
+          text: "For a long evening with nowhere to be. Ask one, and give it the whole evening if it needs it. For more, in five levels from light to brave, see our [deep questions to ask your boyfriend](/blog/deep-questions-to-ask-your-boyfriend) and [deep questions to ask your girlfriend](/blog/deep-questions-to-ask-your-girlfriend). These are the ones to start with:",
         },
         {
           type: "list",
@@ -426,7 +427,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Preguntas profundas para tu pareja" },
         {
           type: "p",
-          text: "Para una noche larga sin prisa. Haz una, y si hace falta, que dure toda la noche:",
+          text: "Para una noche larga sin prisa. Haz una, y si hace falta, que dure toda la noche. Si quieres más, en cinco niveles, de las ligeras a las valientes, tienes nuestras [preguntas profundas para tu novio](/blog/deep-questions-to-ask-your-boyfriend) y [preguntas profundas para tu novia](/blog/deep-questions-to-ask-your-girlfriend). Para empezar, estas:",
         },
         {
           type: "list",

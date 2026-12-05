@@ -1,0 +1,87 @@
+{
+  "slug": "questions-to-ask-your-partner",
+  "keyword": "questions to ask your partner",
+  "change": "One sentence in \"Deep questions to ask your partner\" linking /blog/deep-questions-to-ask-your-boyfriend and /blog/deep-questions-to-ask-your-girlfriend with the searched words (\"deep questions to ask your boyfriend\" / \"preguntas profundas para tu novio\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that sorts questions by relationship stage, with a starter per stage, scripts for asking and a weekly check-in, where the top results are flat lists. The new sentence reads as a next step and is true of both linked posts. Polish: links to the husband and wife posts."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Five levels from light to brave checked in both linked posts; 104 adds up; template and game claims checked against manifests, schemas and the games catalogue. Fix: the new Spanish sentence mixed vosotros and tú and lacked commas; \"Si quieres más, en cinco niveles, de las ligeras a las valientes, tienes nuestras … Para empezar, estas:\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Only result sorted by stage, with how to ask, a weekly check-in format, the Aron 36-questions context and free playable cards; top results are long unsorted lists. Anchors use the exact searched phrases. Polish: a FAQ for \"What are the 36 relationship questions?\"."
+        }
+      ],
+      "applied": [
+        "The editor's Spanish fix to the new sentence (tú throughout, commas, \"Para empezar, estas:\")."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, flat lists of 50 to 200 questions, it sorts 104 by relationship stage and says how to ask them, with a table, a weekly check-in and games for one phone or two. The new sentence is intact and correct. Polish: a husband/wife link."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 Spanish fix made word for word, tú throughout; 104, five levels, 160 each, games and template claims checked against the code. Polish: \"de las fáciles\" to echo the boyfriend post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search that sorts its questions by stage, with a pick-your-row table, how to ask, a weekly check-in and the 36-questions research, where every top result is a bare numbered list; it links its sibling posts without overlap. Polish: a 36-questions FAQ."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
