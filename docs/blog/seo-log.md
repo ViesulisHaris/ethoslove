@@ -3022,3 +3022,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
 | 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
 | 2026-12-05T04:44Z | serp/google/organic/live/advanced | 0.002 | seo: bouquet links panel |
+| 2026-12-05T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: golden-birthday |
+| 2026-12-05T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: golden-birthday |
+| 2026-12-05T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: golden-birthday |
+| 2026-12-05T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: golden-birthday |
+| 2026-12-05T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:19Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:20Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
+| 2026-12-05T06:20Z | on_page/content_parsing/live | 0.00015 | blog: golden-birthday |
