@@ -168,7 +168,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For a card, add a line about the person rather than the date: what they did this year, or what you noticed about them. Our guide to [what to write in his birthday card](/blog/what-to-write-in-boyfriends-birthday-card) has more on that.",
+          text: "For a card, add a line about the person rather than the date: what they did this year, or what you noticed about them. Our guide to [what to write in his birthday card](/blog/what-to-write-in-boyfriends-birthday-card) has more on that. Writing to a niece instead? Our [happy birthday niece wishes](/blog/happy-birthday-niece) are sorted by her age.",
         },
         { type: "h2", text: "A golden birthday gift that opens on their phone" },
         {
@@ -376,7 +376,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "En una tarjeta, añade una línea sobre la persona, no sobre la fecha: algo que hizo este año, o algo en lo que te has fijado. Nuestra guía sobre [qué escribir en su tarjeta de cumpleaños](/blog/what-to-write-in-boyfriends-birthday-card) tiene más.",
+          text: "En una tarjeta, añade una línea sobre la persona, no sobre la fecha: algo que hizo este año, o algo en lo que te has fijado. Nuestra guía sobre [qué escribir en su tarjeta de cumpleaños](/blog/what-to-write-in-boyfriends-birthday-card) tiene más. ¿Le escribes a una sobrina? Nuestras [frases de feliz cumpleaños para una sobrina](/blog/happy-birthday-niece) están ordenadas por edad.",
         },
         { type: "h2", text: "Un regalo de cumpleaños dorado que se abre en su móvil" },
         {

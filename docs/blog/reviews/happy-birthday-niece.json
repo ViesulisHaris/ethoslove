@@ -1,0 +1,142 @@
+{
+ "slug": "happy-birthday-niece",
+ "keyword": "happy birthday niece",
+ "rounds": [
+  {
+   "round": 1,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 9,
+      "usable": 9,
+      "trust": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Replace the 'phone call that never gets told to her parents' offer (reads as secrecy with a child); put a ready-to-send wish in the lead; say where a 10 to 12-year-old niece fits. Polish: move or trim the study paragraph and the etymology, the 'favourite niece' joke, an uncle line in the short list, how long a gift takes."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 9,
+      "voice": 8,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "The study line said writers worried 'most' about wording, which the source doesn't say (both languages); the keyword jammed into the lead in both languages; the counting-to-4 quote didn't make sense; 'the face she made at lemon'; a Spanish short line over the promised twelve words. Polish: 'best drawer', 'at yours', set/set, the drawer card note, Spanish gender-neutral sender, 'la canción', 'se sabe'."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 9,
+      "search": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Add a longer message for a niece under its own heading, for 'birthday message for niece' and the PAA 'heart touching' line, since every top result has one. Polish: a shorter description, blessings more visible, Spanish ordinals."
+    }
+   ],
+   "applied": [
+    "Standing offer is now 'A phone call any time she wants one, about anything, and you listen first' (both languages).",
+    "Lead now holds a ready-to-send wish and reads 'The best birthday wish for a niece' / 'La mejor felicitación de cumpleaños para una sobrina' (title keeps the keyword).",
+    "Added a line for nieces of 10 to 12 in the teenage section (both languages).",
+    "Study sentence matches the source: writers worried about the right words, recipients were happy at the warmth of the gesture (both languages).",
+    "Rewrote the age-4 quote, 'her first lemon', and the Spanish 10th line under twelve words.",
+    "New h3 'A longer birthday message for your niece' with a full sample (both languages).",
+    "Polish taken: 'best artist', 'at your place', 'scheduled to open at a time you pick', the pop-up note no longer says drawer, Spanish gender-neutral sender and friends, 'el cumpleaños feliz', 'se sabe el nombre científico', the work line, the 'favourite niece' joke, an uncle line in the short list."
+   ],
+   "rejected": [
+    "Search polish: description not changed to include 'heartfelt' (the word is on the filler list the test rejects); the current one is within 160 characters.",
+    "Reader polish: the study and etymology stay, trimmed by the editor's fix; they are the post's two sources and the playbook asks for them.",
+    "Search polish: Spanish 'Feliz 13 cumpleaños' kept; the editor rated the Spanish natural and it is common usage."
+   ]
+  },
+  {
+   "round": 2,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "This is the page I'd send a friend over the top results: a ready-to-send wish in the first paragraph, then a three-step way to write your own, with real sample lines for every age and sender instead of a pile of generic verses."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "All round-1 fixes made correctly. One fix: the new Spanish long message read translated ('un orgullo que no sé decir', 'el largo entero', 'este año' twice). Polish: Spanish 'su primer limón', 'contar' twice, gender-neutral Spanish sender lines, 'wants' twice, 'the same rule', the neptis gloss."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "The only page that teaches a three-step method instead of a bare list of 50 to 450 interchangeable wishes, and it adds age, sender, niece by marriage and great-niece, hard-year and teen etiquette, a full-length sample message and a table the ranking pages lack."
+    }
+   ],
+   "applied": [
+    "Spanish long message rewritten as the editor gave it ('un largo entero', 'me he sentido tan orgullosa que no sé ni decirlo en voz alta', 'el año que empieza').",
+    "Polish that heads off a likely Spanish fix: 'su primer limón', 'Se lo he dicho', 'como a otra persona adulta', 'la serie que veis juntos', 'Qué orgullo, todos los años'."
+   ],
+   "rejected": [
+    "Editor polish on 'wants' twice, 'the same rule' and the neptis gloss, and search/reader polish (description, Spanish ordinals, blessing heading, gift time, joke wording): left out to keep round-two edits to what was asked; none is an error."
+   ]
+  },
+  {
+   "round": 3,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "A rule plus a sendable line in the lead, a three-step method, wishes sorted by age with a table of who reads it and how to send it, and specific sample lines with no greeting-card verses: what the list pages don't give."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "For 'happy birthday niece' this beats the list-dump results because it sorts wishes by who reads the card at each age and by the sender's role, and gives a three-step method and a table, so the reader can write her own line rather than copy a generic one."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Answers every People-also-ask question in their wording, covers everything the AI-overview's cited pages cover (ages, aunt and uncle, by marriage, great-niece, far away, hard year, funny, short) and adds a method, a table and teen etiquette the 50-to-450-wish lists lack."
+    }
+   ],
+   "applied": [],
+   "rejected": [
+    "Final-round polish kept in the record, not the post (rubric step 4): ES guillemet punctuation, 'la persona adulta', 'y eso que nadie me había preguntado', 'wants' twice, the pop-up note's second clause, a joint aunt-and-uncle line, a shorter description, a 'blessing' label, a pointer to the table, moving the study and etymology lower."
+   ]
+  }
+ ]
+}
