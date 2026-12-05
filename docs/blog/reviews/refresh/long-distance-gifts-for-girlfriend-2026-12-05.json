@@ -1,0 +1,46 @@
+{
+  "slug": "long-distance-gifts-for-girlfriend",
+  "keyword": "long distance gifts for girlfriend",
+  "change": "One in-text link to /templates/bouquet with the searched words: \"digital bouquet\" (en) and \"ramo de flores virtual\" (es).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The changed bullet (\"A digital bouquet can't wilt…\") reads smoothly at the florist-or-phone choice, beside the virtual-flowers link; the timing rule, by-interest table and USPS restrictions are actionable tonight. Polish: \"deadlines\" twice in two sentences."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The changed sentence is grammatical and true (bouquet manifest: never wilts, premium so it can be scheduled, every stem picked); Halfway, Passport and scheduling claims match the code; links resolve. Polish: «justo cuando tú quieras» for «en el minuto que elijas», «la ciudad a medio camino»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the 30-60 idea listicles and Reddit on timing, delivery times and customs, answers the People also ask questions (what to gift, the 5 gift rule); the new link is one a reader deciding on flowers would follow. Polish: a concrete Gen Z line and a non-product virtual-gift line."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

@@ -35,6 +35,12 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     nothing for a person. how-to-ask-her-to-be-your-girlfriend's "**A scratch card**" is bold, and
     the post text can't hold a link inside bold: left out. Next run on this item:
     `/gifts/last-minute` ("regalo virtual", 590, Spain, 14), then `/digital-cards`.
+  - 2026-12-05: `/templates/bouquet` instead of `/gifts/last-minute`: Search Console (28 days to 3 Dec)
+    gives /es/gifts/last-minute 9 impressions, the bouquet template 275 in Spanish ("ramo de flores
+    virtual" 79 at 10.2) and "digital bouquet" 34 at 10.6. Linked from virtual-flowers-for-girlfriend
+    (lead), long-distance-gifts-for-girlfriend (flowers item) and digital-gift-websites-compared (Ethos
+    row). Next on this item: `/digital-cards` ("regalo digital", 140, 14), then how-to-make-a-digital-scrapbook
+    (4 impressions at 23 in Search Console) with "digital scrapbook" as the words.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

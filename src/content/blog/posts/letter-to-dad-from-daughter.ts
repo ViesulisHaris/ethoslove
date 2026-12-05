@@ -126,7 +126,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Read it at his grave, keep it in a box, or read it to someone who knew him. Some daughters write one every year on the same day, and the letters become a record of the life he'd have wanted to hear about.",
+          text: "Read it at his grave, keep it in a box, or read it to someone who knew him. Some daughters write one every year on the same day, and the letters become a record of the life he'd have wanted to hear about. For his birthday, our [happy heavenly birthday messages](/blog/happy-heavenly-birthday) have shorter lines to post or say at the grave.",
         },
         { type: "h2", text: "Short messages for dad from daughter, for a card or a text" },
         {
@@ -322,7 +322,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Léela ante su tumba, guárdala en una caja o léesela a alguien que lo conociera. Algunas hijas escriben una cada año el mismo día, y las cartas acaban siendo el relato de la vida que a él le habría gustado oír.",
+          text: "Léela ante su tumba, guárdala en una caja o léesela a alguien que lo conociera. Algunas hijas escriben una cada año el mismo día, y las cartas acaban siendo el relato de la vida que a él le habría gustado oír. Para su cumpleaños, nuestros [mensajes de feliz cumpleaños hasta el cielo](/blog/happy-heavenly-birthday) tienen frases más cortas para publicar o decir ante su tumba.",
         },
         { type: "h2", text: "Frases cortas para tu padre, para una tarjeta o un mensaje" },
         {

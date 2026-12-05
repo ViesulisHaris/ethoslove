@@ -44,7 +44,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If one of the four won't come, swap it for something he taught you this year, or something he got through that you're proud of. Three good lines still make a good card; a fourth written just to fill the space shows.",
+          text: "If one of the four won't come, swap it for something he taught you this year, or something he got through that you're proud of. Three good lines still make a good card; a fourth written just to fill the space shows. If he is turning the same age as the date he was born on, say so: it is his [golden birthday](/blog/golden-birthday), and the number makes an easy first line.",
         },
         { type: "h2", text: "How much to write, and how to fit it in the card" },
         {
@@ -267,7 +267,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si una de las cuatro no sale, cámbiala por algo que te haya enseñado este año o por algo que haya superado y de lo que estés orgullosa. Tres frases buenas siguen siendo una buena tarjeta; una cuarta escrita solo para llenar el hueco se nota.",
+          text: "Si una de las cuatro no sale, cámbiala por algo que te haya enseñado este año o por algo que haya superado y de lo que estés orgullosa. Tres frases buenas siguen siendo una buena tarjeta; una cuarta escrita solo para llenar el hueco se nota. Si cumple los mismos años que el día en que nació, díselo: es su [cumpleaños dorado](/blog/golden-birthday), y el número te da la primera frase.",
         },
         { type: "h2", text: "Cuánto escribir y cómo hacer que quepa" },
         {

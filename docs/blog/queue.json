@@ -1,53 +1,5 @@
 [
  {
-  "slug": "golden-birthday",
-  "keyword": "golden birthday",
-  "keyword_es": "cumpleaños dorado",
-  "occasion": "birthday",
-  "templates": [
-   "birthday-cinema",
-   "balloons",
-   "popup-card"
-  ],
-  "angle": "What a golden birthday is (turning the age of the day you were born on), a table to find yours, what a double golden and a diamond birthday are, and ideas and wishes for someone whose golden birthday is this year.",
-  "volume": 40500,
-  "difficulty": 0,
-  "rd": 2,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
-  "slug": "happy-heavenly-birthday",
-  "keyword": "happy heavenly birthday",
-  "keyword_es": "feliz cumpleaños hasta el cielo",
-  "occasion": "birthday",
-  "templates": [
-   "the-letter",
-   "keepsake",
-   "constellations"
-  ],
-  "angle": "Happy heavenly birthday messages for a mom, dad, grandparent, sibling, friend or child who has died: short ones to post, longer ones to say at the grave or keep, and gentle ways to mark the day.",
-  "volume": 33100,
-  "difficulty": 0,
-  "rd": 2,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
-  "slug": "happy-birthday-niece",
-  "keyword": "happy birthday niece",
-  "keyword_es": "feliz cumpleaños sobrina",
-  "occasion": "birthday",
-  "templates": [
-   "party-animals",
-   "balloons",
-   "popup-card"
-  ],
-  "angle": "Birthday wishes for a niece from an aunt or uncle, by age (little, teenager, grown), funny and proud, and a few for the niece who is more like a daughter or a friend.",
-  "volume": 22200,
-  "difficulty": 0,
-  "rd": 0,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
   "slug": "happy-birthday-beautiful",
   "keyword": "happy birthday beautiful",
   "keyword_es": "feliz cumpleaños hermosa",

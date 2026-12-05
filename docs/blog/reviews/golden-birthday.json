@@ -1,0 +1,192 @@
+{
+  "slug": "golden-birthday",
+  "keyword": "golden birthday",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to tone down 'Made for a golden birthday' on the Balloons card (a general birthday template) and to say 'in 2027' instead of 'next year' for the table's last column. Polish: the lead's 'Below:' fragment, the 13th trivia, a platinum caveat, a note on the child's line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error, Spanish only, in two places: \"Todo el mundo lo ha tenido antes de los 12\" (emerald birthday). Someone born in December has it at 12, not before 12. The English \"by 12\" is correct, and the Daily Dot says it happens at age 12 at the latest."
+          ],
+          "summary": "Fix the Spanish emerald age; Spanish grammar and calques (1 año, los 1, eres dorado, para unos 25, fijarse en, imperative on the pop-up card, circular sweet-sixteen line); attribute the Mental Floss figures to Visual Capitalist's analysis; not every balloon drops a photo (some hold confetti); 'Made for' overclaims. Polish: anchor wording, 28 February, Spanish phrasing, default marquee line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Answer the People-also-ask questions on golden jubilee and silver birthday, and say what the day means beyond arithmetic (why 'lucky', and the older 50th meaning) for 'golden birthday meaning' searchers. Polish: 'meaning' in the title, the card-post anchor, food and drink ideas."
+        }
+      ],
+      "applied": [
+        "Spanish emerald age fixed in the body and the FAQ ('a los 12 como muy tarde').",
+        "All Spanish grammar and calque fixes from the editor, and the pop-up card note in the third person.",
+        "Mental Floss sentence now says it reports a Visual Capitalist analysis of NCHS data (both languages).",
+        "Balloons card: 'Good for a golden birthday' / 'Encaja con'; the balloons drop your photos as polaroids and the last, biggest one holds the letter.",
+        "Table intro says 'in 2027' instead of 'next year' (both languages).",
+        "Added what the day means: 'lucky' is tradition, it is special because it happens once, and the older use of golden for a 50th and silver for a 25th (both languages).",
+        "FAQ 'How do you work out a golden birthday?' (answered in full by its own section and worked example) replaced with 'Can you use golden jubilee for a birthday?', which also covers the silver birthday.",
+        "Polish taken: lead sentence, 'his birthday card' anchor, 28 February, Spanish 'plan hora a hora', 'para copiar', heading 'con su número', default marquee lines in the Birthday Cinema note."
+      ],
+      "rejected": [
+        "Search: adding two more FAQ entries would take the FAQ to seven; the playbook allows three to five (the test six). The jubilee and silver questions are answered in one FAQ and in the opening section instead.",
+        "Polish not taken: 'meaning' in the title (61 characters, over the 60 limit); cutting the 13th fact (sourced and answers the rarest-birthday question); platinum caveat and a child label (would add text without fixing an error); food and drink ideas (padding)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round 1 fixes made correctly. Better than the top results: the full 1-to-31 table with a worked example, the double golden, emerald, diamond and crown names with a warning that the names are not fixed, the leap-day and 31st edge cases others skip, and lines you can send tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made correctly. Asked not to call the 50th sense the older meaning (unsupported), to keep cumpleaños de oro from naming both days in Spanish, golden jubilee rather than jubilees, and to make the golden jubilee FAQ answer say golden jubilee. Polish: 24 characters, not letters; drop the unsourced reason for fewer holiday births."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made; the 1st-to-31st lookup table with a 2027 column, the newer names and the golden jubilee and silver answers cover every People-also-ask question better than the top results, which mostly give a prose formula and party lists."
+        }
+      ],
+      "applied": [
+        "The 50th sense is now \"a different day\", not the older meaning (both languages).",
+        "Spanish names this day champagne birthday / lucky birthday from the English, so cumpleaños de oro only names the 50th.",
+        "Spanish: \"por el jubileo de oro y las bodas de oro\".",
+        "Golden jubilee FAQ answers \"Yes, for a 50th\" and names the golden jubilee (both languages).",
+        "Polish taken because it heads off likely fixes: 24 characters, not letters; removed the unsourced reason for fewer holiday births."
+      ],
+      "rejected": [
+        "Polish not taken (round 2 changes only what was asked): title with meaning, a luckiest-date line, a gold food idea, a platinum caveat, an any-year sentence, US date order."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The one page that gives the whole answer in one place: a lookup table from the 1st to the 31st with a 2027 column, the newer names with a warning that they are not fixed, the leap-day and 31st edge cases, and sincere lines to send tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 2 fixes made. One Spanish calque: \"qué versión quiere decir cada uno\" should be \"a qué versión se refiere cada uno\". Polish: \"otro día distinto\" repeats itself, \"a la hora antes de\" is awkward, a redundant clause on the 13th, a repeated \"set\", and confirm TikTok in the Daily Dot article."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result gives a lookup table; this post has one, with a 2027 column, plus the newer names, the 50th and silver meanings and every People-also-ask question answered in the FAQ or the body."
+        }
+      ],
+      "applied": [
+        "Spanish: \"pregunta a qué versión se refiere cada uno\".",
+        "Polish taken to head off likely Spanish fixes: \"Es otro día; este artículo va del cumpleaños en que...\" and \"en la hora previa a la puesta de sol\"."
+      ],
+      "rejected": [
+        "TikTok kept: the Daily Dot article says \"An Emerald Birthday, according to the TikTok trend\" and embeds the TikToks.",
+        "Other polish left for the record (round 3 changes only what was asked): the 13th clause, \"set\" repetition, origin line, luckiest-date line, gold food idea, platinum caveat."
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a find-yours table with the double golden and 2027 columns, the leap-day and diamond edge cases, and ready-to-send lines in one page, where the top results stop at a definition and a list of party themes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that gives a checked 1-to-31 lookup with who turns golden in 2027, explains the leap-day case and sorts out the conflicting newer names with a source; every claim about Ethos is backed by the template code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result offers a lookup like the 1st-to-31st table with a 2027 column, and the body and FAQ answer the People-also-ask questions on the jubilee, silver, emerald, birth-year and rarest birthdays."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish recorded, not applied (an unreviewed edit could undo a 10): cut the repeated clause on the 13th; \"one for each year since they were born\" for the song idea; \"monedas de chocolate doradas\"; avoid the repeated \"set\"; \"star birthday\" as another name; a gold drink for the toast; a no-luckiest-date clause; an any-year line under the table."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "happy-heavenly-birthday",
+  "keyword": "happy heavenly birthday",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Use 'mother/father' instead of 'mom/dad' in the lead, description and prose; fix the self-contradicting soup line ('She said nothing, that...'); keep photos on the free Letter card inside the {note} token; add a faith-led sample line. Polish: 'Tip their age at a restaurant or café'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Put the free Letter's photos and length in a {note:A|B} token; Keepsake has only the first photo under dried flowers, the rest pressed like pages; 'mother' not 'mom' in prose; Spanish: 'Erais' for 'Sois', and natural wording for the tip and donation calques. Polish: 'Hoy cumplirías 68', 'cortando el vínculo', the scarf redundancy, the Spanish description."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Give the mom and dad sections short real-detail lines to match the 8,100 and 5,400-a-month variants; answer the People-also-ask 'What's the best message for a heavenly birthday?' in the FAQ; cover a mother-in-law or father-in-law; put 'wishes' and Mom/Dad in the title."
+        }
+      ],
+      "applied": [
+        "Title now 'Happy heavenly birthday wishes for Mom, Dad and loved ones'; description and lead say mother, father; 'your mother's 70th' and 'letter to your mother from her daughter' in prose.",
+        "Soup line: 'She said I'd got nothing wrong' (es: 'Me dijo que no había hecho nada mal').",
+        "The Letter card: photos and length now inside {note:A|B} in both languages, with 'Make it special' / 'Hazlo especial'.",
+        "Keepsake card: first photo under dried flowers, the rest pressed in like pages (both languages).",
+        "Added a faith-led line (candle at church, name in the prayers) to the short list, both languages.",
+        "Added four short lines each under Mom and Dad, both languages.",
+        "Added FAQ 'What's the best message for a heavenly birthday?' (es: '¿Cuál es el mejor mensaje de feliz cumpleaños hasta el cielo?').",
+        "Added a mother-in-law/father-in-law item and 'in-law' / 'tus suegros' in the h2.",
+        "Spanish: 'Erais los dos guardianes de vuestra infancia'; tip and donation wording de-calqued in the list and FAQ; took the editor's polish ('Hoy cumplirías 68/70/75/cuarenta y dos', 'cortando el vínculo', the scarf line, 'hoy me acuerdo de ti en tu cumpleaños', the description).",
+        "Took the reader's polish: 'Tip their age at a restaurant or café' (es: 'en un restaurante o una cafetería')."
+      ],
+      "rejected": [
+        "Search's exact title 'Happy heavenly birthday messages and wishes for mom, dad and loved ones' is over the 60-character limit; used 'Happy heavenly birthday wishes for Mom, Dad and loved ones' instead.",
+        "Search's sample in-law line said 'every Thanksgiving', a US-only holiday; used 'every winter' to suit US and UK readers."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made. Better than the top results because it gives a formula and lines with real details, settles whether 'heavenly' fits, and covers the grieving friend and the day itself, which the long lists don't."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes verified. Spanish: 'he pedido por ti en misa' instead of 'he dicho tu nombre en misa'; 'de un ser querido que perdió' in the h2 (personal 'a'); 'por mi cuenta' instead of the male-only 'yo solo' in two Dad lines. Polish: Keepsake 'the first photo you add', 'dice más', restore 'hermano mayor ... sigue siendo', and others."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "For 'happy heavenly birthday' it beats the 120-200 line list sites: it answers every People-also-ask question, has Mom and Dad sections with real-detail lines, settles whether to say it with a table, and covers the grieving friend, which no top list does."
+        }
+      ],
+      "applied": [
+        "es: 'he pedido por ti en misa'; h2 'Qué decirle a alguien el día del cumpleaños de un ser querido que perdió'; 'por mi cuenta' in the two Dad lines.",
+        "Polish taken to head off fixes: Keepsake 'the first photo you add' / 'la primera foto que elijas' (not a baby photo); es takeaway 'dice más'; es brother line restores 'hermano mayor' and 'sigue siendo' to match the English."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. Better than the top results: it answers at once with a formula and a worked line, every sample has one concrete detail, and it covers whether to say 'heaven', a grieving friend and the day itself."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 2 fixes verified. Spanish: «He pedido por ti» in the partner line reads as 'I prayed for you'; use «He pedido también lo tuyo». Polish: the tip idea said twice, «estabas malo» is male-only, Keepsake's default ticket and word should be changed for a memorial gift, quotes around Hazlo especial, word order in the donation line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. Every People-also-ask question is answered, the headings use the searched phrases, and the 'is it right to say it' table, the long-letter structure and the grieving-friend section beat the long message lists."
+        }
+      ],
+      "applied": [
+        "es partner line: «He pedido también lo tuyo».",
+        "Polish taken to head off fixes: the What's Your Grief item states the tip once (both languages); «cuando te encontrabas mal» instead of the male-only «estabas malo»; Keepsake card tells the reader to change the ticket line and torn-out word, whose defaults ('ticket to happiness', 'Happiness') don't suit a memorial gift (both languages)."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. It answers in two sentences with a formula and a line you could post, gives lines with real details worth screenshotting, and covers the friend of a mourner, which the long lists don't. Polish: 'that morning' for 'on the day' on the Keepsake card."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code and the three sources. The Spanish reads as written in Spanish, not translated, and the round 3 fix is correct. Polish only (not applied): «conviene comprobar», «contado para ella», «el cumpleaños feliz», «Hazlo en silencio», quotes around Make it special."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers all 12 People-also-ask questions and beats the 40-200 line wish lists with original real-detail lines, the 'is it right to say it' table, a grave-message structure, the grieving-friend section and sourced ways to mark the day. Polish: a shorter description, 'wishes' in an h2."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Final-round polish stays out of the post, as the rubric says: Keepsake 'that morning'; Spanish «conviene comprobar», «contado para ella», «el cumpleaños feliz», «Hazlo en silencio»; quotes around Make it special; a shorter description; 'wishes' in the short-messages h2."
+      ]
+    }
+  ]
+}

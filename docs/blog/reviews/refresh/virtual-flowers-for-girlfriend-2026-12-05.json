@@ -1,0 +1,46 @@
+{
+  "slug": "virtual-flowers-for-girlfriend",
+  "keyword": "virtual flowers for girlfriend",
+  "change": "One in-text link to /templates/bouquet with the searched words: \"digital bouquet\" (en) and \"ramo de flores virtual\" (es).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead's new link (\"You build the digital bouquet online\") sits where the reader asks how it works and reads naturally; the find-her-flower list, meanings table and 30-character card lines beat the shops and pins on page one. Polish: the closing paragraph holds six links."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every Bouquet and Bloom claim checked against src/templates/bouquet and src/templates/bloom (24 stems, 14 kinds, 30-character card, six photos; hold-to-open, eight photos), every link resolves, card lines all under 30 characters; «Montas el ramo de flores virtual y a ella le llega un enlace» is natural Spain Spanish. Polish: «te delata» for «lo delata todo»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Page one is delivery shops, Pinterest, a Reddit thread and a video; none has the flower-without-asking list, the meanings table or card lines. The new link carries the searched words to the template a reader would want. Polish: say earlier that there is a free demo."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
