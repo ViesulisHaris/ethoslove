@@ -4,6 +4,7 @@ import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { after } from "next/server";
 import { createGiftSchema, giftDataBaseSchema, type GiftData, type GiftLocale } from "@/lib/gift/schema";
+import { missingNames, withoutEmptyNames } from "@/lib/gift/draft-names";
 import { generateShortId } from "@/lib/gift/short-id";
 import { decidePublish, liveEditNeedsUnlock, mayUseGiftReady } from "@/lib/gift/publish";
 import { NOTE_TEMPLATES, freeTierAtPublish, oldFreeGiftAddsPhotos, sellsNotePhotos } from "@/lib/gift/free-tier";
@@ -203,7 +204,8 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
   if (!input.success) return { ok: false, error: "invalid_input" };
 
   // Drafts may be incomplete: validate loosely (base shape) but never accept junk.
-  const loose = giftDataBaseSchema.partial({ recipientName: true, senderName: true }).safeParse(input.data.data);
+  // A name box still empty is a name not written yet, never a reason to refuse the draft (lib/gift/draft-names).
+  const loose = giftDataBaseSchema.partial({ recipientName: true, senderName: true }).safeParse(withoutEmptyNames(input.data.data));
   if (!loose.success) return { ok: false, error: "invalid_data", problems: loose.error.issues.map((i) => i.path.join(".")) };
 
   const { data: row } = await ctx.supabase
@@ -215,6 +217,8 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
   if (!row) return { ok: false, error: "not_found" };
   // An old copy of a draft left on a phone must never land on a gift that went live since.
   if (input.data.expectDraft && row.status !== "draft") return { ok: false, error: "not_draft" };
+  // A gift that is out is read by its recipient: it keeps both names, as it always had to.
+  if (row.status !== "draft" && missingNames(loose.data).length) return { ok: false, error: "invalid_data", problems: missingNames(loose.data) };
   // Recipients render whichever template data.templateSlug names, so it always comes from the row.
   // So does the free version a gift that is already out is held to (lib/gift/free-tier.ts): an edit
   // can't move a note back to the roomier rules. A draft still says it for itself.
