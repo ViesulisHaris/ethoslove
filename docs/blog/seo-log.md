@@ -3080,3 +3080,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01284 | seo: pick page off page one |
 | 2026-12-06T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: sentimental-gifts-for-girlfriend serp |
 | 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | seo: spanish phrase |
+| 2026-12-06T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: valentines-day-quotes |
+| 2026-12-06T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |

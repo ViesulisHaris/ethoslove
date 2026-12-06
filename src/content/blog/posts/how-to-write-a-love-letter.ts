@@ -209,7 +209,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO and Coquette are [premium templates](/pricing). If you're writing for [Valentine's Day](/occasions/valentines), start a week ahead: the letter will be better for a second draft.",
+          text: "XOXO and Coquette are [premium templates](/pricing). If you're writing for [Valentine's Day](/occasions/valentines), start a week ahead: the letter will be better for a second draft. If you'd like to open with someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) give the real source of each one; put the quote at the top, never in the middle.",
         },
       ],
       faq: [
@@ -441,7 +441,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO y Coquette son [plantillas premium](/pricing). Si escribes para [San Valentín](/occasions/valentines), empieza una semana antes: la carta saldrá mejor con un segundo borrador.",
+          text: "XOXO y Coquette son [plantillas premium](/pricing). Si escribes para [San Valentín](/occasions/valentines), empieza una semana antes: la carta saldrá mejor con un segundo borrador. Si quieres abrir con palabras de otro, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás de quién es de verdad cada una; pon la frase arriba, nunca en medio.",
         },
       ],
       faq: [
