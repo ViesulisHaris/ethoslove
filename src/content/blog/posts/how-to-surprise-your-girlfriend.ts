@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "how-to-surprise-your-girlfriend",
   published: "2026-11-01",
-  updated: "2026-11-25",
+  updated: "2026-12-06",
   occasion: "just-because",
   templates: ["bouquet", "jar-of-reasons", "the-letter"],
   content: {
@@ -41,7 +41,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "After a month you'll have more surprises than weekends. The note is also your answer when you're stuck the night before something: open it, pick one line, and plan around it.",
+          text: "After a month you'll have more surprises than weekends. The note is also your answer when you're stuck the night before something: open it, pick one line, and plan around it. When the surprise is a present, [sentimental gifts for your girlfriend](/blog/sentimental-gifts-for-girlfriend) turns things she mentions, like these, into gifts, sorted by how long you've been together.",
         },
         { type: "h2", text: "Small surprises for your girlfriend (five minutes)" },
         {
@@ -213,7 +213,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "En un mes tendrás más sorpresas que fines de semana. La nota también te salva cuando te quedas en blanco la noche antes: ábrela, elige una línea y organiza todo alrededor.",
+          text: "En un mes tendrás más sorpresas que fines de semana. La nota también te salva cuando te quedas en blanco la noche antes: ábrela, elige una línea y organiza todo alrededor. Si la sorpresa es un regalo, en [regalos sentimentales para tu novia](/blog/sentimental-gifts-for-girlfriend) tienes ideas como estas convertidas en regalos, según el tiempo que llevéis juntos.",
         },
         { type: "h2", text: "Sorpresas pequeñas para tu novia (cinco minutos)" },
         {

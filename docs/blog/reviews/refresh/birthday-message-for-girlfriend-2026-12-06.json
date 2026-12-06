@@ -1,0 +1,89 @@
+{
+  "slug": "birthday-message-for-girlfriend",
+  "keyword": "birthday message for girlfriend",
+  "change": "Added /blog/sentimental-gifts-for-girlfriend, with the searched words, to the closing 'ideas beyond the message' links, in both languages ('sentimental gifts for your girlfriend she'll keep' / 'regalos sentimentales para tu novia que va a guardar').",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines sorted by how long you've been together and a three-part build beat the top results' undifferentiated wish lists; the new link sits where a reader who has the words still needs a present."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Links, templates, the 42-line count and scheduling checked against the code. Polish: \"that she will keep\" to \"she'll keep\", echoing the linked post's title."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result ties the message to how long you've been together or when she'll read it; the new link is a natural next click. Polish on the Spanish tail."
+        }
+      ],
+      "applied": [
+        "Took the editor's polish: \"that she will keep\" became \"she'll keep\"."
+      ],
+      "rejected": [
+        "Search polish \"que querrá guardar\": kept \"que va a guardar\", the linked post's own Spanish title (the editor's check)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts lines by how long you've been together and teaches a three-part build, so a real message can go out tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Polish applied in English; the link text matches the linked post's titles in both languages; nothing else changed."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Teaches how to build a message from a real detail, against lists of 130 to 400 generic wishes; the sentimental-gifts link is one a reader finishing the message would follow."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

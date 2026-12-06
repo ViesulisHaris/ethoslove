@@ -1,0 +1,88 @@
+{
+  "slug": "gift-giving-love-language",
+  "keyword": "gift giving love language",
+  "change": "A short paragraph after the 'Planned ahead' ideas linking /blog/sentimental-gifts-for-girlfriend and /blog/sentimental-gifts-for-boyfriend with the searched words, both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Treats the language as a skill: price tiers, a table that turns a remark into a later gift, notes to borrow; the new line is an honest signpost."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: \"each with a line to write\" overstates the boyfriend post (only the girlfriend post pairs each gift with a line); \"with lines to write inside them\". Spanish \"cada uno con una línea para escribir\" is a calque and \"más como estos\" has nothing to agree with; \"Tienes más ideas así, con frases para escribir dentro\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives gifts sorted by money and time plus the note that makes each land, where the top results define the term; the link serves readers buying for a partner."
+        }
+      ],
+      "applied": [
+        "\"each with a line to write\" became \"with lines to write inside them\".",
+        "Spanish became \"Tienes más ideas así, con frases para escribir dentro\"."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Explains that the gift is proof you noticed, gives a way to never run out of ideas, covers what hurts and the research honestly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The accuracy fix is now true of both linked posts; the Spanish is natural and matches the boyfriend post's own wording."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Tiered ideas, the note that makes a small thing count and what hurts beat the definition-plus-examples pages; the link fits the partner-planning reader."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

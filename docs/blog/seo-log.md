@@ -3077,3 +3077,6 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
+| 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01284 | seo: pick page off page one |
+| 2026-12-06T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: sentimental-gifts-for-girlfriend serp |
+| 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | seo: spanish phrase |

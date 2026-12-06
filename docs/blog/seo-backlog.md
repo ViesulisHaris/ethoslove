@@ -50,6 +50,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     deep-questions-to-ask-your-girlfriend beside it, from the deep sections of questions-to-ask-your-partner
     and 21-questions-for-couples ("deep questions to ask your boyfriend" / "preguntas profundas para tu
     novio"). Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-06: `/blog/sentimental-gifts-for-girlfriend`, the post nearest page one with real searches:
+    "sentimental gifts for girlfriend" 880 a month (US, KD 2) at 11.1 in Search Console (124 impressions in
+    28 days to 4 Dec, 0 clicks; "sentimental gift for girlfriend" 27 at 9.2); not in DataForSEO's US mobile
+    top 30 the same day. Linked from four posts before; now also from birthday-message-for-girlfriend
+    ("ideas beyond the message"), how-to-surprise-your-girlfriend (the note of things she mentions) and
+    gift-giving-love-language (after "Planned ahead", with sentimental-gifts-for-boyfriend beside it, 1,900
+    a month, KD 0). Its title, H1 and lead already say the phrase. Next on this item:
+    birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51 impressions at 9.6; the page
+    282 at 16.3), then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

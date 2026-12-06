@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "gift-giving-love-language",
   published: "2026-11-17",
+  updated: "2026-12-06",
   occasion: "just-because",
   templates: ["bouquet", "scrapbook"],
   content: {
@@ -88,6 +89,10 @@ export const post: BlogPost = {
             "Tickets to something, wrapped with a small clue to work out first.",
             "A box of five small things, with a letter saying why each one made you think of them.",
           ],
+        },
+        {
+          type: "p",
+          text: "Planning for a partner? There are more of these, with lines to write inside them, in [sentimental gifts for your girlfriend](/blog/sentimental-gifts-for-girlfriend) and [sentimental gifts for your boyfriend](/blog/sentimental-gifts-for-boyfriend).",
         },
         { type: "h3", text: "When you're far apart" },
         {
@@ -289,6 +294,10 @@ export const post: BlogPost = {
             "Entradas para algo, envueltas con una pequeña pista que tenga que adivinar primero.",
             "Una caja con cinco cositas y una carta que explique por qué cada una te hizo pensar en esa persona.",
           ],
+        },
+        {
+          type: "p",
+          text: "¿Es para tu pareja? Tienes más ideas así, con frases para escribir dentro, en [regalos sentimentales para tu novia](/blog/sentimental-gifts-for-girlfriend) y [regalos sentimentales para tu novio](/blog/sentimental-gifts-for-boyfriend).",
         },
         { type: "h3", text: "Cuando estáis lejos" },
         {

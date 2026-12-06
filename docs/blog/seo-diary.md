@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-06: sentimental-gifts-for-girlfriend linked from three posts with the searched words
+- **Page:** /blog/sentimental-gifts-for-girlfriend (and /blog/sentimental-gifts-for-boyfriend beside it once), from
+  /blog/birthday-message-for-girlfriend, /blog/how-to-surprise-your-girlfriend and /blog/gift-giving-love-language
+  (both languages)
+- **Why:** First run of a Sunday (no weekly job; ranks from 3 Dec). The first open backlog item ("push the pages that
+  sit just off page one") takes the page nearest page one with real searches. Search Console (28 days to 4 Dec, brand
+  left out): "sentimental gifts for girlfriend" 124 impressions at 11.1, no clicks, "sentimental gift for girlfriend"
+  27 at 9.2; the page 182 at 11.5. DataForSEO (US): 880 a month each, KD 2, commercial; Spain's "regalos sentimentales
+  para mi novia" 10. Not in the US mobile top 30 today; page one is gift shops and Pinterest (makeonegifts, lovebynotes,
+  kindnotes, xtool, sharperimage, Town & Country) with an AI overview; People also ask: the 7 gift rule, the girlfriend
+  who has everything, 18 symbolic gifts, the four gift rule. The post was linked from four posts; its title, H1 and lead
+  already say the phrase. The next candidate, birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51
+  at 9.6), went to the backlog.
+- **What changed:** birthday-message-for-girlfriend's "ideas beyond the message" adds "[sentimental gifts for your
+  girlfriend] she'll keep"; how-to-surprise-your-girlfriend's note-of-things-she-mentions paragraph ends with one sentence
+  linking it; gift-giving-love-language gets a line after "Planned ahead" linking the girlfriend and boyfriend posts
+  (1,900 a month, KD 0). Spanish with "regalos sentimentales para tu novia / novio". All three `updated` 2026-12-06.
+- **Panel:** 10/10/10 after 2 rounds for all three (`docs/blog/reviews/refresh/<slug>-2026-12-06.json`); round 1 fixed the
+  Spanish ("ideas como estas", "más ideas así, con frases") and an overstatement ("each with a line to write" did not hold
+  for the boyfriend post). Tests, lint, type check and build pass (one ad-catalog test timed out under load and passed
+  on rerun); the built pages carry the links in both languages.
+- **Checks due today:** what-to-write-in-boyfriends-birthday-card (19 Nov), Search Console page totals, 5 to 18 Nov
+  against 21 Nov to 4 Dec: English 25 impressions at 8.3 → 53 at 8.7, Spanish 10 at 6.0 → 26 at 5.2, no clicks in either;
+  every query too rare for Google to list, so none of the target phrases show by name. Reach doubled at the same place,
+  still unclicked: half worked. Next: the title in the results is the lever (seen but not clicked once it passes 100
+  impressions), and the post needs links from the birthday posts with "what to write in a birthday card for boyfriend".
+- **Cost:** $0.03 (two keyword overviews, one SERP); balance $29.14
+- **Check on:** 2026-12-20 whether "sentimental gifts for girlfriend" moves from 11 into the top 10 (Search Console, and the
+  rank checks of 7 and 10 Dec)
+
 ## 2026-12-05: deep-questions-to-ask-your-boyfriend linked from two question posts with the searched words
 - **Page:** /blog/deep-questions-to-ask-your-boyfriend (and /blog/deep-questions-to-ask-your-girlfriend beside it), from
   /blog/questions-to-ask-your-partner and /blog/21-questions-for-couples (both languages)
