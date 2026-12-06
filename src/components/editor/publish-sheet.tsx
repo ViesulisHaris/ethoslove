@@ -614,7 +614,7 @@ export function PublishSheet({
   // A signed-in sender the panel will not let through: said to the server log once per state, a few
   // seconds in, so a gift that is paid for and stuck can be found (reasons and file states, no content).
   const blockedState =
-    open && state.authed && entitlement && !published && !busy && (problems.length > 0 || !decision?.ok || error)
+    open && state.authed && entitlement && !published && !busy && (problems.length > 0 || !decision?.ok || error || showStuck)
       ? JSON.stringify({
           template: slug,
           gift: state.giftId?.slice(0, 8) ?? null,

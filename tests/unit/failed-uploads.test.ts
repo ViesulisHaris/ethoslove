@@ -97,6 +97,19 @@ describe("what is still holding the gift back", () => {
     expect(stuckUploads(data, assets)).toEqual([{ group: "photos", count: 2, title: undefined, reason: "processing", retryable: true }]);
   });
 
+  it("says nothing about a file that is in Storage and still shown from this device", () => {
+    // The editor keeps showing a photo from the device after it has gone up (6 Dec 2026: every gift
+    // with photos was told "it hasn’t finished uploading" twenty seconds into the checklist).
+    const data = gift({
+      photos: [{ id: "a", url: "blob:a" }],
+      music: { source: "upload", url: "blob:song", trackId: "song", startAt: 0 },
+      voiceNote: { url: "blob:vn" },
+      video: { url: "blob:v" },
+    });
+    const assets = { a: asset("a", "photo", undefined, "blob:a"), song: asset("song", "audio", undefined, "blob:song"), vn: asset("vn", "audio", undefined, "blob:vn"), v: asset("v", "video", undefined, "blob:v") };
+    expect(stuckUploads(data, assets)).toEqual([]);
+  });
+
   it("says nothing when every file is in Storage", () => {
     const data = gift({
       photos: [{ id: "a", url: "gifts/g/a.webp" }],

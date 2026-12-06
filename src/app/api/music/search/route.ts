@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { fitCatalogSong } from "@/lib/gift/music-limits";
 import { rateLimit } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request-ip";
 
@@ -48,7 +49,8 @@ export async function GET(request: NextRequest) {
   const json = (await res.json()) as { results?: Array<Record<string, unknown>> };
   const songs: CatalogSong[] = (json.results ?? [])
     .filter((r) => typeof r.previewUrl === "string")
-    .map((r) => ({
+    // Apple names every singer of a cast recording: cut to what a gift can hold (lib/gift/music-limits).
+    .map((r) => fitCatalogSong({
       id: String(r.trackId),
       title: String(r.trackName ?? ""),
       artist: String(r.artistName ?? ""),

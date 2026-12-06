@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { MUSIC_TEXT_MAX, MUSIC_URL_MAX, clipText } from "./music-limits";
 import { isSongThumbnail, parseSongLink } from "./song-link";
 import { isUnwrapDay, isUnwrapImage, isUnwrapLink, UNWRAP_LIMITS, UNWRAP_TIME } from "./unwrap-rules";
 
@@ -16,6 +17,8 @@ export const giftPhotoSchema = z.object({
   alt: z.string().max(200).optional(),
 });
 
+const catalogText = z.string().transform((value) => clipText(value, MUSIC_TEXT_MAX));
+
 export const giftMusicSchema = z.object({
   /**
    * upload = the sender's file · library = bundled track (both play under the gift) ·
@@ -24,12 +27,14 @@ export const giftMusicSchema = z.object({
   source: z.enum(["upload", "library", "catalog"]),
   url: z.string().min(1),
   trackId: z.string().optional(),
-  title: z.string().max(120).optional(),
-  artist: z.string().max(120).optional(),
-  artwork: z.string().max(500).optional(),
+  // Names come from a catalog that writes them as long as it likes: cut to fit, never refused
+  // (./music-limits). A cover or a store link too long to keep is left out; the song stays.
+  title: catalogText.optional(),
+  artist: catalogText.optional(),
+  artwork: z.string().max(MUSIC_URL_MAX).optional().catch(undefined),
   provider: z.enum(["itunes"]).optional(),
   /** Where the recipient can find the full song. */
-  externalUrl: z.string().max(500).optional(),
+  externalUrl: z.string().max(MUSIC_URL_MAX).optional().catch(undefined),
   /** Seconds into the track to start from. */
   startAt: z.number().min(0).default(0),
 });

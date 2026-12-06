@@ -27,6 +27,7 @@ import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftSc
 import { completeGiftData } from "./complete-data";
 import { askedArm, pickFreeTier } from "./free-tier-split";
 import { NOTE_TEMPLATES, noteForEveryone } from "@/lib/gift/free-tier";
+import { MUSIC_TEXT_MAX, MUSIC_URL_MAX, clipText } from "@/lib/gift/music-limits";
 import { freeTestEvent, track } from "@/lib/analytics/track";
 
 /**
@@ -804,11 +805,12 @@ export const useEditor = create<EditorState>((set, get) => {
               source: "catalog",
               url: song.previewUrl,
               trackId: song.id,
-              title: song.title,
-              artist: song.artist,
-              artwork: song.artwork,
+              // Cut to what a gift can hold, whatever the search answered (lib/gift/music-limits).
+              title: clipText(song.title, MUSIC_TEXT_MAX),
+              artist: clipText(song.artist, MUSIC_TEXT_MAX),
+              artwork: song.artwork.length > MUSIC_URL_MAX ? undefined : song.artwork,
               provider: "itunes",
-              externalUrl: song.url,
+              externalUrl: song.url.length > MUSIC_URL_MAX ? undefined : song.url,
               startAt: 0,
             },
           },
@@ -1122,7 +1124,7 @@ export const useEditor = create<EditorState>((set, get) => {
         else if (item.group === "voice") get().clearVoiceNote();
         else if (item.group === "video") get().clearVideo();
         // Photos go one by one: the ones already in Storage stay in the gift.
-        else for (const photo of get().data.photos.filter((p) => isLocalRef(p.url))) await get().removePhoto(photo.id);
+        else for (const photo of get().data.photos.filter((p) => isLocalRef(p.url) && !get().assets[p.id]?.storagePath)) await get().removePhoto(photo.id);
       }
     },
 

@@ -106,6 +106,9 @@ export function stuckUploads(data: GiftData, assets: Record<string, AssetRecord>
   const groups = new Map<FailedGroup, StuckUpload>();
   const add = (group: FailedGroup, id: string | undefined, title?: string) => {
     const asset = id ? assets[id] : undefined;
+    // In Storage already: the editor goes on showing the copy on this device, and that is not a
+    // file still on its way (every gift with photos was told so, twenty seconds into the checklist).
+    if (asset?.storagePath) return;
     const reason: StuckReason = asset?.status === "error" ? reasonOf(asset.error) : asset ? "waiting" : "missing";
     const retryable = reason === "waiting" || reason === "network";
     const seen = groups.get(group);
