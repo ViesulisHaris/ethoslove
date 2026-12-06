@@ -1,5 +1,118 @@
 [
  {
+  "slug": "what-to-write-in-a-valentines-card",
+  "keyword": "what to write in a valentine's card",
+  "keyword_es": "qué escribir en una tarjeta de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "xoxo"
+  ],
+  "angle": "Lines for every stage, from three dates in to twenty years married, funny or soft, how long a card message should be, and what to write when you can't say it out loud.",
+  "volume": 3600,
+  "volume_es": 0,
+  "difficulty": 0
+ },
+ {
+  "slug": "love-coupons",
+  "keyword": "love coupons",
+  "keyword_es": "vales de amor",
+  "occasion": "valentines",
+  "templates": [
+   "scratch-card",
+   "fortune-cookie",
+   "the-letter"
+  ],
+  "angle": "Love coupon ideas they will actually redeem (by budget, for long distance, funny ones), how to word the fine print so it's a promise and not a joke, and how to hide each one under a scratch card so every coupon is a reveal. 1,300 searches a month, 4,400 in February.",
+  "volume": 1300,
+  "difficulty": 7,
+  "volume_es": 50
+ },
+ {
+  "slug": "long-distance-valentines-day-ideas",
+  "keyword": "long distance valentines day ideas",
+  "keyword_es": "ideas de san valentín a distancia",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "bouquet",
+   "halfway"
+  ],
+  "angle": "Valentine's apart: flowers that arrive on the day, a midnight letter in their time zone, and a shared evening.",
+  "volume": 590,
+  "volume_es": 0,
+  "difficulty": 0,
+  "group": "long-distance"
+ },
+ {
+  "slug": "valentines-letter-to-boyfriend",
+  "keyword": "valentines letter to boyfriend",
+  "keyword_es": "carta de san valentín para mi novio",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "the-letter",
+   "bouquet"
+  ],
+  "angle": "A Valentine's letter to a boyfriend that skips greeting-card lines: prompts by stage of the relationship, sample letters, and how to give it on the day if you are apart.",
+  "volume": 70,
+  "volume_es": 140,
+  "difficulty": 5,
+  "group": "letters"
+ },
+ {
+  "slug": "valentines-day-messages-for-him",
+  "keyword": "valentines day messages for him",
+  "keyword_es": "mensajes de san valentín para él",
+  "occasion": "valentines",
+  "templates": [
+   "text-thread",
+   "xoxo",
+   "the-letter"
+  ],
+  "angle": "Short Valentine messages for him to send as a text or put in a card: by stage (new, a year in, married), funny, long distance and one-liners, each one ready to copy. Short texts only; the long letter is its own post (valentines-letter-to-boyfriend), linked both ways.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
+  "slug": "valentines-day-messages-for-her",
+  "keyword": "valentines day messages for her",
+  "keyword_es": "mensajes de san valentín para ella",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "jar-of-reasons",
+   "bloom"
+  ],
+  "angle": "Short Valentine messages for her, ready to copy: for a girlfriend, a wife, a first Valentine together and one spent apart, plus how to make a plain line specific by adding one detail only the two of you know.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
+  "slug": "last-minute-valentines-gifts",
+  "keyword": "last minute valentines gifts",
+  "keyword_es": "regalos de san valentín de última hora",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "scratch-card",
+   "the-letter"
+  ],
+  "angle": "Valentine gifts that can still be ready the same day and do not look rushed: what to send by link in ten minutes, what to pair with something from the corner shop, and a line to write so it reads as planned. Link /gifts/last-minute and /gifts/valentines-ecards in the first third.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
+  "slug": "how-to-send-a-virtual-valentine",
+  "keyword": "how to send a virtual valentine",
+  "keyword_es": "cómo enviar una tarjeta de san valentín virtual",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "bloom",
+   "music-box"
+  ],
+  "angle": "The how-to behind a virtual valentine: when to send it so it lands in the morning in their time zone, link or QR in a paper card, what to write in the text that carries the link, and what to do if they do not open it. This post supports /occasions/valentines (which ranks for \"virtual valentine\") and /gifts/valentines-ecards: link both in the first third and do not use their titles or headings.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
   "slug": "yourlovepage-alternatives",
   "keyword": "yourlovepage alternatives",
   "keyword_es": "alternativas a yourlovepage",
@@ -439,70 +552,5 @@
   "volume_es": 0,
   "difficulty": null,
   "group": "long-distance"
- },
- {
-  "slug": "what-to-write-in-a-valentines-card",
-  "keyword": "what to write in a valentine's card",
-  "keyword_es": "qué escribir en una tarjeta de san valentín",
-  "occasion": "valentines",
-  "templates": [
-   "the-letter",
-   "xoxo"
-  ],
-  "angle": "Lines for every stage, from three dates in to twenty years married, funny or soft, how long a card message should be, and what to write when you can't say it out loud.",
-  "not_before": "2026-12-06",
-  "volume": 3600,
-  "volume_es": 0,
-  "difficulty": 0
- },
- {
-  "slug": "love-coupons",
-  "keyword": "love coupons",
-  "keyword_es": "vales de amor",
-  "occasion": "valentines",
-  "templates": [
-   "scratch-card",
-   "fortune-cookie",
-   "the-letter"
-  ],
-  "angle": "Love coupon ideas they will actually redeem (by budget, for long distance, funny ones), how to word the fine print so it's a promise and not a joke, and how to hide each one under a scratch card so every coupon is a reveal. 1,300 searches a month, 4,400 in February.",
-  "volume": 1300,
-  "difficulty": 7,
-  "not_before": "2026-12-06",
-  "volume_es": 50
- },
- {
-  "slug": "long-distance-valentines-day-ideas",
-  "keyword": "long distance valentines day ideas",
-  "keyword_es": "ideas de san valentín a distancia",
-  "occasion": "valentines",
-  "templates": [
-   "xoxo",
-   "bouquet",
-   "halfway"
-  ],
-  "angle": "Valentine's apart: flowers that arrive on the day, a midnight letter in their time zone, and a shared evening.",
-  "not_before": "2026-12-06",
-  "volume": 590,
-  "volume_es": 0,
-  "difficulty": 0,
-  "group": "long-distance"
- },
- {
-  "slug": "valentines-letter-to-boyfriend",
-  "keyword": "valentines letter to boyfriend",
-  "keyword_es": "carta de san valentín para mi novio",
-  "occasion": "valentines",
-  "templates": [
-   "xoxo",
-   "the-letter",
-   "bouquet"
-  ],
-  "angle": "A Valentine's letter to a boyfriend that skips greeting-card lines: prompts by stage of the relationship, sample letters, and how to give it on the day if you are apart.",
-  "not_before": "2026-12-06",
-  "volume": 70,
-  "volume_es": 140,
-  "difficulty": 5,
-  "group": "letters"
  }
 ]
