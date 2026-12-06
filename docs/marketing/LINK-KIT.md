@@ -178,6 +178,10 @@ in the owner's name; Claude can draft the answers.
 | 20 Nov 2026 | saastool.site | Listing submitted on the free plan from the owner's account: under review (up to 90 days). The badge they ask for is on the home page | https://saastool.site/dashboard |
 | 20 Nov 2026 | alternativeto.net | Submitted as TryEthos from the owner's account, with four alternatives; normal queue, paid review declined | https://alternativeto.net/my-submissions/ |
 | 20 Nov 2026 | openlaunch.ai | Form filled from the owner's account, not submitted: no free slot on any of the 180 days | https://openlaunch.ai/projects/submit |
+| 6 Dec 2026 | my-sweet-ldr.com, "27 Virtual Gifts for a Long Distance Boyfriend or Girlfriend" | Note from support@secuora.xyz to nico@my-sweet-ldr.com: the opened-within-27-minutes and opened-again figures from the numbers post, and the tool (a short letter free, photo versions a one-time price). One link. | https://my-sweet-ldr.com/romantic-ldr-gifts |
+| 6 Dec 2026 | lyrical-muse.com, "We tried 7 apps to stay connected as long-distance friends" | Note from support@secuora.xyz to lyricalmuseblog@gmail.com: the free long-distance tools (city halfway, hours both awake, things to do on a call). One link. | https://tryethos.io/long-distance |
+| 6 Dec 2026 | gitnux.org, greeting card industry statistics | Note from support@secuora.xyz to info@gitnux.org: a counted open rate (77% of 13,311 gifts at least 30 days old) with method, offered for citation. One link. | https://gitnux.org/greeting-card-industry-statistics/ |
+| 6 Dec 2026 | peekwire.com (follow-up to 13 Nov; no reply had come) | Note from support@secuora.xyz to editorial@peekwire.com: corrects the earlier note (a short letter is free, photo versions a one-time price) and adds the numbers post. | https://peekwire.com/article/digital-gift-platforms |
 
 The Stampgoose pitch of 13 Nov described The Letter as it was then: free with 10 photos and a
 song. Since 19 Nov the free Letter is a short note (up to 500 characters, with music, no photos),
