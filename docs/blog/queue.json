@@ -113,6 +113,45 @@
   "note": "Added 6 Dec 2026 for the Valentine push (owner). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
  },
  {
+  "slug": "valentines-day-wishes",
+  "keyword": "valentines day wishes",
+  "keyword_es": "feliz san valentín frases",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "bloom",
+   "the-letter"
+  ],
+  "angle": "The Valentine twin of merry-christmas-wishes: short wishes to copy, grouped by who gets them (partner, a new crush, husband or wife, friends, parents, a coworker), plus what to add so a copied line sounds like you. One-liners only; quotes live in valentines-day-quotes and long messages in the for-him and for-her posts, linked both ways in the first third.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner: do for Valentine what was done for Christmas, early). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
+  "slug": "valentines-letter-to-girlfriend",
+  "keyword": "valentines letter to girlfriend",
+  "keyword_es": "carta de san valentín para mi novia",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "bloom",
+   "music-box"
+  ],
+  "angle": "A Valentine letter to her, built the way the Christmas letter posts are: three full letters to borrow from (first Valentine together, years in, long distance), then the parts of a letter with an opening line for each. The twin of valentines-letter-to-boyfriend; link it and love-letter-for-girlfriend both ways and do not repeat their letters.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner: do for Valentine what was done for Christmas, early). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
+  "slug": "valentines-proposal-ideas",
+  "keyword": "valentines day proposal ideas",
+  "keyword_es": "ideas para pedir matrimonio en san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "constellations",
+   "scratch-card",
+   "the-letter"
+  ],
+  "angle": "The Valentine twin of christmas-proposal-ideas: ways to propose on or around 14 February that do not feel like everyone else's, at home, at dinner, long distance, with the exact words to say for each, and an honest part on whether to propose on the day at all. Link christmas-proposal-ideas and how-to-ask-her-to-be-your-girlfriend.",
+  "note": "Added 6 Dec 2026 for the Valentine push (owner: do for Valentine what was done for Christmas, early). Volume not measured here: check it the usual way before writing, and if the search is too small or the same pages rank as for a post we already have, fold it into that post and drop this entry."
+ },
+ {
   "slug": "yourlovepage-alternatives",
   "keyword": "yourlovepage alternatives",
   "keyword_es": "alternativas a yourlovepage",

@@ -16,6 +16,20 @@ check both directions each time one of them is touched. When a run refreshes an 
 reason, it also gives each `h2` section its 40 to 60 word opening answer (PLAYBOOK, step 3) and
 only then moves the "Updated" date: the date changes when the words are better, never by itself.
 
+- [ ] **Valentine's Day, early (the owner, 6 Dec 2026: "everything we did for Christmas, do for
+  Valentine's nice and early, so we rank high").** The Christmas posts were written and refreshed
+  only five to six weeks before the day; Valentine pages get ten. Three things, in this order,
+  one per run until done: (1) the Valentine entries at the front of queue.json are written before
+  anything else in the queue; (2) the pages we already have are refreshed once before 10 Jan:
+  `/blog/valentines-day-quotes`, `/blog/galentines-day`, and the evergreen posts a Valentine
+  searcher lands on (`love-letter-for-boyfriend`, `love-letter-for-girlfriend`,
+  `how-to-write-a-love-letter`, `virtual-flowers-for-girlfriend`): answer-first openings, a
+  Valentine paragraph where it is honest, the year in no title; (3) links: every Valentine post
+  links `/occasions/valentines` ("virtual valentine", position 10 on US mobile on 1 Dec) and
+  `/gifts/valentines-ecards` in its first third with the searched words as link text, and the
+  Christmas twins (`merry-christmas-wishes`, `christmas-proposal-ideas`, the Christmas letters
+  and messages) each link their Valentine twin once it exists. Tick when all three are done.
+
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
   3 Dec). A page at 12 needs a nudge, not a new post, and the cheapest nudge we own is links from
