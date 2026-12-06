@@ -55,6 +55,11 @@ import { manifest as cauldron } from "./cauldron/manifest";
 import { manifest as batSwarm } from "./bat-swarm/manifest";
 import { manifest as seance } from "./seance/manifest";
 import { manifest as wishbone } from "./wishbone/manifest";
+import { manifest as doodleNote } from "./doodle-note/manifest";
+import { manifest as paperMoon } from "./paper-moon/manifest";
+import { manifest as paperHearts } from "./paper-hearts/manifest";
+import { manifest as heartPopup } from "./heart-popup/manifest";
+import { manifest as roseDome } from "./rose-dome/manifest";
 import { manifest as gingerbreadHouse } from "./gingerbread-house/manifest";
 import { manifest as stringTheLights } from "./string-the-lights/manifest";
 import { manifest as lightTheCandles } from "./light-the-candles/manifest";
@@ -75,7 +80,7 @@ import { ADVENT_CALENDAR_LIVE } from "./held";
  * on the homepage, pricing and the gallery, for gifts nobody had opened. Import from here unless
  * you are about to render a template.
  */
-export const TEMPLATE_MANIFESTS: readonly TemplateManifest[] = [theLetter, constellations, birthdayCinema, jarOfReasons, scratchCard, midnightCountdown, ourTimeline, vinyl, museum, frontPage, fortuneCookie, textThread, arcade, passport, bloom, bouquet, kawaii, fireside, trickOrTreat, scrapbook, halfway, garden, snowGlobe, recipeBox, capToss, paperCrane, theToast, balloons, popupCard, sketchbook, partyAnimals, theCouncil, stickerBomb, coquette, xoxo, keepsake, packYourBags, digicam, photoBooth, picnic, musicBox, spookySeason, darkRomance, favoritePerson, onRepeat, evergreen, beMyBoo, fallForYou, autumnReel, seance, batSwarm, cauldron, jackOLantern, hauntedHouse, niceList, unwrapped, wishbone, frostedWindow, lightTheCandles, stringTheLights, gingerbreadHouse, ...(ADVENT_CALENDAR_LIVE ? [adventCalendar] : [])];
+export const TEMPLATE_MANIFESTS: readonly TemplateManifest[] = [theLetter, constellations, birthdayCinema, jarOfReasons, scratchCard, midnightCountdown, ourTimeline, vinyl, museum, frontPage, fortuneCookie, textThread, arcade, passport, bloom, bouquet, kawaii, fireside, trickOrTreat, scrapbook, halfway, garden, snowGlobe, recipeBox, capToss, paperCrane, theToast, balloons, popupCard, sketchbook, partyAnimals, theCouncil, stickerBomb, coquette, xoxo, keepsake, packYourBags, digicam, photoBooth, picnic, musicBox, spookySeason, darkRomance, favoritePerson, onRepeat, evergreen, beMyBoo, fallForYou, autumnReel, seance, batSwarm, cauldron, jackOLantern, hauntedHouse, niceList, unwrapped, wishbone, frostedWindow, lightTheCandles, stringTheLights, gingerbreadHouse, doodleNote, paperMoon, paperHearts, heartPopup, roseDome, ...(ADVENT_CALENDAR_LIVE ? [adventCalendar] : [])];
 
 export const TEMPLATE_SLUGS = TEMPLATE_MANIFESTS.map((m) => m.slug);
 

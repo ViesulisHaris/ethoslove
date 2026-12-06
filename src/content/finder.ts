@@ -1056,6 +1056,96 @@ export const FINDER_FITS: Record<string, FinderFit> = {
       },
     },
   },
+  "rose-dome": {
+    for: PARTNER,
+    feels: ["sentimental", "romantic"],
+    why: {
+      base: {
+        en: "A red rose under a glass dome, on a table by a night window. They light the candle beside it, lift the glass off and touch the rose.",
+        es: "Una rosa roja bajo una campana de cristal, en una mesa junto a una ventana de noche. Encienden la vela de al lado, levantan el cristal y tocan la rosa.",
+      },
+      romantic: {
+        en: "Write one line, up to 44 characters. When they touch the rose a few petals fall, and your line comes up over the window like the title of a film, with their name above it.",
+        es: "Escribe una frase de hasta 44 caracteres. Cuando tocan la rosa caen unos pétalos y tu frase aparece sobre la ventana como el título de una película, con su nombre encima.",
+      },
+      sentimental: {
+        en: "It is quiet and slow: one candle, one rose, a few petals on the wooden base. Then your letter, read by candlelight, with up to six photos.",
+        es: "Es tranquilo y lento: una vela, una rosa, unos pétalos sobre la base de madera. Después, tu carta a la luz de la vela, con hasta seis fotos.",
+      },
+    },
+  },
+  "doodle-note": {
+    for: PARTNER,
+    feels: ["funny", "romantic"],
+    why: {
+      base: {
+        en: "A note folded like the ones passed in class opens, and a pen draws you both as stick figures holding hands. Both boxes under your question mean yes.",
+        es: "Una notita doblada como las que se pasan en clase se abre, y un boli os dibuja de la mano, como monigotes. Las dos casillas bajo tu pregunta dicen que sí.",
+      },
+      romantic: {
+        en: "Ask your question in 48 characters, over two boxes that both mean yes. Whichever they check, the hearts around the two of you get colored in with felt pen.",
+        es: "Haz tu pregunta en 48 caracteres, sobre dos casillas que dicen que sí. Marque la que marque, los corazones que os rodean se pintan con rotulador.",
+      },
+      funny: {
+        en: "Write both boxes yourself, 14 characters each, like \"yes\" and \"obviously\". There is no box for no, and the pen draws you both as stick figures.",
+        es: "Escribe tú las dos casillas, de 14 caracteres cada una, como «sí» y «obvio». No hay casilla para el no, y el boli os dibuja como monigotes.",
+      },
+    },
+  },
+  "paper-hearts": {
+    for: PARTNER,
+    feels: ["sentimental", "romantic"],
+    why: {
+      base: {
+        en: "Paper hearts hang on red strings over a cut-paper hill. Each one they tap falls, and a reason you wrote appears on a slip of paper.",
+        es: "Corazones de papel cuelgan de hilos rojos sobre una colina recortada. Cada uno que tocan cae, y en un papelito aparece un motivo que escribiste.",
+      },
+      sentimental: {
+        en: "Write three to five reasons, 48 characters each, one inside each heart. When the last one falls, night comes in and the stars come out before your letter.",
+        es: "Escribe de tres a cinco motivos, de 48 caracteres cada uno, uno en cada corazón. Cuando cae el último se hace de noche y salen las estrellas antes de tu carta.",
+      },
+      romantic: {
+        en: "The two of you stand in silhouette under a paper moon while the hearts come down one by one. At nightfall you lean your heads together, then your letter opens with your photos.",
+        es: "Vosotros dos, en silueta bajo una luna de papel, mientras los corazones caen uno a uno. Al hacerse de noche juntáis las cabezas, y luego se abre tu carta con tus fotos.",
+      },
+    },
+  },
+  "heart-popup": {
+    for: PARTNER,
+    feels: ["unusual", "romantic"],
+    why: {
+      base: {
+        en: "A paper card stands almost closed on a wooden table. They drag it open, a red paper heart pops up inside, and your line appears in handwriting above it.",
+        es: "Una tarjeta de papel está de pie, casi cerrada, sobre una mesa de madera. La abren arrastrando, dentro sale un corazón rojo de papel y tu frase aparece escrita a mano encima.",
+      },
+      romantic: {
+        en: "Write one line, up to 40 characters, and it is written by hand above the card once the heart is up. Their name sits on one inside page and yours on the other.",
+        es: "Escribe una frase, de hasta 40 caracteres, y se escribe a mano encima de la tarjeta cuando sale el corazón. Su nombre queda en una página de dentro y el tuyo en la otra.",
+      },
+      unusual: {
+        en: "The card opens as far as their finger drags it: slowly, and the heart rises with it; let go past halfway, and it springs open by itself.",
+        es: "La tarjeta se abre tanto como la arrastre el dedo: despacio, y el corazón sube con él; si lo suelta pasada la mitad, se abre sola.",
+      },
+    },
+  },
+  "paper-moon": {
+    for: PARTNER,
+    feels: ["romantic", "sentimental"],
+    why: {
+      base: {
+        en: "A paper shadow box with a moon and a red hill. They pull a paper tab and two cut-out figures slide together until they hold hands.",
+        es: "Una caja de papel recortado con luna y una colina roja. Tiran de una pestaña y dos figuras de papel se acercan hasta darse la mano.",
+      },
+      romantic: {
+        en: "The two of you start at opposite ends of a paper hill. When they pull the tab you meet, the moon lights up and your line is written under it.",
+        es: "Empezáis cada uno en una punta de una colina de papel. Cuando tiran de la pestaña os encontráis, la luna se enciende y tu frase se escribe debajo.",
+      },
+      sentimental: {
+        en: "They pull a paper tab and two cut-out figures meet on a hill under the moon. Then comes your letter on cream paper, with up to six photos.",
+        es: "Al tirar de la pestaña, dos figuras de papel se encuentran en una colina bajo la luna. Después llega tu carta en papel crema, con hasta seis fotos.",
+      },
+    },
+  },
   // Only while it is in the gallery (src/templates/held.ts). It cannot go out without notes from at
   // least three other people (features.group.min), which the finder never asks about: never the
   // first pick, and every sentence opens with that.
@@ -1233,6 +1323,31 @@ export const FINDER_SHORT: Record<string, Partial<Record<FinderRecipient | Finde
     romantic: { en: "Five thanks, each small and exact: \"the coffee you bring me before I ask\".", es: "Que las cinco velas digan cosas pequeñas y exactas." },
   },
   "gingerbread-house": { base: { es: "Quien la recibe la decora a su gusto, con gominolas, caramelos y estrellas." } },
+  "rose-dome": {
+    base: { en: "Light the candle, lift the glass and touch the rose.", es: "Encienden la vela, levantan el cristal y tocan la rosa." },
+    romantic: { en: "A few petals fall and your line comes up over the window.", es: "Caen unos pétalos y tu frase aparece sobre la ventana." },
+    sentimental: { en: "One candle, one rose, then your letter by candlelight.", es: "Una vela, una rosa y luego tu carta a la luz de la vela." },
+  },
+  "doodle-note": {
+    base: { en: "A folded note where a pen draws you both holding hands.", es: "Una notita doblada donde un boli os dibuja de la mano." },
+    romantic: { en: "Your question over two boxes that both mean yes, then the hearts fill in.", es: "Tu pregunta sobre dos casillas que dicen que sí, y los corazones se pintan." },
+    funny: { en: "Two boxes to check with labels you write, and neither one is a no.", es: "Dos casillas con lo que tú escribas, y ninguna es un no." },
+  },
+  "paper-hearts": {
+    base: { en: "Each paper heart they tap falls with a reason you wrote.", es: "Cada corazón de papel que tocan cae con un motivo tuyo." },
+    sentimental: { en: "Three to five reasons, one per heart, then night and the stars.", es: "De tres a cinco motivos, uno por corazón, y luego la noche." },
+    romantic: { en: "The hearts come down one by one, then you lean your heads together.", es: "Los corazones caen uno a uno, y de noche juntáis las cabezas." },
+  },
+  "heart-popup": {
+    base: { en: "A paper card they drag open, and a red heart pops up.", es: "Una tarjeta que abren arrastrando, y sale un corazón rojo." },
+    romantic: { en: "The heart pops up, your line above it, both names inside.", es: "Sale el corazón, tu frase encima y vuestros nombres dentro." },
+    unusual: { en: "Drag it slowly and the heart rises with the finger.", es: "Si la arrastran despacio, el corazón sube con el dedo." },
+  },
+  "paper-moon": {
+    base: { en: "A paper tab brings two paper figures together on a hill.", es: "Una pestaña de papel junta a dos figuras en una colina." },
+    romantic: { en: "You meet on a paper hill and the moon lights up.", es: "Os encontráis en una colina y la luna se enciende." },
+    sentimental: { en: "Two paper figures meet, then your letter and photos.", es: "Dos figuras de papel se encuentran, y luego tu carta." },
+  },
   ...(ADVENT_CALENDAR_LIVE
     ? {
         "advent-calendar": {

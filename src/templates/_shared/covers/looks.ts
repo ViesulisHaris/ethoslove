@@ -488,6 +488,11 @@ export function defaultCoverFor(slug: string): CoverId {
     case "jack-o-lantern":
     case "haunted-house":
     case "wishbone":
+    case "doodle-note":
+    case "paper-moon":
+    case "paper-hearts":
+    case "heart-popup":
+    case "rose-dome":
     case "gingerbread-house":
     case "string-the-lights":
     case "light-the-candles":

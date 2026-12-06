@@ -132,6 +132,12 @@ export const PAGE_UPDATED: Readonly<Record<string, string>> = {
   "/templates/gingerbread-house": GUIDES_LIVE,
   "/templates/light-the-candles": GUIDES_LIVE,
   "/templates/string-the-lights": GUIDES_LIVE,
+  // Added 6 Dec 2026. No template page may be dated apart from GUIDES_LIVE (crawl.test.ts), so it takes that date.
+  "/templates/rose-dome": GUIDES_LIVE,
+  "/templates/doodle-note": GUIDES_LIVE,
+  "/templates/paper-hearts": GUIDES_LIVE,
+  "/templates/paper-moon": GUIDES_LIVE,
+  "/templates/heart-popup": GUIDES_LIVE,
   // The other nine templates with a guide. The eight above that already had a date moved to GUIDES_LIVE too.
   "/templates/birthday-cinema": GUIDES_LIVE,
   "/templates/xoxo": GUIDES_LIVE,

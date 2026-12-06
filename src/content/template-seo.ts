@@ -873,6 +873,76 @@ export const TEMPLATE_SEO: Record<string, Record<GiftLocale, TemplateSeo>> = {
       howTo: "Cómo enviar una casita de jengibre virtual",
     },
   },
+  "rose-dome": {
+    en: {
+      keyword: "Digital rose for her",
+      title: "Rose Under Glass: A Digital Rose for Her",
+      description: "A digital rose under a glass dome, by candlelight. They light the candle, lift the glass and touch the rose. Your line comes up, then your letter.",
+      howTo: "How to send a digital rose",
+    },
+    es: {
+      keyword: "Rosa virtual para regalar",
+      title: "Rosa bajo cristal: una rosa virtual para regalar",
+      description: "Una rosa virtual bajo una campana de cristal, a la luz de una vela. Encienden la vela, levantan el cristal y tocan la rosa. Luego, tu frase y tu carta.",
+      howTo: "Cómo enviar una rosa virtual",
+    },
+  },
+  "doodle-note": {
+    en: {
+      keyword: "Will you be my Valentine card",
+      title: "Will You Be My Valentine? A Note with Two Yes Boxes",
+      description: "A digital Valentine card folded like a note from class: it asks “will you be my valentine?” and both boxes say yes. Then your letter and photos.",
+      howTo: "How to make a be my Valentine card",
+    },
+    es: {
+      keyword: "Tarjeta de San Valentín digital",
+      title: "¿Quieres ser mi San Valentín? Una notita para marcar",
+      description: "Una tarjeta de San Valentín digital como una notita de clase: «¿quieres ser mi San Valentín?», y las dos casillas dicen que sí. Después, tu carta y tus fotos.",
+      howTo: "Cómo hacer una tarjeta de San Valentín digital",
+    },
+  },
+  "paper-hearts": {
+    en: {
+      keyword: "Reasons why I love you card",
+      title: "Reasons Why I Love You: A Card of Falling Paper Hearts",
+      description: "A digital reasons why I love you card: paper hearts hang on strings, and each one they tap falls with a reason you wrote. Then your letter and photos.",
+      howTo: "How to make a reasons why I love you card",
+    },
+    es: {
+      keyword: "Tarjeta de razones por las que te quiero",
+      title: "Razones por las que te quiero: corazones de papel",
+      description: "Una tarjeta digital de razones por las que te quiero: corazones de papel colgando, y cada uno que tocan cae con un motivo tuyo. Luego, tu carta y tus fotos.",
+      howTo: "Cómo hacer una tarjeta de razones por las que te quiero",
+    },
+  },
+  "heart-popup": {
+    en: {
+      keyword: "Pop up valentine card",
+      title: "Heart Pop-up: A Pop Up Valentine Card They Open",
+      description: "A digital pop up Valentine card: they drag the card open, a red paper heart pops up, and your line is written above it. Then your letter and photos.",
+      howTo: "How to send a pop up valentine card",
+    },
+    es: {
+      keyword: "Tarjeta pop up de San Valentín",
+      title: "Corazón desplegable: tarjeta pop up de San Valentín",
+      description: "Una tarjeta pop up de San Valentín digital: la abren arrastrando, sale un corazón rojo de papel y tu frase aparece encima. Después, tu carta y tus fotos.",
+      howTo: "Cómo enviar una tarjeta pop up de San Valentín",
+    },
+  },
+  "paper-moon": {
+    en: {
+      keyword: "Paper cut valentine card",
+      title: "Paper Moon: A Paper Cut Valentine Card That Moves",
+      description: "A digital paper cut Valentine card: they pull a paper tab and the two of you meet on a hill under a paper moon. Then your letter and photos.",
+      howTo: "How to send a paper cut valentine card",
+    },
+    es: {
+      keyword: "Tarjeta de San Valentín de papel",
+      title: "Luna de papel: tarjeta de San Valentín que se mueve",
+      description: "Una tarjeta de San Valentín digital de papel recortado: tira de la pestaña y os encontráis en una colina bajo la luna. Después, tu carta y tus fotos.",
+      howTo: "Cómo enviar una tarjeta de San Valentín de papel",
+    },
+  },
   // Held back with its template until group cards are on sale (src/templates/held.ts): an entry for a
   // template that is in no list would be an entry for a page that does not exist.
   ...(ADVENT_CALENDAR_LIVE

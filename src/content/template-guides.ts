@@ -5503,6 +5503,399 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
       faq: [],
     },
   },
+
+  "rose-dome": {
+    en: {
+      ideas: {
+        title: "What to write over the window",
+        items: [
+          {
+            heading: "Valentine’s Day",
+            how: "Your line comes up over the window while the petals fall, in up to 44 characters.",
+            borrow: { field: "fields.line", line: "still my valentine, every year" },
+          },
+          {
+            heading: "An anniversary",
+            how: "Count the years in your line. Their name sits just above it, in small spaced letters.",
+            borrow: { field: "fields.line", line: "ten years, and I would pick you again" },
+          },
+          {
+            heading: "Just because",
+            how: "No date needed. They light the candle and lift the glass before your line appears.",
+            borrow: { field: "fields.line", line: "no reason, I just love you" },
+          },
+          {
+            heading: "After a hard week",
+            how: "Keep it short: the line is set large, on two lines at most.",
+            borrow: { field: "fields.line", line: "you did so well this week" },
+          },
+          {
+            heading: "A night apart",
+            how: "Your photos come after the letter, each with its caption under it in italics.",
+            borrow: { field: "caption", line: "the window we always sit by" },
+          },
+          {
+            heading: "The first one together",
+            how: "The letter opens with your name on it, in small capitals above the words.",
+            borrow: { field: "senderName", line: "Dan" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir sobre la ventana",
+        items: [
+          {
+            heading: "San Valentín",
+            how: "Tu frase aparece sobre la ventana mientras caen los pétalos, en hasta 44 caracteres.",
+            borrow: { field: "fields.line", line: "sigues siendo mi San Valentín" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "Cuenta los años en tu frase. Su nombre va justo encima, en letras pequeñas y separadas.",
+            borrow: { field: "fields.line", line: "diez años, y te volvería a elegir" },
+          },
+          {
+            heading: "Porque sí",
+            how: "Sin fecha. Encienden la vela y levantan el cristal antes de que salga tu frase.",
+            borrow: { field: "fields.line", line: "sin motivo, solo te quiero" },
+          },
+          {
+            heading: "Después de una semana dura",
+            how: "Que sea corta: la frase va en letra grande, en dos líneas como mucho.",
+            borrow: { field: "fields.line", line: "lo has hecho muy bien esta semana" },
+          },
+          {
+            heading: "Una noche separados",
+            how: "Tus fotos van después de la carta, cada una con su pie en cursiva.",
+            borrow: { field: "caption", line: "la ventana donde siempre nos sentamos" },
+          },
+          {
+            heading: "El primero juntos",
+            how: "La carta empieza con tu nombre, en versalitas encima de las palabras.",
+            borrow: { field: "senderName", line: "Dani" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "doodle-note": {
+    en: {
+      ideas: {
+        title: "What to ask in a doodle note",
+        items: [
+          {
+            heading: "Asking them to be your Valentine",
+            how: "Your question goes above the two boxes, in 48 characters.",
+            borrow: { field: "fields.question", line: "will you be my valentine? (again)" },
+          },
+          {
+            heading: "Asking for a first date",
+            how: "Change the question, and choose how you are drawn under “The two of you”.",
+            borrow: { field: "fields.question", line: "dinner with me on friday?" },
+          },
+          {
+            heading: "Leaving no way out",
+            how: "You write both boxes, 14 characters each. Neither one is a no.",
+            borrow: { field: "fields.alsoYes", line: "obviously yes" },
+          },
+          {
+            heading: "An anniversary",
+            how: "The pen writes your line above the drawing. Say how long it has been.",
+            borrow: { field: "fields.opener", line: "Three years and I still pass you notes." },
+          },
+          {
+            heading: "A date to keep",
+            how: "Keep where and when for the P.S., under your letter and photos.",
+            borrow: { field: "surprise.text", line: "The ramen place, 7pm. I’m bringing the pen." },
+          },
+          {
+            heading: "Long distance",
+            how: "Six photos at most, taped on below your letter.",
+            borrow: { field: "caption", line: "the last time we were in the same room" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué preguntar en una notita",
+        items: [
+          {
+            heading: "Pedirle que sea tu San Valentín",
+            how: "Tu pregunta va encima de las dos casillas, en 48 caracteres.",
+            borrow: { field: "fields.question", line: "¿quieres ser mi san valentín? (otra vez)" },
+          },
+          {
+            heading: "Pedir una primera cita",
+            how: "Cambia la pregunta y elige cómo os dibuja en «Vosotros dos».",
+            borrow: { field: "fields.question", line: "¿cenas conmigo el viernes?" },
+          },
+          {
+            heading: "Sin escapatoria",
+            how: "Tú escribes las dos casillas, de 14 caracteres cada una. Ninguna es un no.",
+            borrow: { field: "fields.alsoYes", line: "obvio que sí" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "El boli escribe tu frase encima del dibujo. Di cuánto tiempo hace.",
+            borrow: { field: "fields.opener", line: "Tres años y sigo pasándote notitas." },
+          },
+          {
+            heading: "Una cita que guardar",
+            how: "Guarda el sitio y la hora para la posdata, bajo tu carta y tus fotos.",
+            borrow: { field: "surprise.text", line: "El sitio de ramen, a las 19:00. Llevo yo el boli." },
+          },
+          {
+            heading: "A distancia",
+            how: "Seis fotos como mucho, pegadas con cinta debajo de tu carta.",
+            borrow: { field: "caption", line: "la última vez que estuvimos en la misma habitación" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+
+  "paper-hearts": {
+    en: {
+      ideas: {
+        title: "What to write in the paper hearts",
+        items: [
+          {
+            heading: "Reasons for Valentine’s Day",
+            how: "One reason inside each heart, 48 characters at most. They read it as it falls.",
+            borrow: { field: "fields.reasons", line: "you text me when you get home" },
+          },
+          {
+            heading: "An anniversary",
+            how: "Up to five hearts. Give each year you have had together its own.",
+            borrow: { field: "fields.reasons", line: "the year we painted the hallway twice" },
+          },
+          {
+            heading: "Long distance",
+            how: "One thing you miss to a heart. With fewer than three, ours fill in.",
+            borrow: { field: "fields.reasons", line: "the way you say my name on the phone" },
+          },
+          {
+            heading: "When night falls",
+            how: "Pick a blush, peach, lilac or mint sky. After the last heart it turns to night.",
+            borrow: { field: "message", line: "The best reason didn’t fit on a heart." },
+          },
+          {
+            heading: "A plan to end on",
+            how: "The P.S. comes last, under your letter and photos. Put the plan there.",
+            borrow: { field: "surprise.text", line: "Thick socks. Tonight we watch the stars from the hill." },
+          },
+          {
+            heading: "Your photos together",
+            how: "Up to six photos below your letter, each with a paper heart pinned on top.",
+            borrow: { field: "caption", line: "the night we missed the last bus" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en los corazones de papel",
+        items: [
+          {
+            heading: "Motivos para San Valentín",
+            how: "Un motivo dentro de cada corazón, de 48 caracteres como mucho. Se lee mientras cae.",
+            borrow: { field: "fields.reasons", line: "me escribes al llegar a casa" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "Hasta cinco corazones. Dale a cada año vuestro un corazón propio.",
+            borrow: { field: "fields.reasons", line: "el año que pintamos el pasillo dos veces" },
+          },
+          {
+            heading: "A distancia",
+            how: "Una cosa que echas de menos por corazón. Con menos de tres, rellenamos con los nuestros.",
+            borrow: { field: "fields.reasons", line: "cómo dices mi nombre por teléfono" },
+          },
+          {
+            heading: "Cuando se hace de noche",
+            how: "Elige un cielo rosa, melocotón, lila o menta. Tras el último corazón se hace de noche.",
+            borrow: { field: "message", line: "El mejor motivo no cabía en un corazón." },
+          },
+          {
+            heading: "Un plan para terminar",
+            how: "La posdata va al final, bajo tu carta y tus fotos. Pon ahí el plan.",
+            borrow: { field: "surprise.text", line: "Calcetines gordos: esta noche vemos las estrellas desde el monte." },
+          },
+          {
+            heading: "Vuestras fotos",
+            how: "Hasta seis fotos bajo tu carta, cada una con un corazón de papel encima.",
+            borrow: { field: "caption", line: "la noche que perdimos el último bus" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+
+  "paper-moon": {
+    en: {
+      ideas: {
+        title: "What to write under the paper moon",
+        items: [
+          {
+            heading: "For Valentine’s Day",
+            how: "Your line is written by hand under the window once they meet, in 48 characters.",
+            borrow: { field: "fields.line", line: "be mine, this year and every year" },
+          },
+          {
+            heading: "If you live apart",
+            how: "You start at opposite ends of the hill and meet in the middle.",
+            borrow: { field: "fields.line", line: "same moon, wherever you are" },
+          },
+          {
+            heading: "An anniversary",
+            how: "The moon lights up when your hands meet. Pick a crimson, midnight or blush evening.",
+            borrow: { field: "fields.line", line: "five years and still holding on" },
+          },
+          {
+            heading: "Choosing who is who",
+            how: "Under “The two of you”, pick trousers or a dress for each of you.",
+            borrow: { field: "fields.line", line: "you and me, hand in hand" },
+          },
+          {
+            heading: "A date to keep",
+            how: "Put where and when in the P.S., under your letter and photos.",
+            borrow: { field: "surprise.text", line: "Bring a coat. After dinner we are walking to the river." },
+          },
+          {
+            heading: "Photos of you both",
+            how: "Up to six photos, held on with strips of paper below your letter.",
+            borrow: { field: "caption", line: "the last photo before the airport" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir bajo la luna de papel",
+        items: [
+          {
+            heading: "Para San Valentín",
+            how: "Tu frase se escribe a mano bajo la ventana cuando os encontráis, en 48 caracteres.",
+            borrow: { field: "fields.line", line: "contigo, este año y todos los demás" },
+          },
+          {
+            heading: "Si vivís lejos",
+            how: "Empezáis cada uno en una punta de la colina y os encontráis en medio.",
+            borrow: { field: "fields.line", line: "la misma luna, estés donde estés" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "La luna se enciende cuando os dais la mano. Elige tarde carmesí, de medianoche o rosa.",
+            borrow: { field: "fields.line", line: "cinco años y seguimos de la mano" },
+          },
+          {
+            heading: "Quién es quién",
+            how: "En «Vosotros dos», elige pantalón o vestido para cada uno.",
+            borrow: { field: "fields.line", line: "tú y yo, de la mano" },
+          },
+          {
+            heading: "Una cita que guardar",
+            how: "Pon el sitio y la hora en la posdata, bajo tu carta y tus fotos.",
+            borrow: { field: "surprise.text", line: "Trae abrigo. Después de cenar vamos andando al río." },
+          },
+          {
+            heading: "Vuestras fotos",
+            how: "Hasta seis fotos, sujetas con tiras de papel bajo tu carta.",
+            borrow: { field: "caption", line: "la última foto antes del aeropuerto" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "heart-popup": {
+    en: {
+      ideas: {
+        title: "What to write above the pop-up heart",
+        items: [
+          {
+            heading: "Valentine’s Day",
+            how: "Your line is written by hand above the open card, in 40 characters.",
+            borrow: { field: "fields.line", line: "still my favorite valentine" },
+          },
+          {
+            heading: "An anniversary",
+            how: "Say how long it has been, in the line above the heart.",
+            borrow: { field: "fields.line", line: "five years and it still pops" },
+          },
+          {
+            heading: "Just because",
+            how: "No date needed. Their name goes on the left page, yours on the right.",
+            borrow: { field: "fields.line", line: "thought of you, so here’s a heart" },
+          },
+          {
+            heading: "A week apart",
+            how: "Tape up to six photos below your letter, each with its caption.",
+            borrow: { field: "caption", line: "the platform where you waved me off" },
+          },
+          {
+            heading: "A date to keep",
+            how: "Save the plan for the P.S., which opens after your letter.",
+            borrow: { field: "surprise.text", line: "Pack a small bag. I’m taking you away for the weekend." },
+          },
+          {
+            heading: "Counting down to a visit",
+            how: "Add a countdown under your letter, with a label you write.",
+            borrow: { field: "countdown.label", line: "until I see you again" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir encima del corazón",
+        items: [
+          {
+            heading: "San Valentín",
+            how: "Tu frase se escribe a mano encima de la tarjeta abierta, en 40 caracteres.",
+            borrow: { field: "fields.line", line: "contigo, este año y todos" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "Di cuánto tiempo lleváis, en la frase encima del corazón.",
+            borrow: { field: "fields.line", line: "cinco años y sigue latiendo fuerte" },
+          },
+          {
+            heading: "Porque sí",
+            how: "No hace falta fecha. Su nombre va en la página izquierda, el tuyo en la derecha.",
+            borrow: { field: "fields.line", line: "me acordé de ti: aquí tienes un corazón" },
+          },
+          {
+            heading: "Una semana separados",
+            how: "Pega hasta seis fotos con cinta bajo tu carta, cada una con su pie.",
+            borrow: { field: "caption", line: "el andén donde me dijiste adiós" },
+          },
+          {
+            heading: "Una cita que guardar",
+            how: "Guarda el plan para la posdata, que se abre después de tu carta.",
+            borrow: { field: "surprise.text", line: "Prepara una mochila pequeña: nos vamos el fin de semana." },
+          },
+          {
+            heading: "Cuenta atrás para veros",
+            how: "Añade una cuenta atrás bajo tu carta, con el texto que quieras.",
+            borrow: { field: "countdown.label", line: "para volver a verte" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
   // Only while it is in the gallery (src/templates/held.ts), like its entry in content/template-seo.ts.
   ...(ADVENT_CALENDAR_LIVE
     ? {

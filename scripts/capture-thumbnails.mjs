@@ -690,6 +690,108 @@ const SCRIPTS = {
     await page.waitForTimeout(2600);
     return poster;
   },
+  "rose-dome": async (page) => {
+    await hideControls(page);
+    // The hints are instructions, not part of the picture.
+    await page.addStyleTag({ content: '[data-testid="rose-hint"]{visibility:hidden!important}' });
+    const candle = page.getByRole("button", { name: /light the candle/i });
+    await candle.waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1200);
+    await candle.click({ force: true });
+    // The poster is the candle lit and the glass still on the rose.
+    const glass = page.getByRole("button", { name: /lift the glass/i });
+    await glass.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(1000);
+    const poster = await page.screenshot();
+    // The film: the glass lifted off by a finger, the rose touched, the petals falling and the line coming up.
+    const box = await glass.boundingBox();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height / 2;
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    // Many small moves: a finger reports sixty times a second, and a coarse drag films as a stutter.
+    for (let i = 1; i <= 100; i++) {
+      await page.mouse.move(x, y - box.height * 0.62 * (i / 100));
+      await page.waitForTimeout(9);
+    }
+    await page.mouse.up();
+    const rose = page.getByRole("button", { name: /touch the rose/i });
+    await rose.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(500);
+    await rose.click({ force: true });
+    await page.getByRole("button", { name: /read the letter/i }).waitFor({ timeout: 20000 });
+    await page.waitForTimeout(800);
+    return poster;
+  },
+  "doodle-note": async (page) => {
+    await hideControls(page);
+    const unfold = page.getByRole("button", { name: /unfold it/i });
+    await unfold.waitFor({ timeout: 20000 });
+    await unfold.click({ force: true });
+    // The poster is the note with everything drawn and the two boxes waiting.
+    await page.waitForTimeout(9200);
+    const poster = await page.screenshot();
+    await page.getByRole("button", { name: /^yes$/i }).click({ force: true });
+    await page.waitForTimeout(3600);
+    return poster;
+  },
+  "paper-moon": async (page) => {
+    await hideControls(page);
+    const tab = page.getByRole("button", { name: /pull the paper tab/i });
+    await tab.waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1300);
+    // The film is the pull: a finger drags the paper tab and the two slide together along the hill.
+    const box = await tab.boundingBox();
+    const y = box.y + box.height / 2;
+    await page.mouse.move(box.x + box.width * 0.4, y);
+    await page.mouse.down();
+    for (let i = 1; i <= 130; i++) {
+      await page.mouse.move(box.x + box.width * 0.4 + box.width * 0.95 * (i / 130), y);
+      await page.waitForTimeout(9);
+    }
+    await page.mouse.up();
+    // The poster is the finished picture: together, the moon lit, the hearts down, the line written.
+    await page.getByRole("button", { name: /read the letter/i }).waitFor({ timeout: 20000 });
+    await page.waitForTimeout(4200);
+    return page.screenshot();
+  },
+  "heart-popup": async (page) => {
+    await hideControls(page);
+    const card = page.getByRole("button", { name: /open the card/i });
+    await card.waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1500);
+    // The film is the opening: a finger drags the card open across the picture.
+    const box = await card.boundingBox();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height / 2;
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    for (let i = 1; i <= 125; i++) {
+      await page.mouse.move(x + box.width * 0.62 * (i / 125), y);
+      await page.waitForTimeout(9);
+    }
+    await page.mouse.up();
+    // The poster is the open card: the heart up, the line written above it, the two names inside.
+    // The line is written and both names have faded in about three seconds after it opens.
+    await page.getByTestId("heart-popup-line").waitFor({ timeout: 20000 });
+    await page.waitForTimeout(3400);
+    return page.screenshot();
+  },
+  "paper-hearts": async (page) => {
+    await hideControls(page);
+    const hearts = page.getByRole("button", { name: /^(heart|corazón) \d/i });
+    await hearts.first().waitFor({ timeout: 20000 });
+    // The poster is the opening: the couple, the moon and every heart still on its string.
+    await page.waitForTimeout(1500);
+    const poster = await page.screenshot();
+    const count = await hearts.count();
+    for (let i = 0; i < count; i++) {
+      await hearts.first().click({ force: true });
+      await page.waitForTimeout(1300);
+    }
+    await page.waitForTimeout(2500);
+    return poster;
+  },
   "frosted-window": async (page) => {
     await hideControls(page);
     const glass = page.getByRole("button", { name: /wipe the frost away/i });

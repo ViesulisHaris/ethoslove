@@ -88,6 +88,14 @@ export const TEMPLATE_PAGE_THEMES: Record<string, PageTheme> = {
 
   // Red on cream.
   xoxo: { ground: "#f5e6de", raised: "#faf0ea", band: "#ebd2ca", ink: "#2f1216", body: "#6c4c4d", accent: "#8f1a2c", badge: "#d1a99d", footer: "#3a0a14", footerText: "#dfbfc0", flowers: "wine" },
+  // A red rose and a candle in a dark room: a pale candlelit rose cream, deep wine, the brown-black of the room.
+  "rose-dome": { ground: "#f5e4de", raised: "#fbf0ec", band: "#eacdc4", ink: "#2b1612", body: "#5f4540", accent: "#a1202f", badge: "#eebcb8", footer: "#1c120d", footerText: "#e4d0c4", flowers: "wine" },
+  // Pink notepaper, blue biro, a red felt-pen heart.
+  "doodle-note": { ground: "#f7e3e3", raised: "#fbefee", band: "#eccfd0", ink: "#212a4a", body: "#544c63", accent: "#a3263c", badge: "#efbcc4", footer: "#1b2242", footerText: "#c8cbe0", flowers: "blush" },
+  // A blush paper sky, red cut-paper hearts, the dusk-plum night they fall into.
+  "paper-hearts": { ground: "#f6e0dc", raised: "#fbeeeb", band: "#eccbc5", ink: "#2c1824", body: "#5b4450", accent: "#a62539", badge: "#efbdbf", footer: "#26162a", footerText: "#e2cfd8", flowers: "blush" },
+  "paper-moon": { ground: "#f3ece0", raised: "#f9f5ee", band: "#e8dccb", ink: "#2e1a20", body: "#5a4448", accent: "#9c2337", badge: "#ecc7c4", footer: "#2a1519", footerText: "#e6d3cf", flowers: "wine" },
+  "heart-popup": { ground: "#f6e5df", raised: "#fbf1ed", band: "#ecd0c6", ink: "#2f1c17", body: "#5e4840", accent: "#ad2638", badge: "#efc3bf", footer: "#2e1d16", footerText: "#e6d2c6", flowers: "blush" },
   "photo-booth": { ground: "#f1e1d6", raised: "#f8ede4", band: "#e6cbbf", ink: "#2f1418", body: "#6a4c49", accent: "#96202c", badge: "#c59f8d", footer: "#3a0d16", footerText: "#dcbfbc", flowers: "wine" },
   wishbone: { ground: "#f5e1d4", raised: "#faede4", band: "#ebcab8", ink: "#33180f", body: "#6f4c3b", accent: "#9a2b22", badge: "#d2a97c", footer: "#3d1811", footerText: "#e0c3b6", flowers: "ivory" },
   "recipe-box": { ground: "#f5e8d8", raised: "#faf1e6", band: "#ecd3c2", ink: "#33201a", body: "#6b5245", accent: "#984420", badge: "#dab07a", footer: "#3a1c12", footerText: "#dfc6b6", flowers: "ivory" },

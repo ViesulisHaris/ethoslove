@@ -47,6 +47,11 @@ export const GALLERY_LINES: Record<string, Record<GiftLocale, string>> = {
   "light-the-candles": { en: "Five candles, five thank-yous.", es: "Cinco velas, cinco gracias." },
   "string-the-lights": { en: "Hang the lights, throw the switch.", es: "Cuelga las luces y dale al interruptor." },
   "gingerbread-house": { en: "Stick on the sweets, pipe the icing.", es: "Pega los dulces y pon el glaseado." },
+  "rose-dome": { en: "Lift the glass and a few petals fall.", es: "Levantan el cristal y caen unos pétalos." },
+  "doodle-note": { en: "Two boxes to tick, and both say yes.", es: "Dos casillas, y las dos dicen que sí." },
+  "paper-hearts": { en: "A reason in every heart that falls.", es: "Un motivo en cada corazón que cae." },
+  "paper-moon": { en: "Pull the tab and you meet on the hill.", es: "Tiran de la pestaña y os encontráis." },
+  "heart-popup": { en: "Open the card and a heart pops up.", es: "Abren la tarjeta y sale un corazón." },
   // Only while it is in the gallery (src/templates/held.ts).
   ...(ADVENT_CALENDAR_LIVE ? { "advent-calendar": { en: "Behind each door, a note or a sweet.", es: "Tras cada puerta, una nota o un dulce." } } : {}),
   "the-letter": { en: "A wax-sealed envelope, opened by hand.", es: "Un sobre lacrado que se abre a mano." },

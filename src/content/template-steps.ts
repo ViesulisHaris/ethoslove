@@ -150,6 +150,46 @@ export const TEMPLATE_STEPS: Record<string, TemplateSteps> = {
       { picture: "phone", en: "Send the link", es: "Envía el enlace" },
     ],
   },
+  "rose-dome": {
+    line: { en: "They light the candle, lift the glass and touch the rose.", es: "Encienden la vela, levantan el cristal y tocan la rosa." },
+    steps: [
+      { picture: "note", quote: "fields.line", en: "Write your line", es: "Escribe tu frase" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "doodle-note": {
+    line: { en: "They unfold the note and tick a box. Both say yes.", es: "Abren la notita y marcan una casilla. Las dos dicen sí." },
+    steps: [
+      { picture: "note", quote: "fields.question", en: "Write your question", es: "Escribe tu pregunta" },
+      { picture: "photo", en: "Tape on your photos", es: "Pega tus fotos" },
+      { picture: "phone", en: "Pass the note", es: "Pasa la notita" },
+    ],
+  },
+  "paper-hearts": {
+    line: { en: "They tap each paper heart and read a reason as it falls.", es: "Tocan cada corazón de papel y leen un motivo mientras cae." },
+    steps: [
+      { picture: "note", quote: "fields.reasons", en: "Write your reasons", es: "Escribe tus motivos" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "heart-popup": {
+    line: { en: "They open the card and a paper heart pops up.", es: "Abren la tarjeta y sale un corazón de papel." },
+    steps: [
+      { picture: "note", quote: "fields.line", en: "Write your line", es: "Escribe tu frase" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "paper-moon": {
+    line: { en: "They pull the paper tab and you meet on the hill.", es: "Tiran de la pestaña y os encontráis en la colina." },
+    steps: [
+      { picture: "note", quote: "fields.line", en: "Write your line", es: "Escribe tu frase" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
   evergreen: {
     line: { en: "They unwrap the newspaper and butterflies fly out.", es: "Desenvuelven el periódico y salen mariposas." },
     steps: [
