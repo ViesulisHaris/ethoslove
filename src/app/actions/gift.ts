@@ -144,6 +144,31 @@ function onlyGroupTemplates<T extends { contributions?: unknown }>(templateSlug:
   return rest;
 }
 
+/**
+ * A save or a publish the server refused, written to the log: which action, the gift's first eight
+ * characters, the reason and the names of the parts that failed. Never what the sender wrote. On
+ * 6 Dec 2026 a buyer pressed Publish for half an hour and the log held nothing but "POST 200".
+ */
+function logRefusal<T extends { ok: boolean }>(action: string, raw: unknown, result: T): T {
+  if (!result.ok) {
+    const refused = result as { error?: unknown; problems?: unknown };
+    const giftId = raw && typeof raw === "object" ? (raw as { giftId?: unknown }).giftId : null;
+    const problems = Array.isArray(refused.problems) ? refused.problems.slice(0, 20).map((path) => String(path).slice(0, 80)) : [];
+    console.warn(`[gift-refused] ${JSON.stringify({ action, gift: typeof giftId === "string" ? giftId.slice(0, 8) : null, error: String(refused.error).slice(0, 200), problems })}`);
+  }
+  return result;
+}
+
+/**
+ * What the publish panel saw when it would not send a gift (components/editor/publish-sheet.tsx):
+ * reasons, counts and file states only. Signed-in senders only, and one short line.
+ */
+export async function reportPublishBlock(raw: unknown): Promise<void> {
+  const ctx = await requireContext();
+  if (!ctx.ok) return;
+  console.warn(`[publish-blocked] ${JSON.stringify(raw ?? null).slice(0, 1500)}`);
+}
+
 /** Creates the draft row a gift needs before assets can be uploaded to Storage. */
 export async function ensureDraft(input: { templateSlug: string; locale: GiftLocale }): Promise<ActionResult<{ giftId: string; shortId: string }>> {
   const ctx = await requireContext();
@@ -168,6 +193,10 @@ const saveInput = z.object({ giftId: z.uuid(), data: z.unknown(), expectDraft: z
 
 /** Validates against the template's schema and stores the draft. */
 export async function saveDraft(raw: unknown): Promise<ActionResult<{ savedAt: string }>> {
+  return logRefusal("saveDraft", raw, await saveDraftUnlogged(raw));
+}
+
+async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: string }>> {
   const ctx = await requireContext();
   if (!ctx.ok) return { ok: false, error: ctx.error };
   const input = saveInput.safeParse(raw);
@@ -276,9 +305,13 @@ const publishInput = z.object({
 });
 
 /** `takenBack`: the keys of notes left out of a group card because they were taken back or removed since the editor last looked (there only when there are any). */
-export async function publishGift(
-  raw: unknown,
-): Promise<ActionResult<{ shortId: string; status: "live" | "scheduled"; holidayExtra: HolidayExtra | null; takenBack?: string[]; usedGift?: true; ideaNotice?: string }>> {
+export async function publishGift(raw: unknown): Promise<PublishResult> {
+  return logRefusal("publishGift", raw, await publishGiftUnlogged(raw));
+}
+
+type PublishResult = ActionResult<{ shortId: string; status: "live" | "scheduled"; holidayExtra: HolidayExtra | null; takenBack?: string[]; usedGift?: true; ideaNotice?: string }>;
+
+async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
   const ctx = await requireContext();
   if (!ctx.ok) return { ok: false, error: ctx.error };
   const input = publishInput.safeParse(raw);

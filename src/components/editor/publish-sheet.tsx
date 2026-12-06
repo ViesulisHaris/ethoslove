@@ -22,7 +22,7 @@ import { getManifest } from "@/templates/manifests";
 import { useEditor } from "@/lib/editor/store";
 import { stuckUploads, type StuckUpload } from "@/lib/editor/failed-uploads";
 import { LIMITS } from "@/config/site";
-import { getEntitlement, publishGift } from "@/app/actions/gift";
+import { getEntitlement, publishGift, reportPublishBlock } from "@/app/actions/gift";
 import { getIdeaHint } from "@/app/actions/monthly-idea";
 import type { IdeaHint, IdeaMode } from "@/lib/lifecycle/monthly-idea";
 import { useEtsyMode } from "./etsy-claim";
@@ -611,6 +611,27 @@ export function PublishSheet({
     !busy &&
     !published &&
     problems.every((p) => p === "uploadsPending");
+  // A signed-in sender the panel will not let through: said to the server log once per state, a few
+  // seconds in, so a gift that is paid for and stuck can be found (reasons and file states, no content).
+  const blockedState =
+    open && state.authed && entitlement && !published && !busy && (problems.length > 0 || !decision?.ok || error)
+      ? JSON.stringify({
+          template: slug,
+          gift: state.giftId?.slice(0, 8) ?? null,
+          problems,
+          decision: decision ? (decision.ok ? "ok" : decision.reason) : "none",
+          unlocked: entitlement.unlocked,
+          error,
+          stuck: stuckItems.map((item) => `${item.group}:${item.reason}`),
+          files: Object.values(state.assets).map((a) => `${a.kind}:${a.status}${a.error ? `:${a.error}` : ""}${a.storagePath ? ":stored" : ""}`).slice(0, 30),
+        })
+      : null;
+  useEffect(() => {
+    if (!blockedState) return;
+    const id = window.setTimeout(() => void reportPublishBlock(JSON.parse(blockedState)).catch(() => {}), 4000);
+    return () => window.clearTimeout(id);
+  }, [blockedState]);
+
   useEffect(() => {
     if (!canAutoPublish || autoPublished.current) return;
     autoPublished.current = true;
