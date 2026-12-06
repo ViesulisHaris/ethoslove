@@ -1,0 +1,187 @@
+{
+  "slug": "galentines-day",
+  "keyword": "galentines day",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page to send a friend over the top results: sourced origin, the 2027 Saturday date with a booking warning, plans for home, out and far away, and card lines to copy tonight, with the product placed lightly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The takeaway and FAQ called the episode's original a waffle brunch; the sources say breakfast (with frittatas), waffles being Leslie's favourite. 'Over a thousand years old between them' misled about the quotes post. 'round' for 'around'. Eleven Spanish calques and awkward lines to fix (gerund 'mujeres celebrando', 'película de consuelo', 'cuatro o seis', 'tu risa en la misma habitación', 'amigos chicos', and others)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 10
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Top results and the AI overview for 'galentines day ideas' include pamper nights and gift swaps, which the post lacked; the gifts paragraph was thinner than the gift lists ranking for 'galentines day gifts' (1,600 a month)."
+        }
+      ],
+      "applied": [
+        "Takeaway and FAQ now say the original is breakfast with friends, with waffles as Leslie's favourite and today's usual menu (EN and ES)",
+        "Quotes-post link now names Aristotle and C. S. Lewis",
+        "'round' to 'around'",
+        "All eleven Spanish fixes from the editor",
+        "Polish taken to head off fixes: 'Plus frittatas', Britannica's hedge on which martyr, 'brunchs', the Spanish photo line, 'La tarjeta que funciona', the table cell; the unsourced Palentine's line replaced with Dictionary.com's note that male friends can join",
+        "Added a pamper night and a gift swap to the at-home ideas, and two gifts plus a line on choosing one to the gifts paragraph (EN and ES)"
+      ],
+      "rejected": [],
+      "notes": "The queue entry suggested party-animals; it was replaced by sticker-bomb because Party Animals is a birthday collage (age balloons, candles) and would stretch for Galentine's."
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers the search in the first sentence, then gives a ready plan (date, brunch menu, ideas for home, out or far away, a time-and-budget table, a card recipe with four lines to copy, cheap gifts) before the product appears as three optional templates."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly. Asked: 'explains the tradition to her friends' isn't in the sources (drop 'to her friends'); the new gifts sentence repeated 'she always' three times and blurred items; the reworked Spanish opening left 'el 13 de febrero' without a verb; 'le venga bien a todas' should be 'les'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only result combining the sourced origin, the 2027 date with a booking warning, 13 real ideas across home, out and far away, a time-and-budget table, borrowable card lines and answers to every People-also-ask question."
+        }
+      ],
+      "applied": [
+        "Dropped 'to her friends' (EN and ES)",
+        "Rewrote the gifts sentence with semicolons and varied verbs, and 'Choose by something she's mentioned wanting, not by what's easiest to buy' (EN and ES)",
+        "Spanish opening now 'normalmente de mujeres que celebran ... y cae el 13 de febrero'",
+        "'les venga bien a todas'",
+        "Polish taken: 'have become the classic menu' (claims less than 'usual'), 'y así nadie gasta mucho', 'una amiga que vive lejos'"
+      ],
+      "rejected": [
+        "Polish 'brunchs' to 'brunches' not taken: Fundéu gives 'brunchs', which round 1 asked for"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Date and origin in the first lines, then a plan to start tonight (book brunch, make the batter, write the card), a time-and-budget table and card lines with a ready structure; the templates sit after all the free advice."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-2 fixes made correctly. Two Spanish fixes: the relative clause 'Michael Schur, que se emitió' attached to Schur; 'entradas para algo de las dos más adelante en el año' unclear and word-for-word."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Covers what it is, when it falls in 2027, how to run it at home, out or far away, and what to write in the card, on one sourced page, with a plan-by-budget table and long-distance section most first-page results lack."
+        }
+      ],
+      "applied": [
+        "Spanish origin sentence reordered so the episode, not Schur, is what aired",
+        "'entradas para ir las dos a algo dentro de unos meses'",
+        "Polish taken: 'con esto sobra', 'de antelación' in the table, 'may come from' / 'puede venir de' to match Britannica's hedge"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, mostly undated idea lists, it gives the exact 2027 date and weekday with a booking deadline, a sourced origin, a card formula with lines to copy and a time-and-budget table, so a reader can pick a plan and write the card in about twenty minutes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fixes made correctly; every claim checks against its source and the code; the concrete details (2027 weekday, episode number, brunch menu with timings, card structure and table) make it better than the top results."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Matches the idea coverage of Adobe, Calm, Yahoo, Reader's Digest, Instacart and The Knot, answers every People-also-ask question, and adds a sourced origin, the 2027 weekday with booking advice, a time-and-budget table, card lines and a long-distance section."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "'brunches' for 'brunchs' (both in use)",
+        "shorter repeated table cell",
+        "a Palentine's Day line, a volunteering or afternoon-tea idea, a decorations FAQ (all answered or optional)"
+      ]
+    }
+  ]
+}

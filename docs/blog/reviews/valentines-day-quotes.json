@@ -1,0 +1,102 @@
+{
+  "slug": "valentines-day-quotes",
+  "keyword": "valentine's day quotes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Cut the Austen line repeated in the funny list (it already opens the post and isn't funny); move the Romeo and Juliet 'both are infinite' quote out of the new-relationship section, where it contradicts 'leave the forevers for later'. Polish: 'the café' for 'they', links to long-distance quotes and love notes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All quotes, dates, Bible wordings and template facts verified. Fixes: XOXO's card heading becomes the song title when music is chosen, so name the field ('the lines you'd underline') instead; 'muy posible' overstates the source's 'quite possible'; 'webs de citas' reads as dating sites; 'el mote con el que'; 'Good under' contradicted the quote-first formula. Spanish polish on several phrasings."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Add a 'for him or for her' section (variants 'for him' 1,300/mo and 'for her' 720/mo, PAA 'What to write in a male Valentine's card?'); soften the unsourced 'read at more weddings than almost any other line'."
+        }
+      ],
+      "applied": [
+        "Replaced the repeated Austen line in the funny list with Rosalind's 'Men have died from time to time... but not for love' (As You Like It) and a sample line, both languages",
+        "Moved the Romeo and Juliet quote to the partner-of-years section; new-relationship intro now singular",
+        "Added 'Valentine's Day quotes for him or for her' with Darcy (Pride and Prejudice) and Saint-Exupéry (Wind, Sand and Stars), advice for his card, and links to love notes for him and for her; Spanish mirrored",
+        "Softened the Sonnet 116 wedding claim in the FAQ, both languages",
+        "Linked long-distance-relationship-quotes after the short-quotes table",
+        "XOXO note now names the field, not the card title, both languages",
+        "«bastante posible», «webs de frases célebres», «el mote con el que», 'Put ... under it'",
+        "Editor polish taken: 'Some famous', «tan inmensa», «como quien no quiere la cosa», «el lado de la cama», «letra manuscrita», gender-neutral «que esté ahí cuando se despierte», «demo gratis», «Frases graciosas de San Valentín», and smoother link-in wording in how-to-write-a-love-letter",
+        "'the café got it wrong' (reader polish)"
+      ],
+      "rejected": [
+        "Editor polish 'Leave the vows for later' not needed: the Romeo and Juliet quote moved out of that section instead, per the reader's fix",
+        "Search polish to retitle with 'for him or her': kept the reviewed title, which the reviewer also said to keep"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes confirmed. It gives short, correctly sourced quotes sorted by who they're for, pairs each with a line of your own to write underneath, which no list-only top result does, and flags the misattributed Pooh and Seuss quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round 1 fix in and correct; all quotes, dates, Bible wordings (NIV, NVI, RVR1960), template facts and links verified. The Spanish adapts rather than translates. Only polish remains."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the first page offers 65 to 200 unsourced quotes, this post names the real author and work of each, debunks the Pooh and Seuss misattributions, answers all four main-keyword People also ask questions, and shows the line of your own that turns a quote into a card."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'a common wedding reading' for 'one of the most-read passages at weddings'; 'actually written' for 'really said' in the lead",
+        "Editor: «Solo te lo estaré recordando hasta junio»; 'For a card for him'",
+        "Search: an FAQ entry for 'What is the best quote for a boyfriend?'; more short rows in the table"
+      ]
+    }
+  ]
+}

@@ -146,6 +146,9 @@ Create `src/content/blog/posts/<slug>.ts` (one `export const post: BlogPost`) an
   - `keyword`: the entry's, lowercase.
   - `lead`: 30 to 90 words that answer the search in the first two sentences.
   - `takeaways`: three to five lines.
+  - Answer first, in every section: the first paragraph under each `h2` is 40 to 60 words that
+    answer that heading on their own, so it still makes sense quoted alone. The detail, examples
+    and lists come after it. (Owner, 6 Dec 2026: search and AI answers quote a passage, not a page.)
   - `body`: at least four `h2` sections and at least 1,000 words; aim for 1,200 to 1,800. Lists
     and a table where they help. Where the topic is about writing, give two to six real sample
     lines as `quote` blocks. One to three `template` blocks, each a template that genuinely fits.

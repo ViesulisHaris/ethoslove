@@ -7,6 +7,34 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
 
 ## For the routine (blog files only)
 
+**How to link, for every item below (owner, 6 Dec 2026).** A link added by this routine goes in the
+first third of the post, inside a sentence, never in a closing "see also" line. Its text says why
+the two pages belong together ("how love languages change what gift fits", not "love languages"),
+and still holds the searched words where the item asks for them. A comparison or alternatives post
+links to the guide that explains the thing compared, and that guide links back to the comparison:
+check both directions each time one of them is touched. When a run refreshes an older post for any
+reason, it also gives each `h2` section its 40 to 60 word opening answer (PLAYBOOK, step 3) and
+only then moves the "Updated" date: the date changes when the words are better, never by itself.
+
+- [ ] **Valentine's Day, early (the owner, 6 Dec 2026: "everything we did for Christmas, do for
+  Valentine's nice and early, so we rank high").** The Christmas posts were written and refreshed
+  only five to six weeks before the day; Valentine pages get ten. Three things, in this order,
+  one per run until done: (1) the Valentine entries at the front of queue.json are written before
+  anything else in the queue; (2) the pages we already have are refreshed once before 10 Jan:
+  `/blog/valentines-day-quotes`, `/blog/galentines-day`, and the evergreen posts a Valentine
+  searcher lands on (`love-letter-for-boyfriend`, `love-letter-for-girlfriend`,
+  `how-to-write-a-love-letter`, `virtual-flowers-for-girlfriend`): answer-first openings, a
+  Valentine paragraph where it is honest, the year in no title; (3) links: every Valentine post
+  links `/occasions/valentines` ("virtual valentine", position 10 on US mobile on 1 Dec) and
+  `/gifts/valentines-ecards` in its first third with the searched words as link text, and the
+  Christmas twins (`merry-christmas-wishes`, `christmas-proposal-ideas`, the Christmas letters
+  and messages) each link their Valentine twin once it exists. Tick when all three are done.
+  - 2026-12-06 (second run): (1) is in hand: the Valentine entries lead queue.json (commit 8f1896a). (2) started with
+    love-letter-for-boyfriend: a Valentine's Day letter, answer-first openings, Valentine and People-also-ask FAQs
+    (3,600 searches in February for the keyword and for "valentine letter for boyfriend"). valentines-day-quotes and
+    galentines-day were published today and need no refresh yet. Next for (2): love-letter-for-girlfriend (2,400, KD 2;
+    2,900 in February), how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
+
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
   3 Dec). A page at 12 needs a nudge, not a new post, and the cheapest nudge we own is links from
@@ -50,6 +78,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
     deep-questions-to-ask-your-girlfriend beside it, from the deep sections of questions-to-ask-your-partner
     and 21-questions-for-couples ("deep questions to ask your boyfriend" / "preguntas profundas para tu
     novio"). Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-06: `/blog/sentimental-gifts-for-girlfriend`, the post nearest page one with real searches:
+    "sentimental gifts for girlfriend" 880 a month (US, KD 2) at 11.1 in Search Console (124 impressions in
+    28 days to 4 Dec, 0 clicks; "sentimental gift for girlfriend" 27 at 9.2); not in DataForSEO's US mobile
+    top 30 the same day. Linked from four posts before; now also from birthday-message-for-girlfriend
+    ("ideas beyond the message"), how-to-surprise-your-girlfriend (the note of things she mentions) and
+    gift-giving-love-language (after "Planned ahead", with sentimental-gifts-for-boyfriend beside it, 1,900
+    a month, KD 0). Its title, H1 and lead already say the phrase. Next on this item:
+    birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51 impressions at 9.6; the page
+    282 at 16.3), then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
@@ -59,6 +96,9 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
   so `updated` and the panel apply. Two or three posts a run, the most visited first (Search
   Console impressions), and it never takes the place of a run's data-led change for more than
   every second run. Note each post done under this item.
+  - 2026-12-06 (second run): love-letter-for-boyfriend was refreshed for Valentine's Day without one: the British
+    Library's page on Margery Brews's 1477 valentine and Wikipedia can't be reached from the cloud. A good fact for its
+    Valentine section once a source can be read.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

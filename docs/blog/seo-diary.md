@@ -3,6 +3,63 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-06: love-letter-for-boyfriend gets a Valentine's Day letter and answer-first sections
+- **Page:** /blog/love-letter-for-boyfriend
+- **Why:** Second run of a Sunday (no weekly job; ranks from 3 Dec). The first open backlog item is the owner's
+  Valentine plan of today; its part (1) is already in the queues (commit 8f1896a), so this run starts part (2), the
+  refresh of the pages a Valentine searcher lands on. valentines-day-quotes and galentines-day were published today, so
+  the first evergreen one: "love letter for boyfriend" 2,400 a month (US, KD 5), 3,600 in February 2026 and 5,400 to
+  8,100 in the Februaries before; "valentine letter for boyfriend" 390 a month but 3,600 in February (KD 0); "love
+  letters for him" 3,600 (KD 3). Not in the US mobile top 30 for any of the three; Search Console (28 days to 4 Dec,
+  brand left out) shows 1 impression. Page one is lists of 20 to 80 letters, a forum thread and an AI overview; for the
+  Valentine phrase a "6 templates" page, an r/teenagers thread and a card-messages list. People also ask: what to write
+  in a Valentine's card for your boyfriend, the best love letter, what words melt a man's heart, how to romance him by
+  text, 100 reasons I love him.
+- **What changed:** A fourth full letter, for Valentine's Day (labelled in the four parts, under 150 words, with what to
+  do on a card or apart, linking valentines-day-quotes and `/occasions/valentines`); a 40 to 60 word answer first under
+  every h2; FAQs for the Valentine's card and "words that melt a man's heart" (replacing one that repeated the first);
+  lines for texting him and for "100 reasons"; "4 full letters" in title and description; "at the time you choose"
+  where it said "the minute" (the scheduler offers quarter hours). Both languages, `updated` 2026-12-06. No outside
+  source: the British Library and Wikipedia pages on the oldest valentine can't be reached from the cloud, so the
+  post waits under "Posts with no outside source".
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/love-letter-for-boyfriend-2026-12-06.json`); round 1
+  fixed the scheduling claim, three People also ask gaps and a Spanish «cita» that read as "a date", round 2 a repeated
+  sentence. Tests, lint, type check and build pass.
+- **Cost:** $0.03 (one keyword overview, three SERPs); balance $29.01
+- **Check on:** 2026-12-27 whether "love letter for boyfriend" or "valentine letter for boyfriend" enters the top 30
+  (rank checks of 10, 14 and 24 Dec), and in January whether Search Console shows it climbing before the February peak.
+  Next on the Valentine item: love-letter-for-girlfriend (2,400, KD 2; 2,900 in February), then how-to-write-a-love-letter.
+
+## 2026-12-06: sentimental-gifts-for-girlfriend linked from three posts with the searched words
+- **Page:** /blog/sentimental-gifts-for-girlfriend (and /blog/sentimental-gifts-for-boyfriend beside it once), from
+  /blog/birthday-message-for-girlfriend, /blog/how-to-surprise-your-girlfriend and /blog/gift-giving-love-language
+  (both languages)
+- **Why:** First run of a Sunday (no weekly job; ranks from 3 Dec). The first open backlog item ("push the pages that
+  sit just off page one") takes the page nearest page one with real searches. Search Console (28 days to 4 Dec, brand
+  left out): "sentimental gifts for girlfriend" 124 impressions at 11.1, no clicks, "sentimental gift for girlfriend"
+  27 at 9.2; the page 182 at 11.5. DataForSEO (US): 880 a month each, KD 2, commercial; Spain's "regalos sentimentales
+  para mi novia" 10. Not in the US mobile top 30 today; page one is gift shops and Pinterest (makeonegifts, lovebynotes,
+  kindnotes, xtool, sharperimage, Town & Country) with an AI overview; People also ask: the 7 gift rule, the girlfriend
+  who has everything, 18 symbolic gifts, the four gift rule. The post was linked from four posts; its title, H1 and lead
+  already say the phrase. The next candidate, birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51
+  at 9.6), went to the backlog.
+- **What changed:** birthday-message-for-girlfriend's "ideas beyond the message" adds "[sentimental gifts for your
+  girlfriend] she'll keep"; how-to-surprise-your-girlfriend's note-of-things-she-mentions paragraph ends with one sentence
+  linking it; gift-giving-love-language gets a line after "Planned ahead" linking the girlfriend and boyfriend posts
+  (1,900 a month, KD 0). Spanish with "regalos sentimentales para tu novia / novio". All three `updated` 2026-12-06.
+- **Panel:** 10/10/10 after 2 rounds for all three (`docs/blog/reviews/refresh/<slug>-2026-12-06.json`); round 1 fixed the
+  Spanish ("ideas como estas", "más ideas así, con frases") and an overstatement ("each with a line to write" did not hold
+  for the boyfriend post). Tests, lint, type check and build pass (one ad-catalog test timed out under load and passed
+  on rerun); the built pages carry the links in both languages.
+- **Checks due today:** what-to-write-in-boyfriends-birthday-card (19 Nov), Search Console page totals, 5 to 18 Nov
+  against 21 Nov to 4 Dec: English 25 impressions at 8.3 → 53 at 8.7, Spanish 10 at 6.0 → 26 at 5.2, no clicks in either;
+  every query too rare for Google to list, so none of the target phrases show by name. Reach doubled at the same place,
+  still unclicked: half worked. Next: the title in the results is the lever (seen but not clicked once it passes 100
+  impressions), and the post needs links from the birthday posts with "what to write in a birthday card for boyfriend".
+- **Cost:** $0.03 (two keyword overviews, one SERP); balance $29.14
+- **Check on:** 2026-12-20 whether "sentimental gifts for girlfriend" moves from 11 into the top 10 (Search Console, and the
+  rank checks of 7 and 10 Dec)
+
 ## 2026-12-05: deep-questions-to-ask-your-boyfriend linked from two question posts with the searched words
 - **Page:** /blog/deep-questions-to-ask-your-boyfriend (and /blog/deep-questions-to-ask-your-girlfriend beside it), from
   /blog/questions-to-ask-your-partner and /blog/21-questions-for-couples (both languages)

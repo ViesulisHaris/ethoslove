@@ -3077,3 +3077,51 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
 | 2026-12-05T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-beautiful |
+| 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01284 | seo: pick page off page one |
+| 2026-12-06T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: sentimental-gifts-for-girlfriend serp |
+| 2026-12-06T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | seo: spanish phrase |
+| 2026-12-06T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: valentines-day-quotes |
+| 2026-12-06T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: galentines-day |
+| 2026-12-06T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:20Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: quotes-about-love |
+| 2026-12-06T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: quotes-about-love |
+| 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
+| 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
+| 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
+| 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
+| 2026-12-06T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: valentine refresh pick |
+| 2026-12-06T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | on_page/content_parsing/live | 0.00015 | seo: love-letter-for-boyfriend source |
+| 2026-12-06T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:20Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:20Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:20Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:20Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-a-valentines-card |
+| 2026-12-06T18:20Z | on_page/content_parsing/live | 0.00015 | blog: what-to-write-in-a-valentines-card |

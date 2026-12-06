@@ -1,0 +1,88 @@
+{
+  "slug": "how-to-surprise-your-girlfriend",
+  "keyword": "how to surprise your girlfriend",
+  "change": "One sentence after the note of things she mentions linking /blog/sentimental-gifts-for-girlfriend with the searched words, both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Builds every surprise from what she has said, sized to her week, with secrecy mechanics and a backfire table. Polish: \"lines like these\" could be misread."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The new claim is true of the linked post. Fix: Spanish \"líneas como estas convertidas en regalos\" is a calque; \"ideas como estas\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sizes a surprise to her week, keeps it secret and says what backfires, where the top results are flat lists; the link adds a gift route. Polish matching the editor's."
+        }
+      ],
+      "applied": [
+        "Spanish \"líneas como estas\" became \"ideas como estas\".",
+        "English \"turns lines like these into gifts\" became \"turns things she mentions, like these, into gifts\" (polish from all three, heading off a likely fix)."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Starts from what she has already told you, sizes the surprise to her week and shows what backfires; the new sentence now reads unambiguously."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both last-round changes made correctly; the claim matches the linked post's chat search, 'thing she mentioned' row and table by time together."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A table of what backfires for which girlfriend and surprises sized to her week beat the interchangeable idea lists; the link matches the intent."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

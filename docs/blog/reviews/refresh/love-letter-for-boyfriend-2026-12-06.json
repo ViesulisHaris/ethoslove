@@ -1,0 +1,136 @@
+{
+  "slug": "love-letter-for-boyfriend",
+  "keyword": "love letter for boyfriend",
+  "change": "Valentine refresh before February: a fourth full letter for Valentine's Day (with /blog/valentines-day-quotes and /occasions/valentines), a 40 to 60 word answer-first opening under every h2, FAQs for \"What do you write in a Valentine's card for your boyfriend?\" and \"What words melt a man's heart in a love letter?\", lines answering \"romance him by text\" and \"100 reasons I love him\", and \"at the time you choose\" for a scheduling claim the picker did not support. Both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers at once (build it on one real moment) and names all four letters; the four-part table, the 'Instead of / Try' lines and the oranges Valentine letter, with the card-only and long-distance variants, beat page one's lists of 35 to 80 interchangeable letters. Polish: 'movie' for 'film', the late reader on the 13th."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Claim the code doesn't support: 'with a premium unlock you can set it to open at the minute you choose' (the schedule picker offers quarter hours, src/lib/pickers/time.ts minuteChoices). The line predates the refresh."
+          ],
+          "summary": "Asked for 'the time you choose' instead of 'the minute you choose'; the new opening under 'How to give him the letter' repeated the places the list gives (both languages); «cita» in the Valentine FAQ reads as 'a date'. Verified all four letters under 150 words in both languages, every link, scheduling as premium with the time zone, The Letter and Keepsake notes. Polish: «me miras el tiempo», «llévalo al catorce», «pendiente», the Valentine 'What it meant' line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Three People also ask questions unanswered: 'What words melt a man's heart?' (replace the FAQ that overlapped the first, cap of six), 'What are 100 reasons I love him?' (answer it where the post links reasons-why-i-love-you), 'How can I romance my boyfriend in text?' (answer it in the short-messages section). Keep the four-part table, the four labelled letters and the answer-first openings."
+        }
+      ],
+      "applied": [
+        "'the time you choose' for 'the minute you choose'",
+        "the 'How to give him the letter' opening now says when and how, not the places the list repeats (both languages)",
+        "«una frase de otra persona» for «una cita» in the Spanish Valentine FAQ",
+        "FAQ 'How can I tell my boyfriend how I feel in a letter?' replaced by 'What words melt a man's heart in a love letter?' (both languages)",
+        "a line answering 'romance him by text' after the 20 short messages, and 'you don't need a hundred: write ten specific ones now' before the reasons-why-i-love-you link (both languages)",
+        "polish taken: «me miras el tiempo», «llévalo al catorce ... pendiente», the Valentine 'What it meant' line now says what the moment meant (both languages)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Four complete letters with each part labelled, a swap table and 20 specific short messages, where most results give one generic template or a list of lines; the new FAQ, the texting line and the 'you don't need a hundred' line read naturally. Polish: 'movie' for 'film', a line for the reader on the 13th."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every round 1 fix made and correct. The new opening under 'How to give him the letter' made the first bullet's last sentence ('Not in front of people; let him read it in private.' / «No delante de nadie; deja que la lea en privado.») say the same thing twice: cut it in both languages. Polish: 'between a note and a letter' for the paragraphs-for-him link, «ser romántica» for «enamorarle»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three People also ask fixes are in and correct; the labelled four-part letters, the swap table and the Valentine letter with its card and long-distance fallbacks give what the lists of 35 to 80 letters on page one don't. Polish: a heading closer to 'valentine letter for boyfriend', a one-line card version."
+        }
+      ],
+      "applied": [
+        "cut the repeated last sentence of the first 'How to give him the letter' bullet (both languages)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers in one sentence and every letter is labelled with the same four parts, so a reader can swap in her own; the oranges Valentine letter is about him, not the day, with card-only and apart versions, where page one gives lists of interchangeable letters. Polish: 'movie' for 'film', a line for the 13th."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives four complete letters, each broken into labelled parts you can swap for your own, and every product line is backed by the code; no top result does both. Polish: 'between a note and a letter' for the paragraphs-for-him link, «puede más» for the second «enamora»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The four-part structure reused to label every letter, the swap table and a Valentine letter for the February spike, with every People also ask question that fits the intent answered, beat page one's lists of 20 to 80 letters. Polish: 'Valentine's Day too' in the title, a ready card line in the body, trim three weaker short messages, a link to love-notes-for-him."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ],
+  "sources": []
+}
