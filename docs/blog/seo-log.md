@@ -3109,3 +3109,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
 | 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
 | 2026-12-06T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: quotes-about-love |
+| 2026-12-06T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: valentine refresh pick |
+| 2026-12-06T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: love-letter-for-boyfriend |
+| 2026-12-06T16:43Z | on_page/content_parsing/live | 0.00015 | seo: love-letter-for-boyfriend source |

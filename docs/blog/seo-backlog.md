@@ -29,6 +29,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
   `/gifts/valentines-ecards` in its first third with the searched words as link text, and the
   Christmas twins (`merry-christmas-wishes`, `christmas-proposal-ideas`, the Christmas letters
   and messages) each link their Valentine twin once it exists. Tick when all three are done.
+  - 2026-12-06 (second run): (1) is in hand: the Valentine entries lead queue.json (commit 8f1896a). (2) started with
+    love-letter-for-boyfriend: a Valentine's Day letter, answer-first openings, Valentine and People-also-ask FAQs
+    (3,600 searches in February for the keyword and for "valentine letter for boyfriend"). valentines-day-quotes and
+    galentines-day were published today and need no refresh yet. Next for (2): love-letter-for-girlfriend (2,400, KD 2;
+    2,900 in February), how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
@@ -91,6 +96,9 @@ only then moves the "Updated" date: the date changes when the words are better, 
   so `updated` and the panel apply. Two or three posts a run, the most visited first (Search
   Console impressions), and it never takes the place of a run's data-led change for more than
   every second run. Note each post done under this item.
+  - 2026-12-06 (second run): love-letter-for-boyfriend was refreshed for Valentine's Day without one: the British
+    Library's page on Margery Brews's 1477 valentine and Wikipedia can't be reached from the cloud. A good fact for its
+    Valentine section once a source can be read.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

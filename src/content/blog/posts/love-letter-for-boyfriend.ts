@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "love-letter-for-boyfriend",
   published: "2026-11-14",
-  updated: "2026-11-25",
+  updated: "2026-12-06",
   occasion: "just-because",
   templates: ["the-letter", "keepsake"],
   content: {
     en: {
-      title: "Love letter for boyfriend: 3 full letters, 20 short ones",
-      description: "Three love letters for your boyfriend (new, three years in, long distance) with each part explained, plus 20 short love messages for him and how to give them.",
+      title: "Love letter for boyfriend: 4 full letters, 20 short ones",
+      description: "Four love letters for your boyfriend (new, three years in, long distance, Valentine's Day), each part explained, plus 20 short messages and how to give them.",
       keyword: "love letter for boyfriend",
-      lead: "A love letter for your boyfriend works when it's built on one real moment, not on big words: the night he did something small that you've never stopped thinking about. Below are three full letters, for a new relationship, three years in and long distance, with each part labelled so you can swap in your own, plus twenty short love messages for days when a letter is too much.",
+      lead: "A love letter for your boyfriend works when it's built on one real moment, not on big words: the night he did something small that you've never stopped thinking about. Below are four full letters, for a new relationship, three years in, long distance and Valentine's Day, with each part labelled so you can swap in your own, plus twenty short love messages for days when a letter is too much.",
       takeaways: [
         "Start with a scene he'll recognise: a place, a time, one thing he said or did.",
         "One specific line beats three pretty ones. \"You laughed so hard you had to sit down in the street\" says more than \"you make me so happy\".",
@@ -22,7 +22,7 @@ export const post: BlogPost = {
         { type: "h2", text: "The four parts of a love letter for him" },
         {
           type: "p",
-          text: "Every letter below uses the same four parts. Fill them with your own details and it will sound like you, not like a card:",
+          text: "A love letter for him has four parts: a scene he'll recognise, what that moment meant to you, something you see in him now, and something you're both looking forward to. That order moves from a memory to the future, so the letter reads like a story rather than a list of compliments. Every letter below uses it:",
         },
         {
           type: "table",
@@ -83,7 +83,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A love letter for your boyfriend, three years in" },
         {
           type: "p",
-          text: "Further in, the letter can be about the ordinary days, which is where most of a relationship happens:",
+          text: "Three years in, write about the ordinary days, because that's where most of a relationship happens: the move, the Friday habit, the way he notices you're tired. He knows you love him; what he hasn't heard is which small things you've noticed and kept. Name three of them and end with a plan for this weekend:",
         },
         {
           type: "quote",
@@ -109,7 +109,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A long-distance love letter for your boyfriend" },
         {
           type: "p",
-          text: "When you're apart, the letter has to do the job of being in the room. Put him back in a day you spent together, then tell him exactly when the next one is:",
+          text: "When you're apart, the letter has to do the job of being in the room. Put him back in a day you spent together, say honestly what the distance is like on an ordinary evening, and end with the date you'll see each other next, as a number of days if you know it:",
         },
         {
           type: "quote",
@@ -136,10 +136,40 @@ export const post: BlogPost = {
           type: "p",
           text: "If he's the one leaving, write it before he goes and hide it in his bag, to open on the first night apart. Use the same four parts; what's next is the day you'll see each other again. For a letter for every hard moment apart, see our [open when letter ideas](/blog/open-when-letter-ideas).",
         },
+        { type: "h2", text: "A Valentine's Day love letter for your boyfriend" },
+        {
+          type: "p",
+          text: "A Valentine's Day love letter for your boyfriend should be about him, not about the day. Skip the hearts and roses, pick one moment from the past year, and tie it to the fourteenth with a plan: dinner, a walk, the film you've been saving. Give it to him in the morning, so the day starts with it.",
+        },
+        {
+          type: "quote",
+          text: "\"Last February you forgot it was Valentine's Day until four in the afternoon, then came home with a bag of oranges because the flower stall had sold out. We ate them on the balcony and you said they were better than roses. You were right.\"",
+        },
+        {
+          type: "quote",
+          text: "\"This year I've noticed that you check the weather for me before I leave, and that you still text when you land, even after short trips. Nobody asked you to. That's the part of you I'd write about on any day of the year.\"",
+        },
+        {
+          type: "quote",
+          text: "\"Tonight I'm cooking, and there will be oranges. Happy Valentine's Day. I love you.\"",
+        },
+        {
+          type: "list",
+          items: [
+            "**The scene:** oranges instead of roses.",
+            "**What it meant:** a sold-out flower stall turned into a better evening than roses would have been.",
+            "**What you see now:** checking the weather for you, the text when he lands.",
+            "**What's next:** dinner tonight, with oranges.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Write it a week before, so there's time for a second draft, and keep it under 150 words like the others. If a card is all you have room for, keep only the scene and what's next. If you're apart on the fourteenth, use the long-distance letter above and make what's next the first evening you'll spend together. For an opening line in someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) say who really said each one, and the [Valentine's Day page](/occasions/valentines) has gift ideas for the day itself.",
+        },
         { type: "h2", text: "Short love letter messages for him" },
         {
           type: "p",
-          text: "For a note in his bag, a text before work or a card with a small present. Each one works best with one detail swapped in:",
+          text: "A short love letter for him is one or two sentences with one real detail: something he did this week, a habit of his, a thing only the two of you would get. Use these for a note in his bag, a text before work or a card with a small present, and swap in your own detail:",
         },
         {
           type: "list",
@@ -169,12 +199,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For something sweet to say out loud rather than write, our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend) has more. If you'd rather list every reason, try [reasons why I love you](/blog/reasons-why-i-love-you). Writing to a girlfriend instead? Our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend) work the same way. And for something shorter to send him today, there are six [paragraphs for him](/blog/paragraphs-for-him), one for each moment, from his birthday to after a fight.",
+          text: "To romance him by text, send one of these at an ordinary hour, mid-morning on a Tuesday rather than on an occasion, and don't ask for a reply. For something sweet to say out loud rather than write, our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend) has more. If you'd rather list your reasons, you don't need a hundred: write ten specific ones now and add one each time he gives you another. Our [reasons why I love you](/blog/reasons-why-i-love-you) has ideas to start from. Writing to a girlfriend instead? Our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend) work the same way. And for something shorter to send him today, there are six [paragraphs for him](/blog/paragraphs-for-him), one for each moment, from his birthday to after a fight.",
         },
         { type: "h2", text: "How long a love letter for him should be" },
         {
           type: "p",
-          text: "Shorter than you think. The three letters above are each under 150 words, and none of them feels short. A good test: if you can't say what each paragraph is for, cut it. A note of two lines is a love letter too if one of those lines is something only he would understand.",
+          text: "A love letter for him should be shorter than you think: half a page, three or four short paragraphs. The four letters above are each under 150 words, and none feels short. If you can't say what a paragraph is for, cut it. A two-line note counts too, if one line is something only he would understand.",
         },
         {
           type: "list",
@@ -187,12 +217,16 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "How to give him the letter" },
         {
+          type: "p",
+          text: "Give him a love letter when he has a quiet minute to read it alone, not in front of people and not when he's rushing out. Handwritten is best when you share a home and can hide it somewhere only he'll look; a digital letter is best when you're apart or want it to open at a set time:",
+        },
+        {
           type: "list",
           items: [
-            "**Handwritten, somewhere he'll find it alone:** in his coat pocket, inside the book he's reading, in the car. Not in front of people; let him read it in private.",
+            "**Handwritten, somewhere he'll find it alone:** in his coat pocket, inside the book he's reading, in the car.",
             "**Left on the table before you go:** if you leave for work first, the letter is the first thing he sees with his coffee.",
             "**After a fight:** keep the four parts, but make the scene the moment you got it wrong. Our guide on [how to apologize to your boyfriend](/blog/how-to-apologize-to-your-boyfriend) covers what to say.",
-            "**As a digital letter:** when you're apart, or when you'd like it to open like a real one. A [digital gift](/gifts) holds photos as well as words, and with a premium unlock you can set it to open at the minute you choose, in his time zone.",
+            "**As a digital letter:** when you're apart, or when you'd like it to open like a real one. A [digital gift](/gifts) holds photos as well as words, and with a premium unlock you can set it to open at the time you choose, in his time zone.",
           ],
         },
         {
@@ -224,20 +258,24 @@ export const post: BlogPost = {
           a: "Half a page is usually enough: three or four short paragraphs. Each paragraph should do a job, whether that's a memory, what it meant, what you love now or what's next. If one doesn't, cut it. A two-line note counts too.",
         },
         {
-          q: "How can I tell my boyfriend how I feel in a letter?",
-          a: "Describe instead of declaring. Rather than \"you mean everything to me\", write what it looks like day to day: \"You're who I save the stupid stories for.\" Feelings are easier to believe when they come with a scene.",
+          q: "What words melt a man's heart in a love letter?",
+          a: "Not big words, but ones that show you noticed him. Describe instead of declaring: rather than \"you mean everything to me\", write what it looks like day to day, such as \"You're who I save the stupid stories for.\" \"I noticed\", \"I kept\" and \"I'm proud of you\" land harder than \"always\" and \"forever\", because he can check them against what really happened.",
         },
         {
           q: "What is the sweetest thing to write to your boyfriend?",
           a: "Something only he would recognise: a habit of his you've noticed, a small kindness he thinks you missed. \"Every time you save me the last bite, I notice. I always notice.\" The sweetest line is the one that shows you've been paying attention.",
         },
+        {
+          q: "What do you write in a Valentine's card for your boyfriend?",
+          a: "One memory from the past year and one plan for the day, in two or three sentences: \"Last Valentine's Day you came home with oranges because the flowers had sold out. Tonight I'm cooking, and there will be oranges.\" Sign it \"I love you\". If you want a quote too, put it first and your own line after it.",
+        },
       ],
     },
     es: {
-      title: "Carta de amor para mi novio: 3 cartas enteras y 20 cortas",
-      description: "Tres cartas de amor para tu novio (al empezar, a los tres años y a distancia) con cada parte explicada, 20 mensajes cortos de amor y cómo dárselas.",
+      title: "Carta de amor para mi novio: 4 cartas enteras y 20 cortas",
+      description: "Cuatro cartas de amor para tu novio (al empezar, a los tres años, a distancia y por San Valentín), cada parte explicada, 20 mensajes cortos y cómo dárselas.",
       keyword: "carta de amor para mi novio",
-      lead: "Una carta de amor para tu novio funciona cuando se construye sobre un momento real y no sobre palabras grandes: la noche en que hizo algo pequeño en lo que no has dejado de pensar. Aquí tienes tres cartas enteras, para una relación que empieza, a los tres años y a distancia, con cada parte señalada para que pongas la tuya, y veinte mensajes de amor cortos para los días en que una carta es demasiado.",
+      lead: "Una carta de amor para tu novio funciona cuando se construye sobre un momento real y no sobre palabras grandes: la noche en que hizo algo pequeño en lo que no has dejado de pensar. Aquí tienes cuatro cartas enteras, para una relación que empieza, a los tres años, a distancia y por San Valentín, con cada parte señalada para que pongas la tuya, y veinte mensajes de amor cortos para los días en que una carta es demasiado.",
       takeaways: [
         "Empieza con una escena que reconozca: un sitio, una hora, algo que dijo o hizo.",
         "Una frase concreta vale más que tres bonitas. «Te reíste tanto que te tuviste que sentar en el bordillo» dice más que «me haces tan feliz».",
@@ -248,7 +286,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Las cuatro partes de una carta de amor para él" },
         {
           type: "p",
-          text: "Todas las cartas de abajo usan las mismas cuatro partes. Rellénalas con tus detalles y sonará a ti, no a tarjeta:",
+          text: "Una carta de amor para él tiene cuatro partes: una escena que reconozca, lo que ese momento significó para ti, algo que ves en él ahora y algo que los dos estáis deseando. Ese orden va de un recuerdo al futuro, así que la carta se lee como una historia y no como una lista de piropos. Todas las de abajo lo siguen:",
         },
         {
           type: "table",
@@ -309,7 +347,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Una carta de amor para tu novio, a los tres años" },
         {
           type: "p",
-          text: "Más adelante, la carta puede hablar de los días normales, que es donde pasa casi toda una relación:",
+          text: "A los tres años, escribe sobre los días normales, porque ahí pasa casi toda una relación: la mudanza, la costumbre de los viernes, cómo nota que estás cansada. Ya sabe que le quieres; lo que no ha oído es qué cosas pequeñas has visto y guardado. Nombra tres y termina con un plan para este fin de semana:",
         },
         {
           type: "quote",
@@ -335,7 +373,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Una carta de amor a distancia para tu novio" },
         {
           type: "p",
-          text: "Cuando estáis lejos, la carta tiene que hacer las veces de estar juntos. Llévale a un día que pasasteis los dos y dile exactamente cuándo es el próximo:",
+          text: "Cuando estáis lejos, la carta tiene que hacer las veces de estar juntos. Llévale a un día que pasasteis los dos, cuéntale con sinceridad cómo es la distancia una noche cualquiera y termina con la fecha en que volveréis a veros, en días si ya la sabes:",
         },
         {
           type: "quote",
@@ -362,10 +400,40 @@ export const post: BlogPost = {
           type: "p",
           text: "Si es él quien se va, escríbela antes de que se marche y escóndela en su maleta para que la abra la primera noche separados. Usa las mismas cuatro partes; lo que viene es el día en que volveréis a veros. Para una carta por cada momento difícil a distancia, mira nuestras [ideas de cartas para abrir cuando](/blog/open-when-letter-ideas).",
         },
+        { type: "h2", text: "Una carta de amor para tu novio por San Valentín" },
+        {
+          type: "p",
+          text: "Una carta de amor para tu novio por San Valentín tiene que hablar de él, no del día. Olvídate de corazones y rosas, elige un momento del último año y llévalo al catorce con un plan: una cena, un paseo, la película que teníais pendiente. Dásela por la mañana, para que el día empiece con ella.",
+        },
+        {
+          type: "quote",
+          text: "«El febrero pasado se te olvidó que era San Valentín hasta las cuatro de la tarde, y llegaste a casa con una bolsa de naranjas porque en el puesto de flores no quedaba nada. Nos las comimos en el balcón y dijiste que eran mejores que las rosas. Tenías razón.»",
+        },
+        {
+          type: "quote",
+          text: "«Este año me he fijado en que me miras el tiempo antes de que salga, y en que me sigues escribiendo al aterrizar, aunque sea un vuelo corto. Nadie te lo ha pedido. Esa es la parte de ti sobre la que escribiría cualquier día del año.»",
+        },
+        {
+          type: "quote",
+          text: "«Esta noche cocino yo, y habrá naranjas. Feliz San Valentín. Te quiero.»",
+        },
+        {
+          type: "list",
+          items: [
+            "**La escena:** naranjas en vez de rosas.",
+            "**Lo que significó:** un puesto de flores vacío acabó en una noche mejor que con rosas.",
+            "**Lo que ves ahora:** que te mire el tiempo, el mensaje al aterrizar.",
+            "**Lo que viene:** cena esta noche, con naranjas.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Escríbela una semana antes, para que haya tiempo de un segundo borrador, y que no pase de 150 palabras, como las demás. Si solo tienes una tarjeta, quédate con la escena y lo que viene. Si el catorce estáis lejos, usa la carta a distancia de arriba y haz que lo que viene sea la primera noche que paséis juntos. Si quieres abrir con palabras de otra persona, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién dijo de verdad cada una, y la [página de San Valentín](/occasions/valentines) tiene ideas de regalo para el día.",
+        },
         { type: "h2", text: "Mensajes de amor cortos para él" },
         {
           type: "p",
-          text: "Para una nota en su mochila, un mensaje antes del trabajo o una tarjeta con un regalo pequeño. Funcionan mejor si cambias un detalle por uno vuestro:",
+          text: "Una carta de amor corta para él es una o dos frases con un detalle real: algo que hizo esta semana, una costumbre suya, algo que solo entendéis vosotros dos. Usa estos mensajes para una nota en su mochila, un mensaje antes del trabajo o una tarjeta con un regalo pequeño, y cambia el detalle por uno vuestro:",
         },
         {
           type: "list",
@@ -395,12 +463,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si buscas algo bonito para decírselo en voz alta en vez de escribirlo, nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend) tienen más. Si prefieres enumerar todos los motivos, prueba con las [razones por las que te quiero](/blog/reasons-why-i-love-you). ¿Le escribes a tu novia? Nuestros [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend) funcionan igual. Y si buscas algo más corto para mandarle hoy, tienes seis [textos para tu novio](/blog/paragraphs-for-him), uno para cada momento, de su cumpleaños a después de una pelea.",
+          text: "Para enamorarle por mensaje, mándale uno de estos a una hora cualquiera, un martes a media mañana y no en una fecha señalada, y no le pidas respuesta. Si buscas algo bonito para decírselo en voz alta en vez de escribirlo, nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend) tienen más. Si prefieres enumerar tus motivos, no hacen falta cien: escribe diez concretos ahora y añade uno cada vez que te dé otro. Nuestras [razones por las que te quiero](/blog/reasons-why-i-love-you) tienen ideas para empezar. ¿Le escribes a tu novia? Nuestros [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend) funcionan igual. Y si buscas algo más corto para mandarle hoy, tienes seis [textos para tu novio](/blog/paragraphs-for-him), uno para cada momento, de su cumpleaños a después de una pelea.",
         },
         { type: "h2", text: "Cuánto debe ocupar una carta de amor para él" },
         {
           type: "p",
-          text: "Menos de lo que crees. Las tres cartas de arriba tienen menos de 150 palabras cada una, y ninguna se queda corta. Una buena prueba: si no sabes para qué sirve un párrafo, quítalo. Una nota de dos líneas también es una carta de amor si una de ellas es algo que solo él entendería.",
+          text: "Una carta de amor para él debe ser más corta de lo que crees: media página, tres o cuatro párrafos cortos. Las cuatro cartas de arriba tienen menos de 150 palabras cada una, y ninguna se queda corta. Si no sabes para qué sirve un párrafo, quítalo. Una nota de dos líneas también cuenta, si una de ellas es algo que solo él entendería.",
         },
         {
           type: "list",
@@ -413,9 +481,13 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Cómo darle la carta" },
         {
+          type: "p",
+          text: "Dale la carta cuando tenga un rato para leerla a solas, no delante de nadie ni cuando va con prisa. Escrita a mano es lo mejor si vivís juntos y puedes esconderla donde solo mire él; una carta digital, si estáis lejos o quieres que se abra a una hora concreta:",
+        },
+        {
           type: "list",
           items: [
-            "**Escrita a mano, donde la encuentre a solas:** en el bolsillo del abrigo, dentro del libro que está leyendo, en el coche. No delante de nadie; deja que la lea en privado.",
+            "**Escrita a mano, donde la encuentre a solas:** en el bolsillo del abrigo, dentro del libro que está leyendo, en el coche.",
             "**En la mesa antes de irte:** si sales antes que él a trabajar, la carta es lo primero que ve con el café.",
             "**Después de una pelea:** mantén las cuatro partes, pero que la escena sea el momento en que te equivocaste. Nuestra guía de [cómo pedirle perdón a tu novio](/blog/how-to-apologize-to-your-boyfriend) explica qué decir.",
             "**Como carta digital:** cuando estáis lejos, o cuando quieres que se abra como una de verdad. Un [regalo digital](/gifts) lleva fotos además de palabras y, con una versión premium, puedes programarlo para que se abra a la hora que elijas, en su zona horaria.",
@@ -450,12 +522,16 @@ export const post: BlogPost = {
           a: "Con media página suele bastar: tres o cuatro párrafos cortos. Cada párrafo tiene que servir para algo, ya sea un recuerdo, lo que significó, lo que te encanta ahora o lo que viene. Si uno no sirve, quítalo. Una nota de dos líneas también cuenta.",
         },
         {
-          q: "¿Cómo le digo a mi novio lo que siento en una carta?",
-          a: "Describe en vez de declarar. En lugar de «lo eres todo para mí», escribe cómo se nota en el día a día: «Eres a quien le guardo las historias tontas.» Los sentimientos se creen mejor cuando vienen con una escena.",
+          q: "¿Qué palabras le llegan al corazón a un chico en una carta de amor?",
+          a: "No las grandes, sino las que demuestran que te has fijado en él. Describe en vez de declarar: en lugar de «lo eres todo para mí», escribe cómo se nota en el día a día, como «Eres a quien le guardo las historias tontas». «Me di cuenta», «lo guardé» y «estoy orgullosa de ti» llegan más que «siempre» y «para siempre», porque puede comprobarlas con lo que pasó de verdad.",
         },
         {
           q: "¿Qué es lo más bonito que le puedo escribir a mi novio?",
           a: "Algo que solo él reconocería: una costumbre suya en la que te has fijado, un detalle amable que cree que no viste. «Cada vez que me guardas el último bocado, me doy cuenta. Siempre me doy cuenta.» La frase más bonita es la que demuestra que estabas atenta.",
+        },
+        {
+          q: "¿Qué le escribo a mi novio en una tarjeta de San Valentín?",
+          a: "Un recuerdo del último año y un plan para el día, en dos o tres frases: «El San Valentín pasado llegaste con naranjas porque no quedaban flores. Esta noche cocino yo, y habrá naranjas.» Fírmala con un «te quiero». Si además quieres una frase de otra persona, ponla al principio y la tuya después.",
         },
       ],
     },
