@@ -7,6 +7,15 @@ DataForSEO, US unless marked, collected in `docs/marketing/KEYWORDS.md` (13 Nov 
 
 ## For the routine (blog files only)
 
+**How to link, for every item below (owner, 6 Dec 2026).** A link added by this routine goes in the
+first third of the post, inside a sentence, never in a closing "see also" line. Its text says why
+the two pages belong together ("how love languages change what gift fits", not "love languages"),
+and still holds the searched words where the item asks for them. A comparison or alternatives post
+links to the guide that explains the thing compared, and that guide links back to the comparison:
+check both directions each time one of them is touched. When a run refreshes an older post for any
+reason, it also gives each `h2` section its 40 to 60 word opening answer (PLAYBOOK, step 3) and
+only then moves the "Updated" date: the date changes when the words are better, never by itself.
+
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
   3 Dec). A page at 12 needs a nudge, not a new post, and the cheapest nudge we own is links from
