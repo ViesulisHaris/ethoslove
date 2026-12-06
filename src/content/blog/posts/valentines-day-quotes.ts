@@ -122,7 +122,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For his card, keep the quote to one line and let your own sentence do the work: \"Happy Valentine's Day. Thank you for the Sunday you drove four hours so I could see my sister.\" Specific beats sweet, for him and for her. More lines in your own words are in our [love notes for him](/blog/love-notes-for-him) and [love notes for her](/blog/love-notes-for-her).",
+          text: "For his card, keep the quote to one line and let your own sentence do the work: \"Happy Valentine's Day. Thank you for the Sunday you drove four hours so I could see my sister.\" Specific beats sweet, for him and for her. More lines in your own words are in our [love notes for him](/blog/love-notes-for-him) and [love notes for her](/blog/love-notes-for-her), and [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) shapes the whole card around one line, stage by stage.",
         },
         { type: "h2", text: "Funny Valentine's Day quotes" },
         {
@@ -375,7 +375,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para su tarjeta, deja la frase en una línea y que la tuya haga el trabajo: «Feliz San Valentín. Gracias por aquel domingo que condujiste cuatro horas para que pudiera ver a mi hermana». Lo concreto gana a lo cursi, para él y para ella. Tienes más líneas con tus propias palabras en nuestras [notas de amor para él](/blog/love-notes-for-him) y [notas de amor para ella](/blog/love-notes-for-her).",
+          text: "Para su tarjeta, deja la frase en una línea y que la tuya haga el trabajo: «Feliz San Valentín. Gracias por aquel domingo que condujiste cuatro horas para que pudiera ver a mi hermana». Lo concreto gana a lo cursi, para él y para ella. Tienes más líneas con tus propias palabras en nuestras [notas de amor para él](/blog/love-notes-for-him) y [notas de amor para ella](/blog/love-notes-for-her), y [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) monta la tarjeta entera alrededor de una frase, etapa por etapa.",
         },
         { type: "h2", text: "Frases graciosas de San Valentín" },
         {
