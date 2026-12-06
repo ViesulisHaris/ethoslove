@@ -154,7 +154,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Underneath, name the moment it happened for you two: the bad party where you were the only two in the kitchen, the class you both hated.",
+          text: "Underneath, name the moment it happened for you two: the bad party where you were the only two in the kitchen, the class you both hated. If you're celebrating on the 13th, our guide to [Galentine's Day](/blog/galentines-day) has ideas for the day itself and more lines for the card.",
         },
         { type: "h2", text: "Valentine's Day quotes for yourself" },
         {
@@ -407,7 +407,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Debajo, nombra el momento en que os pasó a vosotras: la fiesta horrible en la que erais las únicas en la cocina, la asignatura que odiabais las dos.",
+          text: "Debajo, nombra el momento en que os pasó a vosotras: la fiesta horrible en la que erais las únicas en la cocina, la asignatura que odiabais las dos. Si lo celebráis el 13, nuestra guía del [Galentine's Day](/blog/galentines-day) tiene ideas para ese día y más frases para la tarjeta.",
         },
         { type: "h2", text: "Frases de San Valentín para ti" },
         {

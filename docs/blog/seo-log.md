@@ -3091,3 +3091,15 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
 | 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
 | 2026-12-06T06:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-quotes |
+| 2026-12-06T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: galentines-day |
+| 2026-12-06T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:19Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
+| 2026-12-06T10:20Z | on_page/content_parsing/live | 0.00015 | blog: galentines-day |
