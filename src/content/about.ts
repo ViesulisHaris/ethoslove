@@ -81,7 +81,7 @@ export function aboutCopy(locale: GiftLocale, facts: { templates: number; single
           heading: "Qué es Ethos",
           paragraphs: [
             `Ethos es una web para hacer un regalo personal que se abre en el móvil. Eliges una de ${facts.templates} plantillas (una carta de amor con sello de lacre, un ramo que montas flor a flor, un álbum de recortes, un juego pequeño sobre vosotros dos), pones su nombre, tus palabras, vuestras fotos y una canción, y lo envías como un enlace o como un código QR impreso. Para abrirlo no hay que instalar nada.`,
-            "Alrededor de los regalos hay ideas para citas en un mapa, viajes ya planeados y juegos para dos. Todo está en español y en inglés.",
+            "Alrededor de los regalos hay herramientas gratis para parejas: un test de los lenguajes del amor, herramientas para parejas a distancia (la ciudad a medio camino entre los dos, las horas en que estáis despiertos a la vez), ideas para citas en un mapa, viajes ya planeados y juegos para dos. Todo está en español y en inglés.",
           ],
         },
         {
@@ -150,7 +150,7 @@ export function aboutCopy(locale: GiftLocale, facts: { templates: number; single
         heading: "What Ethos is",
         paragraphs: [
           `Ethos is a website for making a personal gift that opens on a phone. You pick one of ${facts.templates} templates (a love letter with a wax seal, a bouquet you build stem by stem, a scrapbook, a small game about the two of you), add their name, your words, your photos and a song, and send it as a link or a printed QR code. Nobody installs anything to open it.`,
-          "Around the gifts there are date ideas on a map, ready-made trips and games for two. Everything is in English and Spanish.",
+          "Around the gifts there are free tools for couples: a love language quiz, tools for couples who live apart (the city halfway between you, the hours you are both awake), date ideas on a map, ready-made trips and games for two. Everything is in English and Spanish.",
         ],
       },
       {
