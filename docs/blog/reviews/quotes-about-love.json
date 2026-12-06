@@ -1,0 +1,102 @@
+{
+  "slug": "quotes-about-love",
+  "keyword": "quotes about love",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error: the Steinbeck paragraph says the letter ends with \"three words\", but \"Nothing good gets away.\" is four words. The Spanish version correctly says \"cuatro palabras\". This is a small fix, but the rubric counts any factual error as a dealbreaker until it is changed."
+          ],
+          "summary": "Fix the word count of 'Nothing good gets away' (four), say 'these two' quotes in the new-love section, and make the jar count match the twelve quotes plus twelve reasons."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error: the English says Steinbeck's letter 'ends with three words' but \"Nothing good gets away\" is four words. The Spanish correctly says 'cuatro palabras'.",
+            "Misquote under a named translator: the Hugo line is credited to Isabel Hapgood's translation, but Hapgood reads 'The supreme happiness of life consists in the conviction that one is loved', not 'is the conviction'."
+          ],
+          "summary": "Four words, not three; Hugo in Hapgood's wording ('consists in the conviction'); Spanish 'firmarla' to 'citar al autor'. Polish: lasagne spelling, Poe's 'a long marriage', 'most searched', the 24-note count. Every quote, date and template claim otherwise verified."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Four words, not three; add the short quotes that top results and the AI overview lead with (Elizabeth Barrett Browning, Robert Browning's 'Grow old along with me', Saint-Exupéry) to the short-quotes table, in both languages."
+        }
+      ],
+      "applied": [
+        "'three words' to 'four words'",
+        "'These three were written about' to 'These two are about' (both languages)",
+        "'Twenty is a gift' to 'Two dozen is a gift' / 'Veinticuatro son un regalo'",
+        "Hugo quote in Hapgood's wording: 'consists in the conviction'",
+        "Spanish takeaway: 'firmarla' to 'citar al autor'",
+        "Three rows added to the short-quotes table in both languages: Elizabeth Barrett Browning sonnet 43, Robert Browning 'Rabbi Ben Ezra', Saint-Exupéry; intro line changed to 'Each fits in a text'",
+        "Polish taken: 'lasagne' to 'cooking'; Poe row quoted from 'But', marked as an elegy, best for 'A love you'd defend to anyone'; 'most searched questions' to 'A lot of questions'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only quotes page I'd send a friend because it sorts by the sentence you're trying to say, gives each quote a checkable source and a line to write underneath it, and corrects two famous misattributions the top lists repeat."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote is traced to its book, play or letter, two famous misattributions are corrected, and each quote is matched to a message you can send tonight, which the top results don't do. All round-1 fixes verified."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The choose-by-message table, sourced quotes, the Steinbeck story, the Terence line with its Latin text and the Hugo and Lao Tzu corrections give what the 80-to-180-item lists don't, and every US People-also-ask question is answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "'Each fits in a text' repeats 'text' (reader, editor)",
+        "Spanish 'a mano si puedes' not in the English (editor)",
+        "A quote in the lead; a 'best quote of love' FAQ wording; a heading with 'best'; Spanish PAA on surprising a partner with a message; a Goethe or Sonnet 116 row; a shorter description (search)"
+      ]
+    }
+  ]
+}

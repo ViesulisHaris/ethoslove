@@ -213,7 +213,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you can't find where a quote comes from, write \"someone once said\" or leave the name off. It reads better than a wrong one.",
+          text: "If you can't find where a quote comes from, write \"someone once said\" or leave the name off. It reads better than a wrong one. For love quotes beyond Valentine's Day, sorted by what you want to say, see our [quotes about love](/blog/quotes-about-love).",
         },
         { type: "h2", text: "Put the quote where they'll find it" },
         {
@@ -466,7 +466,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si no encuentras de dónde viene una frase, escribe «alguien dijo una vez» o no pongas nombre. Queda mejor que uno equivocado.",
+          text: "Si no encuentras de dónde viene una frase, escribe «alguien dijo una vez» o no pongas nombre. Queda mejor que uno equivocado. Para frases de amor más allá de San Valentín, ordenadas por lo que quieres decir, mira nuestras [frases de amor](/blog/quotes-about-love).",
         },
         { type: "h2", text: "Pon la frase donde la vaya a encontrar" },
         {
