@@ -66,7 +66,11 @@ ChatGPT with web search, as a US user would (`ai_optimization/chat_gpt/llm_scrap
 about $0.004 a question). Then ask the "Also ask" questions at the top of `docs/blog/ai-answers.md`,
 each with the country and language written beside it (`location_code`, `language_code`): people ask
 in their own language, and the makers named differ by language. Add a dated section to `docs/blog/ai-answers.md`: per question, whether
-Ethos is named (and where in the list), the brands named, and the pages cited. A cited page that
+Ethos is named (and where in the list), the brands named, and the pages cited. Close the section
+with three counts out of the questions asked: answers that cite a page of ours, answers that name
+Ethos, and answers that name Ethos first. The last is the one to move. For the two "what is"
+questions, write in one line what ChatGPT says Ethos is and who it is for, and whether that matches
+the About page. A cited page that
 compares makers and leaves Ethos out goes to `link-prospects.md` too. When an answer cites a page of
 ours, note which: those pages are worth keeping sharp.
 

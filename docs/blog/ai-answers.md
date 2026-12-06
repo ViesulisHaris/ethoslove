@@ -12,6 +12,8 @@ link prospect (`docs/blog/link-prospects.md`).
   (United States 2840, `en`)
 - `página para hacer una carta digital para mi novio` (Mexico 2484, `es`)
 - `site para fazer carta digital para namorado` (Brazil 2076, `pt`)
+- `what is tryethos` (United States 2840, `en`; added 6 Dec 2026: does ChatGPT know what Ethos is?)
+- `what is tryethos.io used for and who is it for` (United States 2840, `en`; added 6 Dec 2026)
 
 ## 2026-12-03
 
