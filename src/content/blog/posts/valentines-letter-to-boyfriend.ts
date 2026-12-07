@@ -72,7 +72,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If a letter feels like too much this early, two of those lines in a card are plenty. Our post on [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has lines for every stage, and says how to sign it.",
+          text: "If a letter feels like too much this early, two of those lines in a card are plenty. Our post on [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has lines for every stage, and says how to sign it. For short lines to text him on the day itself, see our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him).",
         },
         { type: "h2", text: "A Valentine's letter for a boyfriend of a year or more" },
         {
@@ -259,7 +259,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si tan pronto una carta te parece demasiado, dos de esas frases en una tarjeta bastan. Nuestro artículo sobre [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) tiene frases para cada etapa y explica cómo firmarla.",
+          text: "Si tan pronto una carta te parece demasiado, dos de esas frases en una tarjeta bastan. Nuestro artículo sobre [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) tiene frases para cada etapa y explica cómo firmarla. Para frases cortas que mandarle ese mismo día, mira nuestros [mensajes de San Valentín para tu novio](/blog/valentines-day-messages-for-him).",
         },
         { type: "h2", text: "Una carta de San Valentín cuando lleváis un año o más" },
         {

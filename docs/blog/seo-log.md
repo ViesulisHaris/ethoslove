@@ -3577,3 +3577,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-07T16:42Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
 | 2026-12-07T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
 | 2026-12-07T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: love-letter-for-girlfriend |
+| 2026-12-07T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
+| 2026-12-07T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
