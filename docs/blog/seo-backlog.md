@@ -376,6 +376,10 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   (the hub, TOPIC-GROUPS.md rule 3; "love letter to wife" 590, KD 0, published 2 Dec): a line
   beside the template's ideas, in both languages ("Carta de amor para tu esposa"). The blog hub,
   how-to-write-a-love-letter, links it already.
+- [ ] **Love letters group: link /blog/valentines-letter-to-boyfriend from /templates/the-letter**
+  (the hub, TOPIC-GROUPS.md rule 3; "valentines letter to boyfriend" 70, KD 5, "valentine letter for
+  boyfriend" 390, published 7 Dec): a line beside the template's ideas, in both languages ("Carta de
+  San Valentín para tu novio"). The blog hub, how-to-write-a-love-letter, links it already.
 - [ ] **A free virtual hug page** (8,100, UK 1,300): people searching it want something to send.
 - [ ] **6 month anniversary: the gift search has its own page now (owner decides).** Since 17 Nov the
   post 6-month-anniversary-ideas has "gift" in its title ("6 month anniversary gift and date ideas
