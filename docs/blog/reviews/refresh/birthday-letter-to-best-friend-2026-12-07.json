@@ -1,0 +1,180 @@
+{
+  "slug": "birthday-letter-to-best-friend",
+  "keyword": "birthday letter to best friend",
+  "change": "Aimed at the searches it is seen for ('birthday letter for friend' 58 impressions at 9.5, 'birthday letter for best friend' 35 at 14.0): title, description and lead say 'birthday letter for your best friend' and 'any friend you're close to'; an answer-first opening under every h2; a card-length letter for a friend who isn't your closest and a fill-in-the-blanks letter (the AI overview leads with one); a 'what to write in a birthday letter for a friend' FAQ. Both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a note that the samples are short and how to stretch them to a page, a fill-in-the-blanks skeleton (the AI overview leads with one), and an FAQ that doesn't contradict the five-part count."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 8,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All claims verified. The new answer-first openers repeated the list items under them (first section, digging, samples, openings, emotional, giving); Spanish 'con 100 a 300 palabras', 'la forma entera en tamaño tarjeta', the FAQ's 'año que empieza con fecha'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a fill-in-the-blanks letter (both SERPs lead with an AI-overview draft) and for the short sample's h3 to say 'short birthday letter for a friend'."
+        }
+      ],
+      "applied": [
+        "Openers rewritten so they answer without previewing the list (EN and ES)",
+        "Samples intro: under 120 words each, how to stretch to a page",
+        "Fill-in-the-blanks letter as its own h3 after the short letter, gaps in parentheses (square brackets are link mark-up)",
+        "h3 'A short birthday letter for a friend who isn't your closest' / 'Una carta de cumpleaños corta…'",
+        "FAQ: 'At its shortest, a birthday letter is three things…'",
+        "Spanish wording fixes"
+      ],
+      "rejected": [
+        "Search asked for the fill-in letter between the short letter and its note; it went after the note so the note stays with its letter"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes in. 'Fill in the gaps in brackets' should say parentheses."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes in. 'brackets' to 'parentheses'; Spanish double 'sin' in the Laura letter; Spanish fill-in h3 'para rellenar, para una amiga'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes in. 'brackets' to 'parentheses'."
+        }
+      ],
+      "applied": [
+        "'in parentheses'",
+        "'sin ascensor, y no quisiste ni una caña a cambio'",
+        "'Una carta de cumpleaños para una amiga, lista para rellenar'",
+        "Polish: 'the shape cut to card length' / 'la estructura reducida a tarjeta'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The one page with the five-part structure, a way to find the memory, six letters and a fill-in version, where the top results are long lists of generic wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'so it fits a card' contradicts the post's own three-to-six-sentence card rule."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The fill-in letter and the card-length letter for a not-closest friend meet what Google shows for 'birthday letter for friend'; the digging routine and length table are what '50 letters' pages lack."
+        }
+      ],
+      "applied": [
+        "'short enough to read in one go on a phone' / 'se leen de un tirón en el móvil'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers in one sentence, then a digging routine, a length table by format, six specific letters and a fill-in one: usable tonight, where page one is padded lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Six specific letters plus a fill-in template, a length table by format and a ten-minute phone-digging routine, all accurate about the product; Spanish natural and matching."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Title, lead and headings carry the 'for friend' and 'best friend' variants, the fill-in letter meets the AI overview, and the specific samples beat the padded '50 letters' lists."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ],
+  "sources": []
+}

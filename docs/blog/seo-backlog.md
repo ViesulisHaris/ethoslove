@@ -87,6 +87,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     a month, KD 0). Its title, H1 and lead already say the phrase. Next on this item:
     birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51 impressions at 9.6; the page
     282 at 16.3), then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-07: birthday-letter-to-best-friend. Search Console (28 days to 5 Dec, brand left out): the page 331
+    impressions at 15.9, no clicks; "birthday letter for friend" 58 at 9.5, "birthday letter for best friend" 35 at 14.0
+    (880 a month each, KD 0 to 2). Few posts give it a link in their first third (happy-birthday-beautiful and
+    galentines-day already do), so this run did the item's other half: the title, description and lead now say
+    "birthday letter for your best friend" and "any friend you're close to", plus what page one has (a fill-in-the-blanks
+    letter like the AI overview's, a card-length letter for a friend who isn't your closest, a "what to write" FAQ).
+    Not in the US mobile top 30 on 7 Dec. Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards`
+    once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

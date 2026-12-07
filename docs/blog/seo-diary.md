@@ -3,6 +3,41 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-07: birthday-letter-to-best-friend aimed at "birthday letter for friend"; a fill-in letter and a card-length one for any friend
+- **Page:** /blog/birthday-letter-to-best-friend
+- **Why:** First run of a Monday: rank check and link prospects ran first. The second backlog item ("push the pages that
+  sit just off page one") named this post next, and it comes before a refresh while a page sits at 11 to 20. Search
+  Console (28 days to 5 Dec, brand left out): the page 331 impressions at 15.9, no clicks; "birthday letter for friend"
+  58 at 9.5, "birthday letter for best friend" 35 at 14.0, "short birthday letter for friend" 4 at 1.0. DataForSEO (US):
+  880 a month each for "birthday letter for friend / for best friend / to best friend / to friend", KD 0 to 2,
+  informational; "birthday paragraph for best friend" 480. Not in the US mobile top 30 today. Page one for both phrases
+  opens with an AI overview that is a fill-in-the-blanks letter, then lists of 50 to 80 letters, a video, an r/teenagers
+  thread; People also ask: what to write in a letter to your friend for their birthday, the best heart-touching message,
+  how Gen Z wishes a birthday, 10 best wishes. Only two posts could link it in their first third, and both already do, so
+  this run did the item's other half: the title and lead said "to your best friend", the searchers type "for (a) friend".
+- **What changed:** Title "Birthday letter for your best friend: 6 examples and tips", description and lead add "any
+  friend you're close to"; every h2 opens with a short answer; a sixth, card-length letter for a friend who isn't your
+  closest and a fill-in-the-blanks letter; FAQ "What should I write in a birthday letter for a friend?". Spanish to
+  match ("6 ejemplos"). `updated` 2026-12-07.
+- **Panel:** 10/10/10 after 4 rounds (`docs/blog/reviews/refresh/birthday-letter-to-best-friend-2026-12-07.json`); round
+  1 cut openers that repeated the lists under them and asked for the fill-in letter, rounds 2 and 3 small wording
+  ("parentheses", "fits a card" contradicted the card rule). Blog tests, lint and type check pass; `npm run build` fails
+  here on Turbopack fetching Google fonts (also without this change), `next build --webpack` passes and prerenders both
+  languages with the new titles, in the sitemap and llms.txt. `npm run test`: 3 snapshot failures in
+  group-unchanged-paths.test.ts, the same on origin/main without this change (editor code, not the blog).
+- **Weekly jobs:** rank check of 384 phrases ($2.30; `docs/blog/seo-ranks.md`): top 10 3, top 30 7 (3 Dec: 3 and 15).
+  New on page one: "preguntas picantes para mi novio" at 2 (720 a month), "crear ramo de flores online" at 9; "what to
+  get a girlfriend who has everything" new at 14. Link prospects: 14 makers, followed links first seen since 23 Nov with
+  spam under 30: 22 pages, none worth asking (automatic profiles, directories, a Luxembourgish translation, two advent
+  calendar guides for a product Ethos doesn't make); nothing added to `link-prospects.md`.
+- **Checks due today:** surprise-trip-reveal-ideas (19 Nov), Search Console, 5 to 18 Nov against 22 Nov to 5 Dec, brand
+  left out: English 5 impressions at 8.4 → none listed; Spanish none → 10 at 25.4; "surprise holiday reveal" 2 at 3.0 and
+  "surprise trip reveal" 2 at 10.5 before, neither shown since. Too few searches to judge, and the travel-gift season is
+  past: it didn't move. Next: leave it until a reveal-season item (Christmas Day reveals) in the backlog asks for it.
+- **Cost:** $2.69 today (rank check $2.30, link prospects $0.34, this change $0.02, the rest keyword volumes); balance $23.62
+- **Check on:** 2026-12-24 whether "birthday letter for friend" (9.5) and "birthday letter for best friend" (14.0) reach
+  the top 10 in Search Console and the page gets its first clicks.
+
 ## 2026-12-06: love-letter-for-boyfriend gets a Valentine's Day letter and answer-first sections
 - **Page:** /blog/love-letter-for-boyfriend
 - **Why:** Second run of a Sunday (no weekly job; ranks from 3 Dec). The first open backlog item is the owner's
