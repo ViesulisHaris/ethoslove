@@ -121,7 +121,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to write in a Valentine's card to a long-distance partner" },
         {
           type: "p",
-          text: "When you're apart on Valentine's Day, the card has to do the hugging. Name one small thing you miss that only they would understand, then write the date you'll next see each other, even if it's months away. A date on the card turns the distance into a countdown instead of an open question.",
+          text: "When you're apart on Valentine's Day, the card has to do the hugging. Name one small thing you miss that only they would understand, then write the date you'll next see each other, even if it's months away. A date on the card turns the distance into a countdown instead of an open question. If you're planning the whole day apart, our [long distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas) cover what to send and when to call.",
         },
         {
           type: "list",
@@ -377,7 +377,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué escribir en una tarjeta de San Valentín para tu pareja a distancia" },
         {
           type: "p",
-          text: "Cuando el 14 estáis lejos, la tarjeta tiene que dar el abrazo por ti. Nombra una cosa pequeña que echas de menos y que solo esa persona entiende, y luego escribe la fecha en que os volvéis a ver, aunque falten meses. Una fecha en la tarjeta convierte la distancia en una cuenta atrás, no en una pregunta abierta.",
+          text: "Cuando el 14 estáis lejos, la tarjeta tiene que dar el abrazo por ti. Nombra una cosa pequeña que echas de menos y que solo esa persona entiende, y luego escribe la fecha en que os volvéis a ver, aunque falten meses. Una fecha en la tarjeta convierte la distancia en una cuenta atrás, no en una pregunta abierta. Si estáis organizando el día entero a distancia, nuestras [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) cuentan qué enviar y cuándo llamar.",
         },
         {
           type: "list",

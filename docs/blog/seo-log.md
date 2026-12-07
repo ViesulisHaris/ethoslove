@@ -3545,3 +3545,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-07T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
 | 2026-12-07T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
 | 2026-12-07T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
+| 2026-12-07T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |
+| 2026-12-07T10:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-valentines-day-ideas |

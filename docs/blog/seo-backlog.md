@@ -359,6 +359,11 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   28 Nov): a line under "Gifts for the distance", next to the boyfriend line ("gifts for her, and
   what you can't post abroad"), in both languages ("Regalos para tu novia a distancia"). The blog
   hub, virtual-date-ideas-long-distance, links it already.
+- [ ] **Long distance group: link /blog/long-distance-valentines-day-ideas from /long-distance**
+  (the hub, TOPIC-GROUPS.md rule 3; "long distance valentines day ideas" 590, KD 0, published
+  7 Dec): a line beside the date ideas, before February ("Valentine's Day apart, hour by hour"), in
+  both languages ("Ideas de San Valentín a distancia"). The blog hub,
+  virtual-date-ideas-long-distance, links it already.
 - [ ] **Love letters group: link /blog/paragraphs-for-him from /templates/the-letter**
   (the hub, TOPIC-GROUPS.md rule 3; "paragraphs for him" 1,900, KD 0, published 18 Nov): a line
   beside the template's ideas, in both languages ("Textos para tu novio"). The blog hub,
