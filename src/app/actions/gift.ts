@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { after } from "next/server";
 import { createGiftSchema, giftDataBaseSchema, type GiftData, type GiftLocale } from "@/lib/gift/schema";
 import { missingNames, withoutEmptyNames } from "@/lib/gift/draft-names";
+import { withoutBlankSurprise, withoutRefusedExtras } from "@/lib/gift/unfinished-parts";
 import { generateShortId } from "@/lib/gift/short-id";
 import { decidePublish, liveEditNeedsUnlock, mayUseGiftReady } from "@/lib/gift/publish";
 import { NOTE_TEMPLATES, freeTierAtPublish, oldFreeGiftAddsPhotos, sellsNotePhotos } from "@/lib/gift/free-tier";
@@ -205,8 +206,23 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
 
   // Drafts may be incomplete: validate loosely (base shape) but never accept junk.
   // A name box still empty is a name not written yet, never a reason to refuse the draft (lib/gift/draft-names).
-  const loose = giftDataBaseSchema.partial({ recipientName: true, senderName: true }).safeParse(withoutEmptyNames(input.data.data));
-  if (!loose.success) return { ok: false, error: "invalid_data", problems: loose.error.issues.map((i) => i.path.join(".")) };
+  // So is an optional piece switched on and still blank (lib/gift/unfinished-parts): a surprise with no words is left out.
+  const draftRules = giftDataBaseSchema.partial({ recipientName: true, senderName: true });
+  const asSent = withoutBlankSurprise(withoutEmptyNames(input.data.data));
+  const first = draftRules.safeParse(asSent);
+  let loose = first.success ? { data: first.data } : null;
+  // An optional piece the rules refuse right now (a countdown half set, a surprise too long) must not
+  // cost a draft the rest of the gift: the draft is saved without it. A gift that is out is not (below).
+  let unfinished: string[] = [];
+  if (!first.success) {
+    const problems = first.error.issues.map((i) => i.path.join("."));
+    const rest = withoutRefusedExtras(asSent, problems);
+    const retry = rest ? draftRules.safeParse(rest.data) : null;
+    if (!retry?.success) return { ok: false, error: "invalid_data", problems };
+    loose = { data: retry.data };
+    unfinished = problems;
+  }
+  if (!loose) return { ok: false, error: "invalid_data" };
 
   const { data: row } = await ctx.supabase
     .from("gifts")
@@ -218,7 +234,8 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
   // An old copy of a draft left on a phone must never land on a gift that went live since.
   if (input.data.expectDraft && row.status !== "draft") return { ok: false, error: "not_draft" };
   // A gift that is out is read by its recipient: it keeps both names, as it always had to.
-  if (row.status !== "draft" && missingNames(loose.data).length) return { ok: false, error: "invalid_data", problems: missingNames(loose.data) };
+  // Nor is it stored without a piece its sender is still changing: that edit is refused whole, as before.
+  if (row.status !== "draft" && (missingNames(loose.data).length || unfinished.length)) return { ok: false, error: "invalid_data", problems: [...missingNames(loose.data), ...unfinished] };
   // Recipients render whichever template data.templateSlug names, so it always comes from the row.
   // So does the free version a gift that is already out is held to (lib/gift/free-tier.ts): an edit
   // can't move a note back to the roomier rules. A draft still says it for itself.
@@ -333,7 +350,7 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
   const fieldsSchema = await loadFieldsSchema(gift.template_slug);
   if (!manifest || !fieldsSchema) return { ok: false, error: "unknown_template" };
 
-  const parsed = createGiftSchema(fieldsSchema).safeParse(input.data.data);
+  const parsed = createGiftSchema(fieldsSchema).safeParse(withoutBlankSurprise(input.data.data));
   if (!parsed.success) return { ok: false, error: "invalid_data", problems: parsed.error.issues.map((i) => i.path.join(".")) };
   // Recipients render whichever template data.templateSlug names, so it always comes from the row;
   // and the free version it is held to is the server's to say too (freeTierAtPublish): a gift already

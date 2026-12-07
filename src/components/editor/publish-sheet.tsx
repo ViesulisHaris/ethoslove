@@ -21,6 +21,7 @@ import { useCurrency } from "@/lib/pricing/use-currency";
 import { getManifest } from "@/templates/manifests";
 import { useEditor } from "@/lib/editor/store";
 import { stuckUploads, type StuckUpload } from "@/lib/editor/failed-uploads";
+import { refusedPart, type NamedPart } from "@/lib/gift/unfinished-parts";
 import { LIMITS } from "@/config/site";
 import { getEntitlement, publishGift, reportPublishBlock } from "@/app/actions/gift";
 import { getIdeaHint } from "@/app/actions/monthly-idea";
@@ -253,6 +254,8 @@ export function PublishSheet({
   const fieldTask = ({ key, need, count }: FieldProblem) => t(`problems.fields.${need}`, { label: fieldLabel(key), count: count ?? 0 });
   // What the server refused, when it was the template's own fields: named, so they know what to fix.
   const [refusedFields, setRefusedFields] = useState<string[]>([]);
+  // Or one of the gift's other parts (the song, the surprise): named too, so it is never just "failed".
+  const [refusedPartName, setRefusedPartName] = useState<NamedPart | null>(null);
 
   const options = {
     removeWatermark: state.removeWatermark,
@@ -410,6 +413,7 @@ export function PublishSheet({
     setBusy(true);
     setError(null);
     setRefusedFields([]);
+    setRefusedPartName(null);
     const giftId = await state.ensureRemote();
     if (!giftId) {
       setBusy(false);
@@ -453,6 +457,7 @@ export function PublishSheet({
       else setError(result.error);
       const refused = result.error === "invalid_data" ? (result.problems ?? []).filter((path) => path.startsWith("fields.")) : [];
       setRefusedFields([...new Set(refused.map((path) => path.split(".")[1]).filter(Boolean))]);
+      setRefusedPartName(result.error === "invalid_data" ? refusedPart(result.problems) : null);
       return;
     }
     // Notes left out of a group card because they were taken back since this editor last looked: out of its copy too.
@@ -884,7 +889,11 @@ export function PublishSheet({
             ) : null}
             {error ? (
               <Notice tone="warn" className="mt-6">
-                {refusedFields.length ? t("errorFields", { fields: refusedFields.map(fieldLabel).join(", ") }) : t("error", { error })}
+                {refusedFields.length
+                  ? t("errorFields", { fields: refusedFields.map(fieldLabel).join(", ") })
+                  : refusedPartName
+                    ? t("errorPart", { part: t(`parts.${refusedPartName}`) })
+                    : t("error", { error })}
               </Notice>
             ) : null}
 
