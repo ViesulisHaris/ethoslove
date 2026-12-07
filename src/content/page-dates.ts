@@ -156,6 +156,8 @@ export const PAGE_UPDATED: Readonly<Record<string, string>> = {
   // The three group gifts of December 2026 (held.ts, CELEBRATE_GIFTS_LIVE). The same rule as the calendar's: no template
   // page may be dated apart from GUIDES_LIVE (tests/unit/crawl.test.ts).
   ...(CELEBRATE_GIFTS_LIVE ? { "/templates/wish-jar": GUIDES_LIVE, "/templates/candle-each": GUIDES_LIVE, "/templates/signed-book": GUIDES_LIVE } : {}),
+  // The group cards' own page (content/group-cards.ts), new with its tile in the row of occasions.
+  ...(CELEBRATE_GIFTS_LIVE ? { "/group-cards": "2026-12-07" } : {}),
   // Every occasion's page draws the gallery's cards and its row of occasions, so all of them changed
   // with it. (Seven had a later date of their own than the rest, 9 to 13 Nov; the gallery's is later still.)
   // Since the growth build's gifts2 area (GIFTS2_DAY) every occasion shows four gifts and folds the rest, the

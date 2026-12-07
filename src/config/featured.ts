@@ -41,7 +41,7 @@ export const HOME_PICKS = ["bouquet", "xoxo", "coquette"] as const;
 export const MOVE_TO_SLUGS = ["bouquet", "xoxo", "birthday-cinema"] as const;
 
 export type Featured = "popular" | "new";
-export type GallerySection<T> = { id: Featured | "all"; items: T[] };
+export type GallerySection<T> = { id: Featured | "group" | "all"; items: T[] };
 
 const POPULAR: readonly string[] = POPULAR_SLUGS;
 const NEW: readonly string[] = NEW_SLUGS;
@@ -68,4 +68,23 @@ export function sectionTemplates<T extends { slug: string }>(items: T[]): Galler
     { id: "all", items: [...rest.filter((item) => !LATER.includes(item.slug)), ...rest.filter((item) => LATER.includes(item.slug))] },
   ];
   return sections.filter((section) => section.items.length > 0);
+}
+
+/**
+ * The gallery's own shelves: the same, with the group cards on a shelf of their own under the best
+ * sellers (the owner, 7 Dec 2026, the day they went live: "we need a group section here"). A group
+ * card is told by its manifest (`features.group`), not by a hand-kept list, so the next one built
+ * joins the shelf by itself, and while group cards are held back (templates/held.ts) there are none
+ * and the gallery is the three shelves it was. They stood at the foot of "Everything else", sixty
+ * cards down, where half the visitors never arrive. Only the gallery asks for this: the template
+ * chooser lists every gift in one run and keeps its order (sectionTemplates).
+ */
+export function galleryShelves<T extends { slug: string; features?: { group?: unknown } }>(items: T[]): GallerySection<T>[] {
+  const sections = sectionTemplates(items);
+  const isGroup = (item: T) => Boolean(item.features?.group) && !POPULAR.includes(item.slug);
+  const group = items.filter(isGroup);
+  if (group.length === 0) return sections;
+  const rest = sections.map((section) => (section.id === "popular" ? section : { ...section, items: section.items.filter((item) => !isGroup(item)) })).filter((section) => section.items.length > 0);
+  const at = rest[0]?.id === "popular" ? 1 : 0;
+  return [...rest.slice(0, at), { id: "group", items: group }, ...rest.slice(at)];
 }

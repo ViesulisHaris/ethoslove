@@ -15,7 +15,7 @@ import { ROOMS_KEY, VISITED_ROOMS, dayOf, parseMarker, seeRoom, visitedRoom, typ
  */
 
 const ROOM_PAGES: Record<VisitedRoom, string[]> = {
-  gifts: ["/templates", "/templates/bouquet", "/es/templates/bouquet", "/occasions", "/occasions/birthday", "/gifts", "/gifts/finder", "/gifts/for-mom"],
+  gifts: ["/templates", "/templates/bouquet", "/es/templates/bouquet", "/occasions", "/occasions/birthday", "/gifts", "/gifts/finder", "/gifts/for-mom", "/group-cards", "/es/group-cards"],
   dates: ["/dates", "/dates/lisbon", "/dates/ideas", "/plan", "/es/plan"],
   trips: ["/trips", "/trips/lisbon-slow-weekend"],
   longDistance: ["/long-distance", "/es/long-distance"],

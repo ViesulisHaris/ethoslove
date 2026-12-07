@@ -10,6 +10,7 @@ import { TEMPLATE_SLUGS, forCards, listManifests } from "@/templates/manifests";
 import { JsonLd } from "@/components/shared/json-ld";
 import { TemplateGallery } from "@/components/templates/template-gallery";
 import { GalleryHead } from "@/components/templates/gallery-head";
+import { groupShelfWords } from "@/components/templates/group-shelf-words";
 
 export async function generateMetadata({ params }: Omit<PageProps<"/[currency]/[locale]/templates">, "searchParams">): Promise<Metadata> {
   const { locale } = await params;
@@ -71,7 +72,7 @@ export default async function TemplatesPage({ params }: PageProps<"/[currency]/[
           </p>
         }
       >
-        <TemplateGallery manifests={forCards(manifests)} added={TEMPLATE_SLUGS} today={today} />
+        <TemplateGallery manifests={forCards(manifests)} added={TEMPLATE_SLUGS} today={today} groupWords={groupShelfWords(t)} />
       </GalleryHead>
     </>
   );

@@ -1068,7 +1068,8 @@ describe("its page prices it as what it is sold as: a group card", () => {
     for (const locale of LOCALES) {
       const all = JSON.parse(readFileSync(`messages/${locale}.json`, "utf8"));
       const lines = all.templates.group as Record<string, string>;
-      expect(Object.keys(lines).sort()).toEqual(["detailPrice", "faqA", "featureNotes"]);
+      // The last four are the gallery's shelf and badge for group cards (components/templates/group-shelf-words.ts), read on the server like the rest.
+      expect(Object.keys(lines).sort()).toEqual(["badge", "detailPrice", "faqA", "featureNotes", "metaDescription", "metaTitle", "pageLine", "pageTitle", "shelfEyebrow", "shelfLine", "shelfTitle", "tile"]);
       expect(lines.detailPrice).toContain("{price}");
       expect(lines.detailPrice).not.toMatch(/no account|sin cuenta/i);
       expect(lines.detailPrice).toMatch(locale === "en" ? /free/ : /gratis/);

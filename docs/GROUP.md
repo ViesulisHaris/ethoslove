@@ -445,6 +445,21 @@ In this order, each step leaving the site as it was until the last:
 `CELEBRATE_GIFTS_SHIP` in the same file, set to `true` on 7 Dec 2026 at the owner's word. Steps 2 to 5 above are theirs
 too: with the variable on they are in the gallery and the calendar is not, while `ADVENT_CALENDAR_SHIPS` stays `false`.
 
+**In the gallery** every template with `features.group` stands on a shelf of its own, "Group cards", under the best
+sellers (`galleryShelves` in `src/config/featured.ts`), and its card wears "Group card" wherever it is listed
+(`gallery-card.tsx`). The words are `templates.group.shelf*` and `templates.group.badge`, read on the server and handed
+to the gallery as props (`group-shelf-words.ts`), since a group card's words are never among those sent to the browser.
+Nothing is hand-kept: a new group template joins both when it is listed, and with group cards
+off the gallery is the three shelves it was.
+
+They are also a **category of their own**: a "Group cards" tile stands straight after "All occasions" in the row of
+occasions on `/templates` and on every occasion's page (it takes one of the six places before "More", so the row is as
+long as it was), with a rendered picture like every other tile (`public/art/occasions/group.webp`, the `group` icon in
+`scripts/art/holiday/occasion_icons.py`). It opens `/group-cards` (`src/content/group-cards.ts`, the page under
+`(marketing)/group-cards`): the same head and row, the group cards in one list, no "Sort by" and no price filter. The
+page is in the sitemap and in the header's Gifts room; with group cards off it is a 404 and there is no tile. A group
+card is not an `Occasion` (`config/occasions.ts`): it is a kind of gift, so it has no occasion guide or ideas.
+
 To take it back down: clear the variable and redeploy. A draft that already holds notes then
 behaves as "Off, a template made for group cards is an ordinary template" describes.
 

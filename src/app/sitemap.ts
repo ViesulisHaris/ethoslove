@@ -15,6 +15,7 @@ import { RECIPIENTS, recipientSlug } from "@/content/recipients";
 import { GIFT_GUIDE_SLUGS } from "@/content/gift-guides";
 import { MONTHS, monthSlug } from "@/content/month-anniversaries";
 import { DIGITAL_CARDS_PATH } from "@/content/digital-cards";
+import { GROUP_CARDS_PATH, groupCardTemplates } from "@/content/group-cards";
 import { CITY_SLUGS } from "@/lib/cities/cities";
 import { DATE_KINDS } from "@/lib/dates/date-kinds";
 import { WRITTEN_CITY_KIND_PAIRS } from "@/lib/cities/kind-copy";
@@ -77,6 +78,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GAMES.map((g): Page => ({ path: g.href, priority: 0.6, changeFrequency: "monthly" })),
     { path: "/templates", priority: 0.9, changeFrequency: "weekly" },
     { path: "/occasions", priority: 0.8, changeFrequency: "monthly" },
+    // The group cards' own page: listed only while group cards are live (content/group-cards.ts).
+    ...(groupCardTemplates().length ? [{ path: GROUP_CARDS_PATH, priority: 0.8, changeFrequency: "monthly" } satisfies Page] : []),
     { path: "/pricing", priority: 0.8, changeFrequency: "monthly" },
     { path: "/creators", priority: 0.5, changeFrequency: "monthly" },
     { path: ABOUT_PATH, priority: 0.5, changeFrequency: "yearly" },

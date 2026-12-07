@@ -1104,7 +1104,16 @@
     "group": {
       "detailPrice": "Reunir las notas es gratis. {price} una sola vez al enviarla, y desde entonces las tarjetas en grupo con esta plantilla son tuyas. Para invitar a la gente tienes que iniciar sesión.",
       "featureNotes": "Hasta {max} notas de quienes invites",
-      "faqA": "Invitar a la gente y reunir sus notas no cuesta nada. Enviar la tarjeta cuesta {price} una sola vez, desde tu cuenta, y después las tarjetas en grupo con {name} son tuyas para enviarlas otra vez, sin suscripción."
+      "faqA": "Invitar a la gente y reunir sus notas no cuesta nada. Enviar la tarjeta cuesta {price} una sola vez, desde tu cuenta, y después las tarjetas en grupo con {name} son tuyas para enviarlas otra vez, sin suscripción.",
+      "shelfEyebrow": "De parte de todos",
+      "shelfTitle": "Tarjetas en grupo",
+      "shelfLine": "Invita a la gente con un enlace y cada persona añade una nota. Tú eliges lo que entra y envías una sola tarjeta de parte de todos.",
+      "badge": "En grupo",
+      "tile": "En grupo",
+      "pageTitle": "Tarjetas en grupo, firmadas por todos",
+      "pageLine": "Cada persona añade una nota. Tú envías una sola tarjeta de todos.",
+      "metaTitle": "Tarjetas en grupo online: cada persona añade una nota",
+      "metaDescription": "Tarjetas en grupo para un cumpleaños, una boda o una graduación. Invita con un enlace, cada persona añade una nota y envías una sola tarjeta de parte de todos."
     },
     "pagePriceNote": "Gratis como nota corta. «Hazlo especial» añade fotos y más por {price}, en un solo pago.",
     "pagePriceFree": "Enviarlo es gratis. Los extras cuestan {price}, en un solo pago.",

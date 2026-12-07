@@ -654,7 +654,9 @@ def setup(view_w, view_h, ppk, samples=160, preview=False, exposure=0.75, view="
     sc.render.engine = "CYCLES"
     prefs = bpy.context.preferences.addons["cycles"].preferences
     device = None
-    for kind in ("OPTIX", "CUDA"):
+    # ETHOS_RENDER_DEVICE=CPU keeps a small render off the graphics card while another render has it
+    # (two at once on the 8 GB card ran the denoiser out of memory and that picture was not saved).
+    for kind in (() if os.environ.get("ETHOS_RENDER_DEVICE") == "CPU" else ("OPTIX", "CUDA")):
         try:
             prefs.compute_device_type = kind
             try:

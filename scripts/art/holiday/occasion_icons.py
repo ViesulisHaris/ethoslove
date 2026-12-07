@@ -34,7 +34,8 @@ ORANGE, RUST = "#ef8a2e", "#d9622b"
 LEAF, FIR, BROWN = "#62a05a", "#2f7a4f", "#7a4a2a"
 NAVY, BLUE, SKY, AQUA = "#2c4674", "#3f6fb0", "#a9cbee", "#bfe6ec"
 
-ICONS = ("all", "birthday", "anniversary", "valentines", "wedding", "graduation", "christmas", "halloween", "thanksgiving", "mothers-day", "fathers-day", "apology", "long-distance", "just-because")
+# "group" is not a day: it is the tile of the group cards (the owner, 7 Dec 2026: "it should be one of these categories").
+ICONS = ("all", "group", "birthday", "anniversary", "valentines", "wedding", "graduation", "christmas", "halloween", "thanksgiving", "mothers-day", "fathers-day", "apology", "long-distance", "just-because")
 
 _n = [0]
 
@@ -198,6 +199,16 @@ def build(icon):
         place(heart, (0.0, -0.17, 0.12))
         edge = kit.prism("env_edge", kit.rounded_rect(2.1, 1.5, 0.08), 0.02, clay(ROSE), -0.0, 0.0)
         return [body, flap, heart, edge] + folds
+    if icon == "group":
+        # Three people as painted wooden pegs, shoulder to shoulder, the middle one a step nearer: who a group
+        # card is from. Each its own colour, so at 44px it reads as several people and not as one shape.
+        def peg(name, color, x, y, s):
+            body = lathe(name + "_body", [(0.0, 0.0), (0.36 * s, 0.0), (0.4 * s, 0.07 * s), (0.34 * s, 0.5 * s), (0.2 * s, 0.98 * s), (0.0, 1.04 * s)], 40, clay(color))
+            head = place(sphere(name + "_head", 0.3 * s, clay(color), 28, 18), (0.0, 0.0, 1.3 * s))
+            return parent([body, head], name, Vector((x, y, 0.0)))
+
+        pegs = [peg("peg_left", BLUE, -0.66, 0.16, 0.92), peg("peg_right", YELLOW, 0.66, 0.16, 0.92), peg("peg_mid", "#e0566c", 0.0, -0.16, 1.08)]
+        return [stand(pegs, "pegs_pivot", 0.85)]
     if icon == "birthday":
         white = clay(WHITE)
         plate = lathe("plate", [(0.0, 0.0), (1.05, 0.0), (1.1, 0.05), (1.05, 0.1), (0.0, 0.1)], 48, clay(SKY))

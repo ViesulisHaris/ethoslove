@@ -1611,3 +1611,82 @@ html:not([data-app]) [data-app-only] {
 html[data-app] [data-header-offset] {
   --header-h: 0px !important;
 }
+
+/* A <select> whose open list is drawn by the site, not by the system (the gallery's "Sort by"; the
+   owner, 7 Dec 2026: "fix this dropdown, so it doesnt look like one from windows xp"). It stays a
+   real <select>: the keyboard, a screen reader and a form all get what they always got, and a
+   browser that cannot draw the list itself (Safari, Firefox; an iPhone opens its own sheet anyway)
+   shows its own, as before. Mark the select `data-soft-select`; its closed look stays the caller's. */
+@supports (appearance: base-select) {
+  select[data-soft-select],
+  select[data-soft-select]::picker(select) {
+    appearance: base-select;
+  }
+  /* Drawn this way the closed select is a row of its own, and its words must stay on its middle line. */
+  select[data-soft-select] {
+    align-items: center;
+  }
+  /* The caller draws its own chevron. */
+  select[data-soft-select]::picker-icon {
+    display: none;
+  }
+  select[data-soft-select]::picker(select) {
+    margin-block: 0.5rem;
+    padding: 0.375rem;
+    border: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
+    border-radius: 1.25rem;
+    background: var(--color-card);
+    box-shadow: 0 28px 48px -26px rgba(74, 32, 24, 0.55);
+    opacity: 0;
+    translate: 0 -0.25rem;
+    transition:
+      opacity 0.16s ease-out,
+      translate 0.16s ease-out,
+      overlay 0.16s allow-discrete,
+      display 0.16s allow-discrete;
+  }
+  select[data-soft-select]:open::picker(select) {
+    opacity: 1;
+    translate: 0 0;
+  }
+  @starting-style {
+    select[data-soft-select]:open::picker(select) {
+      opacity: 0;
+      translate: 0 -0.25rem;
+    }
+  }
+  select[data-soft-select] option {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border-radius: 0.875rem;
+    background: transparent;
+    color: var(--color-ink);
+    font-size: 0.875rem;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    outline: none;
+  }
+  select[data-soft-select] option + option {
+    margin-top: 0.125rem;
+  }
+  select[data-soft-select] option:hover,
+  select[data-soft-select] option:focus-visible {
+    background: var(--color-paper-deep);
+  }
+  select[data-soft-select] option:checked {
+    background: var(--color-forest);
+    color: var(--color-cream);
+  }
+  /* The chosen one is the dark row; the system's tick beside it says it twice. */
+  select[data-soft-select] option::checkmark {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    select[data-soft-select]::picker(select) {
+      transition: none;
+    }
+  }
+}

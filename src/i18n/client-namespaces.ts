@@ -52,6 +52,8 @@ export const CLIENT_NAMESPACES = {
   // Where a free gift's footer leads: the template cards.
   "(marketing)/made-with-ethos/page": ["templates"],
   "(marketing)/occasions/layout": ["templates", "occasions"],
+  // The group cards' own page: the same gallery and the same row of occasions.
+  "(marketing)/group-cards/layout": ["templates", "occasions"],
   "(marketing)/dates/layout": ["dates", "affiliate", "savedDates"],
   "(marketing)/plan/layout": ["plan", "affiliate", "giftChooser", "pickers", "savedDates", "auth"],
   "(marketing)/trips/layout": ["trips", "affiliate", "giftChooser", "savedDates", "auth"],

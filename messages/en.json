@@ -1104,7 +1104,16 @@
     "group": {
       "detailPrice": "Collecting notes is free. {price} once when you send it, then group cards on it are yours for good. You sign in to invite people.",
       "featureNotes": "Up to {max} notes from people you invite",
-      "faqA": "Inviting people and collecting their notes costs nothing. Sending the card costs {price} once, from your account, and then group cards on {name} are yours to send again, with no subscription."
+      "faqA": "Inviting people and collecting their notes costs nothing. Sending the card costs {price} once, from your account, and then group cards on {name} are yours to send again, with no subscription.",
+      "shelfEyebrow": "From all of you",
+      "shelfTitle": "Group cards",
+      "shelfLine": "Invite people with a link and each adds a note. You choose what goes in, then send one card from everyone.",
+      "badge": "Group card",
+      "tile": "Group cards",
+      "pageTitle": "Group cards everyone signs",
+      "pageLine": "Everyone adds a note. You send one card from all of you.",
+      "metaTitle": "Group cards online: everyone adds a note",
+      "metaDescription": "Group cards for a birthday, a wedding or a graduation. Invite people with a link, each adds a note, and you send one interactive card from everyone."
     },
     "pagePriceNote": "Free as a short note. “Make it special” adds photos and more for {price}, paid once.",
     "pagePriceFree": "Free to send. The extras cost {price}, paid once.",

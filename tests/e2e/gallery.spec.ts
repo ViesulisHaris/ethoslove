@@ -2,12 +2,21 @@ import { expect, test } from "@playwright/test";
 import { occasionRow } from "../../src/components/templates/gallery-occasions";
 import { filedUnder } from "../../src/components/templates/gallery-sort";
 import { NEW_SLUGS } from "../../src/config/featured";
+import { CELEBRATE_GIFTS_LIVE } from "../../src/templates/held";
+
+/** The default gallery's shelves: the best sellers, the group cards where the server has them on (templates/held.ts), what is new, the rest. */
+const SHELVES = CELEBRATE_GIFTS_LIVE ? 4 : 3;
+// The row of occasions: "All occasions", the "Group cards" tile while group cards are live, then the thirteen occasions.
+const GROUP_TILE = CELEBRATE_GIFTS_LIVE ? ["group"] : [];
+const TILES = 14 + GROUP_TILE.length;
+// Beside "All occasions" on a desk, before "More": the group tile takes one of the six places.
+const IN_SEASON = 6 - GROUP_TILE.length;
 
 test.describe("the template gallery", () => {
   test("opens on the premium best sellers, then what is new, newest batch first, then the rest", async ({ page }) => {
     await page.goto("/templates");
     const shelves = page.locator("[data-shelf]");
-    await expect(shelves).toHaveCount(3);
+    await expect(shelves).toHaveCount(SHELVES);
     await expect(page.getByRole("heading", { level: 2, name: /the best sellers/i })).toBeVisible();
 
     const popular = page.locator("[data-shelf=popular]");
@@ -27,6 +36,66 @@ test.describe("the template gallery", () => {
     expect(new Set(names).size).toBe(names.length);
   });
 
+  test("the group cards have a shelf of their own under the best sellers, each wearing what it is", async ({ page }) => {
+    test.skip(!CELEBRATE_GIFTS_LIVE, "group cards are held back on this server (GROUP_GIFTS_ENABLED)");
+    await page.goto("/templates");
+    const ids = await page.locator("[data-shelf]").evaluateAll((els) => els.map((el) => el.getAttribute("data-shelf")));
+    expect(ids).toEqual(["popular", "group", "new", "all"]);
+    const group = page.locator("[data-shelf=group]");
+    await expect(group.getByRole("heading", { level: 2, name: "Group cards" })).toBeVisible();
+    await expect(group.getByRole("heading", { level: 3 })).toHaveText(["The Wish Jar", "A Candle Each", "The Signed Book"]);
+    await expect(group.locator("[data-card-badge=group]")).toHaveText(["Group card", "Group card", "Group card"]);
+    // "Sort by" stays beside the first heading only.
+    await expect(group.locator("[data-gallery-sort]")).toHaveCount(0);
+    await page.goto("/es/templates");
+    await expect(page.locator("[data-shelf=group]").getByRole("heading", { level: 2, name: "Tarjetas en grupo" })).toBeVisible();
+    await expect(page.locator("[data-shelf=group] [data-card-badge=group]").first()).toHaveText("En grupo");
+  });
+
+  test("group cards are a tile in the row of occasions, with a picture of its own, and the tile opens their own page", async ({ page, request, isMobile }) => {
+    // The owner, 7 Dec 2026: a group card is one of those categories, not only a shelf further down.
+    test.skip(!CELEBRATE_GIFTS_LIVE, "group cards are held back on this server (GROUP_GIFTS_ENABLED)");
+    await page.goto("/templates");
+    const tile = page.locator("[data-occasion-tile=group]");
+    await expect(tile).toHaveText("Group cards");
+    await expect(tile).toHaveAttribute("href", "/group-cards");
+    await expect(tile).not.toHaveAttribute("aria-current", "page");
+    expect((await request.get((await tile.locator("img").getAttribute("src"))!)).ok()).toBe(true);
+    // It stands straight after "All occasions", in the first row on a desk.
+    expect(await page.locator("[data-occasion-tile]").evaluateAll((tiles) => tiles.slice(0, 2).map((el) => (el as HTMLElement).dataset.occasionTile))).toEqual(["all", "group"]);
+    if (!isMobile) expect(Math.abs((await tile.boundingBox())!.y - (await page.locator("[data-occasion-tile=all]").boundingBox())!.y)).toBeLessThan(4);
+    await tile.click();
+    await expect(page).toHaveURL(/\/group-cards$/, { timeout: 60_000 });
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Group cards everyone signs");
+    // The open tile is the group's, and "All occasions" is not.
+    await expect(page.locator("[data-occasion-tile=group]")).toHaveAttribute("aria-current", "page");
+    await expect(page.locator("[data-occasion-tile=all]")).not.toHaveAttribute("aria-current", "page");
+    await expect(page.locator("[data-occasion-tile]")).toHaveCount(TILES);
+    // One list of the three, each wearing what it is, with no shelf heading, no "Sort by" and no price filter (they are one price class).
+    await expect(page.locator("[data-shelf]")).toHaveCount(1);
+    await expect(page.locator("[data-gallery-card]").getByRole("heading", { level: 3 })).toHaveText(["The Wish Jar", "A Candle Each", "The Signed Book"]);
+    await expect(page.locator("[data-card-badge=group]")).toHaveCount(3);
+    await expect(page.locator("[data-gallery-sort]")).toHaveCount(0);
+    await expect(page.locator("main [aria-pressed]")).toHaveCount(0);
+    // An address that names a price class still shows them all.
+    await page.goto("/group-cards?tier=free");
+    await expect(page.locator("[data-gallery-card]")).toHaveCount(3);
+    // The tile is in the row on an occasion's page too, and in Spanish.
+    await page.goto("/occasions/birthday");
+    await expect(page.locator("[data-occasion-tile=group]")).toHaveAttribute("href", "/group-cards");
+    await page.goto("/es/group-cards");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Tarjetas en grupo, firmadas por todos");
+    await expect(page.locator("[data-occasion-tile=group]")).toHaveText("En grupo");
+    await expect(page.locator("[data-occasion-tile=group]")).toHaveAttribute("aria-current", "page");
+  });
+
+  test("while group cards are held back there is no tile and no page for them", async ({ page }) => {
+    test.skip(CELEBRATE_GIFTS_LIVE, "group cards are live on this server");
+    await page.goto("/templates");
+    await expect(page.locator("[data-occasion-tile=group]")).toHaveCount(0);
+    expect((await page.goto("/group-cards"))!.status()).toBe(404);
+  });
+
   test("offers the gift finder above the filters, for someone who can't choose", async ({ page }) => {
     await page.goto("/templates");
     const finder = page.locator("main").getByRole("link", { name: "Answer two questions" });
@@ -36,7 +105,7 @@ test.describe("the template gallery", () => {
     const filters = await page.locator("main").getByRole("link", { name: "All occasions" }).boundingBox();
     expect(link!.y + link!.height).toBeLessThanOrEqual(filters!.y);
     // The gallery under it is as it was: three shelves, the best sellers first.
-    await expect(page.locator("[data-shelf]")).toHaveCount(3);
+    await expect(page.locator("[data-shelf]")).toHaveCount(SHELVES);
   });
 
   test("the free filter leaves only the shelf that still has something on it", async ({ page }) => {
@@ -94,7 +163,7 @@ test.describe("the template gallery", () => {
     await expect(page.locator("[data-gallery-sort]")).toHaveValue("az");
     await page.locator("[data-gallery-sort]").selectOption("popular");
     await expect(page).not.toHaveURL(/sort=/);
-    await expect(page.locator("[data-shelf]")).toHaveCount(3);
+    await expect(page.locator("[data-shelf]")).toHaveCount(SHELVES);
   });
 
   test("every occasion can be reached with a mouse: on a laptop and a desk the row is eight tiles, and More lays out the other seven, in season first", async ({ page, isMobile }) => {
@@ -141,10 +210,10 @@ test.describe("the template gallery", () => {
         await page.setViewportSize({ width, height });
         await page.goto(path);
         const row = page.locator("[data-occasion-row]");
-        await expect(row.locator("[data-occasion-tile]")).toHaveCount(14);
+        await expect(row.locator("[data-occasion-tile]")).toHaveCount(TILES);
         const today = new Date().toISOString().slice(0, 10);
         const closed = await row.evaluate(look);
-        expect(closed.shown, `${path} at ${width}px`).toEqual(["all", ...occasionRow(today).slice(0, 6), "more"]);
+        expect(closed.shown, `${path} at ${width}px`).toEqual(["all", ...GROUP_TILE, ...occasionRow(today).slice(0, IN_SEASON), "more"]);
         expect(closed.rows, `${path} at ${width}px: one row`).toBe(1);
         expect(closed.outside, `${path}: tiles outside the row at ${width}px`).toEqual([]);
         expect(closed.underFilter, `${path}: tiles under the filter at ${width}px`).toEqual([]);
@@ -160,7 +229,7 @@ test.describe("the template gallery", () => {
           await expect(more).toHaveAttribute("aria-expanded", "true", { timeout: 1500 });
         }).toPass({ timeout: 30_000 });
         const open = await row.evaluate(look);
-        expect(open.shown.filter((name) => name !== "more").sort(), `${path} at ${width}px, opened`).toEqual(["all", ...occasionRow(today)].sort());
+        expect(open.shown.filter((name) => name !== "more").sort(), `${path} at ${width}px, opened`).toEqual(["all", ...GROUP_TILE, ...occasionRow(today)].sort());
         expect(open.rows, `${path} at ${width}px: two rows`).toBe(2);
         expect(open.outside, `${path}: tiles outside the opened row at ${width}px`).toEqual([]);
         expect(open.underFilter, `${path}: tiles under the filter at ${width}px, opened`).toEqual([]);
@@ -181,7 +250,7 @@ test.describe("the template gallery", () => {
     await page.goto("/templates");
     // In season first, by the day the page was rendered with (gallery-occasions.ts), then the catalogue's order.
     const order = await page.locator("[data-occasion-tile]").evaluateAll((tiles) => tiles.map((tile) => (tile as HTMLElement).dataset.occasionTile));
-    expect(order).toEqual(["all", ...occasionRow(today)]);
+    expect(order).toEqual(["all", ...GROUP_TILE, ...occasionRow(today)]);
     // And an occasion's page has the row in the same order.
     await page.goto("/occasions/thanksgiving");
     await expect(page.locator("[data-occasion-tile=thanksgiving]")).toHaveAttribute("aria-current", "page");
@@ -300,7 +369,7 @@ test.describe("the template gallery", () => {
   test("an occasion is a tile with its own picture, and a card's picture and name lead to the gift's own page", async ({ page, request }) => {
     await page.goto("/templates");
     const tiles = page.locator("[data-occasion-tile]");
-    await expect(tiles).toHaveCount(14);
+    await expect(tiles).toHaveCount(TILES);
     await expect(page.locator("[data-occasion-tile=all]")).toHaveAttribute("aria-current", "page");
     // On a desk seven of them are folded under "More"; a phone has them all in the row.
     const more = page.locator("[data-occasion-more]");

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronRight, Users } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { memo, type CSSProperties } from "react";
 import Image from "next/image";
@@ -46,13 +46,15 @@ const CROP: Record<string, string> = {
  *
  * `index` is the card's place in the whole list: the first row is painted at once, never faded in.
  */
-export const GalleryCard = memo(function GalleryCard({ manifest, index = 0, badge }: { manifest: TemplateManifest; index?: number; badge?: Featured }) {
+export const GalleryCard = memo(function GalleryCard({ manifest, index = 0, badge, groupLabel }: { manifest: TemplateManifest; index?: number; badge?: Featured; /** "Group card", from the server page: a group card's words are not among those the browser is sent (i18n/client-namespaces.ts, GROUP_WORDS). */ groupLabel?: string }) {
   const locale = useLocale() as GiftLocale;
   const t = useTranslations();
   const currency = useCurrency();
   // As the older card prices it: a premium template is bought as one, and a free template with no
   // free version left (lib/gift/free-tier.ts) costs its "make it special".
   const free = sendsFree(manifest);
+  // A group card says what it is wherever the gallery stands it (its own shelf, an occasion's page, a sorted list), unless it wears a shelf's badge already.
+  const tag = badge ?? (groupLabel && manifest.features.group ? ("group" as const) : undefined);
   const price = formatAmount(PRODUCTS[templateProduct(manifest.tier, manifest.features)].amounts[currency], currency, locale);
   const above = index < 4;
   const crop = cn(CROP[manifest.slug] ?? "object-top", posterFit(manifest.thumbnail.poster));
@@ -107,14 +109,16 @@ export const GalleryCard = memo(function GalleryCard({ manifest, index = 0, badg
           {free ? (
             <span data-card-free className="pointer-events-none absolute top-2.5 left-2.5 rounded-full bg-cream/90 px-2.5 py-0.5 text-[10px] sm:top-3.5 sm:left-3.5 sm:px-3 sm:py-1 sm:text-[11px] font-semibold tracking-wide text-forest backdrop-blur">{t("common.free")}</span>
           ) : null}
-          {badge ? (
-            <span className={cn("pointer-events-none absolute top-2.5 right-2.5 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] sm:top-3.5 sm:right-3.5 sm:px-3 sm:py-1 sm:text-[11px] font-semibold tracking-wide shadow-[0_6px_16px_-8px_rgba(0,0,0,0.5)]", badge === "popular" ? "bg-rose-soft text-forest" : "bg-cream text-forest")}>
-              {badge === "popular" ? (
+          {tag ? (
+            <span className={cn("pointer-events-none absolute top-2.5 right-2.5 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] sm:top-3.5 sm:right-3.5 sm:px-3 sm:py-1 sm:text-[11px] font-semibold tracking-wide shadow-[0_6px_16px_-8px_rgba(0,0,0,0.5)]", tag === "popular" ? "bg-rose-soft text-forest" : "bg-cream text-forest")} data-card-badge={tag}>
+              {tag === "popular" ? (
                 <svg viewBox="0 0 24 24" className="size-3" aria-hidden="true">
                   <path d="M12 21s-7.6-4.7-9.7-9.3C.9 8.4 2.7 4.6 6.4 4.6c2 0 3.6 1.1 5.6 3.3 2-2.2 3.6-3.3 5.6-3.3 3.7 0 5.5 3.8 4.1 7.1C19.6 16.3 12 21 12 21Z" fill="currentColor" />
                 </svg>
+              ) : tag === "group" ? (
+                <Users className="size-3" strokeWidth={2.2} aria-hidden="true" />
               ) : null}
-              {t(`templates.badge.${badge}`)}
+              {tag === "group" ? groupLabel : t(`templates.badge.${tag}`)}
             </span>
           ) : null}
         </div>

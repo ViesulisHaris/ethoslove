@@ -14,6 +14,7 @@ import { OccasionGuide, OccasionIdeas } from "@/components/marketing/occasion-gu
 import { SitePage } from "@/components/marketing/spread/sections";
 import { GalleryHead } from "@/components/templates/gallery-head";
 import { TemplateGallery } from "@/components/templates/template-gallery";
+import { groupShelfWords } from "@/components/templates/group-shelf-words";
 import { sendsFree } from "@/lib/gift/free-tier";
 
 export function generateStaticParams() {
@@ -90,7 +91,7 @@ export default async function OccasionPage({ params }: PageProps<"/[currency]/[l
           ) : undefined
         }
       >
-        <TemplateGallery manifests={forCards(templates)} occasion={occasion} alsoFree={forCards(alsoFree)} today={new Date().toISOString().slice(0, 10)} fold={4} />
+        <TemplateGallery manifests={forCards(templates)} occasion={occasion} alsoFree={forCards(alsoFree)} today={new Date().toISOString().slice(0, 10)} fold={4} groupWords={groupShelfWords(t)} />
       </GalleryHead>
       {/* Below the gallery the page is laid out as a gift's own page is: the ideas as picture cards, then the guide and the questions as closed rows. */}
       <SitePage name={`occasion-${occasion}`} under={false}>

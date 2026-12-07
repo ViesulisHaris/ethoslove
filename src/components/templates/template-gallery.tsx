@@ -4,7 +4,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState, useSyncExternal
 import { ChevronDown, Plus } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { NEW_SLUGS, featuredFor, sectionTemplates } from "@/config/featured";
+import { NEW_SLUGS, featuredFor, galleryShelves, sectionTemplates } from "@/config/featured";
 import type { Occasion } from "@/config/occasions";
 import type { GiftLocale } from "@/lib/gift/schema";
 import type { TemplateManifest } from "@/templates/types";
@@ -16,6 +16,7 @@ import { sendsFree } from "@/lib/gift/free-tier";
 import { TIER_FILTERS, TIER_PARAM, parseTier, searchWithTier, type TierFilter } from "./gallery-tier";
 import { SORTS, SORT_PARAM, parseSort, searchWithSort, sortTemplates, type GallerySort } from "./gallery-sort";
 import { occasionRow } from "./gallery-occasions";
+import type { GroupShelfWords } from "./group-shelf-words";
 
 /** Fired after the filter or the order rewrites the address, which `popstate` does not report. */
 const GALLERY_CHANGE = "ethos:gallery-tier";
@@ -52,8 +53,8 @@ const chooseSort = (sort: GallerySort) => rewrite(searchWithSort(window.location
  * The caller filters by occasion; this filters by tier and sets the order, because neither has a
  * page of its own. Both are kept in the address (gallery-tier.ts, gallery-sort.ts).
  *
- * Unfiltered by occasion and in its default order, the gallery is three shelves: the best sellers,
- * the new arrivals, then everything else (src/config/featured.ts). Any other order is one list. An
+ * Unfiltered by occasion and in its default order, the gallery is shelves: the best sellers, the
+ * group cards (once they are on), the new arrivals, then everything else (src/config/featured.ts). Any other order is one list. An
  * occasion's page keeps its own order, best fit first, because that order is the point of the page,
  * so it has no "Sort by"; the cards there still wear their badges.
  *
@@ -72,6 +73,8 @@ export function TemplateGallery({
   alsoFree = [],
   today,
   fold,
+  groupWords,
+  group = false,
 }: {
   manifests: TemplateManifest[];
   occasion?: Occasion;
@@ -89,6 +92,14 @@ export function TemplateGallery({
    * and still in the HTML (the page reads in 300 words, DESIGN-LESS-TEXT.md). Unset everywhere else.
    */
   fold?: number;
+  /**
+   * The group cards' shelf and badge, in this page's language, where the list has a group card in it
+   * (group-shelf-words.ts). They come from the server page: a group card's words are not among those
+   * the browser is sent. Without them the gallery is the three shelves it was.
+   */
+  groupWords?: GroupShelfWords;
+  /** The group cards' own page: `manifests` is the group cards alone, in one list with no shelf over it, and the "Group cards" tile is the open one. */
+  group?: boolean;
 }) {
   const t = useTranslations();
   const locale = useLocale() as GiftLocale;
@@ -97,32 +108,40 @@ export function TemplateGallery({
   // The pills and the select change at once; the sixty-one cards follow in the background, where
   // React can stop for a frame, so a press is painted before the cards are redrawn (on a slow
   // phone "All" after "Free" held its paint back for most of a second).
-  const tier = useDeferredValue(pressedTier);
+  const deferredTier = useDeferredValue(pressedTier);
+  // The group cards are one price class: their page has no price filter, and an address that names one shows them all.
+  const tier: TierFilter = group ? "all" : deferredTier;
+  // One list with no heading over it: an occasion's page and the group cards' own.
+  const single = Boolean(occasion) || group;
   // For "Your Bouquet for Ana is waiting" (waiting-gift.tsx): every gift's name, in this page's language.
   const names = useMemo(() => Object.fromEntries(manifests.map((m) => [m.slug, m.name[locale]])), [manifests, locale]);
   const chosen = useDeferredValue(pressedSort);
-  const sort: GallerySort = occasion ? "popular" : chosen;
+  const sort: GallerySort = single ? "popular" : chosen;
 
   // "Free" is what can be sent free as the site stands (sendsFree), not the template's price class.
   const filtered = useMemo(() => manifests.filter((m) => tier === "all" || sendsFree(m) === (tier === "free")), [manifests, tier]);
   const shelves = useMemo(() => {
-    if (occasion) return [{ id: "all" as const, items: filtered }];
+    // The group cards have their shelf where the page brought its words.
+    const shelve = (items: TemplateManifest[]) => (groupWords ? galleryShelves(items) : sectionTemplates(items));
+    if (single) return [{ id: "all" as const, items: filtered }];
     // With Free or Premium on, the gallery is one list under what it is ("Free gifts", and how many), in the order chosen:
     // its shelves said "Everything else" and "Every gift" over two free gifts (walk-choose-5).
     if (tier !== "all") {
-      const items = sort === "popular" ? sectionTemplates(filtered).flatMap((shelf) => shelf.items) : sortTemplates(filtered, sort, locale, added, NEW_SLUGS);
+      const items = sort === "popular" ? shelve(filtered).flatMap((shelf) => shelf.items) : sortTemplates(filtered, sort, locale, added, NEW_SLUGS);
       return [{ id: tier === "free" ? ("tierFree" as const) : ("tierPremium" as const), items }];
     }
-    if (sort === "popular") return sectionTemplates(filtered);
+    if (sort === "popular") return shelve(filtered);
     return [{ id: sort === "new" ? ("sortedNew" as const) : ("sortedAz" as const), items: sortTemplates(filtered, sort, locale, added, NEW_SLUGS) }];
-  }, [filtered, occasion, sort, locale, added, tier]);
+  }, [filtered, single, sort, locale, added, tier, groupWords]);
   const occasions = useMemo(() => occasionRow(today), [today]);
   // The first row on a desk: the six in season, and the open occasion in the last place where it is not one of them.
   const lead = useMemo(() => {
-    const first = occasions.slice(0, FIRST_ROW);
-    if (occasion && !first.includes(occasion)) first[FIRST_ROW - 1] = occasion;
+    // The "Group cards" tile takes one of the places, so the row is as long as it was.
+    const places = groupWords ? FIRST_ROW - 1 : FIRST_ROW;
+    const first = occasions.slice(0, places);
+    if (occasion && !first.includes(occasion)) first[places - 1] = occasion;
     return first;
-  }, [occasions, occasion]);
+  }, [occasions, occasion, groupWords]);
   const [more, setMore] = useState(false);
   // Cards count on from one shelf to the next, so only the very first row is loaded eagerly.
   const offsets = shelves.map((_, i) => shelves.slice(0, i).reduce((n, shelf) => n + shelf.items.length, 0));
@@ -136,17 +155,18 @@ export function TemplateGallery({
     if (!nav || !open) return;
     const to = open.getBoundingClientRect().left - nav.getBoundingClientRect().left + nav.scrollLeft - (nav.clientWidth - open.offsetWidth) / 2;
     nav.scrollLeft = Math.max(0, to);
-  }, [occasion]);
+  }, [occasion, group]);
 
-  const sorter = occasion ? null : (
+  const sorter = single ? null : (
     <label className="flex shrink-0 items-center gap-3 text-sm text-ink-soft">
       <span className="hidden font-medium text-ink sm:inline">{t("templates.sort.label")}</span>
       <span className="relative">
         <select
-          value={occasion ? "popular" : pressedSort}
+          value={pressedSort}
           onChange={(e) => chooseSort(parseSort(e.target.value))}
           aria-label={t("templates.sort.label")}
           data-gallery-sort
+          data-soft-select
           className="h-11 cursor-pointer appearance-none rounded-full bg-card pr-10 pl-5 text-sm font-medium text-ink ring-1 ring-ink/10 transition-shadow hover:ring-ink/30 focus-visible:ring-2 focus-visible:ring-ink focus-visible:outline-none"
         >
           {SORTS.map((s) => (
@@ -179,7 +199,9 @@ export function TemplateGallery({
            * in the page itself; `order` only says which row a tile stands in on a desk.
            */}
           <nav ref={row} aria-label={t("occasions.title")} data-occasion-row className="scrollbar-none -mx-5 flex min-w-0 flex-1 snap-x gap-2.5 overflow-x-auto px-5 pt-1 pb-9 -mb-5 sm:mx-0 sm:px-1 lg:mb-0 lg:snap-none lg:flex-wrap lg:gap-x-2.5 lg:gap-y-5 lg:overflow-visible lg:px-0 lg:pb-3">
-            <OccasionTile href="/templates" icon="all" label={t("templates.allOccasions")} active={!occasion} row="first" />
+            <OccasionTile href="/templates" icon="all" label={t("templates.allOccasions")} active={!occasion && !group} row="first" />
+            {/* What a group signs is a kind of gift, not a day: its tile stands beside "All occasions" on every page with the row, and opens the group cards' own page. */}
+            {groupWords ? <OccasionTile href={groupWords.href} icon="group" label={groupWords.tile} active={group} row="first" /> : null}
             {occasions.map((o) => (
               <OccasionTile key={o} href={`/occasions/${o}`} icon={o} label={t(`occasions.${o}`)} active={occasion === o} row={lead.includes(o) ? "first" : more ? "second" : "folded"} />
             ))}
@@ -194,13 +216,15 @@ export function TemplateGallery({
             {more ? <span aria-hidden="true" className="hidden lg:order-3 lg:block lg:h-0 lg:basis-full" /> : null}
           </nav>
           {/* As tall as a tile, so the filter stands beside the first row when the second is open. */}
-          <div className="flex shrink-0 items-center gap-2 xl:mt-1 xl:h-24 xl:border-l xl:border-line xl:pl-8">
-            {TIER_FILTERS.map((v) => (
-              <button key={v} type="button" onClick={() => chooseTier(v)} aria-pressed={pressedTier === v} className={pillClass(pressedTier === v)}>
-                {v === "all" ? t("templates.allTiers") : v === "free" ? t("common.free") : t("common.premium")}
-              </button>
-            ))}
-          </div>
+          {group ? null : (
+            <div className="flex shrink-0 items-center gap-2 xl:mt-1 xl:h-24 xl:border-l xl:border-line xl:pl-8">
+              {TIER_FILTERS.map((v) => (
+                <button key={v} type="button" onClick={() => chooseTier(v)} aria-pressed={pressedTier === v} className={pillClass(pressedTier === v)}>
+                  {v === "all" ? t("templates.allTiers") : v === "free" ? t("common.free") : t("common.premium")}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         {filtered.length === 0 ? (
           <>
@@ -213,7 +237,7 @@ export function TemplateGallery({
             {fallback.length ? (
               <div className={GRID}>
                 {fallback.map((m, i) => (
-                  <GalleryCard key={m.slug} manifest={m} index={i} badge={featuredFor(m.slug)} />
+                  <GalleryCard key={m.slug} manifest={m} index={i} badge={featuredFor(m.slug)} groupLabel={groupWords?.badge} />
                 ))}
               </div>
             ) : null}
@@ -221,17 +245,19 @@ export function TemplateGallery({
         ) : (
           <div className="flex flex-col gap-20">
             {shelves.map((shelf, s) => (
-              <section key={shelf.id} aria-labelledby={occasion ? undefined : `shelf-${shelf.id}`} data-shelf={shelf.id}>
-                {occasion ? null : (
+              <section key={shelf.id} aria-labelledby={single ? undefined : `shelf-${shelf.id}`} data-shelf={shelf.id}>
+                {single ? null : (
                   // On a phone the heading has the row to itself and "Sort by" stands under it: side by side, a longer heading ("Todas, empezando por la más nueva") was set in four lines of two words.
                   <header className="mb-8 flex flex-col items-start gap-4 sm:flex-row sm:items-end sm:justify-between sm:gap-6 lg:mb-6">
                     <div className="min-w-0">
                       {/* A sorted list is every gift under one heading: its small label is how many, not the order said twice. */}
-                      <p className="text-eyebrow text-ink-soft">{t(`templates.sections.${shelf.id}.eyebrow`, { count: shelf.items.length })}</p>
+                      <p className="text-eyebrow text-ink-soft">{shelf.id === "group" ? groupWords?.eyebrow : t(`templates.sections.${shelf.id}.eyebrow`, { count: shelf.items.length })}</p>
                       <h2 id={`shelf-${shelf.id}`} className="display-md mt-2 flex items-center gap-3">
-                        {t(`templates.sections.${shelf.id}.title`)}
+                        {shelf.id === "group" ? groupWords?.title : t(`templates.sections.${shelf.id}.title`)}
                         {s === 0 ? <Sparkle /> : null}
                       </h2>
+                      {/* The one shelf that is a kind of gift, not a ranking: a line says what a group card is. */}
+                      {shelf.id === "group" ? <p data-shelf-line className="mt-2 max-w-xl text-[0.9375rem] leading-relaxed text-ink-soft">{groupWords?.line}</p> : null}
                     </div>
                     {/* "Sort by" stands beside the first heading only: it orders the whole gallery, not one shelf. */}
                     {s === 0 ? sorter : null}
@@ -241,7 +267,7 @@ export function TemplateGallery({
                   <>
                     <div className={FOLD_GRID}>
                       {shelf.items.slice(0, fold).map((m, i) => (
-                        <GalleryCard key={m.slug} manifest={m} index={offsets[s] + i} badge={featuredFor(m.slug)} />
+                        <GalleryCard key={m.slug} manifest={m} index={offsets[s] + i} badge={featuredFor(m.slug)} groupLabel={groupWords?.badge} />
                       ))}
                     </div>
                     {/* The rest of the occasion's gifts, closed: a native <details>, so it opens by keyboard and without JavaScript, and every card stays in the HTML. */}
@@ -254,7 +280,7 @@ export function TemplateGallery({
                       </summary>
                       <div className={cn(GRID, "mt-10")}>
                         {shelf.items.slice(fold).map((m, i) => (
-                          <GalleryCard key={m.slug} manifest={m} index={offsets[s] + fold + i} badge={featuredFor(m.slug)} />
+                          <GalleryCard key={m.slug} manifest={m} index={offsets[s] + fold + i} badge={featuredFor(m.slug)} groupLabel={groupWords?.badge} />
                         ))}
                       </div>
                     </details>
@@ -262,7 +288,7 @@ export function TemplateGallery({
                 ) : (
                   <div className={GRID}>
                     {shelf.items.map((m, i) => (
-                      <GalleryCard key={m.slug} manifest={m} index={offsets[s] + i} badge={featuredFor(m.slug)} />
+                      <GalleryCard key={m.slug} manifest={m} index={offsets[s] + i} badge={featuredFor(m.slug)} groupLabel={groupWords?.badge} />
                     ))}
                   </div>
                 )}
@@ -285,7 +311,7 @@ const FOLD_GRID = "grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-x-6 sm:gap-y-10 xl:gr
  * scripts/art/holiday/occasion_icons.py), in its own colours. The open one is the dark tile, with
  * a dot under it. At least 44px each way for a thumb; the picture is decoration, the name is the link.
  */
-function OccasionTile({ href, icon, label, active, row }: { href: string; icon: Occasion | "all"; label: string; active: boolean; row: "first" | "second" | "folded" }) {
+function OccasionTile({ href, icon, label, active, row }: { href: string; icon: Occasion | "all" | "group"; label: string; active: boolean; row: "first" | "second" | "folded" }) {
   return (
     <Link
       href={href}
@@ -295,7 +321,9 @@ function OccasionTile({ href, icon, label, active, row }: { href: string; icon: 
         TILE,
         active ? "bg-forest text-cream shadow-[0_18px_30px_-18px_rgba(42,15,31,0.8)] active:bg-forest-raised" : TILE_IDLE,
         // Which row it stands in on a desk; on a phone every tile is in the one row.
-        row === "first" ? "lg:order-1" : row === "second" ? "lg:order-4" : "lg:hidden",
+        // The second row is a little narrower a tile: with the "Group cards" tile in the first row it holds eight, and in Spanish
+        // eight at the first row's width were 3px wider than the room beside the price filter, so the last stood alone in a third row.
+        row === "first" ? "lg:order-1" : row === "second" ? "lg:order-4 lg:max-w-[7rem]" : "lg:hidden",
       )}
     >
       {/* eslint-disable-next-line @next/next/no-img-element -- a 6 KB decoration at a fixed size: next/image would add a request and a srcset for nothing */}
@@ -317,7 +345,7 @@ const TILE_IDLE =
   "bg-card text-ink ring-1 ring-ink/[0.07] hover:-translate-y-0.5 hover:bg-card hover:shadow-[0_16px_28px_-20px_rgba(74,32,24,0.5)] active:translate-y-0 active:bg-paper-deep active:shadow-none motion-reduce:hover:translate-y-0";
 
 /** Where an occasion's small picture is. */
-const iconSrc = (icon: Occasion | "all") => `/art/occasions/${icon}.webp`;
+const iconSrc = (icon: Occasion | "all" | "group") => `/art/occasions/${icon}.webp`;
 
 /** Fetches the occasions' pictures ahead of their tiles being drawn (6 KB each; the browser keeps them). */
 function warmIcons(occasions: readonly Occasion[]) {

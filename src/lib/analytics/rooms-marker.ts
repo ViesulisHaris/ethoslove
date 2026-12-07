@@ -26,7 +26,7 @@ export type RoomsMarker = { seen: Partial<Record<VisitedRoom, number>>; sent?: n
  * component that calls this is mounted in the marketing layout only.
  */
 const ROOM_PATHS: Record<VisitedRoom, readonly string[]> = {
-  gifts: ["/templates", "/occasions", "/gifts"],
+  gifts: ["/templates", "/occasions", "/gifts", "/group-cards"],
   dates: ["/dates", "/plan"],
   trips: ["/trips"],
   longDistance: ["/long-distance"],

@@ -11,7 +11,7 @@ import { Gamepad2, Gift, Luggage, MapPinned, Plane, Tag } from "lucide-react";
  * so Pricing, which the footer and the menu also carry, steps out there.
  */
 export const ROOMS = [
-  { href: "/templates", key: "gifts", Icon: Gift, match: ["/gifts", "/templates", "/occasions", "/create", "/demo"], wide: false },
+  { href: "/templates", key: "gifts", Icon: Gift, match: ["/gifts", "/templates", "/occasions", "/group-cards", "/create", "/demo"], wide: false },
   { href: "/dates", key: "dates", Icon: MapPinned, match: ["/dates", "/plan"], wide: false },
   { href: "/trips", key: "trips", Icon: Luggage, match: ["/trips"], wide: false },
   { href: "/long-distance", key: "longDistance", Icon: Plane, match: ["/long-distance"], wide: false },

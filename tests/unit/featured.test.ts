@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { featuredFor, HOME_PICKS, LATER_SLUGS, NEW_SLUGS, POPULAR_SLUGS, sectionTemplates } from "@/config/featured";
+import { featuredFor, galleryShelves, HOME_PICKS, LATER_SLUGS, NEW_SLUGS, POPULAR_SLUGS, sectionTemplates } from "@/config/featured";
 import { listManifests } from "@/templates/manifests";
 
 describe("what the gallery leads with", () => {
@@ -51,6 +51,32 @@ describe("what the gallery leads with", () => {
     expect(free.map((s) => s.id)).toEqual(["all"]);
     expect(sectionTemplates([])).toEqual([]);
     expect(sectionTemplates([{ slug: "not-a-template" }]).map((s) => s.id)).toEqual(["all"]);
+  });
+
+  it("gives the group cards a shelf of their own under the best sellers, each gift still listed once", () => {
+    const g = { group: { min: 3, max: 25 } };
+    const items = [{ slug: "the-letter" }, { slug: "jar", features: g }, { slug: "nice-list" }, { slug: "bouquet" }, { slug: "cake", features: g }, { slug: "seance" }];
+    const shelves = galleryShelves(items);
+    expect(shelves.map((s) => s.id)).toEqual(["popular", "group", "new", "all"]);
+    expect(shelves[1].items.map((m) => m.slug)).toEqual(["jar", "cake"]);
+    expect(shelves.flatMap((s) => s.items.map((m) => m.slug)).sort()).toEqual(items.map((m) => m.slug).sort());
+    // With no best seller in the list (a filter took them), the group cards lead.
+    expect(galleryShelves([{ slug: "the-letter" }, { slug: "jar", features: g }]).map((s) => s.id)).toEqual(["group", "all"]);
+    // A shelf the group cards emptied goes, heading and all; a best seller stays a best seller.
+    expect(galleryShelves([{ slug: "jar", features: g }]).map((s) => s.id)).toEqual(["group"]);
+    expect(galleryShelves([{ slug: "bouquet", features: g }]).map((s) => s.id)).toEqual(["popular"]);
+  });
+
+  it("leaves the gallery as it was where there is no group card, and shelves the real catalogue once each", () => {
+    const plain = manifests.filter((m) => !m.features.group);
+    expect(galleryShelves(plain)).toEqual(sectionTemplates(plain));
+    const shelves = galleryShelves(manifests);
+    const all = shelves.flatMap((s) => s.items.map((m) => m.slug));
+    expect(all).toHaveLength(manifests.length);
+    expect(new Set(all).size).toBe(manifests.length);
+    const group = manifests.filter((m) => m.features.group).map((m) => m.slug);
+    expect(shelves.find((s) => s.id === "group")?.items.map((m) => m.slug) ?? []).toEqual(group);
+    if (group.length) expect(shelves.map((s) => s.id)).toEqual(["popular", "group", "new", "all"]);
   });
 
   it("puts three gifts that exist and are sold under the front page's buttons", () => {
