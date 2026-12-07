@@ -34,6 +34,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (3,600 searches in February for the keyword and for "valentine letter for boyfriend"). valentines-day-quotes and
     galentines-day were published today and need no refresh yet. Next for (2): love-letter-for-girlfriend (2,400, KD 2;
     2,900 in February), how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
+  - 2026-12-07 (second run): love-letter-for-girlfriend done: a Valentine's Day letter, answer-first openings, an FAQ for
+    the People-also-ask "Can AI write me a love letter?". It can't link valentines-letter-to-girlfriend yet (queued, not
+    published): when that post goes out, link it from this post's Valentine section. Next for (2):
+    how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

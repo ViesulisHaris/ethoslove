@@ -1,0 +1,136 @@
+{
+  "slug": "love-letter-for-girlfriend",
+  "keyword": "love letter for girlfriend",
+  "change": "Valentine refresh before February (seo-backlog, Valentine item part 2): a fourth full letter for Valentine's Day (linking what-to-write-in-a-valentines-card, long-distance-valentines-day-ideas and /occasions/valentines), a 40 to 60 word answer-first opening under every h2, a line and an FAQ answering the People-also-ask \"Can AI write me a love letter?\", FAQs renamed to \"sweetest love letter\" and \"feel special with words\", \"4 real letters\" and \"love letters for her\" in title and description, and \"choose when it opens\" for a scheduling claim the quarter-hour picker did not support. Both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers at once and the noticed/remembered/keeping frame, the adjective-to-evidence table and four specific letters (the Valentine one about her, not the day) beat page one's lists of 40 to 167 interchangeable letters. Polish: 'torch' and 'newsreader' read British; the Valentine links paragraph is dense."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 8,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Six new h2 openings shared one sentence shape repeating the heading (both languages): rewrite five. 'Torch' is British: use a camping lantern and spare batteries. «y de qué quieres más» read translated. Verified the three template notes, the free-note token, scheduling as premium with time zone and quarter hours, every link, letter lengths (EN 88/105/116/98 words)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'Can AI write me a love letter?' is a People-also-ask question on the keyword and was only half answered: swap the Valentine's card FAQ (not a PAA, and a card post exists) for it; 'can't finish' rather than 'can't write'; cut the quotes link from the four-link Valentine paragraph."
+        }
+      ],
+      "applied": [
+        "Five h2 openings rewritten without repeating the heading (EN and ES), the Valentine opening kept",
+        "'torch' replaced by a camping lantern and spare batteries in the Valentine letter and its list (ES farol, pilas de repuesto)",
+        "ES «qué te gustaría tener más a menudo»",
+        "'can't finish this letter' / «no te la puede terminar»",
+        "Valentine's Day quotes link cut from the Valentine paragraph",
+        "Valentine's card FAQ replaced by 'Can AI write me a love letter for my girlfriend?' (both languages)",
+        "Polish taken: ES FAQ aligned to «¿Cómo hago que mi novia se sienta especial con palabras?» to match the English and avoid overlap with the cute-things post"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Four scenario letters each broken into noticed/remembered/keeping, the adjective-to-evidence table and twenty specific notes give the searcher what page one's long lists of interchangeable letters don't. Polish: 'newsreader', 'sofa', whose phone in the Valentine list."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made. ES Valentine list «el móvil que te mira si está cargado» said the phone looks at you: «que mira si tienes el móvil cargado». 'Where you leave a love letter matters almost as much as what it says' would fit any post: cut it (both languages)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made; four letters with the frame, the evidence table and twenty notes beat the generic lists ranking now. Not counted: the search data file was missing from the reviewer's path this round, so round 3 reruns this reviewer with the data."
+        }
+      ],
+      "applied": [
+        "ES Valentine list: «que mira si tienes el móvil cargado»; EN to match: 'how she checks your phone is charged' (reader and editor polish, heads off the same ambiguity)",
+        "Cut the general opening line of 'Where to leave it' in both languages"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page I'd send a friend: four complete letters, each split into three swappable parts, plus the swap-the-adjective table and twenty notes, which generic letter lists don't give."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-2 fixes made correctly; template notes, the free-note token, scheduling and every link check out against the code, and the Spanish reads as written in Spain. Polish (not taken, final round): the ES 'how to start' FAQ adds two steps the English doesn't; 'how she checks your phone' reads a little oddly."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "With the search data read: every People-also-ask question is answered (sweetest letter, AI, feel special with words, make her cry, 100 reasons via the link); four situational letters with their parts split out beat page one's lists of 40 to 167 generic letters, and the Valentine letter doesn't overlap the queued valentines-letter-to-girlfriend. Polish: a three-word line for the Spanish PAA; test 'short love letters' in the title if it doesn't move."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ],
+  "sources": []
+}

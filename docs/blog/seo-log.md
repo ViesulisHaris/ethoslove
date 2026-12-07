@@ -3572,3 +3572,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-07T14:22Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-boyfriend |
 | 2026-12-07T14:22Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-boyfriend |
 | 2026-12-07T14:22Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-boyfriend |
+| 2026-12-07T16:42Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
+| 2026-12-07T16:42Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
+| 2026-12-07T16:42Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
+| 2026-12-07T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: love-letter-for-girlfriend |
+| 2026-12-07T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: love-letter-for-girlfriend |

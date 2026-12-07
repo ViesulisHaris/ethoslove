@@ -3,6 +3,34 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-07 (second run): love-letter-for-girlfriend gets a Valentine's Day letter and answer-first sections
+- **Page:** /blog/love-letter-for-girlfriend
+- **Why:** Second run of a Monday (the weekly jobs ran this morning). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan; part (2) named this post next. "love letter for girlfriend" 2,400 a
+  month (US, KD 2; 2,900 in February 2026, 6,600 in February 2023), "love letters for her" 2,900 (KD 0), "valentine
+  letter for girlfriend" 210 a month but 1,900 in February, "short love letter for girlfriend" 390. Not in the US
+  mobile top 20; in Spain the Spanish page is 4th for "carta de amor para mi novia". Search Console (28 days to 5 Dec,
+  brand left out): 34 impressions, all Spanish ("cartas de amor para tu novia" 6 at 19.2), no clicks. Page one is lists
+  of 25 to 167 letters and an AI overview of list-post images and an r/MadeMeCry thread; People also ask: the sweetest
+  love letter, can AI write me a love letter, how to make my girlfriend feel special with words, what text will make
+  her cry, 100 reasons I love you.
+- **What changed:** A fourth full letter for Valentine's Day (noticed / remembered / keeping labelled, under 150 words,
+  what to do on a card or apart, linking what-to-write-in-a-valentines-card, long-distance-valentines-day-ideas and
+  `/occasions/valentines`); a 40 to 60 word answer first under every h2; a line and an FAQ on "Can AI write me a love
+  letter?"; FAQs reworded to "sweetest love letter" and "feel special with words"; "4 real letters" and "love letters
+  for her" in title and description; "choose when it opens" where it said "the minute". Both languages, `updated`
+  2026-12-07.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/love-letter-for-girlfriend-2026-12-07.json`); round
+  1 rewrote openings that all repeated their heading, swapped a British "torch" for a camping lantern and a Valentine's
+  card FAQ for the AI question; round 2 one Spanish line and a generic sentence. Round 2's search review ran without its
+  data file, so round 3 reran it with the data. Blog tests, lint and type check pass; `next build --webpack` prerenders
+  both languages with the new titles, in the sitemap and llms.txt. `npm run test`: the 3 snapshot failures in
+  group-unchanged-paths.test.ts seen this morning (editor code, not the blog); two timeouts in ad-catalog and
+  template-film-starts passed on rerun.
+- **Cost:** $0.03 (four top 10s, one keyword overview); balance $23.29
+- **Check on:** 2026-12-28 whether "love letter for girlfriend" or "love letters for her" reach the top 30 (US) and the
+  Spanish page holds 4 for "carta de amor para mi novia"; again after 14 Feb for the Valentine searches.
+
 ## 2026-12-07: birthday-letter-to-best-friend aimed at "birthday letter for friend"; a fill-in letter and a card-length one for any friend
 - **Page:** /blog/birthday-letter-to-best-friend
 - **Why:** First run of a Monday: rank check and link prospects ran first. The second backlog item ("push the pages that
