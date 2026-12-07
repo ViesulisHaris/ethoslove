@@ -1,5 +1,5 @@
 import type { GiftLocale } from "@/lib/gift/schema";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 
 /**
  * What each template page is found by: the words people type for the thing the template is, in
@@ -959,6 +959,54 @@ export const TEMPLATE_SEO: Record<string, Record<GiftLocale, TemplateSeo>> = {
             title: "Calendario de Adviento: uno digital firmado por todos",
             description: "Un calendario de Adviento digital para una persona, de parte de todos: 24 puertas, una nota o un dulce tras cada una y tu carta tras la estrella.",
             howTo: "Cómo enviar un calendario de Adviento digital",
+          },
+        },
+      }
+    : {}),
+  // The three group gifts of December 2026, only while they are in the gallery (src/templates/held.ts). The phrases
+  // were read on 7 Dec 2026 (US, a month): "group birthday card" 2,400, "memory jar" 2,400, "farewell card" 1,900.
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": {
+          en: {
+            keyword: "Digital memory jar",
+            title: "The Wish Jar: A Digital Memory Jar From Everyone",
+            description: "A digital memory jar for one person, from all of you: a rolled note from each person, pulled out one at a time by candlelight. A group card for any day.",
+            howTo: "How to send a digital memory jar",
+          },
+          es: {
+            keyword: "Tarro de recuerdos digital",
+            title: "El tarro de deseos: un tarro de recuerdos de todos",
+            description: "Un tarro de recuerdos digital para una persona, de parte de todos: una nota enrollada de cada uno, que saca una a una a la luz de una vela.",
+            howTo: "Cómo enviar un tarro de recuerdos digital",
+          },
+        },
+        "candle-each": {
+          en: {
+            keyword: "Group birthday card",
+            title: "A Candle Each: A Group Birthday Card With Candles",
+            description: "A group birthday card as a cake: one candle from each person, a wish behind each. They light them one by one, blow them out, then read your letter.",
+            howTo: "How to send a group birthday card",
+          },
+          es: {
+            keyword: "Tarjeta de cumpleaños en grupo",
+            title: "Una vela cada uno: tarjeta de cumpleaños en grupo",
+            description: "Una tarjeta de cumpleaños en grupo con forma de tarta: una vela de cada persona y un deseo en cada una. Las enciende, sopla y después lee tu carta.",
+            howTo: "Cómo enviar una tarjeta de cumpleaños en grupo",
+          },
+        },
+        "signed-book": {
+          en: {
+            keyword: "Group farewell card",
+            title: "The Signed Book: A Farewell Card Everyone Signs",
+            description: "A farewell or retirement card as a book: a page from each person, with a photo and a handwritten note. They turn the pages, then read your letter.",
+            howTo: "How to send a group farewell card",
+          },
+          es: {
+            keyword: "Tarjeta de despedida en grupo",
+            title: "El libro de firmas: tarjeta de despedida en grupo",
+            description: "Una tarjeta de despedida o de jubilación con forma de libro: una página de cada persona, con su foto y su nota a mano. Pasa las páginas y lee tu carta.",
+            howTo: "Cómo enviar una tarjeta de despedida en grupo",
           },
         },
       }

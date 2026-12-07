@@ -43,7 +43,7 @@ const noteDoors = (seed: number, notes: number) => doorsFor(seed, notes).filter(
 /** The template page's three tables (content/template-page-themes.ts, template-steps.ts, template-guides.ts), read with the switch set one way. */
 async function pageTables(live: boolean) {
   vi.resetModules();
-  vi.doMock("@/templates/held", () => ({ ADVENT_CALENDAR_LIVE: live }));
+  vi.doMock("@/templates/held", () => ({ ADVENT_CALENDAR_LIVE: live, CELEBRATE_GIFTS_LIVE: false, CELEBRATE_GIFT_SLUGS: [] }));
   // One after the other: imported side by side, two of the three kept the switch of an earlier read.
   const themes = await import("@/content/template-page-themes");
   const steps = await import("@/content/template-steps");
@@ -670,7 +670,8 @@ describe("held back until group cards are on sale", () => {
   async function found(nodeEnv: string, live: boolean) {
     vi.stubEnv("NODE_ENV", nodeEnv);
     vi.resetModules();
-    vi.doMock("@/templates/held", () => ({ ADVENT_CALENDAR_LIVE: live }));
+    // The other group gifts have a switch of their own (CELEBRATE_GIFTS_LIVE): off here, so this is the calendar alone.
+    vi.doMock("@/templates/held", () => ({ ADVENT_CALENDAR_LIVE: live, CELEBRATE_GIFTS_LIVE: false, CELEBRATE_GIFT_SLUGS: [] }));
     const manifests = await import("@/templates/manifests");
     const registry = await import("@/templates/registry");
     const schemas = await import("@/templates/schemas");
@@ -732,7 +733,8 @@ describe("held back until group cards are on sale", () => {
       expect(registry.LOADER_SLUGS.includes(SLUG)).toBe(live);
       expect(manifests.getManifest(SLUG) !== null).toBe(live);
       expect(sitemap().some((page) => page.url.includes(`/templates/${SLUG}`))).toBe(live);
-      expect(flag.groupGiftsEnabled({ GROUP_GIFTS_ENABLED: variable })).toBe(live);
+      // Group cards are on once any group template is in the gallery: the three gifts of December 2026 have a switch of their own.
+      expect(flag.groupGiftsEnabled({ GROUP_GIFTS_ENABLED: variable })).toBe(live || held.CELEBRATE_GIFTS_LIVE);
       vi.unstubAllEnvs();
       vi.resetModules();
     }, 30_000);

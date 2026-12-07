@@ -1,3 +1,4 @@
+import { CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 import type { GiftGuideSlug } from "./gift-guides";
 
 /**
@@ -52,6 +53,8 @@ export const DEMO_MARKS: Readonly<Record<string, readonly DemoMark[]>> = {
   "gingerbread-house": ["christmas"],
   wishbone: ["thanksgiving"],
   "light-the-candles": ["thanksgiving"],
+  // In the list only once it is in the gallery (src/templates/held.ts): the test reads the gallery's templates.
+  ...(CELEBRATE_GIFTS_LIVE ? { "candle-each": ["birthday"] as const } : {}),
 };
 
 /**

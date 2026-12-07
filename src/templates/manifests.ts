@@ -67,8 +67,14 @@ import { manifest as frostedWindow } from "./frosted-window/manifest";
 import { manifest as unwrapped } from "./unwrapped/manifest";
 import { manifest as niceList } from "./nice-list/manifest";
 import { manifest as adventCalendar } from "./advent-calendar/manifest";
+import { manifest as wishJar } from "./wish-jar/manifest";
+import { manifest as candleEach } from "./candle-each/manifest";
+import { manifest as signedBook } from "./signed-book/manifest";
 import { manifest as groupReference } from "./_group-reference/manifest";
-import { ADVENT_CALENDAR_LIVE } from "./held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "./held";
+
+/** The three group gifts of December 2026, held together (./held). */
+const CELEBRATE_MANIFESTS: readonly TemplateManifest[] = [wishJar, candleEach, signedBook];
 
 /**
  * What a template is — its names, occasions, tier, poster — and nothing it runs.
@@ -80,7 +86,7 @@ import { ADVENT_CALENDAR_LIVE } from "./held";
  * on the homepage, pricing and the gallery, for gifts nobody had opened. Import from here unless
  * you are about to render a template.
  */
-export const TEMPLATE_MANIFESTS: readonly TemplateManifest[] = [theLetter, constellations, birthdayCinema, jarOfReasons, scratchCard, midnightCountdown, ourTimeline, vinyl, museum, frontPage, fortuneCookie, textThread, arcade, passport, bloom, bouquet, kawaii, fireside, trickOrTreat, scrapbook, halfway, garden, snowGlobe, recipeBox, capToss, paperCrane, theToast, balloons, popupCard, sketchbook, partyAnimals, theCouncil, stickerBomb, coquette, xoxo, keepsake, packYourBags, digicam, photoBooth, picnic, musicBox, spookySeason, darkRomance, favoritePerson, onRepeat, evergreen, beMyBoo, fallForYou, autumnReel, seance, batSwarm, cauldron, jackOLantern, hauntedHouse, niceList, unwrapped, wishbone, frostedWindow, lightTheCandles, stringTheLights, gingerbreadHouse, doodleNote, paperMoon, paperHearts, heartPopup, roseDome, ...(ADVENT_CALENDAR_LIVE ? [adventCalendar] : [])];
+export const TEMPLATE_MANIFESTS: readonly TemplateManifest[] = [theLetter, constellations, birthdayCinema, jarOfReasons, scratchCard, midnightCountdown, ourTimeline, vinyl, museum, frontPage, fortuneCookie, textThread, arcade, passport, bloom, bouquet, kawaii, fireside, trickOrTreat, scrapbook, halfway, garden, snowGlobe, recipeBox, capToss, paperCrane, theToast, balloons, popupCard, sketchbook, partyAnimals, theCouncil, stickerBomb, coquette, xoxo, keepsake, packYourBags, digicam, photoBooth, picnic, musicBox, spookySeason, darkRomance, favoritePerson, onRepeat, evergreen, beMyBoo, fallForYou, autumnReel, seance, batSwarm, cauldron, jackOLantern, hauntedHouse, niceList, unwrapped, wishbone, frostedWindow, lightTheCandles, stringTheLights, gingerbreadHouse, doodleNote, paperMoon, paperHearts, heartPopup, roseDome, ...(ADVENT_CALENDAR_LIVE ? [adventCalendar] : []), ...(CELEBRATE_GIFTS_LIVE ? CELEBRATE_MANIFESTS : [])];
 
 export const TEMPLATE_SLUGS = TEMPLATE_MANIFESTS.map((m) => m.slug);
 
@@ -95,9 +101,10 @@ export const TEMPLATE_SLUGS = TEMPLATE_MANIFESTS.map((m) => m.slug);
  * vitest it is "test", and the unit tests import the template's files directly.
  *
  * And one more while it is held back: the Advent Calendar, until ADVENT_CALENDAR_LIVE (./held) puts
- * it in the lists above.
+ * it in the lists above. The same for the three group gifts of December 2026 and CELEBRATE_GIFTS_LIVE.
  */
-const DEV_MANIFESTS: readonly TemplateManifest[] = process.env.NODE_ENV === "development" ? [groupReference, ...(ADVENT_CALENDAR_LIVE ? [] : [adventCalendar])] : [];
+const DEV_MANIFESTS: readonly TemplateManifest[] =
+  process.env.NODE_ENV === "development" ? [groupReference, ...(ADVENT_CALENDAR_LIVE ? [] : [adventCalendar]), ...(CELEBRATE_GIFTS_LIVE ? [] : CELEBRATE_MANIFESTS)] : [];
 
 export function isTemplateSlug(slug: string): boolean {
   return TEMPLATE_SLUGS.includes(slug);

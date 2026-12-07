@@ -500,6 +500,9 @@ export function defaultCoverFor(slug: string): CoverId {
     case "unwrapped":
     case "nice-list":
     case "advent-calendar":
+    case "wish-jar":
+    case "candle-each":
+    case "signed-book":
       return "classic"; // each opens with its own envelope, book, diary, gate, camera, booth, basket, box or invitation
     case "kawaii":
       return "gingham";

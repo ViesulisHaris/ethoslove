@@ -861,6 +861,104 @@ const SCRIPTS = {
     await page.waitForTimeout(3000);
     return poster;
   },
+  "wish-jar": async (page) => {
+    await hideControls(page);
+    // The hint, the counters and the buttons are instructions, not part of the picture. The put-down button stays
+    // pressable: putting a note down by keyboard leaves a focus ring on the next roll for the rest of the film.
+    await page.addStyleTag({ content: '[data-testid="wish-hint"],[data-testid="wish-count"],[data-testid="wish-count-open"],[data-testid="wish-letter"]{visibility:hidden!important}[data-testid="wish-down"]{opacity:0!important}' });
+    const roll = page.getByRole("button", { name: /^pull out a note$/i });
+    await roll.waitFor({ timeout: 30000 });
+    await page.waitForTimeout(1500);
+    // The film: a finger pulls a roll up out of the jar, it unrolls with someone's note on it, and is put down. Three times.
+    const stage = await page.getByTestId("wish-jar").boundingBox();
+    let poster;
+    for (let k = 0; k < 3; k++) {
+      const box = await roll.boundingBox();
+      const x = box.x + box.width / 2;
+      const y = box.y + box.height / 2;
+      await page.mouse.move(x, y);
+      await page.mouse.down();
+      for (let i = 1; i <= 70; i++) {
+        await page.mouse.move(x + i * 0.12, y - stage.height * 0.2 * (i / 70));
+        await page.waitForTimeout(9);
+      }
+      await page.waitForTimeout(160);
+      await page.mouse.up();
+      await page.locator('[data-testid="wish-jar"][data-phase="open"]').waitFor({ timeout: 10000 });
+      await page.waitForTimeout(k === 0 ? 1500 : 2300);
+      // The poster is the first note open over the jar: the handwriting is what the gift is.
+      if (k === 0) poster = await page.screenshot();
+      await page.waitForTimeout(k === 0 ? 900 : 0);
+      await page.getByTestId("wish-down").click({ force: true });
+      await page.locator('[data-testid="wish-jar"][data-phase="rest"]').waitFor({ timeout: 10000 });
+      await page.waitForTimeout(500);
+    }
+    return poster;
+  },
+  "candle-each": async (page) => {
+    await hideControls(page);
+    await page.addStyleTag({ content: "[data-hint],[data-count]{visibility:hidden!important}" });
+    const gift = page.getByTestId("candle-each");
+    await gift.locator("[data-candle]").first().waitFor({ timeout: 30000 });
+    await page.waitForTimeout(1500);
+    const total = await gift.locator("[data-candle]").count();
+    const card = gift.locator("[data-wish-card]");
+    const light = async (i, read) => {
+      const candle = gift.locator(`[data-candle="${i}"]`);
+      // A finger, not a key: a key leaves a focus ring on the candle for the rest of the film.
+      const at = await candle.boundingBox();
+      await page.mouse.click(at.x + at.width / 2, at.y + at.height * 0.3);
+      await card.waitFor({ timeout: 8000 });
+      await page.waitForTimeout(read);
+      await page.mouse.click(5, page.viewportSize().height - 5);
+      await card.waitFor({ state: "detached", timeout: 8000 });
+      await page.waitForTimeout(260);
+    };
+    // Half the candles lit, the rest still dark: that is the poster.
+    const half = Math.ceil(total / 2);
+    for (let i = 0; i < half; i++) await light(i, i === 0 ? 2200 : 1100);
+    await page.waitForTimeout(500);
+    const poster = await page.screenshot();
+    for (let i = half; i < total; i++) await light(i, 900);
+    await page.waitForTimeout(900);
+    await gift.locator("[data-blow]").click({ force: true });
+    await gift.locator("[data-read-letter]").waitFor({ timeout: 12000 });
+    await page.waitForTimeout(1400);
+    return poster;
+  },
+  "signed-book": async (page) => {
+    await hideControls(page);
+    await page.addStyleTag({ content: '[data-testid="book-hint"],[data-testid="book-count"]{visibility:hidden!important}' });
+    const open = page.getByTestId("book-open");
+    await open.waitFor({ timeout: 30000 });
+    await page.waitForTimeout(1200);
+    await open.click({ force: true });
+    // The camera leans in to the title page.
+    const leaf = page.getByTestId("book-page");
+    await leaf.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(2300);
+    const box = await leaf.boundingBox();
+    const y = box.y + box.height * 0.5;
+    // A finger turns the page, from the outer edge across the fold, at the pace of a real turn (about a second):
+    // the leaf is a picture every five degrees, so a slow drag would step where a real turn flows.
+    const turn = async () => {
+      await page.mouse.move(box.x + box.width * 0.86, y);
+      await page.mouse.down();
+      for (let i = 1; i <= 40; i++) {
+        await page.mouse.move(box.x + box.width * (0.86 - 0.7 * (i / 40)), y - 6 * Math.sin((i / 40) * Math.PI));
+        await page.waitForTimeout(9);
+      }
+      await page.mouse.up();
+      await page.waitForTimeout(1900);
+    };
+    await turn();
+    await turn();
+    // The poster is the second person's page: the handwriting, and the print taped beside it.
+    await page.waitForTimeout(300);
+    const poster = await page.screenshot();
+    await turn();
+    return poster;
+  },
   "haunted-house": async (page) => {
     await hideControls(page);
     const gate = page.getByRole("button", { name: /open the gate/i });

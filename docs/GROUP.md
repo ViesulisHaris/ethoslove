@@ -441,6 +441,10 @@ In this order, each step leaving the site as it was until the last:
    go on together in that deployment, never one without the other. Never before step 2: with the
    variable on and no tables, the calendar would be in the gallery and its panel could not start.
 
+**The three group gifts of December 2026** (The Wish Jar, A Candle Each, The Signed Book) have their own code half,
+`CELEBRATE_GIFTS_SHIP` in the same file, set to `true` on 7 Dec 2026 at the owner's word. Steps 2 to 5 above are theirs
+too: with the variable on they are in the gallery and the calendar is not, while `ADVENT_CALENDAR_SHIPS` stays `false`.
+
 To take it back down: clear the variable and redeploy. A draft that already holds notes then
 behaves as "Off, a template made for group cards is an ordinary template" describes.
 

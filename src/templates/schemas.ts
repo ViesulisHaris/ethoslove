@@ -1,5 +1,5 @@
 import type { z } from "zod";
-import { ADVENT_CALENDAR_LIVE } from "./held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "./held";
 
 /**
  * Each template's field schema on its own, for code that validates a gift without rendering it
@@ -10,6 +10,13 @@ import { ADVENT_CALENDAR_LIVE } from "./held";
  * Every slug in ./manifests needs an entry; tests/unit/templates.test.ts checks each one returns
  * the very schema its template uses.
  */
+/** The three group gifts of December 2026: in the list below once they are live, by slug under `next dev` until then (./held). */
+const celebrateSchemaLoaders: Record<string, () => Promise<{ fieldsSchema: z.ZodType }>> = {
+  "wish-jar": () => import("./wish-jar/schema"),
+  "candle-each": () => import("./candle-each/schema"),
+  "signed-book": () => import("./signed-book/schema"),
+};
+
 const schemaLoaders: Record<string, () => Promise<{ fieldsSchema: z.ZodType }>> = {
   "the-letter": () => import("./the-letter/schema"),
   constellations: () => import("./constellations/schema"),
@@ -79,13 +86,16 @@ const schemaLoaders: Record<string, () => Promise<{ fieldsSchema: z.ZodType }>> 
   "nice-list": () => import("./nice-list/schema"),
   // held back until group cards are on sale: see ./held
   ...(ADVENT_CALENDAR_LIVE ? { "advent-calendar": () => import("./advent-calendar/schema") } : {}),
+  ...(CELEBRATE_GIFTS_LIVE ? celebrateSchemaLoaders : {}),
 };
 
 export const SCHEMA_SLUGS = Object.keys(schemaLoaders);
 
 /** Development only, and in no list: the reference template for group cards, and the Advent Calendar while it is held back (see DEV_MANIFESTS in ./manifests). */
 const devSchemaLoaders: typeof schemaLoaders =
-  process.env.NODE_ENV === "development" ? { "group-reference": () => import("./_group-reference/schema"), ...(ADVENT_CALENDAR_LIVE ? {} : { "advent-calendar": () => import("./advent-calendar/schema") }) } : {};
+  process.env.NODE_ENV === "development"
+    ? { "group-reference": () => import("./_group-reference/schema"), ...(ADVENT_CALENDAR_LIVE ? {} : { "advent-calendar": () => import("./advent-calendar/schema") }), ...(CELEBRATE_GIFTS_LIVE ? {} : celebrateSchemaLoaders) }
+    : {};
 
 export async function loadFieldsSchema(slug: string): Promise<z.ZodType | null> {
   // Own keys only: "constructor" is in every object, and it is not a template.

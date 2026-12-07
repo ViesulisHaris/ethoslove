@@ -1,7 +1,7 @@
 import { keepShare } from "@/lib/editor/keep-split";
 import { noteForEveryone } from "@/lib/gift/free-tier";
 import type { GiftLocale } from "@/lib/gift/schema";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 
 /**
  * More for the template pages that searches have started to find (Search Console, 9 Nov 2026): the
@@ -5924,6 +5924,101 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
                 { heading: "De todos los nietos", how: "Cada cual tiene su puerta, y la ventana de la estrella queda para tu carta.", borrow: { field: "caption", line: "Los siete, por una vez en la misma foto" } },
                 { heading: "Para quien tiene un diciembre difícil", how: "Ninguna nota pasa de 140 caracteres, así nadie tiene que escribir un discurso.", borrow: { field: "message", line: "Aquí no hay consejos. Solo estamos nosotros." } },
                 { heading: "La cuenta atrás hasta la vuelta", how: "La cuenta atrás hasta el día que aterriza sale después de tu carta.", borrow: { field: "countdown.label", line: "Hasta que cruces la puerta de llegadas" } },
+              ],
+            },
+            faq: [],
+          },
+        },
+      }
+    : {}),
+  // The three group gifts of December 2026, only while they are in the gallery (src/templates/held.ts).
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": {
+          en: {
+            ideas: {
+              title: "Who to fill a wish jar for",
+              items: [
+                { heading: "A grandparent’s big birthday", how: "Ask every child and grandchild for one memory, each on its own note.", borrow: { field: "title", line: "Eighty, Nana" } },
+                { heading: "Mother’s Day, from all the kids", how: "Each of you writes a note, and a photo can be printed on it.", borrow: { field: "message", line: "You fed all of us. Here is what we remember." } },
+                { heading: "A friend having a hard month", how: "A note is short, so one line from each person is enough.", borrow: { field: "message", line: "No advice in here. Just us." } },
+                { heading: "A coach, when the season ends", how: "Share one link with the team. You choose which notes go in.", borrow: { field: "title", line: "Thanks, Coach" } },
+                { heading: "Dad, on Father’s Day", how: "They pull the notes out one at a time, so every one gets read.", borrow: { field: "caption", line: "The parking lot where you taught all three of us to drive" } },
+                { heading: "Someone who moved away", how: "The countdown to the day you visit shows after your letter.", borrow: { field: "countdown.label", line: "Until we come and see the new place" } },
+              ],
+            },
+            faq: [],
+          },
+          es: {
+            ideas: {
+              title: "Para quién llenar un tarro de deseos",
+              items: [
+                { heading: "El cumpleaños redondo de una abuela", how: "Pide un recuerdo a cada hijo y nieto, cada uno en su nota.", borrow: { field: "title", line: "Ochenta, abuela" } },
+                { heading: "Día de la Madre, entre hermanos", how: "Cada uno escribe una nota, y puede llevar una foto impresa.", borrow: { field: "message", line: "Nos diste de comer a todos. Esto es lo que recordamos." } },
+                { heading: "Una amiga con un mes difícil", how: "Una nota es corta, así que basta una línea de cada persona.", borrow: { field: "message", line: "Aquí no hay consejos. Solo estamos nosotros." } },
+                { heading: "El entrenador, a final de temporada", how: "Comparte un enlace con el equipo. Tú decides qué notas entran.", borrow: { field: "title", line: "Gracias, míster" } },
+                { heading: "Papá, en el Día del Padre", how: "Las notas salen una a una, así que se leen todas.", borrow: { field: "caption", line: "El aparcamiento donde nos enseñaste a conducir a los tres" } },
+                { heading: "Alguien que se mudó lejos", how: "La cuenta atrás hasta vuestra visita sale después de tu carta.", borrow: { field: "countdown.label", line: "Hasta que vayamos a ver la casa nueva" } },
+              ],
+            },
+            faq: [],
+          },
+        },
+        "candle-each": {
+          en: {
+            ideas: {
+              title: "Who to light a cake for",
+              items: [
+                { heading: "A milestone birthday", how: "One candle a person, up to twenty-five. Ask each for a wish for the year ahead.", borrow: { field: "title", line: "Thirty, Jonas" } },
+                { heading: "A birthday spent far from home", how: "They light each candle themselves and read the wish that comes with it.", borrow: { field: "message", line: "We could not be there, so we each sent a candle." } },
+                { heading: "From the whole team", how: "Share one link at work. You choose which wishes go on the cake.", borrow: { field: "fields.line", line: "Happy birthday from all of floor 3" } },
+                { heading: "A child’s birthday, from the family", how: "A wish is one short line, so the youngest cousin can write one.", borrow: { field: "title", line: "Seven today, Mila" } },
+                { heading: "Before a surprise party", how: "The final surprise opens after your letter, with the time and the place.", borrow: { field: "surprise.text", line: "Saturday at eight. Everyone on this cake is coming." } },
+                { heading: "A parent’s sixtieth", how: "A photo can go on a wish, so the old pictures come out with the candles.", borrow: { field: "caption", line: "Your thirtieth, and the same cake" } },
+              ],
+            },
+            faq: [],
+          },
+          es: {
+            ideas: {
+              title: "Para quién encender una tarta",
+              items: [
+                { heading: "Un cumpleaños redondo", how: "Una vela por persona, hasta veinticinco. Pide a cada uno un deseo.", borrow: { field: "title", line: "Treinta, Jonás" } },
+                { heading: "Un cumpleaños lejos de casa", how: "Cada vela la enciende con su mano, y lee el deseo que trae.", borrow: { field: "message", line: "No pudimos estar, así que cada uno mandó una vela." } },
+                { heading: "De todo el equipo", how: "Comparte un enlace en el trabajo. Tú decides qué deseos van en la tarta.", borrow: { field: "fields.line", line: "Feliz cumpleaños de toda la planta 3" } },
+                { heading: "El cumpleaños de un niño", how: "Un deseo es una línea corta: hasta el primo pequeño puede escribir el suyo.", borrow: { field: "title", line: "Siete años, Mila" } },
+                { heading: "Antes de una fiesta sorpresa", how: "La sorpresa final se abre tras tu carta, con la hora y el sitio.", borrow: { field: "surprise.text", line: "El sábado a las ocho. Viene toda la gente de esta tarta." } },
+                { heading: "Los sesenta de tu madre", how: "Un deseo puede llevar una foto, así las fotos antiguas salen con las velas.", borrow: { field: "caption", line: "Tus treinta, y la misma tarta" } },
+              ],
+            },
+            faq: [],
+          },
+        },
+        "signed-book": {
+          en: {
+            ideas: {
+              title: "Who to sign a book for",
+              items: [
+                { heading: "A colleague who is leaving", how: "Share one link with the office. Each person gets a page of their own.", borrow: { field: "title", line: "Eleven years of desk 14" } },
+                { heading: "A teacher who is retiring", how: "Old pupils can add a photo, taped in above their note.", borrow: { field: "title", line: "Thirty-one years of Room 12" } },
+                { heading: "Newlyweds, the morning after", how: "A guest book from everyone who came, and everyone who could not.", borrow: { field: "message", line: "Everyone who loves you two, in one book." } },
+                { heading: "A graduate", how: "A page from each teacher, friend and relative, up to twenty-five.", borrow: { field: "title", line: "Class of 2027, signed" } },
+                { heading: "A nurse, to say thank you", how: "A page holds a proper thank-you, not a speech.", borrow: { field: "message", line: "You looked after her as if she were yours." } },
+                { heading: "Your parents’ anniversary", how: "Each child and grandchild writes a page, and your letter closes the book.", borrow: { field: "caption", line: "The same two chairs, forty years on" } },
+              ],
+            },
+            faq: [],
+          },
+          es: {
+            ideas: {
+              title: "Para quién firmar un libro",
+              items: [
+                { heading: "Una compañera que se va", how: "Comparte un enlace con la oficina. Cada persona tiene su propia página.", borrow: { field: "title", line: "Once años en la mesa 14" } },
+                { heading: "Una profesora que se jubila", how: "Los antiguos alumnos pueden añadir una foto, pegada con cinta sobre su nota.", borrow: { field: "title", line: "Treinta y un años del Aula 12" } },
+                { heading: "Recién casados, a la mañana siguiente", how: "Un libro de firmas de todos los que fueron, y de los que no pudieron ir.", borrow: { field: "message", line: "Toda la gente que os quiere, en un libro." } },
+                { heading: "Alguien que se gradúa", how: "Una página de cada profesor, amigo y familiar, hasta veinticinco.", borrow: { field: "title", line: "Promoción de 2027, firmado" } },
+                { heading: "Una enfermera, para dar las gracias", how: "En una página caben unas gracias de verdad, no un discurso.", borrow: { field: "message", line: "La cuidaste como si fuera tuya." } },
+                { heading: "El aniversario de tus padres", how: "Cada hijo y cada nieto escribe una página, y tu carta cierra el libro.", borrow: { field: "caption", line: "Las mismas dos sillas, cuarenta años después" } },
               ],
             },
             faq: [],

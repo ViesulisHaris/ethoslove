@@ -116,6 +116,9 @@ const BY_SLUG: Record<string, IntroVariant> = {
   unwrapped: "paper",
   "nice-list": "paper",
   "advent-calendar": "starlight",
+  "wish-jar": "starlight",
+  "candle-each": "starlight",
+  "signed-book": "starlight",
 };
 
 export function introVariantFor(slug: string, manifest?: TemplateManifest): IntroVariant {

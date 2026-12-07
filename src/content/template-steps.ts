@@ -1,5 +1,5 @@
 import type { GiftLocale } from "@/lib/gift/schema";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 
 /**
  * How each gift is made, in three steps that are that gift's own (the owner, 21 Nov 2026: "change
@@ -576,6 +576,35 @@ export const TEMPLATE_STEPS: Record<string, TemplateSteps> = {
             { picture: "note", quote: "message", en: "Write your letter", es: "Escribe tu carta" },
             { picture: "note", quote: "contributions", en: "Invite people to sign", es: "Invita a todos a firmar" },
             { picture: "phone", en: "Send the card", es: "Envía la tarjeta" },
+          ],
+        },
+      }
+    : {}),
+  // The three group gifts of December 2026, only while they are in the gallery (src/templates/held.ts).
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": {
+          line: { en: "They pull out the rolled notes, one from each of you.", es: "Sacan las notas enrolladas una a una, una de cada persona." },
+          steps: [
+            { picture: "note", quote: "message", sample: { es: "La tarta va a llegar igual." }, en: "Write your letter", es: "Escribe tu carta" },
+            { picture: "note", quote: "contributions", en: "Ask everyone for notes", es: "Pide una nota a todos" },
+            { picture: "phone", en: "Send the jar", es: "Envía el tarro" },
+          ],
+        },
+        "candle-each": {
+          line: { en: "They light a candle from each of you, then blow them out.", es: "Encienden una vela de cada persona y luego las soplan todas." },
+          steps: [
+            { picture: "note", quote: "message", sample: { en: "Happy birthday, old man.", es: "Feliz cumpleaños, abuelo." }, en: "Write your letter", es: "Escribe tu carta" },
+            { picture: "note", quote: "contributions", en: "Ask everyone for wishes", es: "Pide un deseo a todos" },
+            { picture: "phone", en: "Send the cake", es: "Envía la tarta" },
+          ],
+        },
+        "signed-book": {
+          line: { en: "They turn the pages and find one from each of you.", es: "Pasan las páginas y encuentran una de cada persona." },
+          steps: [
+            { picture: "note", quote: "message", sample: { en: "We found the old class lists.", es: "Gracias por todo." }, en: "Write your letter", es: "Escribe tu carta" },
+            { picture: "note", quote: "contributions", en: "Invite people to sign", es: "Invita a todos a firmar" },
+            { picture: "phone", en: "Send the book", es: "Envía el libro" },
           ],
         },
       }

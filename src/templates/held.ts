@@ -36,3 +36,21 @@ export function adventCalendarLive(ships: boolean, groupGiftsEnabled: string | u
 
 /** In the gallery, and in every list and table that reads this, exactly when both halves hold. */
 export const ADVENT_CALENDAR_LIVE: boolean = adventCalendarLive(ADVENT_CALENDAR_SHIPS, process.env.GROUP_GIFTS_ENABLED);
+
+/**
+ * The three group gifts of December 2026: The Wish Jar (./wish-jar), A Candle Each (./candle-each) and
+ * The Signed Book (./signed-book). Each needs at least three notes from other people, so each is sold
+ * only as the group product, exactly like the calendar above, and is held the same way: out of every
+ * list until both halves hold, and found by its slug under `next dev` only.
+ *
+ * Their own switch, apart from the calendar's: the owner decides each release by itself.
+ */
+// Owner, 7 Dec 2026, after the review films: "yes push live". The code's half is on; they show once
+// GROUP_GIFTS_ENABLED is set (docs/GROUP.md, Going live). The calendar above keeps its own switch and stays off.
+export const CELEBRATE_GIFTS_SHIP: boolean = true;
+
+/** In the gallery, and in every list and table that reads this, exactly when both halves hold. */
+export const CELEBRATE_GIFTS_LIVE: boolean = adventCalendarLive(CELEBRATE_GIFTS_SHIP, process.env.GROUP_GIFTS_ENABLED);
+
+/** Their slugs, in gallery order. */
+export const CELEBRATE_GIFT_SLUGS = ["wish-jar", "candle-each", "signed-book"] as const;

@@ -9,9 +9,16 @@ import type { TemplateModule } from "./types";
  * costs. The manifest helpers are re-exported here so older imports keep working.
  */
 export { TEMPLATE_MANIFESTS, TEMPLATE_SLUGS, getManifest, isTemplateSlug, listManifests } from "./manifests";
-import { ADVENT_CALENDAR_LIVE } from "./held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "./held";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
+/** The three group gifts of December 2026: in the list below once they are live, by slug under `next dev` until then (./held). */
+const celebrateLoaders: Record<string, () => Promise<{ template: TemplateModule<any> }>> = {
+  "wish-jar": () => import("./wish-jar"),
+  "candle-each": () => import("./candle-each"),
+  "signed-book": () => import("./signed-book"),
+};
+
 const loaders: Record<string, () => Promise<{ template: TemplateModule<any> }>> = {
   "the-letter": () => import("./the-letter"),
   constellations: () => import("./constellations"),
@@ -81,13 +88,16 @@ const loaders: Record<string, () => Promise<{ template: TemplateModule<any> }>> 
   "nice-list": () => import("./nice-list"),
   // held back until group cards are on sale: see ./held
   ...(ADVENT_CALENDAR_LIVE ? { "advent-calendar": () => import("./advent-calendar") } : {}),
+  ...(CELEBRATE_GIFTS_LIVE ? celebrateLoaders : {}),
 };
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
 /** Development only, and in no list: the reference template for group cards, and the Advent Calendar while it is held back (see DEV_MANIFESTS in ./manifests). */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const devLoaders: Record<string, () => Promise<{ template: TemplateModule<any> }>> =
-  process.env.NODE_ENV === "development" ? { "group-reference": () => import("./_group-reference"), ...(ADVENT_CALENDAR_LIVE ? {} : { "advent-calendar": () => import("./advent-calendar") }) } : {};
+  process.env.NODE_ENV === "development"
+    ? { "group-reference": () => import("./_group-reference"), ...(ADVENT_CALENDAR_LIVE ? {} : { "advent-calendar": () => import("./advent-calendar") }), ...(CELEBRATE_GIFTS_LIVE ? {} : celebrateLoaders) }
+    : {};
 
 /** Every slug with a loader; tests/unit/templates.test.ts checks it against ./manifests. */
 export const LOADER_SLUGS = Object.keys(loaders);

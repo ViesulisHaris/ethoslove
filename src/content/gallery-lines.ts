@@ -1,5 +1,5 @@
 import type { GiftLocale } from "@/lib/gift/schema";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 
 /**
  * The one line under a gift's name on its card in the gallery (components/templates/gallery-card.tsx).
@@ -54,6 +54,14 @@ export const GALLERY_LINES: Record<string, Record<GiftLocale, string>> = {
   "heart-popup": { en: "Open the card and a heart pops up.", es: "Abren la tarjeta y sale un corazón." },
   // Only while it is in the gallery (src/templates/held.ts).
   ...(ADVENT_CALENDAR_LIVE ? { "advent-calendar": { en: "Behind each door, a note or a sweet.", es: "Tras cada puerta, una nota o un dulce." } } : {}),
+  // The three group gifts of December 2026, only while they are in the gallery (src/templates/held.ts).
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": { en: "Pull a note out and it unrolls.", es: "Sacan una nota y se desenrolla." },
+        "candle-each": { en: "A candle from each person, a wish in each.", es: "Una vela de cada persona, con su deseo." },
+        "signed-book": { en: "A page from each person, turned by hand.", es: "Una página de cada persona, pasada a mano." },
+      }
+    : {}),
   "the-letter": { en: "A wax-sealed envelope, opened by hand.", es: "Un sobre lacrado que se abre a mano." },
   "birthday-cinema": { en: "Curtains, candles, confetti.", es: "Telón, velas, confeti." },
   scrapbook: { en: "Polaroids, washi tape, a torn note.", es: "Polaroids, cinta washi, una nota rasgada." },

@@ -121,6 +121,7 @@ describe("publishing, as before", () => {
         "rpc set_gift_password",
         "update gifts",
         "select gifts",
+        "select reminders",
       ]
     `);
     expect(stored()).toMatchObject({ status: "live", is_premium: false, watermark: true, unlock_at: null, locale: "en", published_at: new Date(NOW).toISOString() });
@@ -175,6 +176,7 @@ describe("publishing, as before", () => {
         "rpc set_gift_password",
         "update gifts",
         "select gifts",
+        "select reminders",
       ]
     `);
     expect(stored()).toMatchObject({ status: "live", is_premium: true, watermark: false });
@@ -215,6 +217,7 @@ describe("publishing, as before", () => {
         "rpc set_gift_password",
         "update gifts",
         "select gifts",
+        "select reminders",
       ]
     `);
   });

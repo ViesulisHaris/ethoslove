@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 
 /**
  * A gift's page in that gift's own colours (the owner, 21 Nov 2026: "each gift has a similar thing
@@ -149,6 +149,15 @@ export const TEMPLATE_PAGE_THEMES: Record<string, PageTheme> = {
   // The Advent Calendar, only while it is in the gallery (src/templates/held.ts): the house's evergreen as a pale
   // sage, its red taken down to a deep one, the mantel's brass for the step badges.
   ...(ADVENT_CALENDAR_LIVE ? { "advent-calendar": { ground: "#e6ede3", raised: "#f1f5ee", band: "#d4e0d0", ink: "#1f2c24", body: "#4d5d52", accent: "#96242a", badge: "#d2b67c", footer: "#14261d", footerText: "#bfd0c4", flowers: "ivory" as const } } : {}),
+  // The three group gifts of December 2026, only while they are in the gallery: the jar's honey and brass, the
+  // cake's caramel and candlelight, the book's parchment and oxblood ribbon.
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": { ground: "#f2ebdf", raised: "#f8f3ea", band: "#e5d8c2", ink: "#2b2218", body: "#5e5343", accent: "#8a5a17", badge: "#dcb872", footer: "#1f1810", footerText: "#d3c7b3", flowers: "ivory" as const },
+        "candle-each": { ground: "#f4e6dd", raised: "#faf1ea", band: "#ebd3c4", ink: "#2e1c14", body: "#644c40", accent: "#a04e1a", badge: "#efc27e", footer: "#20140e", footerText: "#e0cdbf", flowers: "blush" as const },
+        "signed-book": { ground: "#ece8dc", raised: "#f5f2e9", band: "#dcd5c2", ink: "#262018", body: "#585042", accent: "#7c2f24", badge: "#d6b77a", footer: "#1a140f", footerText: "#cfc5b3", flowers: "wine" as const },
+      }
+    : {}),
   arcade: { ground: "#ebe2f2", raised: "#f4eef8", band: "#dacbe7", ink: "#2c2140", body: "#5b4f70", accent: "#9c3058", badge: "#c3aede", footer: "#241a38", footerText: "#cdc3df", flowers: "moonlight" },
 };
 

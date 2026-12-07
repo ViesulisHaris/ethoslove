@@ -3,7 +3,7 @@ import type { GiftLocale } from "@/lib/gift/schema";
 import { FINDER_PARTNERS, FINDER_RECIPIENTS, rankGifts, shortReason, type FinderFeel, type FinderGift, type FinderReasons, type FinderRecipient, type FinderStep } from "@/lib/gift/finder";
 import { sendsFree } from "@/lib/gift/free-tier";
 import { templateProduct, type TemplateProduct } from "@/lib/pricing/products";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 import { TEMPLATE_MANIFESTS } from "@/templates/manifests";
 import { RECIPIENTS, RECIPIENT_GUIDES, type Recipient } from "./recipients";
 import { templateFilmStart } from "./template-film-starts";
@@ -1169,6 +1169,60 @@ export const FINDER_FITS: Record<string, FinderFit> = {
         } satisfies FinderFit,
       }
     : {}),
+  // The three group gifts of December 2026, only while they are in the gallery (src/templates/held.ts).
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": {
+          for: EVERYONE,
+          feels: ["sentimental"],
+          // It cannot go out without notes from three people or more, and nobody is asked about that: never the first pick.
+          conditional: true,
+          why: {
+            base: {
+              en: "With three people or more to sign it, each note is a small roll in a glass jar. They pull one out and it unrolls, up to twenty-five of them.",
+              es: "Con tres personas o más que la firmen, cada nota es un rollito en un tarro de cristal. Quien lo recibe saca uno y se desenrolla, hasta veinticinco.",
+            },
+            sentimental: {
+              en: "With the people who love them signing too, the notes come out one at a time by candlelight, each with its writer's name and a photo if they added one. Your letter waits beside the jar.",
+              es: "Con la firma de toda su gente, las notas salen una a una a la luz de una vela, cada una con el nombre de quien la escribió y su foto si la añadió. Tu carta espera junto al tarro.",
+            },
+          },
+        } satisfies FinderFit,
+        "candle-each": {
+          for: EVERYONE,
+          feels: ["sentimental"],
+          only: BIRTHDAY,
+          // It cannot go out without notes from three people or more, and nobody is asked about that: never the first pick.
+          conditional: true,
+          why: {
+            base: {
+              en: "With three people or more to sign it, each wish is a candle on a birthday cake. They light them one by one and blow them all out.",
+              es: "Con tres personas o más que la firmen, cada deseo es una vela en una tarta de cumpleaños. Quien cumple años las enciende una a una y las sopla todas.",
+            },
+            sentimental: {
+              en: "With the people who love them signing too, every candle they light brings up one person's wish with their name. The cake glows more with each, and your letter follows.",
+              es: "Con la firma de toda su gente, cada vela que enciende trae el deseo de una persona con su nombre. La tarta brilla más con cada una, y después llega tu carta.",
+            },
+          },
+        } satisfies FinderFit,
+        "signed-book": {
+          for: EVERYONE,
+          feels: ["sentimental"],
+          // It cannot go out without notes from three people or more, and nobody is asked about that: never the first pick.
+          conditional: true,
+          why: {
+            base: {
+              en: "With three people or more to sign it, each person has a page of a book, with a taped photo and a note in handwriting. They turn the pages by hand.",
+              es: "Con tres personas o más que la firmen, cada persona tiene una página de un libro, con una foto pegada y una nota escrita a mano. Las páginas se pasan con la mano.",
+            },
+            sentimental: {
+              en: "With the people who love them signing too, they turn a page for each one by candlelight: a photo, a note, a name at the foot. Your letter comes after the last page.",
+              es: "Con la firma de toda su gente, pasa una página por cada persona a la luz de una vela: una foto, una nota, un nombre al pie. Tu carta llega tras la última página.",
+            },
+          },
+        } satisfies FinderFit,
+      }
+    : {}),
 };
 
 
@@ -1353,6 +1407,22 @@ export const FINDER_SHORT: Record<string, Partial<Record<FinderRecipient | Finde
         "advent-calendar": {
           base: { en: "With three people or more to sign it, each note waits behind a door.", es: "Con tres personas o más que la firmen, cada nota espera tras una puerta." },
           sentimental: { en: "Each note arrives in a sealed envelope with its writer's name.", es: "Cada nota llega en un sobre cerrado con el nombre de quien la escribió." },
+        },
+      }
+    : {}),
+  ...(CELEBRATE_GIFTS_LIVE
+    ? {
+        "wish-jar": {
+          base: { en: "With three people or more to sign it, each note waits in a jar.", es: "Con tres personas o más que la firmen, cada nota va enrollada al tarro." },
+          sentimental: { en: "The notes come out one at a time, each with its writer's name.", es: "Las notas salen una a una, con el nombre de quien las escribió." },
+        },
+        "candle-each": {
+          base: { en: "With three people or more to sign it, each wish lights a candle.", es: "Con tres personas o más que la firmen, cada deseo enciende una vela." },
+          sentimental: { en: "Every candle they light brings up one person's wish.", es: "Cada vela que enciende trae el deseo de una persona." },
+        },
+        "signed-book": {
+          base: { en: "With three people or more to sign it, each person gets a page.", es: "Con tres personas o más que la firmen, cada persona tiene su página." },
+          sentimental: { en: "A page for each person: a photo, a note, a name at the foot.", es: "Una página por persona: una foto, una nota, un nombre al pie." },
         },
       }
     : {}),

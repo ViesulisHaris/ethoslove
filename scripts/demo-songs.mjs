@@ -19,6 +19,7 @@ const PICKS = {
   "birthday-cinema": ["Birthday", "Katy Perry"],
   bloom: ["Just the Way You Are", "Bruno Mars"],
   bouquet: ["Lover", "Taylor Swift"],
+  "candle-each": ["Happy Birthday", "Stevie Wonder"],
   "cap-toss": ["Unwritten", "Natasha Bedingfield"],
   cauldron: ["Superstition", "Stevie Wonder"],
   constellations: ["Yellow", "Coldplay"],
@@ -63,6 +64,7 @@ const PICKS = {
   scrapbook: ["Memories", "Maroon 5"],
   "scratch-card": ["Marry You", "Bruno Mars"],
   seance: ["Somebody's Watching Me", "Rockwell"],
+  "signed-book": ["Lean on Me", "Bill Withers"],
   sketchbook: ["Sunflower", "Post Malone"],
   "snow-globe": ["Let It Snow! Let It Snow! Let It Snow!", "Dean Martin"],
   "spooky-season": ["Monster Mash", "Bobby"],
@@ -75,6 +77,7 @@ const PICKS = {
   "trick-or-treat": ["Spooky, Scary Skeletons", "Andrew Gold"],
   unwrapped: ["Underneath the Tree", "Kelly Clarkson"],
   vinyl: ["Fly Me to the Moon", "Frank Sinatra"],
+  "wish-jar": ["In My Life", "The Beatles"],
   wishbone: ["What a Wonderful World", "Louis Armstrong"],
   xoxo: ["Kiss Me", "Sixpence None the Richer"],
 };

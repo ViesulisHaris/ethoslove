@@ -3,7 +3,7 @@ import { ECARD_PAGES } from "@/content/ecards";
 import { LEGAL_UPDATED, PRIVACY_UPDATED } from "@/content/legal";
 import { PRESS_PATH } from "@/content/press";
 import { PT_LETTER_PATH, PT_LETTER_UPDATED } from "@/content/pt-letter";
-import { ADVENT_CALENDAR_LIVE } from "@/templates/held";
+import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
 import { pressUpdated } from "@/lib/press/shown";
 import { WRITTEN_CITY_KIND_PAIRS } from "@/lib/cities/kind-copy";
 
@@ -153,6 +153,9 @@ export const PAGE_UPDATED: Readonly<Record<string, string>> = {
   // template page may be dated apart from GUIDES_LIVE (tests/unit/crawl.test.ts). If it is switched on
   // in a later deploy, give it that day here and add it to that test's list of pages with their own date.
   ...(ADVENT_CALENDAR_LIVE ? { "/templates/advent-calendar": GUIDES_LIVE } : {}),
+  // The three group gifts of December 2026 (held.ts, CELEBRATE_GIFTS_LIVE). The same rule as the calendar's: no template
+  // page may be dated apart from GUIDES_LIVE (tests/unit/crawl.test.ts).
+  ...(CELEBRATE_GIFTS_LIVE ? { "/templates/wish-jar": GUIDES_LIVE, "/templates/candle-each": GUIDES_LIVE, "/templates/signed-book": GUIDES_LIVE } : {}),
   // Every occasion's page draws the gallery's cards and its row of occasions, so all of them changed
   // with it. (Seven had a later date of their own than the rest, 9 to 13 Nov; the gallery's is later still.)
   // Since the growth build's gifts2 area (GIFTS2_DAY) every occasion shows four gifts and folds the rest, the
