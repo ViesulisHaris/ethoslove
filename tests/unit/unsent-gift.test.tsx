@@ -240,13 +240,20 @@ describe("the links", () => {
     const until = Math.floor(NOW / 1000) + LATER_LINK_SECONDS;
     const token = await sealLater({ email: " Ana.Ruiz@Example.org ", slug: "bouquet", until }, SECRET);
     // The address can't be read off the link.
-    expect(token).not.toContain("ana");
-    expect(Buffer.from(token, "base64url").toString("latin1")).not.toContain("example.org");
+    // The whole name, not three letters of it: a sealed link is random letters, and about one in 2,600 has "ana" in it by chance.
+    expect(token.toLowerCase()).not.toContain("ana.ruiz");
+    const bytes = Buffer.from(token, "base64url").toString("latin1").toLowerCase();
+    expect(bytes).not.toContain("ana.ruiz");
+    expect(bytes).not.toContain("example.org");
     expect(await openLater(token, SECRET)).toEqual({ email: "ana.ruiz@example.org", slug: "bouquet", until });
     // Two links for the same address differ: nothing about it can be told by comparing them.
     expect(await sealLater({ email: "ana.ruiz@example.org", slug: "bouquet", until }, SECRET)).not.toBe(token);
     expect(await openLater(token, "another-secret")).toBeNull();
-    const flipped = token.slice(0, -2) + (token.endsWith("A") ? "B" : "A") + token.slice(-1);
+    // One character changed, and really changed: the test asked what the link's last character was and then replaced the
+    // one before it, so about one link in 64 came back as it was and opened (a failure by chance, seen 7 Dec 2026).
+    const at = token.length - 2;
+    const flipped = token.slice(0, at) + (token[at] === "A" ? "B" : "A") + token.slice(at + 1);
+    expect(flipped).not.toBe(token);
     expect(await openLater(flipped, SECRET)).toBeNull();
     expect(await openLater("", SECRET)).toBeNull();
     expect(await openLater(null, SECRET)).toBeNull();
