@@ -1,0 +1,66 @@
+{
+  "slug": "funny-valentines-ecards",
+  "date": "2026-12-07",
+  "rounds": [
+    {
+      "fact": 7,
+      "searcher": 7,
+      "reader": 7,
+      "fixes": [
+        "Fortune Cookie: the cookies open in any order the person taps, so not 'in your order'; one cookie holds the message and the plate says the last one is the real one",
+        "Front Page: the paper lies folded on a wooden table by a coffee cup and opens on a tap (Template.tsx); the manifest's 'doormat with a thud' is out of date",
+        "Description: the cats rule on the case (guilty is only the default verdict)",
+        "Arcade: a caption only if written; needs at least one photo",
+        "Sections: every card keeps a place for the message, not 'ends on' it (Front Page puts it in the middle)",
+        "Title says the joke is theirs; description says your jokes, your photos; free answer opens on 'you can build and watch it first'",
+        "Long distance added; the borrowed lines can be changed",
+        "Schedule section replaced by a QR-code section (the schedule stays in the FAQ); send answer rewritten away from the valentines page's wording",
+        "Spanish: question within 48 characters, no gendered 'colorado' or 'acusado', 'alguien que te gusta' for 'crush', the headline keeps a loser",
+        "English: 'booked us a lane', not 'booked the bowling'; the fortune line has a number and a twist; sticker advice matches its line"
+      ]
+    },
+    {
+      "fact": 8,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "Hero: keeps a place for words that are not a joke (Front Page puts the message mid-paper, not last)",
+        "Front Page: the message runs as the lead story; the two columns only appear on wide screens (sm:), not on a phone",
+        "Free answer opens on what the six are, not on 'Not these six'; the lead's free line no longer points at a joke the reader has not met",
+        "Spanish title carries the hook (con tu chiste); Spanish description adds the photos",
+        "Two FAQs (the morning of the 14th, no app) rewritten away from the valentines page's words",
+        "Spanish: headline where the flat loses, fortune without the calque 'tu propia peli', no 'le acusa', a plainer last line in the first section; English 'all of them' for 'the lot'"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "The Council: the list after 'five cats' names all five, with the one in shades for the vibes (hearing.ts, Template.tsx titles)",
+        "Front Page: no comma splice and no repeated 'lead'",
+        "FAQ questions on the 14th (Spanish) and on needing an app (both languages) no longer the valentines page's words",
+        "Spanish section 2 keeps to tú (haz una videollamada), not vosotros"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Front Page: the list around the lead story split into its own sentence, 'you write' once (both languages)",
+        "Spanish: 'guardan un sitio para tu mensaje', not 'a'",
+        "Friend FAQ opens 'Yes, and only the words change', no longer the valentines page's 'The words are all yours'"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Not reached 10/10/10 within five rounds: held, not published. Applied in the draft only: the cats 'put them on trial' (not 'the case against them', which read as the cats' own case), the fortune-cookie photo rule said plainly, Spanish 'Al tocar una', Arcade's last line worded apart from the valentines page, Spanish 'por la mañana a su hora'"
+      ]
+    }
+  ],
+  "held": "2026-12-07: 10/10/9 after five rounds; the draft is docs/ecards/drafts/funny-valentines-ecards.md"
+}

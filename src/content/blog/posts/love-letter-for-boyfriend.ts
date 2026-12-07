@@ -164,7 +164,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Write it a week before, so there's time for a second draft, and keep it under 150 words like the others. If a card is all you have room for, keep only the scene and what's next. If you're apart on the fourteenth, use the long-distance letter above and make what's next the first evening you'll spend together. For an opening line in someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) say who really said each one, and the [Valentine's Day page](/occasions/valentines) has gift ideas for the day itself.",
+          text: "Write it a week before, so there's time for a second draft, and keep it under 150 words like the others. If a card is all you have room for, keep only the scene and what's next. If you're apart on the fourteenth, use the long-distance letter above and make what's next the first evening you'll spend together. For more letters written for the 14th, by stage, see our [Valentine's letter to your boyfriend](/blog/valentines-letter-to-boyfriend). For an opening line in someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) say who really said each one, and the [Valentine's Day page](/occasions/valentines) has gift ideas for the day itself.",
         },
         { type: "h2", text: "Short love letter messages for him" },
         {
@@ -428,7 +428,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Escríbela una semana antes, para que haya tiempo de un segundo borrador, y que no pase de 150 palabras, como las demás. Si solo tienes una tarjeta, quédate con la escena y lo que viene. Si el catorce estáis lejos, usa la carta a distancia de arriba y haz que lo que viene sea la primera noche que paséis juntos. Si quieres abrir con palabras de otra persona, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién dijo de verdad cada una, y la [página de San Valentín](/occasions/valentines) tiene ideas de regalo para el día.",
+          text: "Escríbela una semana antes, para que haya tiempo de un segundo borrador, y que no pase de 150 palabras, como las demás. Si solo tienes una tarjeta, quédate con la escena y lo que viene. Si el catorce estáis lejos, usa la carta a distancia de arriba y haz que lo que viene sea la primera noche que paséis juntos. Para más cartas pensadas para el 14, según la etapa, mira nuestra [carta de San Valentín para tu novio](/blog/valentines-letter-to-boyfriend). Si quieres abrir con palabras de otra persona, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién dijo de verdad cada una, y la [página de San Valentín](/occasions/valentines) tiene ideas de regalo para el día.",
         },
         { type: "h2", text: "Mensajes de amor cortos para él" },
         {

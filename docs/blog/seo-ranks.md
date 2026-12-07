@@ -4,6 +4,45 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-07
+
+The Monday check: Google's mobile top 30 for 384 phrases (197 US, 51 UK for the product phrases, 136
+Spain), built as before plus every post since. $2.30. Matched on the `breadcrumb` (tryethos.io) or a title
+ending "- Ethos"; three phrases came back with no organic results.
+
+**Top 10: 3 of 384. Top 30: 7 of 384** (3 Dec: 3 and 15 of 351).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| alternativas a gifft.me | Spain | 1 | /es/blog/gifft-me-alternatives | – |
+| preguntas picantes para mi novio | Spain | 2 | /es/blog/flirty-questions-to-ask-your-boyfriend | 720 |
+| crear ramo de flores online | Spain | 9 | /es/templates/bouquet | 10 |
+| what to get a girlfriend who has everything | US | 14 | /blog/what-to-get-a-girlfriend-who-has-everything | 320 |
+| scratch card maker | US | 15 | /templates/scratch-card | 110 |
+| regalo digital | Spain | 18 | /es/digital-cards (title "Buscador de regalos") | 140 |
+| regalos virtuales | Spain | 22 | /es/gifts/last-minute | 590 |
+
+**What moved since 3 Dec:** new on page one: "preguntas picantes para mi novio" at 2 (720 a month) and "crear
+ramo de flores online" at 9; "alternativas a gifft.me" up to 1. New in the top 30: "what to get a girlfriend
+who has everything" at 14. "scratch card maker" 12 to 15, "regalo digital" 14 to 18, "regalos virtuales" 26 to
+22 (now shown with the last-minute page). Out of the top 30: "frases para galletas de la fortuna" (9), "carta
+de aniversario para mi novio" (10), "scratch card ideas" US (16), "ideas para pedir matrimonio en navidad"
+(13), "regalo virtual" (14), the last-minute Christmas post (16), "ramo de flores virtual" (17), "digital
+scratch card" UK (19), "flores virtuales para mi novia" (20), "christmas letter to mom" (26). Half the list
+moved in four days, so these near-the-edge places still swing between checks; Search Console's 28-day
+averages below are the steadier measure. (Page for each new hit inferred from its title: the results page
+hides the address.)
+
+`ranked_keywords` (US) still sees 52 keywords: "examples of words of affirmation" (6,600) at 22 for
+/blog/words-of-affirmation, the love-language-test phrases at 71 to 94, "words of affirmation" (49,500) at 78.
+
+**Search Console (28 days to 5 Dec, brand left out)**: 15,760 impressions, 178 clicks (10,968 and 140 to 1
+Dec). Blog pages: /es/blog/gifft-me-alternatives 4,499 at 4.4 (41 clicks); /blog/monthiversary-ideas 1,340 at
+9.9 (2 clicks); /blog/deep-questions-to-ask-your-boyfriend 443 at 21.5; /blog/the-5-love-languages 381 at
+70.7; /blog/birthday-letter-to-best-friend 331 at 15.9 ("birthday letter for friend" 58 at 9.5, "birthday
+letter for best friend" 35 at 14.0), no clicks; /es/blog/fortune-cookie-messages 305 at 7.2 (11 clicks);
+/blog/sentimental-gifts-for-girlfriend 182 at 11.5.
+
 ## 2026-12-03
 
 The Thursday check: Google's mobile top 30 for 351 phrases (192 US, 41 UK for the product phrases, 118

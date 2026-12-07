@@ -1,0 +1,145 @@
+{
+  "slug": "long-distance-valentines-day-ideas",
+  "keyword": "long distance valentines day ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A plan for the day apart rather than a padded list: the three-part lead, a checked New York/Lisbon timetable and the Los Angeles/Sydney overlap, and plain lines to send, which no top result gives. Polish: make the countdown in the first sample line agree with the 3 April flight in the last."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "A claim about Ethos that the code doesn't support: the bullet 'Play a game made for two phones' (ES 'Jugad a algo hecho para dos móviles') names the question cards as one of them. In src/lib/games/catalogue.ts the deck has phones: \"one\", and messages/en.json games.deck.blurb says 'Pass the phone, read it out, both answer'. The linked long-distance-relationship-games post also lists only three two-phone games, and the deck isn't one of them."
+          ],
+          "summary": "The question cards are a one-phone game, not two; quote the Gottman page verbatim (\"it's not wrong\"); the four-hour gap lasts exactly two weeks (14 to 28 March 2027); 'until the door goes' is British; the Spanish title 'para un día lejos' reads as a calque."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Beats the 15-to-40-item listicles with a plan, a time-zone schedule and sample lines, but leaves the People-also-ask question 'What do most couples do on Valentine's Day?' / 'What do couples do on 14 February?' unanswered: add it to the FAQ."
+        }
+      ],
+      "applied": [
+        "Games bullet rewritten in both languages: How well do you know me? plays from two phones and scores guesses; the question cards have a long-distance deck, read out by one of you.",
+        "Gottman quote made verbatim (\"it's not wrong\"), Spanish to match with 'corta'.",
+        "'a few weeks' -> 'two weeks' for the four-hour gap, both languages.",
+        "'until the door goes' -> 'until the doorbell rings'.",
+        "Spanish title -> 'Ideas de San Valentín a distancia si no podéis veros' (the suggested 'para un día separados' doesn't agree in Spanish).",
+        "FAQ added in both languages: 'What do most couples do on Valentine's Day?' (without the suggested 'takeaway', a UK-only word).",
+        "Polish taken: first sample line now says forty-eight days, matching the 3 April flight; Spanish 'cafetera' -> 'frutero' to match the English."
+      ],
+      "rejected": [
+        "Search polish (a pamper-night item) and editor polish ('menciona', '19 hours old') left out: not needed and they add new text for the next panel to clear."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one changes checked. The plan for the day, the two-time-zone timetable and the lines to send make it the page to send a friend instead of the 15-to-40-item lists; only optional polish on one phrase."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fixes all made correctly. One new fix: the added FAQ answer says 'most' couples do each thing, which nothing supports; say 'the usual Valentine's Day' instead, in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question is now answered, and no top result covers time zones, a schedule for the day or lines to borrow; the post gives a plan where they give generic lists."
+        }
+      ],
+      "applied": [
+        "FAQ 'What do most couples do on Valentine's Day?' answer reworded to 'The usual Valentine's Day is dinner out or a meal cooked at home, a card, and flowers or a small gift' (ES 'Lo habitual es una cena fuera o en casa, una tarjeta, y flores o algún detalle'), with no claim about numbers.",
+        "Polish taken to head off a fix: 'the oldest known Valentine letter in English', matching the source's wording, both languages; Spanish tip now says 'para que tu pareja esté en casa', since 'esté' could refer to the friend."
+      ],
+      "rejected": [
+        "Polish left out: 'no va desencaminada' and 'menciona' (the current Spanish reads naturally, as the editor says); reader's 'first thing they get'; search's shorter description (152 characters, within the limit) and a pamper-night item."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-two changes checked. A plan for the day apart with a checked timetable for two time zones and plain lines to send, where the top results give generic lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, the scheduling code, the games, zoneinfo and the two sources, and the Spanish reads as written in Spain; no fixes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People-also-ask question, and its time-zone timetable, schedule and sample lines are things no top result has."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Editor: 'bids for connection' (ES 'intentos de conexión') to match the Gottman wording; 'no va desencaminada'; 'menciona'.",
+        "Reader: say scheduling comes with the paid templates.",
+        "Search: a pamper-night item; a shorter description; trim the Peverley paragraph."
+      ]
+    }
+  ]
+}
