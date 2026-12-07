@@ -129,7 +129,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Love coupons.** A promise under each foil: \"Breakfast in bed, the Sunday of your choice\", \"I do the dishes all week\", \"You pick the film and I don't complain.\"",
+            "**Love coupons.** A promise under each foil: \"Breakfast in bed, the Sunday of your choice\", \"I do the dishes all week\", \"You pick the film and I don't complain.\" More in our [love coupon ideas](/blog/love-coupons).",
             "**Reasons I love you.** One reason per card, so they scratch them one at a time. Borrow from these [reasons why I love you](/blog/reasons-why-i-love-you).",
             "**Money or a gift card.** The amount, or the shop's name, under the foil. The number is the surprise.",
             "**A note in a child's lunchbox.** \"Pizza for dinner tonight\" or \"Swimming after school.\"",
@@ -319,7 +319,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Vales de amor.** Una promesa debajo de cada metalizado: «Desayuno en la cama, el domingo que tú elijas», «Friego yo toda la semana», «Eliges tú la peli y no me quejo».",
+            "**Vales de amor.** Una promesa debajo de cada metalizado: «Desayuno en la cama, el domingo que tú elijas», «Friego yo toda la semana», «Eliges tú la peli y no me quejo». Tienes más en nuestras [ideas de vales de amor](/blog/love-coupons).",
             "**Razones por las que te quiero.** Una razón por tarjeta, para que las rasque de una en una. Coge alguna de estas [razones por las que te quiero](/blog/reasons-why-i-love-you).",
             "**Dinero o una tarjeta regalo.** La cantidad, o el nombre de la tienda, bajo el metalizado. La cifra es la sorpresa.",
             "**Una nota en la fiambrera de un niño.** «Hoy cenamos pizza» o «Después del cole, piscina».",

@@ -1,20 +1,5 @@
 [
  {
-  "slug": "love-coupons",
-  "keyword": "love coupons",
-  "keyword_es": "vales de amor",
-  "occasion": "valentines",
-  "templates": [
-   "scratch-card",
-   "fortune-cookie",
-   "the-letter"
-  ],
-  "angle": "Love coupon ideas they will actually redeem (by budget, for long distance, funny ones), how to word the fine print so it's a promise and not a joke, and how to hide each one under a scratch card so every coupon is a reveal. 1,300 searches a month, 4,400 in February.",
-  "volume": 1300,
-  "difficulty": 7,
-  "volume_es": 50
- },
- {
   "slug": "long-distance-valentines-day-ideas",
   "keyword": "long distance valentines day ideas",
   "keyword_es": "ideas de san valentín a distancia",
