@@ -209,7 +209,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO and Coquette are [premium templates](/pricing). If you're writing for [Valentine's Day](/occasions/valentines), start a week ahead: the letter will be better for a second draft. If you'd like to open with someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) give the real source of each one; put the quote at the top, never in the middle.",
+          text: "XOXO and Coquette are [premium templates](/pricing). If you're writing for [Valentine's Day](/occasions/valentines), start a week ahead: the letter will be better for a second draft. Writing to a boyfriend for the 14th? Our [Valentine's letter to your boyfriend](/blog/valentines-letter-to-boyfriend) has prompts for each stage and four letters to borrow from. If you'd like to open with someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) give the real source of each one; put the quote at the top, never in the middle.",
         },
       ],
       faq: [
@@ -441,7 +441,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO y Coquette son [plantillas premium](/pricing). Si escribes para [San Valentín](/occasions/valentines), empieza una semana antes: la carta saldrá mejor con un segundo borrador. Si quieres abrir con palabras de otro, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás de quién es de verdad cada una; pon la frase arriba, nunca en medio.",
+          text: "XOXO y Coquette son [plantillas premium](/pricing). Si escribes para [San Valentín](/occasions/valentines), empieza una semana antes: la carta saldrá mejor con un segundo borrador. ¿Le escribes a tu novio para el 14? Nuestra [carta de San Valentín para tu novio](/blog/valentines-letter-to-boyfriend) tiene ideas para cada etapa y cuatro cartas de ejemplo. Si quieres abrir con palabras de otro, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás de quién es de verdad cada una; pon la frase arriba, nunca en medio.",
         },
       ],
       faq: [

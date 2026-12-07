@@ -172,7 +172,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Turn the jobs into a gift" },
         {
           type: "p",
-          text: "Acts of service are hard to wrap, which is why birthdays and anniversaries can feel awkward for this person. The answer is to give the promise, specifically, with a date on it. A homemade IOU book works. So does a [digital gift](/gifts) they open on their phone, where each job is revealed one at a time.",
+          text: "Acts of service are hard to wrap, which is why birthdays and anniversaries can feel awkward for this person. The answer is to give the promise, specifically, with a date on it. A homemade IOU book works. So does a [digital gift](/gifts) they open on their phone, where each job is revealed one at a time. For promises worth putting in that book, see our [love coupon ideas](/blog/love-coupons).",
         },
         {
           type: "template",
@@ -373,7 +373,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Convierte las tareas en un regalo" },
         {
           type: "p",
-          text: "Los actos de servicio son difíciles de envolver, y por eso los cumpleaños y los aniversarios pueden resultar raros con esta persona. La solución es regalar la promesa, en concreto y con fecha. Sirve un talonario de vales hecho a mano. También un [regalo digital](/gifts) que abra en el móvil, donde cada tarea se descubre de una en una.",
+          text: "Los actos de servicio son difíciles de envolver, y por eso los cumpleaños y los aniversarios pueden resultar raros con esta persona. La solución es regalar la promesa, en concreto y con fecha. Sirve un talonario de vales hecho a mano. También un [regalo digital](/gifts) que abra en el móvil, donde cada tarea se descubre de una en una. Para promesas que merezcan estar en ese talonario, mira nuestras [ideas de vales de amor](/blog/love-coupons).",
         },
         {
           type: "template",

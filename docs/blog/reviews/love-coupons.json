@@ -1,0 +1,146 @@
+{
+  "slug": "love-coupons",
+  "keyword": "love coupons",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Numbering '1 of 10' contradicted the eight coupons cut from one sheet; polish: how to get twelve, and swap UK-only words (bins, parcel)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The U of T source says 'four separate studies', not 'real gift exchanges'; the scratch card's final card comes after the twelve photo cards; Spanish fixes (ocho o doce, tu persona, dormida, the school run, 'vio que'); an ungrammatical 'afternoon of her plan'; UK-only words (bins, school run, lie-in, bulldog clip, takeaway)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "PAA 'Are coupon books still a thing?' unanswered; nothing for searchers who want to print rather than handwrite; put 'printed' in the how-to heading."
+        }
+      ],
+      "applied": [
+        "Numbering 1 of 8, plus how to make twelve (both languages)",
+        "FAQ 1 now answers 'still a thing' and 'a good idea' (kept to five questions, the playbook's maximum)",
+        "Print-instead paragraph after the steps, and the heading 'How to make a love coupon book, by hand or printed' (kept out of the first paragraph so it stays within 40-60 words)",
+        "Chan and Mogilner sentence: 'Across four separate studies', Mogilner of UCLA",
+        "Scratch card note: the big coupon is on a last card after the twelve",
+        "Spanish: entre ocho y doce, tu pareja, llevar a los niños al cole, mientras duermo, una investigación concluyó, una tarde por el centro, plus editor polish (de antelación, sobre mi almohada, queriendo ver, una captura, quien lo recibe, qué le hace quejarse)",
+        "US/UK-neutral words: recycling, school pickup, a morning to sleep in, sturdy clip, food delivered, the thing that needs sending back"
+      ],
+      "rejected": [
+        "Search polish to cut the Coca-Cola paragraph: kept, it is the post's second outside source and the editor asked to keep it",
+        "Editor polish 'end of March': both readers read 31 March correctly"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives the wording, the fine print and a dated way to redeem, ready to copy tonight, where the top results are bare lists of 'breakfast in bed, back rub', and it admits most of the best coupons are free."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly. One arithmetic slip in both languages: cutting a second sheet in half gives two pieces, not four. Polish: 'car service' reads as a hired car in the US; 'matrices' is the part that stays in the book."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of a bare list it teaches the voucher structure (limit, end date, redemption, fine print) with copy-ready wording, a build-it-tonight walkthrough and long-distance coupons cashed in remotely, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [
+        "'Cut half of a second sheet into four more' / 'Corta media hoja más en cuatro'",
+        "Editor polish: 'the mechanic'; 'Guarda los vales canjeados', and the English step to match ('Keep the used coupons', also reader polish)",
+        "Scratch card note: 'for the big coupon, with its own headline' in both languages, because 'coupon:' tripped the repository's Stripe guard test (tests/unit/stripe-shared-account.test.ts), which forbids that text in src/"
+      ],
+      "rejected": [
+        "Search polish to cut the Coca-Cola paragraph: kept as the second outside source",
+        "Reader polish on 'favourite' spelling: the site's posts use 'favourite' (80 to 1)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results (shop-bought printable pads and idea lists) because it gives exact coupon wording, fine print, end dates and a real way to make the book tonight, with a cited reason why coupons work."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Facts about Ethos only where the code bears them out, both outside sources cited accurately, and natural Spain Spanish that reads as the same post; round-2 fixes made correctly."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only result that teaches the wording (weak vs strong table, fine print, end dates, two full coupons) and answers every People-also-ask question, where the ranking pages are bare idea lists and printables."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Editor: a colon in the Spanish day-trip table cell",
+        "Reader: 'film (or show)'; cut the Coca-Cola paragraph",
+        "Search: a fill-in coupon skeleton line; 'for him and her' in the title"
+      ]
+    }
+  ]
+}

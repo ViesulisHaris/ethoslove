@@ -1,0 +1,142 @@
+{
+  "slug": "valentines-day-messages-for-him",
+  "keyword": "valentines day messages for him",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Ready-to-send lines for every stage, a send-time schedule for Sunday 14 Feb and a one-detail method that makes borrowed lines personal, with the gift pitch only after all of that. Polish: windscreen is UK-only."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to qualify the Howland quote's attribution, drop 'on Sunday' from a line sent on the Sunday itself, replace UK-only 'windscreen', stop repeating the Sunday takeaway in the timing section, and fix Spanish calques ('en lo de Marco', 'enfrentarlo como nosotros', 'fuiste lo único que lo fue', 'tiene que estar en tu lugar') and nested «» quotes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an FAQ answer to the PAA 'How do I wish Valentine's Day to my love?' and for the second boyfriend heading to say what separates it from the new-boyfriend one."
+        }
+      ],
+      "applied": [
+        "Removed 'on Sunday' from the new-boyfriend breakfast line (EN, ES).",
+        "'windscreen first' became 'car before his own'.",
+        "The timing section no longer repeats the Sunday takeaway (EN, ES).",
+        "Spanish: 'He reservado la mesa de la ventana en el Marco's', 'me alegro de que lo afrontemos juntos', 'lo único que fue suficiente fuiste tú', 'el mensaje ocupa tu lugar', inner quotes as “”.",
+        "FAQ 'How do I say Happy Valentine's Day in a unique way?' became 'How do I wish my love a happy Valentine's Day in a unique way?', answering both PAA questions (the test allows at most six questions).",
+        "Heading: 'Valentine's Day messages for your boyfriend of a year or more' / 'para tu novio, pasado el primer año'.",
+        "Polish taken: chínchale, hervidor, 'se lo pone fácil', 'pequeña animación', 'late in the morning' to match the table, 'as long as writing a card'."
+      ],
+      "rejected": [
+        "Howland attribution ('in her words' to 'as the book put it'): the Library of Congress post says 'Ms. Howland stated: \"It is frequently the case that a valentine is found to suit, but the verse or sentiment is not right.\"', so the quote is hers; the change would make it less accurate."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Confirmed the windscreen change; the lead answers at once, the one-detail table and send-time table make it usable tonight, and the product comes only after the free help."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Agreed with the Howland rejection and confirmed the round-1 fixes. Asked to make the long-distance line true for the time gap (eight hours ahead is still afternoon when he wakes), fix the Spanish calque 'desde ocho horas por delante', and fix the ungrammatical 'el hielo del parabrisas antes que al suyo'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes are in; the FAQ now covers every People-also-ask question across the three variants, and the method table, send-time table and Gottman tie-in give more than the undifferentiated 100-line lists that rank now."
+        }
+      ],
+      "applied": [
+        "Long-distance line now twelve hours ahead with 'most of Valentine's Day' (EN, ES reworded naturally).",
+        "ES: 'le quita el hielo a mi coche antes que al suyo'.",
+        "Polish taken: Howland's book named as the Valentine Verse Book for 1879 rather than dated to 1879; 'Nuestro segundo San Valentín'; 'Así me quieres a mí también'; ES lead 'mensajes graciosos y a distancia'."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines to send tonight sorted by stage, a one-detail method that makes them personal and a send-time table for Sunday 14 Feb, with the product only after the free help."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorted, specific lines with a method and a timed send plan for the real 2027 Sunday, every fact sourced (Howland via the Library of Congress, Gottman 86%/33%, the 1477 Paston letter), where the top results are undifferentiated 100-line lists."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines you can send tonight, sorted by relationship stage, plus a detail trick and a timetable for the day, where the ranking pages are unsorted lists of generic wishes; every People-also-ask question is answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: optional line for someone not yet a boyfriend",
+        "editor: 'a la que' for 'a quien'",
+        "search: a flirty line; concrete gift ideas in the gift FAQ"
+      ]
+    }
+  ]
+}

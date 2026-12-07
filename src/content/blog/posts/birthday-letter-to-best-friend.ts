@@ -3,14 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "birthday-letter-to-best-friend",
   published: "2026-11-28",
+  updated: "2026-12-07",
   occasion: "birthday",
   templates: ["the-letter", "scrapbook", "birthday-cinema"],
   content: {
     en: {
-      title: "Birthday letter to your best friend: how to write it",
-      description: "How to write a birthday letter to your best friend: a five-part shape, prompts to find what to say, five sample letters and when to give it.",
+      title: "Birthday letter for your best friend: 6 examples and tips",
+      description: "How to write a birthday letter for your best friend, or any close friend: a five-part shape, prompts, six sample letters to adapt and when to give it.",
       keyword: "birthday letter to best friend",
-      lead: "A birthday letter to your best friend works when it could only have been written to them: one memory told properly, one thing you've noticed about who they are now, one thing they did for you that you never thanked them for, and a plan for the year ahead. Below are prompts to find those, five sample letters to adapt, how long to make it and how to give it.",
+      lead: "A birthday letter for your best friend, or any friend you're close to, works when it could only have been written to them: one memory told properly, one thing you've noticed about who they are now, one thing they did for you that you never thanked them for, and a plan for the year ahead. Below are prompts to find those, six sample letters to adapt, how long to make it and how to give it.",
       takeaways: [
         "Write a story, not a list of qualities: where you were, what they did, what was said.",
         "Thank them for one specific day. That's usually the line that makes them cry.",
@@ -21,7 +22,7 @@ export const post: BlogPost = {
         { type: "h2", text: "How to write a birthday letter to your best friend" },
         {
           type: "p",
-          text: "Most birthday letters to a best friend say the same three things: you're amazing, I'm lucky, here's to many more. All true, and none of it is news to them. What they keep is the part that proves you were paying attention. Give the letter five parts, a short paragraph each:",
+          text: "Write it in five short parts, a paragraph each, every one specific enough that it couldn't be for anyone else. Most birthday letters say \"you're amazing, here's to many more\". True, and not news to them. What they keep is the proof you were paying attention:",
         },
         {
           type: "list",
@@ -41,7 +42,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Ten minutes of digging before you write" },
         {
           type: "p",
-          text: "The hard part isn't the writing. It's remembering the details, and your phone has most of them:",
+          text: "The hard part isn't the writing. It's remembering the details, and your phone holds most of them. Ten minutes of scrolling usually turns up the memory the letter is built on. Five places to look:",
         },
         {
           type: "list",
@@ -59,6 +60,10 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "How long a birthday letter to a best friend should be" },
         {
+          type: "p",
+          text: "About one page: 250 to 500 words for a letter, three to six sentences for a card. A letter that opens on their phone reads best at 100 to 300 words. Length matters less than detail: stop when the specifics run out, because the padding is the part they'll skim. By format:",
+        },
+        {
           type: "table",
           head: ["Format", "How long", "What goes in"],
           rows: [
@@ -75,7 +80,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Sample birthday letters for your best friend" },
         {
           type: "p",
-          text: "Five letters on the same bones. Change every detail to your own: a borrowed memory is worse than none.",
+          text: "Six letters built on the five parts above, from a friend of twenty-two years to a colleague who carried your sofa up four floors. Each is under 120 words, short enough to read in one go on a phone; for a full page, keep the same parts and tell the memory at length. Copy the shape, then change every detail to your own: a borrowed memory is worse than none.",
         },
         { type: "h3", text: "To a friend since childhood" },
         {
@@ -102,10 +107,28 @@ export const post: BlogPost = {
           type: "quote",
           text: "Thirty. At twenty you told me you'd have it all figured out by now. You don't, and neither do I, and I've decided that's the best part. In ten years you've moved four times, changed careers once, and stayed exactly the same with me. You were the first person at the hospital when Leo was born. You'll be the first person I call when anything happens for the next thirty. Happy birthday. Dinner on the 14th, just us, I've booked the table.",
         },
+        { type: "h3", text: "A short birthday letter for a friend who isn't your closest" },
+        {
+          type: "quote",
+          text: "Happy birthday, Dan. I still owe you for the Sunday you spent carrying my sofa up four floors and wouldn't take a beer for it. You're the person at work who makes Mondays bearable, and I don't think I've ever told you. Dinner's on me this month: pick the place.",
+        },
+        {
+          type: "p",
+          text: "That's the shape cut to card length: one specific day, one true thing about them, one plan. It works for a good friend, a colleague or a newer friend, where a page would feel like too much.",
+        },
+        { type: "h3", text: "A fill-in-the-blanks birthday letter for a friend" },
+        {
+          type: "p",
+          text: "Stuck tonight? Fill in the gaps in parentheses, then cut anything that isn't true:",
+        },
+        {
+          type: "quote",
+          text: "Happy birthday, (the name you really call them). I keep thinking about (one day or night, with one detail: where you were, what they said). You'd never say it, but lately you've (one thing you've noticed about who they are now), and I'm proud of you. I never thanked you properly for (the specific day they showed up for you), so: thank you. This year, (a plan with a date: where, when, who's booking). (The way you sign your texts to them.)",
+        },
         { type: "h2", text: "Openings and sign-offs to borrow" },
         {
           type: "p",
-          text: "If the first line is what stops you, start with one of these and keep going:",
+          text: "Start with one honest sentence about why you're writing, and the rest follows. If the first line is what stops you, borrow one of these and keep going:",
         },
         {
           type: "list",
@@ -123,7 +146,7 @@ export const post: BlogPost = {
         { type: "h2", text: "How to make it emotional without making it heavy" },
         {
           type: "p",
-          text: "The lines that make a best friend cry are rarely the big ones. They're the thank-yous for days they thought you'd forgotten. A few rules that keep it moving rather than heavy:",
+          text: "The lines that make a best friend cry are rarely the big ones. They're the thank-yous for days they thought you'd forgotten. Five rules that keep it moving rather than heavy:",
         },
         {
           type: "list",
@@ -140,6 +163,10 @@ export const post: BlogPost = {
           text: "Our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) goes further into finding the memory and cutting the clichés. The same rules hold for a friend.",
         },
         { type: "h2", text: "How and when to give a birthday letter" },
+        {
+          type: "p",
+          text: "Give it where they'll read it alone, on the morning of their birthday or in its first minute. Three ways that work:",
+        },
         {
           type: "list",
           items: [
@@ -174,6 +201,10 @@ export const post: BlogPost = {
           a: "Skip the generic wish and say one thing only you know: a memory, an inside joke, or a thank-you for a specific day. Send it at midnight in their time zone or hand it over at breakfast, then make a plan together with a date in it.",
         },
         {
+          q: "What should I write in a birthday letter for a friend?",
+          a: "At its shortest, a birthday letter is three things: one memory of the two of you, told with the details, one thing they did for you, and a plan for the year ahead with a date in it. For a friend you're less close to, keep it to card length: one day, one true thing, one plan.",
+        },
+        {
           q: "How does Gen Z wish a birthday?",
           a: "Often with a midnight text, a photo dump of old pictures posted to a story, or a voice note full of inside jokes, usually in lowercase and very casual. A real letter stands out more now because so few people send one: keep the tone casual and the details specific.",
         },
@@ -192,10 +223,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Carta de cumpleaños para mi mejor amiga: cómo escribirla",
-      description: "Cómo escribir una carta de cumpleaños para tu mejor amiga: cinco partes, preguntas para saber qué decir, cinco cartas de ejemplo y cuándo dársela.",
+      title: "Carta de cumpleaños para mi mejor amiga: 6 ejemplos",
+      description: "Cómo escribir una carta de cumpleaños para tu mejor amiga o una amiga cercana: cinco partes, preguntas para saber qué decir, seis cartas de ejemplo.",
       keyword: "carta de cumpleaños para mi mejor amiga",
-      lead: "Una carta de cumpleaños para tu mejor amiga funciona cuando solo podría ser para ella: un recuerdo bien contado, algo que has notado de quién es ahora, algo que hizo por ti y que nunca le agradeciste, y un plan para el año que empieza. Aquí tienes preguntas para encontrarlo, cinco cartas de ejemplo para adaptar, cuánto escribir y cómo dársela.",
+      lead: "Una carta de cumpleaños para tu mejor amiga, o para cualquier amiga cercana, funciona cuando solo podría ser para ella: un recuerdo bien contado, algo que has notado de quién es ahora, algo que hizo por ti y que nunca le agradeciste, y un plan para el año que empieza. Aquí tienes preguntas para encontrarlo, seis cartas de ejemplo para adaptar, cuánto escribir y cómo dársela.",
       takeaways: [
         "Cuenta una historia, no una lista de virtudes: dónde estabais, qué hizo, qué os dijisteis.",
         "Dale las gracias por un día concreto. Suele ser la frase que la hace llorar.",
@@ -206,7 +237,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo escribir una carta de cumpleaños para tu mejor amiga" },
         {
           type: "p",
-          text: "Casi todas las cartas de cumpleaños para una mejor amiga dicen lo mismo: eres increíble, qué suerte tengo, que cumplas muchos más. Todo es verdad, y nada es nuevo para ella. Lo que guarda es lo que demuestra que estabas atenta. Divide la carta en cinco partes, un párrafo corto cada una:",
+          text: "Escríbela en cinco partes cortas, un párrafo cada una, todas tan concretas que no podrían ser para nadie más. Casi todas las cartas dicen \"eres increíble, que cumplas muchos más\". Es verdad, y no es nuevo para ella. Lo que guarda es la prueba de que estabas atenta:",
         },
         {
           type: "list",
@@ -226,7 +257,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Diez minutos de búsqueda antes de escribir" },
         {
           type: "p",
-          text: "Lo difícil no es escribir. Es acordarse de los detalles, y casi todos están en tu móvil:",
+          text: "Lo difícil no es escribir. Es acordarse de los detalles, y casi todos están en tu móvil. Diez minutos de búsqueda suelen dar con el recuerdo sobre el que se construye la carta. Cinco sitios donde mirar:",
         },
         {
           type: "list",
@@ -244,6 +275,10 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Cuánto debe ocupar una carta de cumpleaños para tu mejor amiga" },
         {
+          type: "p",
+          text: "Más o menos una página: de 250 a 500 palabras si es una carta, de tres a seis frases si es una tarjeta. Una carta que se abre en el móvil se lee mejor si tiene entre 100 y 300 palabras. Importa más el detalle que la extensión: deja de escribir cuando se acaben los detalles concretos, porque el relleno es lo que se lee en diagonal. Según el formato:",
+        },
+        {
           type: "table",
           head: ["Formato", "Cuánto", "Qué lleva"],
           rows: [
@@ -260,7 +295,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Ejemplos de cartas de cumpleaños para tu mejor amiga" },
         {
           type: "p",
-          text: "Cinco cartas con el mismo esqueleto. Cambia cada detalle por uno tuyo: un recuerdo prestado es peor que ninguno.",
+          text: "Seis cartas con las cinco partes de arriba, desde una amiga de hace veintidós años hasta una compañera que te subió el sofá a un cuarto. Ninguna pasa de 120 palabras, así que se leen de un tirón en el móvil; para una página entera, mantén las mismas partes y cuenta el recuerdo con calma. Copia la estructura y cambia cada detalle por uno tuyo: un recuerdo prestado es peor que ninguno.",
         },
         { type: "h3", text: "Para una amiga de toda la vida" },
         {
@@ -287,10 +322,28 @@ export const post: BlogPost = {
           type: "quote",
           text: "Treinta. A los veinte me dijiste que a estas alturas lo tendrías todo resuelto. No es así, y yo tampoco, y he decidido que eso es lo mejor. En diez años te has mudado cuatro veces, has cambiado de profesión una vez y conmigo sigues siendo exactamente la misma. Fuiste la primera en llegar al hospital cuando nació Leo. Serás la primera a la que llame cuando pase cualquier cosa en los próximos treinta. Feliz cumpleaños. Cena el día 14, solas tú y yo, la mesa ya está reservada.",
         },
+        { type: "h3", text: "Una carta de cumpleaños corta para una amiga que no es la más cercana" },
+        {
+          type: "quote",
+          text: "Feliz cumpleaños, Laura. Todavía te debo aquel domingo que pasaste subiendo mi sofá a un cuarto sin ascensor, y no quisiste ni una caña a cambio. Eres la persona del trabajo que hace que los lunes se aguanten, y creo que nunca te lo he dicho. Este mes la cena la pago yo: tú eliges el sitio.",
+        },
+        {
+          type: "p",
+          text: "Esa es la estructura reducida a tarjeta: un día concreto, una cosa verdadera sobre ella y un plan. Sirve para una buena amiga, una compañera de trabajo o una amiga reciente, cuando una página sería demasiado.",
+        },
+        { type: "h3", text: "Una carta de cumpleaños para una amiga, lista para rellenar" },
+        {
+          type: "p",
+          text: "¿Te has atascado esta noche? Rellena los huecos entre paréntesis y luego quita todo lo que no sea verdad:",
+        },
+        {
+          type: "quote",
+          text: "Feliz cumpleaños, (el nombre con el que la llamas de verdad). Sigo pensando en (un día o una noche, con un detalle: dónde estabais, qué te dijo). Tú nunca lo dirías, pero últimamente (algo que has notado de quién es ahora), y estoy orgullosa de ti. Nunca te di las gracias como tocaba por (el día concreto en que estuvo ahí), así que: gracias. Este año, (un plan con fecha: dónde, cuándo, quién reserva). (Tu forma de firmar los mensajes con ella.)",
+        },
         { type: "h2", text: "Comienzos y despedidas para adaptar" },
         {
           type: "p",
-          text: "Si lo que te frena es la primera frase, empieza con una de estas y sigue:",
+          text: "Empieza con una frase sincera sobre por qué le escribes y el resto sale solo. Si lo que te frena es la primera frase, toma prestada una de estas y sigue:",
         },
         {
           type: "list",
@@ -308,7 +361,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo hacer que emocione sin que pese" },
         {
           type: "p",
-          text: "Las frases que hacen llorar a una mejor amiga casi nunca son las grandes. Son las gracias por días que creía que habías olvidado. Unas reglas para que emocione sin ponerse pesada:",
+          text: "Las frases que hacen llorar a una mejor amiga casi nunca son las grandes. Son las gracias por días que creía que habías olvidado. Cinco reglas para que emocione sin ponerse pesada:",
         },
         {
           type: "list",
@@ -325,6 +378,10 @@ export const post: BlogPost = {
           text: "Nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) explica más a fondo cómo encontrar el recuerdo y quitar los tópicos. Las mismas reglas sirven para una amiga.",
         },
         { type: "h2", text: "Cómo y cuándo darle la carta de cumpleaños" },
+        {
+          type: "p",
+          text: "Dásela donde la vaya a leer a solas: la mañana de su cumpleaños o en su primer minuto. Tres formas que funcionan:",
+        },
         {
           type: "list",
           items: [
@@ -357,6 +414,10 @@ export const post: BlogPost = {
         {
           q: "¿Cómo felicitar a tu mejor amiga por su cumpleaños?",
           a: "Olvida la felicitación genérica y dile algo que solo sabes tú: un recuerdo, una broma vuestra o las gracias por un día concreto. Mándaselo a medianoche, a su hora, o dáselo en el desayuno, y luego haced un plan juntas con fecha.",
+        },
+        {
+          q: "¿Qué escribir en una carta de cumpleaños para una amiga?",
+          a: "En su versión más corta, una carta de cumpleaños son tres cosas: un recuerdo de las dos, contado con detalles, algo que hizo por ti y un plan con fecha para el año que empieza. Para una amiga menos cercana, que no pase de una tarjeta: un día, una cosa verdadera, un plan.",
         },
         {
           q: "¿Cómo felicita el cumpleaños la Generación Z?",

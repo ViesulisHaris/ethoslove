@@ -81,7 +81,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If the occasion is your anniversary, our [long distance anniversary ideas](/blog/long-distance-anniversary-ideas) plan the whole day around the call.",
+          text: "If the occasion is your anniversary, our [long distance anniversary ideas](/blog/long-distance-anniversary-ideas) plan the whole day around the call. For 14 February, these [long distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas) set out the day hour by hour across two time zones.",
         },
         { type: "h2", text: "Long distance dates that aren't on a screen" },
         {
@@ -239,7 +239,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si lo que celebráis es vuestro aniversario, nuestras [ideas de aniversario a distancia](/blog/long-distance-anniversary-ideas) organizan el día entero alrededor de la llamada.",
+          text: "Si lo que celebráis es vuestro aniversario, nuestras [ideas de aniversario a distancia](/blog/long-distance-anniversary-ideas) organizan el día entero alrededor de la llamada. Para el 14 de febrero, estas [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) reparten el día hora a hora entre dos zonas horarias.",
         },
         { type: "h2", text: "Planes a distancia que no necesitan pantalla" },
         {

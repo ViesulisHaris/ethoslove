@@ -1,0 +1,185 @@
+{
+  "slug": "valentines-letter-to-boyfriend",
+  "keyword": "valentines letter to boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Most results are lists of generic romantic lines; this one gives a four-part method, a table of first lines by stage, four complete letters built from specific scenes and a delivery plan for the day, together or apart. Polish: say handwritten vs typed, when to draft it."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Write XOXO and Bouquet's paid-once status as {free:<slug>} tokens; drop 'small' from the Floyd trials (sample size not on the cited page) and say they were college students; Spanish fixes: 'algo en lo que te has fijado', 'más peso ese día', «La carta» named as the template, 'nunca menciona'. Verified template, scheduling, free-tier and date claims against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Answer the People-also-ask question 'What is the most beautiful love letter ever written?'; add a by-post delivery option, since top results cover a mailed, handwritten letter."
+        }
+      ],
+      "applied": [
+        "{free:xoxo} and {free:bouquet} tokens in both languages",
+        "Floyd trials: 'small' removed, 'with college students' added, both languages",
+        "Spanish grammar and wording fixes from the editor, plus editor polish: writer no longer gendered in prose, 'lo que queda de café', 'te fijaste en él', 'suene a vosotros', 'se pierde por el camino', template note verbs",
+        "FAQ on the most beautiful love letter (Beethoven's Immortal Beloved letter) replaces the length FAQ, since FAQs are capped at six and the length is in the lead and the first section",
+        "'By post' delivery item with send-ahead timing, both languages; long-distance timing line now starts 'If it's digital'"
+      ],
+      "rejected": [
+        "Search: put the Beethoven question as a seventh FAQ: the test caps FAQs at six, so it replaced the length question instead",
+        "Reader polish (handwritten vs typed, drafting timeline, moving the Floyd paragraph): not needed to fix anything; the by-post item covers handwriting"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives a reader everything to finish tonight: a four-part structure, a first line for each stage, four complete letters including long distance and funny, ways to hand it over by post or timed to his time zone, and an honest, low-key product mention; the top results mostly give a generic template or a list of quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly; Beethoven FAQ, by-post item and digital timing verified. Two Spanish fixes: 'Se quiere por' to 'Gusta tanto por', and the comma splice in the year-or-more letter."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made; it pairs a real structure with four full letters and ways to deliver them, including by post and scheduled to his time zone, where page one offers interchangeable one-liners, templates and personal essays and none covers delivery."
+        }
+      ],
+      "applied": [
+        "Spanish: 'Gusta tanto por lo cruda y concreta que es'",
+        "Spanish: comma splice in the year-or-more letter fixed with 'por el camino'",
+        "Editor polish: 'demasiado chulito', 'Para escribir cualquier carta de amor'"
+      ],
+      "rejected": [
+        "Editor polish to drop 'If you're apart, time it to open at breakfast in his time zone' from the delivery section: it completes the answer-first paragraph under that heading, which has to stand alone when quoted",
+        "Reader and search polish (handwritten vs typed line, PS for the digital version, swapping a FAQ): optional, and every edit in round two adds text the next panel has to clear"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers in one breath, the four-part recipe and stage table give a start, and four differently shaped letters plus delivery timing make it doable tonight, where the top results give generic templates and quote lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 Spanish fixes made correctly; all claims re-verified. One fix: 'college students' to 'healthy students', since VOICE.md avoids uni/college. Spanish polish: 'Ata la carta' and 'Átalo' read as calques; 'nombra' to 'menciona'; word order of 'Escribirla puede que'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Covers every People-also-ask question that belongs to this search with a method, a stage table, four distinct letters and delivery timing, and hands off cleanly to the four related posts with no overlap."
+        }
+      ],
+      "applied": [
+        "'Both trials were with healthy students' (English)",
+        "Editor polish, to head off a Spanish fix: 'Haz que la carta sea de este año', 'Relaciónalo con algo', 'menciona'/'Menciónale', 'Puede que escribirla también te siente bien a ti'"
+      ],
+      "rejected": [
+        "Reader polish 'or print it and sign it by hand' and search polish 'add a PS to a sample letter': optional, and new text the next panel would have to clear"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A short recipe, a stage table, four letters you could copy tonight and a delivery plan that works across time zones, all before any mention of Ethos; the top results are mostly lists of generic lines."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix and polish made correctly; every claim re-verified against the templates, pricing, scheduling code and the two sources. Better than the top results because its letters are specific and plain and every product fact is held by tokens, true both ways."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The stage table, four full letters and three cry-lines give what MomJunction, The Knot and Grammarly don't, the six FAQs are the People-also-ask questions for this search, and the internal links hand off without overlap."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept out of the post, as the rubric says: ES 'universitarios sanos', 'aprendiendo' for 'descubriendo', 'provisional' for 'pencilled-in' (editor); 'or print it and sign it by hand' (reader); a PS in a sample letter (search)"
+      ]
+    }
+  ]
+}

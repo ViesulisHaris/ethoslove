@@ -34,6 +34,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (3,600 searches in February for the keyword and for "valentine letter for boyfriend"). valentines-day-quotes and
     galentines-day were published today and need no refresh yet. Next for (2): love-letter-for-girlfriend (2,400, KD 2;
     2,900 in February), how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
+  - 2026-12-07 (second run): love-letter-for-girlfriend done: a Valentine's Day letter, answer-first openings, an FAQ for
+    the People-also-ask "Can AI write me a love letter?". It can't link valentines-letter-to-girlfriend yet (queued, not
+    published): when that post goes out, link it from this post's Valentine section. Next for (2):
+    how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
@@ -87,6 +91,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     a month, KD 0). Its title, H1 and lead already say the phrase. Next on this item:
     birthday-letter-to-best-friend ("birthday letter for friend" 880, KD 2, 51 impressions at 9.6; the page
     282 at 16.3), then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-07: birthday-letter-to-best-friend. Search Console (28 days to 5 Dec, brand left out): the page 331
+    impressions at 15.9, no clicks; "birthday letter for friend" 58 at 9.5, "birthday letter for best friend" 35 at 14.0
+    (880 a month each, KD 0 to 2). Few posts give it a link in their first third (happy-birthday-beautiful and
+    galentines-day already do), so this run did the item's other half: the title, description and lead now say
+    "birthday letter for your best friend" and "any friend you're close to", plus what page one has (a fill-in-the-blanks
+    letter like the AI overview's, a card-length letter for a friend who isn't your closest, a "what to write" FAQ).
+    Not in the US mobile top 30 on 7 Dec. Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards`
+    once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
@@ -351,6 +363,11 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   28 Nov): a line under "Gifts for the distance", next to the boyfriend line ("gifts for her, and
   what you can't post abroad"), in both languages ("Regalos para tu novia a distancia"). The blog
   hub, virtual-date-ideas-long-distance, links it already.
+- [ ] **Long distance group: link /blog/long-distance-valentines-day-ideas from /long-distance**
+  (the hub, TOPIC-GROUPS.md rule 3; "long distance valentines day ideas" 590, KD 0, published
+  7 Dec): a line beside the date ideas, before February ("Valentine's Day apart, hour by hour"), in
+  both languages ("Ideas de San Valentín a distancia"). The blog hub,
+  virtual-date-ideas-long-distance, links it already.
 - [ ] **Love letters group: link /blog/paragraphs-for-him from /templates/the-letter**
   (the hub, TOPIC-GROUPS.md rule 3; "paragraphs for him" 1,900, KD 0, published 18 Nov): a line
   beside the template's ideas, in both languages ("Textos para tu novio"). The blog hub,
@@ -363,6 +380,10 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   (the hub, TOPIC-GROUPS.md rule 3; "love letter to wife" 590, KD 0, published 2 Dec): a line
   beside the template's ideas, in both languages ("Carta de amor para tu esposa"). The blog hub,
   how-to-write-a-love-letter, links it already.
+- [ ] **Love letters group: link /blog/valentines-letter-to-boyfriend from /templates/the-letter**
+  (the hub, TOPIC-GROUPS.md rule 3; "valentines letter to boyfriend" 70, KD 5, "valentine letter for
+  boyfriend" 390, published 7 Dec): a line beside the template's ideas, in both languages ("Carta de
+  San Valentín para tu novio"). The blog hub, how-to-write-a-love-letter, links it already.
 - [ ] **A free virtual hug page** (8,100, UK 1,300): people searching it want something to send.
 - [ ] **6 month anniversary: the gift search has its own page now (owner decides).** Since 17 Nov the
   post 6-month-anniversary-ideas has "gift" in its title ("6 month anniversary gift and date ideas
