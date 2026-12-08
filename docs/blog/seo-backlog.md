@@ -42,6 +42,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     format, an FAQ "Can AI write me a love letter?" (4,400 a month, 9,900 in February; not in the top 30). Next for (2):
     virtual-flowers-for-girlfriend (not before 19 Dec); until then part (3), the links: check every Valentine post links
     `/occasions/valentines` and `/gifts/valentines-ecards` in its first third.
+  - 2026-12-08 (second run): part (3) started. Of the nine Valentine posts only how-to-send-a-virtual-valentine had both
+    links in its first third (last-minute-valentines-gifts has the ecards link there, the occasion link at 62%; the rest
+    link the occasion page only at 78 to 83% and the ecards page not at all). what-to-write-in-a-valentines-card,
+    valentines-day-messages-for-him and valentines-day-messages-for-her now link both at 13 to 15% ("valentine ecard",
+    "virtual valentine"; "tarjeta de San Valentín virtual", "regalo de San Valentín digital"). Still to do, one panel a
+    run: valentines-day-quotes, valentines-letter-to-boyfriend, long-distance-valentines-day-ideas, galentines-day (the
+    ecards page only if it fits a friends' day), last-minute-valentines-gifts (the occasion link earlier); then the
+    Christmas twins linking their Valentine twins.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

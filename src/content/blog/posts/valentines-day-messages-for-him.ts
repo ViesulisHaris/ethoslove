@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "valentines-day-messages-for-him",
   published: "2026-12-07",
+  updated: "2026-12-08",
   occasion: "valentines",
   templates: ["text-thread", "xoxo", "the-letter"],
   content: {
@@ -35,7 +36,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Changing the printed words for better ones is an old habit. The valentine maker Esther Howland put out a *Valentine Verse Book for 1879*, with 131 verses to cut out and paste over the verse inside a card, because, in her words, \"a valentine is found to suit, but the verse or sentiment is not right\", as a [Library of Congress reference librarian tells it](https://blogs.loc.gov/inside_adams/2016/03/esther-howland-and-the-business-of-love/). Your one detail does the same job, without the glue.",
+          text: "Changing the printed words for better ones is an old habit. The valentine maker Esther Howland put out a *Valentine Verse Book for 1879*, with 131 verses to cut out and paste over the verse inside a card, because, in her words, \"a valentine is found to suit, but the verse or sentiment is not right\", as a [Library of Congress reference librarian tells it](https://blogs.loc.gov/inside_adams/2016/03/esther-howland-and-the-business-of-love/). Your one detail does the same job, without the glue. A [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines) works the other way round: the design is already made, and the words inside are yours.",
         },
         { type: "h2", text: "Short Valentine's Day messages for him" },
         {
@@ -274,7 +275,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Cambiar las palabras impresas por otras mejores es una costumbre antigua. La fabricante de tarjetas Esther Howland sacó un *libro de versos de San Valentín para 1879*, con 131 versos para recortar y pegar encima del verso de dentro de la tarjeta, porque, según ella, a menudo la tarjeta gustaba, pero el verso o el sentimiento no era el adecuado, como cuenta [una bibliotecaria de la Biblioteca del Congreso de Estados Unidos](https://blogs.loc.gov/inside_adams/2016/03/esther-howland-and-the-business-of-love/). Tu detalle hace lo mismo, sin pegamento.",
+          text: "Cambiar las palabras impresas por otras mejores es una costumbre antigua. La fabricante de tarjetas Esther Howland sacó un *libro de versos de San Valentín para 1879*, con 131 versos para recortar y pegar encima del verso de dentro de la tarjeta, porque, según ella, a menudo la tarjeta gustaba, pero el verso o el sentimiento no era el adecuado, como cuenta [una bibliotecaria de la Biblioteca del Congreso de Estados Unidos](https://blogs.loc.gov/inside_adams/2016/03/esther-howland-and-the-business-of-love/). Tu detalle hace lo mismo, sin pegamento. Una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [regalo de San Valentín digital](/occasions/valentines) funciona al revés: el diseño ya está hecho, y las palabras de dentro las pones tú.",
         },
         { type: "h2", text: "Mensajes cortos de San Valentín para él" },
         {

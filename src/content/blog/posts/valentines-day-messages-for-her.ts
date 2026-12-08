@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "valentines-day-messages-for-her",
   published: "2026-12-08",
+  updated: "2026-12-08",
   occasion: "valentines",
   templates: ["xoxo", "jar-of-reasons", "bloom"],
   content: {
@@ -35,7 +36,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If a line feels too plain once you've added the detail, leave it plain. The detail does the work. Most ornate lines are ones she has already seen in every card aisle.",
+          text: "If a line feels too plain once you've added the detail, leave it plain. The detail does the work. Most ornate lines are ones she has already seen in every card aisle. The same goes for a [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines): the design does the decorating, so your words can stay plain.",
         },
         { type: "h2", text: "Short and sweet Valentine's messages for her" },
         {
@@ -236,6 +237,10 @@ export const post: BlogPost = {
           a: "Tell her something specific you've noticed and never said: how she looks after people, something she's quietly proud of, a worry she once admitted. Say it plainly and add \"I love you\". Proof that you pay attention moves people more than any poem.",
         },
         {
+          q: "How do I make her feel loved through text on Valentine's Day?",
+          a: "Send one line in the morning that she doesn't have to answer properly, then one specific thing later in the day: \"Walked past the bakery where we had our first coffee. Happy Valentine's Day.\" A text feels loving when it names something only the two of you know. Keep the long message for her card or for dinner.",
+        },
+        {
           q: "What is the best Valentine's line for a girlfriend?",
           a: "The best line is one she couldn't get from anyone else: \"Happy Valentine's Day. You still text me 'home safe?' every single time, and I love you for it.\" One true detail plus \"I love you\" beats any line written for everybody.",
         },
@@ -278,7 +283,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si la frase te parece demasiado sencilla después de añadir el detalle, déjala sencilla. El detalle hace el trabajo. Casi todas las frases rebuscadas son las que ella ya ha visto en todas las tarjetas.",
+          text: "Si la frase te parece demasiado sencilla después de añadir el detalle, déjala sencilla. El detalle hace el trabajo. Casi todas las frases rebuscadas son las que ella ya ha visto en todas las tarjetas. Lo mismo vale para una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [regalo de San Valentín digital](/occasions/valentines): el diseño ya pone la decoración, así que tus palabras pueden quedarse sencillas.",
         },
         { type: "h2", text: "Mensajes cortos y bonitos de San Valentín para ella" },
         {
@@ -477,6 +482,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué decirle para enamorarla aún más?",
           a: "Dile algo concreto en lo que te hayas fijado y nunca le hayas dicho: cómo cuida de los demás, algo de lo que está orgullosa en silencio, una preocupación que te confesó una vez. Dilo tal cual y añade «te quiero». Demostrar que te fijas emociona más que cualquier poema.",
+        },
+        {
+          q: "¿Cómo hacer que se sienta querida por mensaje en San Valentín?",
+          a: "Mándale por la mañana una frase que no tenga que contestar en serio y, más tarde, algo concreto: «He pasado por la panadería donde nos tomamos nuestro primer café. Feliz San Valentín.» Lo que hace cariñoso un mensaje es que nombre algo que solo conozcáis vosotros dos. Guarda el mensaje largo para su tarjeta o para la cena.",
         },
         {
           q: "¿Cuál es la mejor frase de San Valentín para una novia?",

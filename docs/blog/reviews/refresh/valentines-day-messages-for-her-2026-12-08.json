@@ -1,0 +1,131 @@
+{
+  "slug": "valentines-day-messages-for-her",
+  "keyword": "valentines day messages for her",
+  "change": "Valentine links (seo-backlog, Valentine item part 3): one sentence in the first third, both languages, linking /gifts/valentines-ecards (\"valentine ecard\" / \"tarjeta de San Valentín virtual\") and /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\"); an FAQ for the People-also-ask \"How do I make her feel loved through text?\" (six FAQs, the cap); updated 2026-12-08.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One portable trick (swap the general word for her detail) with worked examples, a way to ask her and a dated send schedule; the ecard note is one sentence."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The swap table and stage lines beat plain lists; the new sentence carries the 'keep it plain' advice over to ecards accurately."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Page one's People also ask \"How to make her feel loved through text?\" fits the post and isn't answered: add it as an FAQ in both languages."
+        }
+      ],
+      "applied": [
+        "FAQ \"How do I make her feel loved through text on Valentine's Day?\" with its Spanish twin, after \"What can I say to make her heart melt?\"."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new FAQ is practical with a line to copy and matches the post's timing; stage-specific lines and a send-time table beat undated lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Spanish FAQ: \"Un mensaje se siente cariñoso…\" copies \"feels loving\"; use \"Lo que hace cariñoso un mensaje es que nombre algo que solo conozcáis vosotros dos.\" Polish: \"panadería\" to match \"bakery\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The fix answers page one's first People-also-ask with a real sample text; swap table, stages and send plan beat the 30 to 337-line lists."
+        }
+      ],
+      "applied": [
+        "ES: \"Lo que hace cariñoso un mensaje es que nombre algo que solo conozcáis vosotros dos.\"",
+        "ES sample: \"He pasado por la panadería donde nos tomamos nuestro primer café.\""
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It shows how to turn any line into one only she would recognise, groups lines by stage and gives send times for Sunday the 14th, where page one lists copy-paste quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes applied exactly; every product claim matches the code, facts are sourced and the Spanish reads as native Spain Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines sorted by stage, a swap-one-detail method, a send plan for the actual day and the People-also-ask answered, with links onward to the ecard and virtual valentine pages."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish for the record: the occasion page is now linked twice per language (first third and closing section); \"alféizar\" for \"ventana\"; a softer lead-in than \"The same goes for\". Not applied: an unreviewed edit could undo a 10."
+      ]
+    }
+  ]
+}

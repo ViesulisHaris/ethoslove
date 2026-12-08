@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "what-to-write-in-a-valentines-card",
   published: "2026-12-06",
+  updated: "2026-12-08",
   occasion: "valentines",
   templates: ["the-letter", "xoxo"],
   content: {
@@ -36,7 +37,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If one line won't come, skip the poetic one, never the specific one. \"Happy Valentine's Day. Thank you for driving me to the airport at 5 a.m. in March. I love you\" is a complete, warm card.",
+          text: "If one line won't come, skip the poetic one, never the specific one. \"Happy Valentine's Day. Thank you for driving me to the airport at 5 a.m. in March. I love you\" is a complete, warm card. It's just as complete in a [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines) sent as a link: the design is already made, so those three lines are all you write.",
         },
         { type: "h2", text: "How long should a Valentine's card message be?" },
         {
@@ -292,7 +293,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si una frase no sale, quita la poética, nunca la concreta. «Feliz San Valentín. Gracias por llevarme al aeropuerto a las cinco de la mañana en marzo. Te quiero» es una tarjeta completa y cariñosa.",
+          text: "Si una frase no sale, quita la poética, nunca la concreta. «Feliz San Valentín. Gracias por llevarme al aeropuerto a las cinco de la mañana en marzo. Te quiero» es una tarjeta completa y cariñosa. Y lo es igual en una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o en un [regalo de San Valentín digital](/occasions/valentines) que se envía con un enlace: el diseño ya está hecho, así que solo escribes esas tres frases.",
         },
         { type: "h2", text: "¿Cuánto escribir en una tarjeta de San Valentín?" },
         {

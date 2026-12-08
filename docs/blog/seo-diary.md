@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-08 (second run): three Valentine posts link the ecards and occasion pages in their first third
+- **Pages:** /blog/what-to-write-in-a-valentines-card, /blog/valentines-day-messages-for-him,
+  /blog/valentines-day-messages-for-her (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** Second run of a Tuesday (no weekly jobs). No comparison post is 60 days old yet. The first open backlog item
+  is the owner's Valentine plan; part (2) waits until 19 Dec (virtual-flowers-for-girlfriend), so part (3), the links.
+  "virtual valentine" 2,900 a month (US, KD 12; 33,100 in February 2026), "valentine ecards" 2,400 (KD 1; 22,200 to
+  40,500 in recent Februaries). Search Console (28 days, brand left out): /occasions/valentines at 10 to 18 for
+  "virtual valentine's day gifts" (14 impressions at 18.4), "virtual valentines gifts" (9 at 15.2), "virtual
+  valentine" (7 at 10.4); /es/gifts/valentines-ecards at 29 to 42 for "tarjetas virtuales san valentin". Of nine
+  Valentine posts only one linked both pages early; seven linked the occasion page only near the end and the ecards
+  page not at all. The three posts chosen have the biggest February searches ("what to write in a valentine's card"
+  3,600, 40,500 in Feb 2026; "valentines day messages for him" 880, 9,900; "for her" 390, 4,400).
+- **What changed:** One sentence in each post's first section, both languages, linking "valentine ecard" and "virtual
+  valentine" ("tarjeta de San Valentín virtual", "regalo de San Valentín digital"): the design is made, the words are
+  yours. The "for her" post also gets an FAQ for page one's People-also-ask "How do I make her feel loved through
+  text?". `updated` 2026-12-08 on all three.
+- **Panel:** 10/10/10: the card post after 1 round, "for him" after 2 (round 1: "So does a valentine ecard" was a non
+  sequitur after the Howland verse book, and a Spanish fragment), "for her" after 3 (round 1: the People-also-ask FAQ;
+  round 2: a Spanish calque in it). Records in `docs/blog/reviews/refresh/<slug>-2026-12-08.json`. Blog tests, lint, type
+  check and `npm run test` (333 files) pass; `next build --webpack` prerenders all six pages with the new links, in the
+  sitemap and llms.txt.
+- **Cost:** $0.02 (five top 10s, one keyword overview); balance $22.51
+- **Check on:** 2026-12-29 whether /occasions/valentines moves from 10 to 18 for the "virtual valentine" searches and
+  /gifts/valentines-ecards shows for "valentine ecards" in Search Console; again in early February.
+
 ## 2026-12-08: how-to-write-a-love-letter gets a Valentine's Day letter, "seven parts" and an AI FAQ
 - **Page:** /blog/how-to-write-a-love-letter
 - **Why:** First run of a Tuesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet (the

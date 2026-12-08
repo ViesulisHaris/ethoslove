@@ -1,0 +1,92 @@
+{
+  "slug": "valentines-day-messages-for-him",
+  "keyword": "valentines day messages for him",
+  "change": "Valentine links (seo-backlog, Valentine item part 3): one sentence in the first third, both languages, linking /gifts/valentines-ecards (\"valentine ecard\" / \"tarjeta de San Valentín virtual\") and /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\"); updated 2026-12-08.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "\"So does a valentine ecard…\" after the Howland verse-book paragraph is a non sequitur (an ecard has no printed verse to swap); fix the logic, optionally drop the second link."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Spanish \"Igual que una tarjeta…\" is a verbless fragment that reads like a translation: make it a full sentence."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Messages by stage, a send-time schedule, a sourced history fact and the People-also-ask questions answered, where page one gives long undated lists."
+        }
+      ],
+      "applied": [
+        "EN: \"A valentine ecard or a virtual valentine works the other way round: the design is already made, and the words inside are yours.\"",
+        "ES: \"Una tarjeta de San Valentín virtual o un regalo de San Valentín digital funciona al revés: …\""
+      ],
+      "rejected": [
+        "Dropping the /occasions/valentines link: the backlog item requires every Valentine post to link both pages in its first third with the searched words."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Fix made: the sentence now follows from Howland's pasted verses; it answers the search first, then gives copy-ready lines for every stage and a send-time table for the real date, which undated top lists lack."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The Spanish is now a full clause matching the English; a time-by-time plan for Sunday 14 February 2027 and the stock-line-to-personal table beat the top results."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A build-your-own-line table with stage-by-stage messages, a send-time schedule and the relevant People-also-ask answered, so the reader gets both lines and the method."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish left for the record (\"yours to write\", \"skips the glue\"): an unreviewed edit could undo a 10."
+      ]
+    }
+  ]
+}

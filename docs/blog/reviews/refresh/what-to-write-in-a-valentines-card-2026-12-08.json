@@ -1,0 +1,48 @@
+{
+  "slug": "what-to-write-in-a-valentines-card",
+  "keyword": "what to write in a valentine's card",
+  "change": "Valentine links (seo-backlog, Valentine item part 3): one sentence in the first third, both languages, linking /gifts/valentines-ecards (\"valentine ecard\" / \"tarjeta de San Valentín virtual\") and /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\"); updated 2026-12-08.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A specific three-line card, a length table by relationship and real lines for every stage and sign-off, where top results are long generic lists; the ecard sentence is a one-line aside, not an ad."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A fill-in shape, a length table and specific lines in natural Spain Spanish; the new sentence is true of the ecards page (ready-made designs, sent as one link) and both links resolve."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A three-line structure plus stage-by-stage lines, sign-offs, the 1477 Margery Brews history and an FAQ covering People also ask, where page one is flat lists; anchors are the searched words in the first third."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish only: the reader suggested one link instead of two, kept because the backlog item asks for both pages with the searched words; the editor's \"can be all you write\" and the search reviewer's trim left out, since the round passed."
+      ]
+    }
+  ]
+}
