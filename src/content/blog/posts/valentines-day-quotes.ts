@@ -87,7 +87,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short Valentine's Day quotes for a card or a text" },
         {
           type: "p",
-          text: "For the inside of a card, a text at breakfast or the caption under a photo. Each is under fifteen words, and each has a source you can name.",
+          text: "For the inside of a card, a text at breakfast or the caption under a photo. Each is under fifteen words, and each has a source you can name. For one-line wishes of your own, for friends, family and coworkers as well as a partner, see our [Valentine's Day wishes](/blog/valentines-day-wishes).",
         },
         {
           type: "table",
@@ -340,7 +340,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases cortas de San Valentín para una tarjeta o un mensaje" },
         {
           type: "p",
-          text: "Para dentro de una tarjeta, un mensaje en el desayuno o el pie de una foto. Todas tienen menos de quince palabras y una fuente que puedes nombrar.",
+          text: "Para dentro de una tarjeta, un mensaje en el desayuno o el pie de una foto. Todas tienen menos de quince palabras y una fuente que puedes nombrar. Si prefieres una felicitación con tus propias palabras, también para amigos, familia y compañeros, mira nuestras [felicitaciones de San Valentín](/blog/valentines-day-wishes).",
         },
         {
           type: "table",

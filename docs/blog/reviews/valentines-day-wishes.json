@@ -1,0 +1,141 @@
+{
+  "slug": "valentines-day-wishes",
+  "keyword": "valentines day wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers at once with a formula and a line to copy; the three-part formula, the who/where/how-long table and specific lines for every person beat the padded lists, with the product kept to the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Ethos facts, tokens and links verified against the code. Asked to match the Library of Congress wording on Howland (hand-decorated from 1849, not 'mass-produced'; verse book 'for 1879'); replace UK-only 'lie-in' and US-only 'trash'; fix a broken pun and 'first thing on their day'; vary the family lines' openings; and fix Spanish slips ('mi primera valentina', 'el único' for a sister, dropped 'Coged dos', 'Eso es el romanticismo', 'dormido', 'felicitarle')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Answers all four main-keyword PAA questions and beats Calm's 118-line list on specificity. Asked to answer 'how do you call Valentine's for friends' directly (Galentine's), add a short long-distance wishes block as Calm has, and link the existing card post for 'what to write in a Valentine card'."
+        }
+      ],
+      "applied": [
+        "Howland paragraph now says she began selling hand-decorated valentines in Worcester in 1849 and published the Valentine Verse Book for 1879 (EN and ES)",
+        "'lie-in' to 'slow morning' (twice), 'trash going out' to 'dishes done before you're up' (EN and ES)",
+        "Funny line rewritten: 'I booked a table so I wouldn't have to cook. Your stomach can thank me later.' (EN and ES)",
+        "'first thing on their day' to 'first thing in their day'",
+        "Mother and child lines end with 'Happy Valentine's Day' instead of opening with it (EN and ES)",
+        "Spanish: 'Fuiste mi primer amor', 'la única persona con permiso', 'Coged dos', 'Más romántico, imposible', 'durmiendo', 'felicitarla por San Valentín'",
+        "Friends: 'Friends even have a name for it: Galentine's Day' (EN and ES)",
+        "New section 'Long-distance Valentine's Day wishes' with three lines (EN and ES)",
+        "Link to what-to-write-in-a-valentines-card after the length table (EN and ES)",
+        "Polish taken: Spanish 'una pizza en el sofá', 'revisar el aceite del coche'"
+      ],
+      "rejected": [
+        "Search: 'Happy Palentine's Day' for friends of any gender: no source read today supports the term, so only Galentine's (Merriam-Webster) is named."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The post beats the top results because it gives a formula, wishes sorted by recipient and a send-time guide, where they give a flat list of generic lines, and it brings in the template only at the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly in both languages; every Ethos claim, link and date verified. One voice fix: all three long-distance lines opened with 'Happy Valentine's Day', so move it to the end of the third (EN and ES). Polish: the Galentine's sentences repeat the name and date."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Covers the same recipient groups as Calm, Quillbot, RD and Vistaprint plus a how-to formula, a length table, a send-time schedule, a long-distance block and a sourced history hook, and answers every main-keyword People also ask question."
+        }
+      ],
+      "applied": [
+        "Third long-distance line now ends with 'Happy Valentine's Day' / 'Feliz San Valentín'",
+        "Polish taken to head off a repeat fix: the Galentine's sentence names the day and date once (EN and ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the top results because it gives the formula and about 40 specific, copy-ready lines sorted by who you're writing to, then length, timing and a one-tap digital option, with none of the filler those pages are padded with."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-2 changes made correctly in English and Spanish; a full re-check of templates, scheduling, links, dates, tokens, voice and Spanish found no errors. Polish (record only): the three coworker lines open the same way; the work-friend line could end with the greeting."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against first-page results that are big unsegmented lists, this post writes the wish with the reader (name, detail, fit), adds a length table and timing by audience, uses the searched phrases in its headings and links the overlapping posts. Polish (record only): a 'How do you wish someone a happy Valentine's Day?' FAQ, a boss line, a quotes link."
+        }
+      ],
+      "applied": [
+        "Nothing: the passed version is published; final-round polish stays in the record."
+      ],
+      "rejected": []
+    }
+  ]
+}
