@@ -196,7 +196,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A Valentine's message he can open, not just read" },
         {
           type: "p",
-          text: "If a text feels too small for the day, send your message as a digital gift: a link that opens on his phone as a short animated piece, with your words, your photos and a song. It takes about as long as writing a card, and he keeps it. The messages on this page fit straight in.",
+          text: "If a text feels too small for the day, send your message as a digital gift: a link that opens on his phone as a short animated piece, with your words, your photos and a song. It takes about as long as writing a card, and he keeps it. The messages on this page fit straight in. If the gift itself is still missing, see our [last-minute Valentine's gifts](/blog/last-minute-valentines-gifts).",
         },
         {
           type: "p",
@@ -435,7 +435,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Un mensaje de San Valentín que se abre, no solo se lee" },
         {
           type: "p",
-          text: "Si un WhatsApp se te queda corto para el día, mándale tu mensaje como regalo digital: un enlace que se abre en su móvil como una pequeña animación, con tus palabras, tus fotos y una canción. Se tarda más o menos lo mismo que en escribir una tarjeta, y se lo queda. Los mensajes de esta página encajan tal cual.",
+          text: "Si un WhatsApp se te queda corto para el día, mándale tu mensaje como regalo digital: un enlace que se abre en su móvil como una pequeña animación, con tus palabras, tus fotos y una canción. Se tarda más o menos lo mismo que en escribir una tarjeta, y se lo queda. Los mensajes de esta página encajan tal cual. Si lo que aún te falta es el regalo, mira nuestros [regalos de San Valentín de última hora](/blog/last-minute-valentines-gifts).",
         },
         {
           type: "p",

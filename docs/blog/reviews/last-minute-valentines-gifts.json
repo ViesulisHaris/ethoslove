@@ -1,0 +1,140 @@
+{
+  "slug": "last-minute-valentines-gifts",
+  "keyword": "last minute valentines gifts",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results because it works by how many hours are left, with a 2027 delivery-day warning, tag and card lines to copy and a no-shopping fallback, where the listicles are undated product lists. Polish: soften 'you'll get the good table'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Chan and Mogilner's finding did not depend on the experience being shared; the NRF 56% is of Valentine's shoppers, not all 7,791 adults; explain why Friday (Saturday as backup); 'the one thing you can still make' contradicts the home-made section; a sample line opened with an excuse the post tells readers to avoid. Spanish: 'tiene que llegar el viernes' (on, not by), 'lo que le ha regalado todo el mundo', 'tostador', 'ir de horas'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Add a buy option that arrives by email (tickets, a class, a subscription) between ordering online and making it at home, as the current top results lead with instant options."
+        }
+      ],
+      "applied": [
+        "Research line now says a gift of an experience, not a shared experience (EN and ES).",
+        "NRF FAQ: 56% of Valentine's shoppers among 7,791 US adults (EN and ES).",
+        "Takeaway and delivery paragraph explain Friday with Saturday as the backup; Spanish says 'como tarde el viernes'.",
+        "'the one thing you can still make' became 'something you can still make' (EN and ES).",
+        "Sample line 'I'm not good at presents...' replaced with 'Ten reasons, in no particular order...' (EN and ES).",
+        "Spanish wording fixes: 'lo mismo que ha recibido casi todo el mundo', 'tostadero caro', 'con las horas contadas'.",
+        "Added 'Something that arrives by email' to the few-days-left list (EN and ES).",
+        "Polish taken: dinner line softened to 'when the good table is easier to get' (raised by two reviewers); Spanish dance-class line made natural."
+      ],
+      "rejected": [
+        "Polish 'color' to 'colour': the blog's posts use 'color'; left as is."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes hold and read naturally; the time-left table with the Sunday delivery warning, the email-delivered option and the copyable lines make it the page to send a friend over the undated product lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly. One left: the Spanish body sentence on the NRF figure still said 'de los consumidores'; make it 'de quienes iban a comprar algo por San Valentín' to match the English and the FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the top results (product lists from Wirecutter, CNN, Yahoo and CBS) because it is the only one that says what to do by hours left, with a 2027 Sunday delivery warning, an arrives-by-email option, and card lines to copy."
+        }
+      ],
+      "applied": [
+        "Spanish body: NRF 56% now 'de quienes iban a comprar algo por San Valentín'."
+      ],
+      "rejected": [
+        "Polish 'colour' and 'talla elegida a ojo' left out: round two takes fixes only."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers by time left for Sunday 14 February 2027, with the Friday-delivery rule, the tag trick and four specific lines to borrow; the product appears late and honestly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fix made correctly; every claim checked against the templates, scheduling, free-tier code and the NRF and University of Toronto sources, and the Spanish reads like Spanish from Spain with nothing lost or added."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, which are product lists with little advice, it gives a dated, time-based plan for 14 February 2027 with delivery realism, lines to write and answers to the People also ask questions."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Search polish (extra FAQs for 'what do men love as gifts', named fast-delivery brands) left out: the passed version is published as reviewed."
+      ]
+    }
+  ]
+}

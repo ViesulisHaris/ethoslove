@@ -226,7 +226,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A Valentine's card that opens on their phone" },
         {
           type: "p",
-          text: "If you're apart on the fourteenth, or the card has more to say than it holds, send it as a [digital gift](/gifts): your words, photos and a song, opening on their phone from a link. A [premium](/pricing) template can unlock at a time you choose in their time zone, such as midnight. More ideas are on the [Valentine's Day](/occasions/valentines) page.",
+          text: "If you're apart on the fourteenth, or the card has more to say than it holds, send it as a [digital gift](/gifts): your words, photos and a song, opening on their phone from a link. A [premium](/pricing) template can unlock at a time you choose in their time zone, such as midnight. More ideas are on the [Valentine's Day](/occasions/valentines) page. If the card is all you have and the day is close, our [last-minute Valentine's gifts](/blog/last-minute-valentines-gifts) say what to give with it.",
         },
         {
           type: "template",
@@ -482,7 +482,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Una tarjeta de San Valentín que se abre en su móvil" },
         {
           type: "p",
-          text: "Si el 14 no vais a estar juntos, o la tarjeta tiene más que decir de lo que cabe, envíala como [regalo digital](/gifts): tus palabras, tus fotos y una canción, que se abren en su móvil desde un enlace. Con una plantilla [premium](/pricing) puedes programarla para que se abra a la hora que elijas en su zona horaria, como a medianoche. Tienes más ideas en la página de [San Valentín](/occasions/valentines).",
+          text: "Si el 14 no vais a estar juntos, o la tarjeta tiene más que decir de lo que cabe, envíala como [regalo digital](/gifts): tus palabras, tus fotos y una canción, que se abren en su móvil desde un enlace. Con una plantilla [premium](/pricing) puedes programarla para que se abra a la hora que elijas en su zona horaria, como a medianoche. Tienes más ideas en la página de [San Valentín](/occasions/valentines). Si solo tienes la tarjeta y el día está encima, nuestros [regalos de San Valentín de última hora](/blog/last-minute-valentines-gifts) te dicen qué darle con ella.",
         },
         {
           type: "template",

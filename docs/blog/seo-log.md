@@ -3609,3 +3609,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-08T06:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-her |
 | 2026-12-08T06:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-her |
 | 2026-12-08T06:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-her |
+| 2026-12-08T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:20Z | on_page/content_parsing/live | 0.00015 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:20Z | on_page/content_parsing/live | 0.00015 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:21Z | on_page/content_parsing/live | 0.00015 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:21Z | on_page/content_parsing/live | 0.00015 | blog: last-minute-valentines-gifts |
+| 2026-12-08T10:21Z | on_page/content_parsing/live | 0.00015 | blog: last-minute-valentines-gifts |
