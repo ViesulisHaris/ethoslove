@@ -136,7 +136,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For how to set these out in a card and how to sign it, see [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card). If you'd rather borrow from a poet, our [Valentine's Day quotes](/blog/valentines-day-quotes) come with who said them.",
+          text: "For how to set these out in a card and how to sign it, see [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card). If you'd rather borrow from a poet, our [Valentine's Day quotes](/blog/valentines-day-quotes) come with who said them. Writing for a woman as well? Our [Valentine's Day messages for her](/blog/valentines-day-messages-for-her) have lines for a girlfriend or a wife.",
         },
         { type: "h2", text: "Funny Valentine's Day messages for him" },
         {
@@ -375,7 +375,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para saber cómo colocarlos en una tarjeta y cómo firmarla, mira [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card). Si prefieres tomarle prestadas las palabras a un poeta, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién las escribió.",
+          text: "Para saber cómo colocarlos en una tarjeta y cómo firmarla, mira [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card). Si prefieres tomarle prestadas las palabras a un poeta, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién las escribió. ¿Escribes también para una mujer? Nuestros [mensajes de San Valentín para ella](/blog/valentines-day-messages-for-her) tienen frases para una novia o una esposa.",
         },
         { type: "h2", text: "Mensajes graciosos de San Valentín para él" },
         {

@@ -1,0 +1,141 @@
+{
+  "slug": "valentines-day-messages-for-her",
+  "keyword": "valentines day messages for her",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace UK-only words in lines meant to be sent as they are (jumper, sweets, queue, school run) and to drop the 'So am I' line, which can read as innuendo in a morning text."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to drop the experiment count (UChicago says four, the paper three), fix 'in her own words' in the lead, book Sunday not Friday in the sample ask, replace 'jumper', fix two calques in the Spanish ('No te preocupe que', 'quién soy') and the verb agreement in the new link sentence in the for-him post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The People-also-ask question on a sweet good morning message for her was unanswered: asked for a line after the short list pointing to good-morning-messages-for-her, in both languages."
+        }
+      ],
+      "applied": [
+        "UK-only words in sendable lines replaced: jumper to hoodie, sweets to snacks, queue line reworded, school run to school drop-off",
+        "'Coffee's on. So am I' replaced to remove the innuendo",
+        "Lead: 'in her own words' to 'in your own words' (both languages)",
+        "Sample ask books Sunday, not Friday (body and FAQ, both languages)",
+        "Experiment count dropped from the Kumar and Epley sentence",
+        "Spanish calques fixed: 'No te preocupes si suena raro', 'Me encanta cómo soy cuando estoy contigo'",
+        "for-him in-link: 'has lines' to 'have lines'",
+        "Added a line after the short list answering the good-morning People-also-ask question, linking good-morning-messages-for-her (both languages)",
+        "Polish taken: 'in hospital' to 'ill'; the unsupported 'page one of the search results' sentence simplified"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All five fixes made. Better than the top results because it sorts lines by relationship stage, gives a method for making any line personal and a send-time table, where the top results are long unsorted lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fixes 2-7 made. Asked to drop 'In a series of experiments' entirely from the Kumar and Epley sentence, and to bring three Spanish lines in line with the revised English (jersey to sudadera, en el hospital to enferma, dulces to cosas de picar)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The good-morning fix was made in both languages. Better than page one (message farms of 50-482 numbered lines) because it shows how to make a line personal, when to send each message, covers wife, long distance and asking her, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [
+        "'In a series of experiments' removed so the Kumar and Epley sentence carries no count (both languages)",
+        "Spanish matched to the revised English: sudadera, estuvo enferma, cosas de picar"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. Better than the top results, which are long generic lists: lines sorted by who she is, a method to make any line yours and an hour-by-hour plan for Sunday the 14th, with the gift as a quiet last section."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-2 fixes made. Every product, template, scheduling, link and date claim checks against the code or the cited source, with specific plain lines and natural Spanish from Spain that matches the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. Beats page one (message farms plus generic lists) by teaching how to personalise a line with a swap table and send times, covering girlfriend and wife searches, and answering every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: optional softer 'better at kissing now' line",
+        "Editor: ES 'snacks' to 'cosas de picar'",
+        "Search: name one line as the good-morning pick"
+      ]
+    }
+  ]
+}
