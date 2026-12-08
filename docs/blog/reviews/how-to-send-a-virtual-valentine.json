@@ -1,0 +1,105 @@
+{
+  "slug": "how-to-send-a-virtual-valentine",
+  "keyword": "how to send a virtual valentine",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the Lisbon 3 am sample line, which contradicted the post's 8 am Lisbon = 3 am New York example; the 'notifications previews' slip; and the lock-screen bullet, which isn't a way to send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error about Ethos: the scheduled (locked) screen does not show the recipient's name. src/components/gift/scheduled-screen.tsx renders only '{sender} made you something', the unlock date and time, and a countdown. The post says it 'shows their name, yours and a countdown' (ES: 'muestra su nombre, el tuyo y una cuenta atrás')."
+          ],
+          "summary": "Fix the scheduled-screen claim; move the 3 am sample to New York; delete the lock-screen item; 'Some apps' not 'Some phones'; 'worried more' not 'far more'; the own-opens line says signed in to Ethos; the FAQ's 'animated templates' becomes 'every other template'; 'real post' is British; Spanish: 'una pega', 'Te lo mando yo'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that tells you when to send a virtual valentine in their time zone, what to write with the link and what to do if it isn't opened, where the top results are card catalogues and 2015 to 2020 roundups. It answers every People-also-ask question. Polish: shorten the description."
+        }
+      ],
+      "applied": [
+        "Scheduled screen now 'shows your name, the date and time it opens, and a countdown' (EN and ES)",
+        "Sample line now 'from New York' / 'desde Nueva York'",
+        "Lock-screen list item deleted in both languages",
+        "'Some apps can schedule the message itself' / 'Algunas aplicaciones'",
+        "'worried more' / 'más'",
+        "Own opens: '...signed in to Ethos, so test it signed in' (EN and ES)",
+        "FAQ note A: 'every other template is a one-time payment' / 'las demás plantillas'",
+        "'nobody sends you real letters any more'",
+        "ES 'una pega', 'Te lo mando yo, no es ninguna estafa'",
+        "Polish taken: 'where they make coffee', 'Our eight Valentine ecards all open on a phone' (EN and ES), the description shortened"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It covers the part the top pages skip: when to send in their time zone, how to word the text so it doesn't read as spam, and what to do if they don't open it, with lines to paste tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes are in, in both languages, and every claim checks against the code: the scheduled screen, the link preview, first-open email, own opens, reactions, sender name and the three manifests. The Spanish is natural Spanish from Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that tells you when to send a virtual valentine in their time zone, how to word the text so it doesn't look like spam and what to do if it isn't opened, where the ranking pages are card catalogues or old roundups."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "ES xoxo note: 'allí donde toque la pantalla'",
+        "EN FAQ: clarify the email is how the site confirms the card went out",
+        "EN FAQ: sign in with an email, Google or Apple",
+        "Mention the free Letter near the ecards link",
+        "Trim the Penny Post paragraph",
+        "Split the lead's first sentence"
+      ]
+    }
+  ]
+}
