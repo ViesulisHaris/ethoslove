@@ -3,6 +3,30 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-08: how-to-write-a-love-letter gets a Valentine's Day letter, "seven parts" and an AI FAQ
+- **Page:** /blog/how-to-write-a-love-letter
+- **Why:** First run of a Tuesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet (the
+  oldest were checked 16 Nov). The first open backlog item is the owner's Valentine plan; part (2) named this post next.
+  "how to write a love letter" 4,400 a month (US, KD 0; 9,900 in February 2026, 18,100 in February 2023), "how to end a
+  love letter" 1,900, "how to start a love letter" 1,600, "love letter format" 720 (1,600 in February); Spain "cómo
+  escribir una carta de amor" 140 (KD 7), "carta de san valentín" 720 (8,100 in February). Not in the US mobile top 30;
+  Search Console (28 days, brand left out) shows no impressions for the page. Page one is tip lists and "makes them cry"
+  examples under an AI overview (a specific memory, a warm greeting, say why you're writing); People also ask: how to
+  start a heartfelt letter, is "yours truly" flirty, can AI write me a love letter, a good opening line; in Spain "¿cuáles
+  son las 7 partes de la carta?".
+- **What changed:** A section "How to write a love letter for Valentine's Day" with a 110-word letter (one memory from the
+  past year, name the day once) and where it goes: a card, apart on the 14th, the boyfriend and girlfriend Valentine
+  letters, quotes; the closing paragraph's Valentine links moved into it. The format says "seven parts"; an FAQ "Can AI
+  write me a love letter?" replaces the Beethoven one (cap of six). Old counts corrected (four full letters, six
+  samples). Both languages, `updated` 2026-12-08.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/how-to-write-a-love-letter-2026-12-08.json`); round 1
+  caught two stale counts from older lines and a claim that the girlfriend post "ends with" its Valentine letter, and
+  advice that contradicted the sample; round 2 the sample's word count. Blog tests, lint, type check and `npm run test`
+  (333 files) pass; `next build --webpack` prerenders both languages with the new section, in the sitemap and llms.txt.
+- **Cost:** $0.07 (four top 30s, two keyword overviews); balance $22.63
+- **Check on:** 2026-12-29 whether "how to write a love letter" or "love letter format" reach the top 30 (US) and the page
+  shows in Search Console at all; again after 14 Feb for the Valentine searches.
+
 ## 2026-12-07 (second run): love-letter-for-girlfriend gets a Valentine's Day letter and answer-first sections
 - **Page:** /blog/love-letter-for-girlfriend
 - **Why:** Second run of a Monday (the weekly jobs ran this morning). No comparison post is 60 days old yet. The first

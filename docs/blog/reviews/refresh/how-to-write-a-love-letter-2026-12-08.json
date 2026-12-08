@@ -1,0 +1,38 @@
+{
+  "slug": "how-to-write-a-love-letter",
+  "keyword": "how to write a love letter",
+  "change": "Valentine refresh before February (seo-backlog, Valentine item part 2): a new section \"How to write a love letter for Valentine's Day\" with a 110-word sample letter and where it goes (a card, apart on the 14th, the boyfriend and girlfriend posts, quotes), the closing paragraph's Valentine links moved into it; the format named as \"seven parts\" (the Spanish People-also-ask \"¿Cuáles son las 7 partes de la carta?\"); an FAQ for the People-also-ask \"Can AI write me a love letter?\" (the Beethoven FAQ dropped for the cap of six); description and lead mention the Valentine's letter; link counts corrected (four full letters, six samples). Both languages, updated 2026-12-08.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "The Valentine sample opened \"here's the thing I didn't say in October\" and never said it: change to \"here's what I should have said back in October\" (both languages)." },
+        { "reviewer": "editor", "scores": { "accuracy": 7, "voice": 9, "spanish": 9 }, "overall": 8, "dealbreakers": ["Older line, both languages: \"three full letters\" in love-letter-for-boyfriend and love-letter-for-girlfriend; both have four.", "Older line, both languages: \"five samples\" in birthday-letter-to-best-friend; it has six.", "New text: \"the love letter for your girlfriend ends with one for Valentine's Day\"; the post doesn't end with it, only its four letters do."], "summary": "Correct the three counts and claims; the advice \"leave out roses... the day is in the date\" contradicted the sample, so advise leaving out cupids, hearts and \"my Valentine\" and naming the day once, and drop \"Happy Valentine's Day\" from the sign-off; rewrite Spanish calques (\"que la fecha haga un solo trabajo\", \"del año desde el último febrero\", \"una carta que abra el 14\", the AI FAQ's relative clause)." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The only result with a five-step method shown as one finished letter, plus format, sign-off and length tables and a Valentine's letter; FAQ answers the PAA (yours truly, AI, start, format)." }
+      ],
+      "applied": ["four letters / cuatro, six samples / seis ejemplos", "girlfriend line: the last of its four letters is for Valentine's Day; 'Writing to a boyfriend?' as a question", "advice: leave out cupids, hearts and 'my Valentine', name the day once; sign-off 'All my love' / 'Con todo mi amor'", "Spanish calques rewritten", "sample opener 'what I should have said back in October' / 'lo que debí decirte en octubre'"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Fixes read right; the lead answers in two sentences and the Valentine section gives a memory, a timeline and a letter to borrow from." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "The shortened sample is 111 words (ES 105): say 'about 110'; 'your first date, which they've heard about already' should be 'which they already know by heart'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The fixes hurt nothing for search; headings use the searched words and the Valentine section targets the seasonal variant without overlapping the Valentine's letter posts." }
+      ],
+      "applied": ["'about 110 words' / 'unas 110 palabras'", "'which they already know by heart'"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Steps with a quoted line each, assembled into a finished letter, plus a Valentine's sample you could adapt tonight; the product appears only where it helps." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every count and cross-link checked against the posts it names, template notes against their manifests, and the Spanish reads as written in Spain; the only result with a five-step method shown as a finished letter plus a Valentine's letter that follows its own advice." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "No top result offers a finished letter built step by step, a Valentine's letter tied to the same steps, a seven-part format, a sign-off table and a length table together." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ],
+  "sources": []
+}

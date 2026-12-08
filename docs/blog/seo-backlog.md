@@ -38,6 +38,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     the People-also-ask "Can AI write me a love letter?". It can't link valentines-letter-to-girlfriend yet (queued, not
     published): when that post goes out, link it from this post's Valentine section. Next for (2):
     how-to-write-a-love-letter, then virtual-flowers-for-girlfriend (not before 19 Dec).
+  - 2026-12-08: how-to-write-a-love-letter done: a Valentine's Day section with a 110-word letter, "seven parts" in the
+    format, an FAQ "Can AI write me a love letter?" (4,400 a month, 9,900 in February; not in the top 30). Next for (2):
+    virtual-flowers-for-girlfriend (not before 19 Dec); until then part (3), the links: check every Valentine post links
+    `/occasions/valentines` and `/gifts/valentines-ecards` in its first third.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

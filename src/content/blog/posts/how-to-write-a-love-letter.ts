@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "how-to-write-a-love-letter",
   published: "2026-10-26",
-  updated: "2026-11-25",
+  updated: "2026-12-08",
   occasion: "valentines",
   templates: ["the-letter", "xoxo", "coquette"],
   content: {
     en: {
       title: "How to write a love letter: 5 steps, ideas and examples",
-      description: "How to write a love letter in five steps, with a finished example, the format, ideas for what to say when nothing comes, and lines to start and end it.",
+      description: "How to write a love letter in five steps, with a finished example, the format, ideas for what to say, a Valentine's Day letter and lines to start and end it.",
       keyword: "how to write a love letter",
-      lead: "To write a love letter, start with one memory, not your whole relationship. Say what happened, then what it meant to you, then something true about now, and end with what you want next. That's the whole structure. Below: the five steps, a finished letter, the format, ideas for when you're stuck, and ways to open and close that don't sound borrowed.",
+      lead: "To write a love letter, start with one memory, not your whole relationship. Say what happened, then what it meant to you, then something true about now, and end with what you want next. That's the whole structure. Below: the five steps, a finished letter, the format, ideas for when you're stuck, ways to open and close that don't sound borrowed, and a letter for Valentine's Day.",
       takeaways: [
         "One specific memory carries a letter further than ten compliments.",
         "Write it the way you'd say it out loud, then cut the sentences you'd never say.",
@@ -65,7 +65,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Love letter format" },
         {
           type: "p",
-          text: "A love letter has no official format, but most good ones fall into the same order. You don't need an address block or a subject: this isn't a cover letter.",
+          text: "A love letter has no official format, but most good ones have the same seven parts, in this order. You don't need an address block or a subject: this isn't a cover letter.",
         },
         {
           type: "list",
@@ -102,7 +102,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short love letter examples for him, her and a crush" },
         {
           type: "p",
-          text: "Three short letters built the same way, one memory and one plan each. For longer, romantic ones, there are three full letters in our [love letter for your boyfriend](/blog/love-letter-for-boyfriend) and three in the [love letter for your girlfriend](/blog/love-letter-for-girlfriend). If what you have to say fits in five or six sentences, send it as a paragraph instead: there are six to borrow in our [paragraphs for him](/blog/paragraphs-for-him) and seven in our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend). Writing to a friend for their birthday instead? The same shape works, and there are five samples in our [birthday letter to your best friend](/blog/birthday-letter-to-best-friend).",
+          text: "Three short letters built the same way, one memory and one plan each. For longer, romantic ones, there are four full letters in our [love letter for your boyfriend](/blog/love-letter-for-boyfriend) and four in the [love letter for your girlfriend](/blog/love-letter-for-girlfriend). If what you have to say fits in five or six sentences, send it as a paragraph instead: there are six to borrow in our [paragraphs for him](/blog/paragraphs-for-him) and seven in our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend). Writing to a friend for their birthday instead? The same shape works, and there are six samples in our [birthday letter to your best friend](/blog/birthday-letter-to-best-friend).",
         },
         { type: "h3", text: "For him" },
         {
@@ -187,6 +187,24 @@ export const post: BlogPost = {
             ["Before time apart", "As long as one memory needs, or a set of [open when letters](/blog/open-when-letter-ideas)", "Write it a few days before, not the night before"],
           ],
         },
+        { type: "h2", text: "How to write a love letter for Valentine's Day" },
+        {
+          type: "p",
+          text: "Use the same five steps, and let the date do one job: it's your reason for writing, so you don't need another. Pick a memory from the year since last February rather than your first date, which they already know by heart. Start a week ahead so there's time for a second draft, and leave out cupids, hearts and \"my Valentine\": name the day once and let the memory do the rest. Here's one at about 110 words:",
+        },
+        {
+          type: "quote",
+          text: "It's Valentine's Day, so here's what I should have said back in October. You'd had the worst week at work, and on Friday you still drove to the plant shop because I'd said once, back in July, that I wanted a lemon tree. You carried it up three flights of stairs and pretended it wasn't heavy. It has four lemons on it now. I count them most mornings.",
+        },
+        {
+          type: "quote",
+          text: "I don't need roses this year. I need more Fridays like that one, and next time I want to be the one carrying something up the stairs for you. Dinner tonight is on me, at the place with the terrible music you love.",
+          cite: "All my love",
+        },
+        {
+          type: "p",
+          text: "Going in a card? Keep the memory and the last line and cut the rest; our guide to [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has lines for every stage. Apart on the 14th? Our [long distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas) cover when to send it and what to do on the call. Writing to a boyfriend? Our [Valentine's letter to your boyfriend](/blog/valentines-letter-to-boyfriend) has prompts for each stage and four letters. For a girlfriend, the last of the four letters in our [love letter for your girlfriend](/blog/love-letter-for-girlfriend) is for Valentine's Day. To open with someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) give the real source of each; put the quote at the top, never in the middle.",
+        },
         { type: "h2", text: "Handwritten or digital?" },
         {
           type: "p",
@@ -209,7 +227,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO and Coquette are [premium templates](/pricing). If you're writing for [Valentine's Day](/occasions/valentines), start a week ahead: the letter will be better for a second draft. Writing to a boyfriend for the 14th? Our [Valentine's letter to your boyfriend](/blog/valentines-letter-to-boyfriend) has prompts for each stage and four letters to borrow from. If you'd like to open with someone else's words, our [Valentine's Day quotes](/blog/valentines-day-quotes) give the real source of each one; put the quote at the top, never in the middle.",
+          text: "XOXO and Coquette are [premium templates](/pricing). For a letter they open on the 14th, there are more ideas on our [Valentine's Day](/occasions/valentines) page.",
         },
       ],
       faq: [
@@ -227,23 +245,23 @@ export const post: BlogPost = {
         },
         {
           q: "What is the format of a love letter?",
-          a: "The date, a greeting with their name or nickname, an opening line that goes straight into a memory, the middle (what happened, what it meant, what's true now), one line about what you want next, a sign-off with your name, and an optional P.S. There's no address block or formal layout.",
+          a: "Seven parts: the date, a greeting with their name or nickname, an opening line that goes straight into a memory, the middle (what happened, what it meant, what's true now), one line about what you want next, a sign-off with your name, and an optional P.S. There's no address block or formal layout.",
+        },
+        {
+          q: "Can AI write me a love letter?",
+          a: "It can get you past a blank page, but it doesn't know the night in the rain or the pen you never gave back, and those are what the letter is for. If you use it, ask it for questions rather than a letter, answer them in your own words, and cut every line that could have been written to anyone.",
         },
         {
           q: "Is \"yours truly\" flirty?",
           a: "Not really. \"Yours truly\" is the polite sign-off from formal letters, so in a love letter it reads as playful or old-fashioned. If you want the sign-off to feel romantic, \"Yours\" on its own or \"All my love\" does it better.",
         },
-        {
-          q: "What is the most beautiful love letter ever written?",
-          a: "The one most often named is Beethoven's letter to his \"Immortal Beloved\", written in July 1812 and found among his papers after he died. Nobody knows for certain who it was for. It works for the same reason a good letter does: it was written to one person, about real things, never for anyone else to read. Yours doesn't need to be the most beautiful ever, just the one only you could have written.",
-        },
       ],
     },
     es: {
       title: "Cómo escribir una carta de amor: 5 pasos, ideas y ejemplos",
-      description: "Cómo escribir una carta de amor en cinco pasos, con una carta de ejemplo, sus partes, ideas para cuando no sale nada y frases para empezarla y terminarla.",
+      description: "Cómo escribir una carta de amor en cinco pasos, con una carta de ejemplo, sus partes, ideas, una carta de San Valentín y frases para empezarla y terminarla.",
       keyword: "cómo escribir una carta de amor",
-      lead: "Para escribir una carta de amor, empieza por un recuerdo, no por toda la relación. Cuenta qué pasó, luego qué significó para ti, después algo que sea verdad ahora, y termina con lo que quieres que pase después. Esa es toda la estructura. Aquí tienes los cinco pasos, una carta terminada, sus partes, ideas para cuando te atascas y formas de empezar y acabar que no suenan prestadas.",
+      lead: "Para escribir una carta de amor, empieza por un recuerdo, no por toda la relación. Cuenta qué pasó, luego qué significó para ti, después algo que sea verdad ahora, y termina con lo que quieres que pase después. Esa es toda la estructura. Aquí tienes los cinco pasos, una carta terminada, sus partes, ideas para cuando te atascas, formas de empezar y acabar que no suenan prestadas y una carta para San Valentín.",
       takeaways: [
         "Un recuerdo concreto llega más lejos que diez piropos.",
         "Escríbela como la dirías en voz alta, y luego quita las frases que nunca dirías.",
@@ -297,7 +315,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Las partes de una carta de amor" },
         {
           type: "p",
-          text: "Una carta de amor no tiene un formato oficial, pero casi todas las buenas siguen el mismo orden. No hace falta poner direcciones ni asunto: no es una carta de presentación.",
+          text: "Una carta de amor no tiene un formato oficial, pero casi todas las buenas tienen las mismas siete partes, en este orden. No hace falta poner direcciones ni asunto: no es una carta de presentación.",
         },
         {
           type: "list",
@@ -334,7 +352,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cartas de amor cortas de ejemplo: para él, para ella y para quien te gusta" },
         {
           type: "p",
-          text: "Tres cartas cortas hechas igual, con un recuerdo y un plan cada una. Si buscas cartas más largas y más románticas, hay tres enteras en nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend) y otras tres en la [carta de amor para tu novia](/blog/love-letter-for-girlfriend). Si lo que quieres decir cabe en cinco o seis frases, mándalo como un texto largo: tienes seis para adaptar en nuestros [textos para tu novio](/blog/paragraphs-for-him) y siete en los [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend). ¿Le escribes a una amiga por su cumpleaños? Sirve la misma estructura, y tienes cinco ejemplos en nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend).",
+          text: "Tres cartas cortas hechas igual, con un recuerdo y un plan cada una. Si buscas cartas más largas y más románticas, hay cuatro enteras en nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend) y otras cuatro en la [carta de amor para tu novia](/blog/love-letter-for-girlfriend). Si lo que quieres decir cabe en cinco o seis frases, mándalo como un texto largo: tienes seis para adaptar en nuestros [textos para tu novio](/blog/paragraphs-for-him) y siete en los [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend). ¿Le escribes a una amiga por su cumpleaños? Sirve la misma estructura, y tienes seis ejemplos en nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend).",
         },
         { type: "h3", text: "Para él" },
         {
@@ -419,6 +437,24 @@ export const post: BlogPost = {
             ["Antes de una temporada separados", "Lo que pida un recuerdo, o una serie de [cartas para abrir cuando](/blog/open-when-letter-ideas)", "Escríbela unos días antes, no la noche anterior"],
           ],
         },
+        { type: "h2", text: "Cómo escribir una carta de amor para San Valentín" },
+        {
+          type: "p",
+          text: "Sigue los mismos cinco pasos, y que la fecha sirva solo para una cosa: es tu excusa para escribir, así que no hace falta buscar otra. Elige un recuerdo de este último año, no de vuestra primera cita, que ya se sabe de memoria. Empieza una semana antes para que te dé tiempo a un segundo borrador, y deja fuera los cupidos, los corazones y el «mi San Valentín»: nombra el día una vez y deja que el recuerdo haga el resto. Aquí tienes una de unas 110 palabras:",
+        },
+        {
+          type: "quote",
+          text: "Es San Valentín, así que ahí va lo que debí decirte en octubre. Habías tenido la peor semana en el trabajo y aun así el viernes fuiste al vivero porque yo había dicho una vez, en julio, que quería un limonero. Lo subiste tres pisos a pie haciendo como que no pesaba. Ahora tiene cuatro limones. Casi todas las mañanas los cuento.",
+        },
+        {
+          type: "quote",
+          text: "Este año no necesito rosas. Necesito más viernes como aquel, y la próxima vez quiero ser yo quien te suba algo por las escaleras. La cena de esta noche la pago yo, en el sitio de la música horrible que tanto te gusta.",
+          cite: "Con todo mi amor",
+        },
+        {
+          type: "p",
+          text: "¿Va dentro de una tarjeta? Quédate con el recuerdo y la última frase y quita el resto; en nuestra guía de [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) hay frases para cada etapa. ¿Estáis lejos el 14? Nuestras [ideas para San Valentín a distancia](/blog/long-distance-valentines-day-ideas) cuentan cuándo mandarla y qué hacer en la videollamada. ¿Le escribes a tu novio? Nuestra [carta de San Valentín para tu novio](/blog/valentines-letter-to-boyfriend) tiene ideas para cada etapa y cuatro cartas. Si es para tu novia, la última de las cuatro cartas de nuestra [carta de amor para tu novia](/blog/love-letter-for-girlfriend) es para San Valentín. Si quieres abrir con palabras de otro, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás de quién es de verdad cada una; pon la frase arriba, nunca en medio.",
+        },
         { type: "h2", text: "¿A mano o digital?" },
         {
           type: "p",
@@ -441,7 +477,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO y Coquette son [plantillas premium](/pricing). Si escribes para [San Valentín](/occasions/valentines), empieza una semana antes: la carta saldrá mejor con un segundo borrador. ¿Le escribes a tu novio para el 14? Nuestra [carta de San Valentín para tu novio](/blog/valentines-letter-to-boyfriend) tiene ideas para cada etapa y cuatro cartas de ejemplo. Si quieres abrir con palabras de otro, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás de quién es de verdad cada una; pon la frase arriba, nunca en medio.",
+          text: "XOXO y Coquette son [plantillas premium](/pricing). Para una carta que se abra el 14, tienes más ideas en nuestra página de [San Valentín](/occasions/valentines).",
         },
       ],
       faq: [
@@ -459,15 +495,15 @@ export const post: BlogPost = {
         },
         {
           q: "¿Cuáles son las partes de una carta de amor?",
-          a: "La fecha, un saludo con su nombre o su mote, una primera frase que entre directa en un recuerdo, el cuerpo (qué pasó, qué significó, qué es verdad ahora), una frase sobre lo que quieres que pase después, la despedida con tu nombre y, si quieres, una posdata. No lleva direcciones ni un formato formal.",
+          a: "Siete: la fecha, un saludo con su nombre o su mote, una primera frase que entre directa en un recuerdo, el cuerpo (qué pasó, qué significó, qué es verdad ahora), una frase sobre lo que quieres que pase después, la despedida con tu nombre y, si quieres, una posdata. No lleva direcciones ni un formato formal.",
+        },
+        {
+          q: "¿Puede una IA escribirme una carta de amor?",
+          a: "Puede sacarte del folio en blanco, pero no sabe nada de la noche de la lluvia ni del boli que nunca devolviste, y la carta va de eso. Si la usas, pídele preguntas en vez de una carta, contéstalas con tus palabras y quita cada frase que podrías haberle escrito a cualquiera.",
         },
         {
           q: "¿Es «atentamente» una buena despedida para una carta de amor?",
           a: "Solo si es en broma. «Atentamente» es la despedida de las cartas formales, así que en una carta de amor suena a guiño o a carta del banco. Si quieres que la despedida sea romántica, «Tuya» o «Con todo mi amor» funcionan mejor.",
-        },
-        {
-          q: "¿Cuál es la carta de amor más bonita?",
-          a: "La que más se cita es la carta de Beethoven a su «Amada inmortal», escrita en julio de 1812 y encontrada entre sus papeles después de su muerte. Nadie sabe con certeza a quién iba dirigida. Funciona por lo mismo que funciona una buena carta: está escrita para una sola persona, sobre cosas reales, sin pensar en que la leyera nadie más. La tuya no tiene que ser la más bonita de la historia, solo la que nadie más podría haber escrito.",
         },
       ],
     },

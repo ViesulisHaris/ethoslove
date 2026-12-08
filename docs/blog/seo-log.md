@@ -3586,3 +3586,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-07T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
 | 2026-12-07T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
 | 2026-12-07T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-messages-for-him |
+| 2026-12-08T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | serp/google/organic/live/advanced | 0.006 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | dataforseo_labs/google/keyword_overview/live | 0.01332 | seo: how-to-write-a-love-letter |
+| 2026-12-08T04:44Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: how-to-write-a-love-letter |
