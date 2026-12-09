@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "valentines-day-quotes",
   published: "2026-12-06",
+  updated: "2026-12-09",
   occasion: "valentines",
   templates: ["the-letter", "xoxo", "jar-of-reasons"],
   content: {
@@ -39,7 +40,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you'd rather write the whole thing yourself, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) walks through it, and [reasons why I love you](/blog/reasons-why-i-love-you) has the kind of specific lines that make a quote land.",
+          text: "If you'd rather write the whole thing yourself, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) walks through it, and [reasons why I love you](/blog/reasons-why-i-love-you) has the kind of specific lines that make a quote land. A quote and your line can also be the whole message of a [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines): the design is already made, so all you write is the quote and your line.",
         },
         { type: "h2", text: "Valentine's Day quotes for a partner of years" },
         {
@@ -99,6 +100,8 @@ export const post: BlogPost = {
             ["\"i carry your heart with me(i carry it in my heart)\"", "E. E. Cummings, 1952", "Long distance"],
             ["\"The course of true love never did run smooth.\"", "Shakespeare, A Midsummer Night's Dream", "After a hard year together"],
             ["\"Love is my religion. I could die for that.\"", "John Keats, letter to Fanny Brawne, 1819", "Someone who loves the dramatic"],
+            ["\"O my Luve is like a red, red rose\"", "Robert Burns, \"A Red, Red Rose\" (1794)", "A card with flowers"],
+            ["\"She walks in beauty, like the night\"", "Lord Byron, \"She Walks in Beauty\" (1815)", "Her, before a night out"],
           ],
         },
         {
@@ -292,7 +295,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si prefieres escribirlo todo tú, nuestra guía de [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) te lleva paso a paso, y en [razones por las que te quiero](/blog/reasons-why-i-love-you) tienes el tipo de líneas concretas que hacen que una frase funcione.",
+          text: "Si prefieres escribirlo todo tú, nuestra guía de [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) te lleva paso a paso, y en [razones por las que te quiero](/blog/reasons-why-i-love-you) tienes el tipo de líneas concretas que hacen que una frase funcione. Una frase y tu línea también pueden ser todo el mensaje de una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o de un [regalo digital de San Valentín](/occasions/valentines): el diseño ya está hecho, así que solo te queda escribir la frase y tu línea.",
         },
         { type: "h2", text: "Frases de San Valentín para tu pareja de años" },
         {
@@ -352,6 +355,8 @@ export const post: BlogPost = {
             ["«llevo tu corazón conmigo (lo llevo en mi corazón)»", "E. E. Cummings, 1952", "Una relación a distancia"],
             ["«El curso del amor verdadero nunca fue fácil».", "Shakespeare, El sueño de una noche de verano", "Después de un año difícil juntos"],
             ["«El amor es mi religión. Podría morir por él».", "John Keats, carta a Fanny Brawne, 1819", "Alguien a quien le encanta el drama"],
+            ["«Oh, mi amor es como una rosa roja, roja»", "Robert Burns, «Una rosa roja, roja» (1794)", "Una tarjeta con flores"],
+            ["«Ella camina en belleza, como la noche»", "Lord Byron, «Camina en belleza» (1815)", "Ella, antes de salir de noche"],
           ],
         },
         {

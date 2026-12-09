@@ -3,6 +3,28 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-09: valentines-day-quotes and valentines-day-wishes link the ecards and occasion pages in their first third
+- **Pages:** /blog/valentines-day-quotes, /blog/valentines-day-wishes (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** First run of a Wednesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3), the links; of the posts still to do these two have the
+  biggest searches: "valentines day quotes" 22,200 a month (US, KD 3; 201,000 in February 2026), "valentines day wishes"
+  4,400 (KD 9; 49,500). Neither is in the US mobile top 30 yet. Search Console (28 days, brand left out):
+  /occasions/valentines at 10 to 18 for "virtual valentine's day gifts" (15 impressions at 17.9), "virtual valentines
+  gifts" (10 at 15.2), "virtual valentine" (7 at 10.4). Page one for both phrases is unsourced lists of 20 to 337 lines;
+  People also ask: short love quotes, a cute Valentine's message, how to wish a husband.
+- **What changed:** Quotes: one sentence after the Austen example, both languages, linking "valentine ecard" and "virtual
+  valentine" ("tarjeta de San Valentín virtual", "regalo digital de San Valentín"), and two sourced short quotes (Burns,
+  Byron) in the table. Wishes: a paragraph after the length table with the same two links, and a link to the quotes post
+  (People also ask "What's a cute Valentine's Day quote?"). `updated` 2026-12-09 on both.
+- **Panel:** 10/10/10 after 2 rounds on both (`docs/blog/reviews/refresh/<slug>-2026-12-09.json`); round 1 asked for a
+  plainer ending and more short quotes on the quotes post, a Spanish calque and the quotes link on the wishes post.
+  Pointing "virtual valentine" at the how-to post instead was rejected: the backlog asks for the occasion page. Blog
+  tests, lint, type check, `npm run test` (333 files) and the build pass; all four pages prerender with the new links, in
+  the sitemap and llms.txt.
+- **Cost:** $0.03 (one keyword overview, two top 30s); balance $22.46
+- **Check on:** 2026-12-30 whether /occasions/valentines moves up from 10 to 18 for the "virtual valentine" searches and
+  /gifts/valentines-ecards shows for "valentine ecards"; again in early February for the quotes and wishes phrases.
+
 ## 2026-12-08 (second run): three Valentine posts link the ecards and occasion pages in their first third
 - **Pages:** /blog/what-to-write-in-a-valentines-card, /blog/valentines-day-messages-for-him,
   /blog/valentines-day-messages-for-her (for /gifts/valentines-ecards and /occasions/valentines)

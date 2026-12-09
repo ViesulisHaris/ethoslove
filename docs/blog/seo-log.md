@@ -3642,3 +3642,6 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
+| 2026-12-09T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: valentine link targets |
+| 2026-12-09T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
+| 2026-12-09T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
