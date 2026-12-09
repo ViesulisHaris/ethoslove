@@ -130,7 +130,7 @@ export const post: BlogPost = {
         { type: "h3", text: "LovePaper" },
         {
           type: "p",
-          text: "Three designs (Minimal, Romantic and Luxurious), all free, no signup, ready in about five minutes, with a link that doesn't expire. A song from Spotify or YouTube and a set opening date are paid one by one. If you want a beautiful letter tonight without paying, start here.",
+          text: "Three designs (Minimal, Romantic and Luxurious), all free, no signup, ready in about five minutes, with a link that doesn't expire. A song from Spotify or YouTube and a set opening date are paid one by one. If you want a beautiful letter tonight without paying, start here. If the paid extras are what put you off, our [LovePaper alternatives](/blog/lovepaper-alternatives) shows where a song or an opening date comes free.",
         },
         { type: "h3", text: "OpenWhen" },
         {
@@ -342,7 +342,7 @@ export const post: BlogPost = {
         { type: "h3", text: "LovePaper" },
         {
           type: "p",
-          text: "Tres plantillas (Minimal, Romántica y Lujosa), todas gratis, sin registro, listas en unos cinco minutos y con un enlace que no caduca. Una canción de Spotify o YouTube y una fecha de apertura se pagan una a una. Si quieres una carta bonita esta misma noche sin pagar, empieza por aquí.",
+          text: "Tres plantillas (Minimal, Romántica y Lujosa), todas gratis, sin registro, listas en unos cinco minutos y con un enlace que no caduca. Una canción de Spotify o YouTube y una fecha de apertura se pagan una a una. Si quieres una carta bonita esta misma noche sin pagar, empieza por aquí. Si lo que te frena son los extras de pago, nuestras [alternativas a LovePaper](/blog/lovepaper-alternatives) cuentan dónde la canción o la fecha de apertura salen gratis.",
         },
         { type: "h3", text: "OpenWhen" },
         {

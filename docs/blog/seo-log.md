@@ -3751,3 +3751,35 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-09T16:50Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
 | 2026-12-09T16:53Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
 | 2026-12-09T16:53Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: lovepaper-alternatives |
+| 2026-12-09T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: lovepaper-alternatives |
+| 2026-12-09T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: lovepaper-alternatives |
+| 2026-12-09T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: lovepaper-alternatives |
+| 2026-12-09T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.00015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.00015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.00015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.00015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.00015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:20Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:21Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:22Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:23Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:23Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:23Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives |
+| 2026-12-09T18:28Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
+| 2026-12-09T18:28Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
+| 2026-12-09T18:38Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
