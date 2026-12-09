@@ -202,7 +202,9 @@ export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplatePr
   };
 
   const tick = (last: number) => (now: number) => {
-    const p = stepHold(progressRef.current, Math.min(250, now - last), holding.current);
+    // Real time, however few frames the phone draws: a finger down for HOLD_MS is the whole hold, even
+    // on a screen that manages two frames a second (a frame was capped at 250 ms, and the hold took 15 s).
+    const p = stepHold(progressRef.current, now - last, holding.current);
     setProgress(p);
     if (p >= 1) {
       anim.current = null;

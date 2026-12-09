@@ -27,7 +27,7 @@ const NEVER = /replay|again|otra vez|previous|\bprev\b|anterior|make (one|your)|
 /** Buttons a finger holds down rather than taps. */
 const HOLD = /\bhold\b|press and hold|mant[eé]n/i;
 /** Something to scratch away: rubbed across, back and forth, until it's gone. */
-const SCRATCH = /scratch|rasca/i;
+const SCRATCH = /scratch|rasca|\brub\b|\bfrota/i;
 
 test.skip(process.env.NEXT_PUBLIC_E2E !== "1", "the sweep needs a server built with NEXT_PUBLIC_E2E=1");
 
