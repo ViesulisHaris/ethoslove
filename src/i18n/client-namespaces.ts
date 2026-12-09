@@ -69,7 +69,8 @@ export const CLIENT_NAMESPACES = {
   // The halfway finder: the two town boxes and the answer are the long-distance room's own words.
   "(marketing)/tools/halfway-between-two-cities/page": ["ldr", "dates.where"],
   "(editor)/layout": ["tour", "editor", "auth", "lifecycle", "money", "occasions", "pickers", "offerEmails"],
-  "(app)/layout": ["account", "dashboard", "lifecycle", "money", "membership", "savedDates", "support"],
+  // The signed-in pages wear the site’s header and menu too (nav), with their own words.
+  "(app)/layout": ["nav", "account", "dashboard", "lifecycle", "money", "membership", "savedDates", "support"],
   "(auth)/layout": ["auth", "support"],
   "(gift)/demo/[slug]/page": ["templates"],
 } as const satisfies Record<string, readonly string[]>;

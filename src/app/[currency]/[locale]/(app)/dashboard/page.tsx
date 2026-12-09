@@ -57,18 +57,17 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
   const unsent = typeof preview === "string" && preview ? [preview] : paidUnsent;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-10">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="display-lg">{t("title")}</h1>
           <p className="mt-2 text-muted-foreground">{t("subtitle")}</p>
         </div>
-        <Button asChild className="rounded-full">
-          <Link href="/templates">
-            <Plus className="size-4" />
-            {t("newGift")}
-          </Link>
-        </Button>
+        {/* The site's one rose button, as the header's "Make a gift" is. */}
+        <Link href="/templates" className="btn-rose inline-flex h-11 items-center gap-1.5 rounded-full pr-5 pl-4 text-[14.5px] font-semibold whitespace-nowrap">
+          <Plus aria-hidden="true" className="size-4" strokeWidth={2.4} />
+          {t("newGift")}
+        </Link>
       </div>
       {!isConfigured.supabase ? <NotConnected /> : null}
       {/* Gifts already paid for and not made yet: above the list, where the next one starts. */}

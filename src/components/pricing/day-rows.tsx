@@ -33,7 +33,7 @@ export function DayRows({ rows, short = false }: { rows: DayRow[]; short?: boole
             // what stands left of its edge, so a date that wrapped starts the line without a stray dot.
             <div className="col-start-2 row-start-1 min-w-0 [@media(max-height:760px)]:overflow-hidden">
               <div className="[@media(max-height:760px)]:-ml-3 [@media(max-height:760px)]:flex [@media(max-height:760px)]:flex-wrap [@media(max-height:760px)]:items-baseline">
-                <p className="text-[15px] leading-snug font-medium text-ink [@media(max-height:760px)]:pl-3 [@media(max-height:760px)]:text-sm [@media(max-height:760px)]:leading-tight">{row.name}</p>
+                <p className="text-[15px] leading-snug font-medium text-ink dark:text-foreground [@media(max-height:760px)]:pl-3 [@media(max-height:760px)]:text-sm [@media(max-height:760px)]:leading-tight">{row.name}</p>
                 {/* The dot is drawn, not written: the row reads "Christmas, 25 December" aloud as before. */}
                 <p className="text-sm text-muted-foreground [@media(max-height:760px)]:relative [@media(max-height:760px)]:pl-3 [@media(max-height:760px)]:text-[13px] [@media(max-height:760px)]:leading-tight [@media(max-height:760px)]:whitespace-nowrap [@media(max-height:760px)]:before:absolute [@media(max-height:760px)]:before:left-1 [@media(max-height:760px)]:before:content-['·']">
                   {row.date}
@@ -42,11 +42,11 @@ export function DayRows({ rows, short = false }: { rows: DayRow[]; short?: boole
             </div>
           ) : (
             <div className="col-start-2 row-start-1 min-w-0">
-              <p className="text-[15px] leading-snug font-medium text-ink">{row.name}</p>
+              <p className="text-[15px] leading-snug font-medium text-ink dark:text-foreground">{row.name}</p>
               <p className="text-sm text-muted-foreground">{row.date}</p>
             </div>
           )}
-          <p className="col-start-3 row-start-1 text-[13px] text-ink-soft max-[359px]:col-start-2 max-[359px]:row-start-2">{row.away}</p>
+          <p className="col-start-3 row-start-1 text-[13px] text-ink-soft dark:text-muted-foreground max-[359px]:col-start-2 max-[359px]:row-start-2">{row.away}</p>
         </li>
       ))}
     </ul>

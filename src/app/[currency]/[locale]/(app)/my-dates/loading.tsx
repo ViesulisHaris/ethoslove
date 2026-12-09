@@ -1,7 +1,7 @@
 /** My dates on its way: the page's own shape (the heading, then the cards), so nothing jumps when it arrives. */
 export default function MyDatesLoading() {
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6" aria-busy="true">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20" aria-busy="true">
       <div className="h-10 w-44 animate-pulse rounded-xl bg-muted" />
       <div className="mt-3 h-5 w-72 max-w-full animate-pulse rounded-lg bg-muted" />
       <ul aria-hidden="true" className="mt-10 grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">

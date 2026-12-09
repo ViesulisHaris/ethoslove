@@ -14,9 +14,10 @@ import { cn } from "@/lib/utils";
  * In the bar it is a quiet text button and the rose "Make a gift", both 44px tall; in the menu
  * (`block`) they stack full width, the rose one last, where a thumb rests.
  */
-export function AuthStatus({ onNavigate, block, tone = "light" }: { onNavigate?: () => void; block?: boolean; tone?: "light" | "dark" }) {
+export function AuthStatus({ onNavigate, block, tone = "light", signedIn = false }: { onNavigate?: () => void; block?: boolean; tone?: "light" | "dark"; signedIn?: boolean }) {
   const t = useTranslations("common");
-  const [authed, setAuthed] = useState(false);
+  // A signed-in page knows already (its layout asked the server), so it never flashes "Log in".
+  const [authed, setAuthed] = useState(signedIn);
   const dark = tone === "dark";
 
   useEffect(() => {
@@ -46,7 +47,7 @@ export function AuthStatus({ onNavigate, block, tone = "light" }: { onNavigate?:
     "inline-flex items-center justify-center rounded-full font-medium whitespace-nowrap transition-[background-color,color,scale] duration-200 active:scale-[0.98]",
     block
       ? "h-12 bg-card text-[15px] text-forest ring-1 ring-forest/10 hover:bg-card/70"
-      : cn("h-11 px-3.5 text-[14.5px]", dark ? "text-cream/85 hover:bg-white/10 hover:text-cream" : "text-forest/75 hover:bg-rose-mist hover:text-forest"),
+      : cn("h-11 px-3.5 text-[14.5px]", dark ? "text-cream/85 hover:bg-white/10 hover:text-cream" : "text-forest/75 hover:bg-rose-mist hover:text-forest dark:hover:bg-white/10"),
   );
 
   return (

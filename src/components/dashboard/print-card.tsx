@@ -129,7 +129,7 @@ const TAG_STYLE = `
 .tag-tree{position:absolute;right:3.5mm;bottom:3mm;width:14mm;height:14mm;object-fit:contain}
 @media screen and (max-width:820px){.tag-sheet{width:100%;grid-template-columns:74mm;padding:8mm 0}}
 @page{size:auto;margin:0}
-@media print{.tag-sheet{box-shadow:none;width:100%}aside[data-app-hide],header[data-app-hide]{display:none !important}.print-root:has(.tag-sheet),.min-h-dvh:has(.tag-sheet){min-height:0 !important}html:has(.tag-sheet),body:has(.tag-sheet),.min-h-dvh:has(.tag-sheet){background:#fff !important}}
+@media print{.tag-sheet{box-shadow:none;width:100%}[data-app-hide]{display:none !important}.print-root:has(.tag-sheet),.min-h-dvh:has(.tag-sheet){min-height:0 !important}html:has(.tag-sheet),body:has(.tag-sheet),.min-h-dvh:has(.tag-sheet){background:#fff !important}}
 `;
 
 /** What the print page draws: the A6 card (two to a page), or The Tree Tag (four to a page, a holiday extra). */

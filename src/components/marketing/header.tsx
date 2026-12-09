@@ -21,8 +21,12 @@ import { roomOf } from "./rooms";
  * first 24px of scroll its glass tightens to 50px, it rises 4px and frosts over; scrolling down
  * slides it away and scrolling up brings it back (see .site-header in globals.css). Everything in it
  * is a 44px target, centred on the bar's midline.
+ *
+ * `signedIn` comes from the signed-in pages, whose layout has already asked the server who this is:
+ * there the bar says "My gifts" from the first paint. The public pages are built ahead for everyone
+ * and leave it out; the bar finds out in the browser (auth-status.tsx).
  */
-export function MarketingHeader() {
+export function MarketingHeader({ signedIn = false }: { signedIn?: boolean }) {
   const t = useTranslations();
   const pathname = usePathname();
   const current = roomOf(pathname);
@@ -67,7 +71,7 @@ export function MarketingHeader() {
 
           <div className="hidden items-center gap-1 lg:flex">
             <LocaleSwitcher />
-            <AuthStatus />
+            <AuthStatus signedIn={signedIn} />
           </div>
 
           <div className="flex items-center gap-1 lg:hidden">
@@ -75,7 +79,7 @@ export function MarketingHeader() {
             <MakeGiftLink className="btn-rose inline-flex h-10 items-center rounded-full px-4 text-sm font-semibold whitespace-nowrap max-[359px]:px-3">
               {t("common.createGift")}
             </MakeGiftLink>
-            <MenuSheet open={menuOpen} onOpenChange={(open) => setMenuOn(open ? pathname : null)} current={current} />
+            <MenuSheet open={menuOpen} onOpenChange={(open) => setMenuOn(open ? pathname : null)} current={current} signedIn={signedIn} />
           </div>
         </div>
       </div>

@@ -39,7 +39,7 @@ export function LocaleSwitcher({ className, tone = "light" }: { className?: stri
               "inline-flex h-8 items-center gap-1.5 rounded-full pr-2 pl-2.5 text-[12.5px] font-semibold tracking-[0.04em] ring-1 transition-[background-color,color,box-shadow,scale] duration-200 ease-(--ease-out-quint) group-focus-visible:outline-2 group-focus-visible:outline-offset-3 group-focus-visible:outline-(--ring) group-active:scale-[0.97]",
               dark
                 ? "text-cream/75 ring-white/15 group-hover:bg-white/10 group-hover:text-cream group-data-[state=open]:bg-white/10 group-data-[state=open]:text-cream"
-                : "bg-white/55 text-forest/75 ring-forest/10 group-hover:bg-white group-hover:text-forest group-data-[state=open]:bg-white group-data-[state=open]:text-forest",
+                : "bg-white/55 text-forest/75 ring-forest/10 group-hover:bg-white group-hover:text-forest group-data-[state=open]:bg-white group-data-[state=open]:text-forest dark:bg-white/[0.07] dark:group-hover:bg-white/[0.14] dark:group-data-[state=open]:bg-white/[0.14]",
             )}
           >
             <Globe aria-hidden="true" className="size-3.5" strokeWidth={1.9} />

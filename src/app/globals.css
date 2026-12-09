@@ -88,35 +88,49 @@
   color-scheme: light;
 }
 
-/* Dark mode: only the app shell opts in (see components/app/app-theme.tsx). */
+/* Dark mode: only the signed-in pages opt in (see components/app/app-theme.tsx), and only for someone
+   who chose it. It is the site's own night: the wine of its dark sections and its footer, cream ink
+   and the rose, so My gifts in the dark still reads as the same site. It was a warm black with an
+   orange accent until 9 Dec 2026, which nothing else on the site wears. The page is a shade deeper
+   than the footer's wine (#2a0f1f), so the footer still reads as a band of its own under it.
+   Contrast on the page: cream 16:1, the muted rose-grey 8:1, the rose as type 6:1. */
 .dark {
-  --background: var(--brand-night);
-  --foreground: #f4efe7;
-  --card: var(--brand-night-raised);
-  --card-foreground: #f4efe7;
-  --popover: #241f1b;
-  --popover-foreground: #f4efe7;
-  --primary: #e4603f;
-  --primary-foreground: #1a0d0a;
-  --secondary: #2a2521;
-  --secondary-foreground: #f4efe7;
-  --muted: #2a2521;
-  --muted-foreground: #a79f95;
-  --accent: #3a2a26;
-  --accent-foreground: #f4efe7;
-  --destructive: #f07a67;
-  --border: rgba(255, 255, 255, 0.1);
-  --input: rgba(255, 255, 255, 0.14);
-  --ring: #f0715e;
-  --sidebar: #181412;
-  --sidebar-foreground: #f4efe7;
-  --sidebar-primary: #f0715e;
-  --sidebar-primary-foreground: #1a0d0a;
-  --sidebar-accent: #2a2521;
-  --sidebar-accent-foreground: #f4efe7;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #f0715e;
+  --background: #1c0a14;
+  --foreground: #fbeee8;
+  --card: #2b1221;
+  --card-foreground: #fbeee8;
+  --popover: #33172a;
+  --popover-foreground: #fbeee8;
+  --primary: #d6336c;
+  --primary-foreground: #fffaf7;
+  --secondary: #3a1830;
+  --secondary-foreground: #fbeee8;
+  --muted: #35162b;
+  --muted-foreground: #cbb0bc;
+  --accent: #40203a;
+  --accent-foreground: #fbeee8;
+  --destructive: #f58a7a;
+  --border: rgba(255, 246, 240, 0.11);
+  --input: rgba(255, 246, 240, 0.16);
+  --ring: #f9cdd8;
+  --sidebar: #241019;
+  --sidebar-foreground: #fbeee8;
+  --sidebar-primary: #d6336c;
+  --sidebar-primary-foreground: #fffaf7;
+  --sidebar-accent: #3a1830;
+  --sidebar-accent-foreground: #fbeee8;
+  --sidebar-border: rgba(255, 246, 240, 0.09);
+  --sidebar-ring: #f9cdd8;
   color-scheme: dark;
+}
+
+/* The rose as type and as an icon in the dark shell: the paper's rose is 2.6:1 on the wine, this
+   one 6:1. A rule of its own, not among the shell's names above: a gift pins these three itself
+   (.gift-root below), so a gift shown inside the dark shell keeps the rose it was drawn with. */
+:root.dark {
+  --brand-coral: #f27a9f;
+  --brand-rose-ui: #f27a9f;
+  --brand-rose-ui-deep: #f7a8bf;
 }
 
 @theme inline {
@@ -869,6 +883,52 @@ body[data-page-theme-on] .site-header .btn-rose {
   translate: calc(var(--x, 0px) + var(--w, 36px) - 18px) 0;
 }
 
+/* The header and its menu on the signed-in pages in the dark (the only pages that go dark). The
+   same bar, in the wine's glass with cream ink: inside the two, "forest" (their ink) is the cream and
+   "cream" the wine, so every text-forest/… and hover in them turns over without a second set of
+   classes. Colours here are written out, since the names mean the opposite inside. */
+.dark .site-header,
+.dark .site-menu {
+  --brand-forest: #fff6f0;
+  --brand-cream: #2a0f1f;
+  --brand-rose-ui-deep: #f9cdd8;
+}
+/* The seal keeps the brand's own rose wherever the logo is: the lighter one above is for type. */
+.dark .site-header,
+.dark .site-menu,
+.dark [data-site-footer] {
+  --brand-coral: #bd2a5e;
+}
+.dark .site-header {
+  /* What a room, the menu button or the language lights up with under a pointer. */
+  --brand-blush-paper: rgba(255, 246, 240, 0.1);
+}
+.dark .site-menu {
+  /* The sheet, its tiles (a step lighter, as the card is on the blush) and a tile under a pointer. */
+  --brand-blush-paper: #241019;
+  --card: #33172a;
+  --brand-paper-deep: #40203a;
+  box-shadow: -30px 0 70px -30px rgba(0, 0, 0, 0.6);
+}
+.dark .site-header .site-header-glass {
+  background: color-mix(in oklab, #2a0f1f 80%, transparent);
+  border: 1px solid rgba(255, 246, 240, 0.12);
+  box-shadow:
+    0 1px 0 rgba(255, 246, 240, 0.07) inset,
+    0 18px 40px -22px rgba(0, 0, 0, 0.7);
+}
+.dark .site-header .site-header-frost {
+  background: color-mix(in oklab, #2a0f1f 94%, transparent);
+  border: 0;
+  box-shadow:
+    0 1px 0 rgba(255, 246, 240, 0.09) inset,
+    0 24px 50px -22px rgba(0, 0, 0, 0.8);
+}
+.dark .nav-lit > i,
+.dark .nav-rooms:not([data-armed]) a[aria-current="page"] {
+  background: rgba(255, 246, 240, 0.1);
+}
+
 /* The menu's rooms deal in after the sheet, one after another. */
 @keyframes menu-item-in {
   from {
@@ -1610,6 +1670,18 @@ html:not([data-app]) [data-app-only] {
 /* The floating header's room at the top of a page (the marketing layout's --header-h), gone with it. */
 html[data-app] [data-header-offset] {
   --header-h: 0px !important;
+}
+
+/* A page made to be printed (the QR card and The Tree Tag: .print-root, components/dashboard/print-card.tsx)
+   prints alone: the site's header is fixed and would lie over every sheet, and the account row, the
+   footer and the help button are no part of a card. The same marks the iPhone app hides them by. */
+@media print {
+  html:has(.print-root) [data-app-hide] {
+    display: none !important;
+  }
+  html:has(.print-root) [data-header-offset] {
+    --header-h: 0px !important;
+  }
 }
 
 /* A <select> whose open list is drawn by the site, not by the system (the gallery's "Sort by"; the

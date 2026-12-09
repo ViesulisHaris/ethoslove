@@ -36,7 +36,7 @@ export default async function GiftDetailPage({ params }: PageProps<"/[currency]/
   const tTag = await getTranslations("editor.share.treeTag");
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-6 py-10">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20">
       <p className="text-eyebrow text-coral">{manifest?.name[locale as GiftLocale] ?? gift.template_slug} · {t(`status.${gift.status}`)}</p>
       <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
         <h1 translate={data.recipientName ? "no" : undefined} className="display-lg">{data.recipientName || t("untitled")}</h1>

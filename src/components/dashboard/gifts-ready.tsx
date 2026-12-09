@@ -19,19 +19,19 @@ export async function GiftsReady({ count, days }: { count: number; days: NextDay
   const first = days[0];
   const make = first && first.kind !== "other" ? { href: occasionPath(first.kind), label: t("make", dayArgs(first)) } : { href: "/templates", label: t("makeAny") };
   return (
-    <section className="mt-10 max-w-xl rounded-2xl border border-ink bg-card p-5" data-testid="gifts-ready">
+    <section className="mt-10 max-w-xl rounded-2xl border border-foreground bg-card p-5" data-testid="gifts-ready">
       <div className="flex items-center gap-4">
-        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-ink font-display text-2xl text-paper" aria-hidden="true">
+        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-foreground font-display text-2xl text-background" aria-hidden="true">
           {count}
         </span>
         <div className="min-w-0">
           {/* A heading of its own on the gifts page; read aloud as one sentence ("2 gifts ready to
               make"), while the eye reads the number in the circle and the words beside it. */}
-          <h2 className="font-display text-2xl leading-tight font-normal text-ink">
+          <h2 className="font-display text-2xl leading-tight font-normal text-foreground">
             <span className="sr-only">{t("countSr", { count })}</span>
             <span aria-hidden="true">{t("count", { count })}</span>
           </h2>
-          <p className="mt-0.5 text-[15px] text-ink-soft">{t("line")}</p>
+          <p className="mt-0.5 text-[15px] text-ink-soft dark:text-muted-foreground">{t("line")}</p>
         </div>
       </div>
       {days.length ? (

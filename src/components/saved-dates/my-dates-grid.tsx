@@ -147,7 +147,7 @@ export function MyDatesGrid({ initial, monthly, currency, trips = {}, failed = f
   const limit = list.quota.limit;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20">
       <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
         <div className="min-w-0">
           <h1 className="display-lg">{t("page.title")}</h1>

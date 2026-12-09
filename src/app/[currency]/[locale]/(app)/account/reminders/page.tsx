@@ -43,16 +43,19 @@ export default async function RemindersPage({ params }: PageProps<"/[currency]/[
   const { reminders, monthsary, idea } = user ? await myReminders() : { reminders: [], monthsary: null, idea: null };
 
   return (
-    <div className="mx-auto w-full max-w-2xl px-4 py-10 sm:px-6">
-      <Link href="/account" className="inline-flex min-h-11 items-center gap-1.5 text-sm text-muted-foreground hover:text-ink">
-        <ArrowLeft className="size-4" aria-hidden />
-        {t("back")}
-      </Link>
-      <h1 className="mt-2 display-lg">{t("title")}</h1>
-      <p className="mt-2 text-muted-foreground">{t("subtitle")}</p>
-      {!isConfigured.supabase ? <NotConnected /> : null}
-      {user ? <ReminderList initial={reminders} monthsary={monthsary} /> : null}
-      {user && idea ? <IdeaEmailsSwitch initialOn={idea.on} /> : null}
+    // As wide as the account row above it, with the list itself kept to a column a form reads well in.
+    <div className="mx-auto w-full max-w-6xl px-4 pt-6 pb-16 sm:px-6 sm:pt-8 sm:pb-20">
+      <div className="max-w-2xl">
+        <Link href="/account" className="inline-flex min-h-11 items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground">
+          <ArrowLeft className="size-4" aria-hidden />
+          {t("back")}
+        </Link>
+        <h1 className="mt-2 display-lg">{t("title")}</h1>
+        <p className="mt-2 text-muted-foreground">{t("subtitle")}</p>
+        {!isConfigured.supabase ? <NotConnected /> : null}
+        {user ? <ReminderList initial={reminders} monthsary={monthsary} /> : null}
+        {user && idea ? <IdeaEmailsSwitch initialOn={idea.on} /> : null}
+      </div>
     </div>
   );
 }

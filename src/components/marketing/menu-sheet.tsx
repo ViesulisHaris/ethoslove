@@ -20,7 +20,7 @@ import { KeepPagePointer } from "@/components/shared/keep-page-pointer";
  * A Radix dialog, so the page behind is locked and inert, focus stays inside, and Escape or a tap
  * on the dimmed page closes it; the sheet slides back out the way it came.
  */
-export function MenuSheet({ open, onOpenChange, current }: { open: boolean; onOpenChange: (open: boolean) => void; current: RoomKey | null }) {
+export function MenuSheet({ open, onOpenChange, current, signedIn = false }: { open: boolean; onOpenChange: (open: boolean) => void; current: RoomKey | null; signedIn?: boolean }) {
   const t = useTranslations();
   const close = useRef<HTMLButtonElement>(null);
   const done = () => onOpenChange(false);
@@ -53,7 +53,7 @@ export function MenuSheet({ open, onOpenChange, current }: { open: boolean; onOp
             event.preventDefault();
             requestAnimationFrame(() => setTimeout(() => close.current?.focus(), 0));
           }}
-          className="fixed inset-y-0 right-0 z-[80] flex w-[min(88vw,25rem)] flex-col rounded-l-[28px] bg-blush-paper text-forest shadow-[-30px_0_70px_-30px_rgba(60,15,35,0.5)] outline-none data-open:animate-in data-open:slide-in-from-right data-open:duration-[440ms] data-open:ease-(--ease-out-quint) data-closed:animate-out data-closed:slide-out-to-right data-closed:duration-[260ms] data-closed:ease-(--ease-in-out-quart)"
+          className="site-menu fixed inset-y-0 right-0 z-[80] flex w-[min(88vw,25rem)] flex-col rounded-l-[28px] bg-blush-paper text-forest shadow-[-30px_0_70px_-30px_rgba(60,15,35,0.5)] outline-none data-open:animate-in data-open:slide-in-from-right data-open:duration-[440ms] data-open:ease-(--ease-out-quint) data-closed:animate-out data-closed:slide-out-to-right data-closed:duration-[260ms] data-closed:ease-(--ease-in-out-quart)"
         >
           <Dialog.Title className="sr-only">{t("nav.menuLabel")}</Dialog.Title>
           <div className="flex shrink-0 items-center justify-between gap-2 pt-[max(0.75rem,env(safe-area-inset-top))] pr-3 pb-2 pl-5">
@@ -112,7 +112,7 @@ export function MenuSheet({ open, onOpenChange, current }: { open: boolean; onOp
           </nav>
           {/* Clear of the home indicator, or the rose button sits under it on an iPhone. */}
           <div className="menu-item-in shrink-0 border-t border-forest/[0.07] px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]" style={{ "--i": ROOMS.length } as CSSProperties}>
-            <AuthStatus block onNavigate={done} />
+            <AuthStatus block onNavigate={done} signedIn={signedIn} />
           </div>
           <KeepPagePointer />
         </Dialog.Content>

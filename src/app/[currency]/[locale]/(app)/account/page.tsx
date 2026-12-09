@@ -96,7 +96,7 @@ export default async function AccountPage({ params }: PageProps<"/[currency]/[lo
   };
 
   return (
-    <div className="mx-auto w-full max-w-4xl px-6 py-10">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20">
       <h1 className="display-lg">{t("title")}</h1>
       <p className="mt-2 text-muted-foreground">{t("subtitle")}</p>
       {!isConfigured.supabase ? <NotConnected /> : null}

@@ -132,7 +132,8 @@ test.describe("The Tree Tag", () => {
     await page.emulateMedia({ media: "print" });
     await expect(page.locator(".toolbar")).toBeHidden();
     await expect(page.locator(".adjust")).toBeHidden();
-    await expect(page.locator("aside[data-app-hide]")).toBeHidden();
+    // Nor the site around it: the header, the account row, the footer.
+    for (const part of ["header[data-app-hide]", "[data-account-bar]", "footer[data-app-hide]"]) await expect(page.locator(part)).toBeHidden();
   });
 
   test("on a 375 px phone the tags stand in one column, with nothing off the side", async ({ page }) => {
