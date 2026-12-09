@@ -1,0 +1,215 @@
+{
+  "slug": "lovepaper-alternatives",
+  "keyword": "lovepaper alternatives",
+  "sources": [
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/en",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/en/templates",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/en/digital-love-letter",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/es",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/de",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/en/anonymous-letter",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePaper",
+      "url": "https://lovepaper.app/en/personalized-romantic-page",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "OpenWhen",
+      "url": "https://www.openwhen.cards/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "ShareLove Letters",
+      "url": "https://shareloveletters.com/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "ShareLove Letters",
+      "url": "https://shareloveletters.com/pricing",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "Letters by Heart",
+      "url": "https://lettersbyheart.com/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LoveLetter.digital",
+      "url": "https://loveletter.digital/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "Just Meant For You",
+      "url": "https://justmeantforyou.com/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "Just Meant For You",
+      "url": "https://justmeantforyou.com/pricing",
+      "checked": "2026-12-09"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to make \"free for seven\" (OpenWhen's jar) clear in both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Ethos claim the code contradicts: 'with any paid option' (voice message, scheduling, password). The live paid option 'A note with your photos' (products.ts id 'photos'; free-tier.ts NOTE_PHOTOS_MAX = 5, 'It stays a note: the free length, the footer, none of the other extras') includes none of them.",
+            "Claims about other makers that their pages don't show: 'LovePaper's free letter has no such limit' and 'A free LovePaper letter keeps its full length'. No LovePaper page read today mentions length at all.",
+            "Just Meant For You's keep-forever slot is misdescribed. Its pricing page (justmeantforyou.com/pricing, read today) says Premium is $8.99/month and protects up to three pages from expiry 'while Premium is active'. The post presents it as a lasting fix."
+          ],
+          "summary": "Asked for Ethos extras to say 'template unlock or Make it special' instead of 'any paid option'; LovePaper's length limit as 'its pages mention none'; Just Meant For You's Premium price and while-subscribed protection, with its question blocks marked Premium; 'up to three moments' for LoveLetter.digital; clearer ShareLove extras; LovePaper's own Spanish wording; several Spanish fixes; two pages added to the sources."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No ranking page compares LovePaper with its alternatives; this gives a sourced, dated comparison of price, free tier, link life, music and opening dates, and says where LovePaper is still the better pick."
+        }
+      ],
+      "applied": [
+        "All editor fixes in both languages",
+        "Reader fix: OpenWhen's jar 'free for up to seven notes, opens one a day'",
+        "Editor polish: LovePaper's prices per its FAQ; Letters by Heart's 100 characters as 'about two short sentences'; LovePaper's anonymous letter through Instagram signed 'someone'; 'según la propia web'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The pick-by-need list and the honest 'When LovePaper is still the better pick' make it the page to send a friend over any first-page result."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "'A song or a date, once, for a few dollars' (ES 'por unos pocos dólares'): no LovePaper page in sources gives a price. Its FAQ says only that the extras are 'paid one by one' and that 'you see the price for your country before you pay'. This is a claim about another maker that the sources don't show."
+          ],
+          "summary": "Asked to drop 'for a few dollars'; to say Ethos's free audio upload plays in full; Spanish 'en el minuto exacto', 'un beso en cada sitio que toque' and a subject for ShareLove's reply."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Still the only dated, sourced comparison of LovePaper with its alternatives; the editor's corrections stay consistent across tables, FAQ and both languages."
+        }
+      ],
+      "applied": [
+        "All editor fixes",
+        "Polish: own audio file in the music table and FAQ; other sites' prices in dollars, Ethos's in your currency; ES 'y tus palabras aparecen escritas a mano'"
+      ],
+      "rejected": [
+        "Polish: swapping the 'more a gift than a letter' link to digital-gift-websites-compared, which would be new text for the next panel; the current link is accurate"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorts the choice by the one job the letter has to do, with honest weak points and lines worth sending, which no first-page result does."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The post beats the top results because every cell about each of the seven makers traces to that maker's own page read today, and it says plainly where LovePaper or another site is the better pick."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No ranking page compares LovePaper with its alternatives on price, expiry, songs or opening dates, so this post is the best answer to the search."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Editor: add lovepaper.app/en/personalized-romantic-page to sources (done in this record)",
+        "Editor: ES «algunos diseños» without guillemets; ES FAQ 'es gratis' and 'sus tres diseños' (left for the record, unreviewed edits)",
+        "Search: consider LoveYouMake or Virtual Love Letters at the 60-day recheck"
+      ]
+    }
+  ]
+}
