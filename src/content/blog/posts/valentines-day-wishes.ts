@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "valentines-day-wishes",
   published: "2026-12-08",
+  updated: "2026-12-09",
   occasion: "valentines",
   templates: ["xoxo", "bloom", "the-letter"],
   content: {
@@ -45,6 +46,10 @@ export const post: BlogPost = {
             ["Coworkers", "A card or the team chat", "One line"],
           ],
         },
+        {
+          type: "p",
+          text: "For the paragraph to your partner, a [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines) that opens on their phone is a good home for it: the design is already made, and the three parts above are the words.",
+        },
         { type: "h2", text: "Short and sweet Valentine's Day wishes" },
         {
           type: "p",
@@ -76,7 +81,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Longer messages for each are in our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) and [Valentine's Day messages for her](/blog/valentines-day-messages-for-her).",
+          text: "Longer messages for each are in our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) and [Valentine's Day messages for her](/blog/valentines-day-messages-for-her). If you'd rather borrow a line from someone else, our [Valentine's Day quotes](/blog/valentines-day-quotes) say who really wrote each one.",
         },
         { type: "h2", text: "Valentine's wishes for a crush or someone new" },
         {
@@ -297,6 +302,10 @@ export const post: BlogPost = {
             ["Compañeros de trabajo", "Una tarjeta o el chat del equipo", "Una línea"],
           ],
         },
+        {
+          type: "p",
+          text: "El párrafo para tu pareja tiene un buen sitio en una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [regalo de San Valentín digital](/occasions/valentines) que se abre en su móvil: el diseño ya está hecho, y las palabras son las tres partes de arriba.",
+        },
         { type: "h2", text: "Felicitaciones de San Valentín cortas y bonitas" },
         {
           type: "p",
@@ -328,7 +337,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Tienes mensajes más largos en nuestros [mensajes de San Valentín para tu novio](/blog/valentines-day-messages-for-him) y [mensajes de San Valentín para tu novia](/blog/valentines-day-messages-for-her).",
+          text: "Tienes mensajes más largos en nuestros [mensajes de San Valentín para tu novio](/blog/valentines-day-messages-for-him) y [mensajes de San Valentín para tu novia](/blog/valentines-day-messages-for-her). Si prefieres una frase de otra persona, en nuestras [frases de San Valentín](/blog/valentines-day-quotes) verás quién dijo de verdad cada una.",
         },
         { type: "h2", text: "Felicitaciones de San Valentín para alguien que te gusta" },
         {

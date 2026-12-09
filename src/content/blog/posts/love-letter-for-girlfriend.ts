@@ -163,7 +163,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Write it a week before, so there's time for a second draft, and keep it to half a page like the others. If a card is all you have room for, keep the memory and tonight's plan; [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has more. If you're apart on the fourteenth, use the long-distance letter above, end on the first evening you'll spend together, and fill the day with our [long-distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas). The [Valentine's Day page](/occasions/valentines) has gift ideas for the day itself.",
+          text: "Write it a week before, so there's time for a second draft, and keep it to half a page like the others. For three more letters written for the 14th, with a first line for each part, see our [Valentine's letter to your girlfriend](/blog/valentines-letter-to-girlfriend). If a card is all you have room for, keep the memory and tonight's plan; [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has more. If you're apart on the fourteenth, use the long-distance letter above, end on the first evening you'll spend together, and fill the day with our [long-distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas). The [Valentine's Day page](/occasions/valentines) has gift ideas for the day itself.",
         },
         { type: "h2", text: "A love letter that will make her cry" },
         {
@@ -433,7 +433,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Escríbela una semana antes, para que te dé tiempo a un segundo borrador, y que no pase de media página, como las demás. Si solo tienes sitio en una tarjeta, quédate con el recuerdo y el plan de esta noche; en [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) tienes más. Si el 14 estáis lejos, usa la carta a distancia de arriba, termina con la primera noche que vais a pasar juntos y llena el día con nuestras [ideas para San Valentín a distancia](/blog/long-distance-valentines-day-ideas). La [página de San Valentín](/occasions/valentines) tiene ideas de regalo para el día.",
+          text: "Escríbela una semana antes, para que te dé tiempo a un segundo borrador, y que no pase de media página, como las demás. Para tres cartas más escritas para el 14, con una primera frase para cada parte, mira nuestra [carta de San Valentín para tu novia](/blog/valentines-letter-to-girlfriend). Si solo tienes sitio en una tarjeta, quédate con el recuerdo y el plan de esta noche; en [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) tienes más. Si el 14 estáis lejos, usa la carta a distancia de arriba, termina con la primera noche que vais a pasar juntos y llena el día con nuestras [ideas para San Valentín a distancia](/blog/long-distance-valentines-day-ideas). La [página de San Valentín](/occasions/valentines) tiene ideas de regalo para el día.",
         },
         { type: "h2", text: "Una carta de amor que la haga llorar" },
         {

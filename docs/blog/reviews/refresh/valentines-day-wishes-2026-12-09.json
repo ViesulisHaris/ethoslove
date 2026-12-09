@@ -1,0 +1,91 @@
+{
+  "slug": "valentines-day-wishes",
+  "keyword": "valentines day wishes",
+  "change": "Valentine links (seo-backlog, Valentine item part 3): a paragraph after the length table, both languages, linking /gifts/valentines-ecards (\"valentine ecard\" / \"tarjeta de San Valentín virtual\") and /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\"); updated 2026-12-09.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It teaches how to make any wish yours, then gives specific copyable lines for every person on the list with when to send and a length table, and brings the product in only as an optional next step; the new paragraph ties back to the three parts."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Spanish \"le da un sitio\" is a calque of \"gives it a place\" and \"le\" is ambiguous; rewrite as \"El párrafo para tu pareja tiene un buen sitio en ... que se abre en su móvil\". Polish: \"is a good home for it\" in English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The post never links the quotes post, though \"What's a cute Valentine's Day quote?\" is a People-also-ask and page one blends wishes with quotes: add a sentence after the messages-for-him/her links, both languages."
+        }
+      ],
+      "applied": [
+        "Spanish sentence rewritten as the editor gave it; English \"that opens on their phone is a good home for it\"",
+        "A sentence linking /blog/valentines-day-quotes after the messages-for-him/her links, both languages (\"Valentine's Day quotes\" / \"frases de San Valentín\")"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers at once with a line to copy, the three parts and the length table let a phone reader pick a length in seconds, and the revised ecard paragraph and the quotes link read as help, not an ad."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The Spanish fix reads as native; the quotes sentence is true (every quote there names its author) and 'frases de San Valentín' is that post's own Spanish keyword; every wish is a plain line with who it suits, how long and when to send."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The who/where/how-long table, a long-distance section and work-safe coworker lines that no top result has, headings in the searched words, and now the quotes link that answers 'What's a cute Valentine's Day quote?' without overlap."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "A count in the title, only if it stays honest (search)"
+      ]
+    }
+  ]
+}

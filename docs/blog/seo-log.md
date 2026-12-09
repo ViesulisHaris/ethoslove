@@ -3642,3 +3642,33 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
 | 2026-12-08T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-wishes |
+| 2026-12-09T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: valentine link targets |
+| 2026-12-09T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
+| 2026-12-09T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
+| 2026-12-09T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
+| 2026-12-09T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
+| 2026-12-09T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: funny-valentines-ecards |
+| 2026-12-09T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |
+| 2026-12-09T10:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-proposal-ideas |

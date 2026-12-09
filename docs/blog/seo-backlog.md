@@ -50,6 +50,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     run: valentines-day-quotes, valentines-letter-to-boyfriend, long-distance-valentines-day-ideas, galentines-day (the
     ecards page only if it fits a friends' day), last-minute-valentines-gifts (the occasion link earlier); then the
     Christmas twins linking their Valentine twins.
+  - 2026-12-09: valentines-day-quotes and valentines-day-wishes now link both pages in their first third (the wishes post
+    also links the quotes post). Still to do: valentines-letter-to-boyfriend, long-distance-valentines-day-ideas,
+    galentines-day, last-minute-valentines-gifts (the occasion link earlier); then the Christmas twins. galentines-day
+    first ("galentines day" 40,500 a month, KD 7, 368,000 in February 2026): Search Console (28 days to 7 Dec) shows it at
+    9 to 30 for about 110 impressions of long, AI-written questions on Galentine's Day's origin and original purpose
+    ("what was the original intended purpose of galentine's day when it was first created?"). When it is refreshed, give
+    the origin section a 40 to 60 word answer that says it plainly (Parks and Recreation, 2010, 13 February, Leslie Knope).
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

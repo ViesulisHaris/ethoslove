@@ -1,0 +1,103 @@
+{
+  "slug": "valentines-proposal-ideas",
+  "keyword": "valentines day proposal ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the Sunday takeaway that contradicted the table, make the trail of notes fit any couple (one per year, numbered), and add a day-before check of the clue-hunt route. Polish: ring ordering time, survey year, a tonight-only pick."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 8,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All claims verified against the code and the three sources. Asked for US/UK-neutral wording (car park, jigsaw, flask), a clearer card instruction, no fixed 'seven' notes, and Spanish fixes: cogiste la mano, gender-neutral 'tú esperas', a clumsy 'así que que', Premium spelling, 'la tarjeta que ya se espera', 'os llamáis entre vosotros'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to answer the unanswered People-also-ask question 'What is the most popular day to get engaged?' with a source, and to tie the 'what activities' question to the out-and-about section."
+        }
+      ],
+      "applied": [
+        "Takeaway on 14 Feb 2027 now agrees with the table (EN/ES)",
+        "Trail of notes: one per year, numbered, beside them at the end",
+        "Clue hunt: walk the route the day before",
+        "Ring-size item: order the ring now, sizing and engraving take weeks (reader polish)",
+        "Out section: each idea can be the plan for the whole day",
+        "New FAQ: most popular day to get engaged, sourced to Facebook data via Elite Daily (EN/ES)",
+        "car park -> corner outside the office; jigsaw puzzle; thermos; cold 'where it's winter'",
+        "Card instruction simplified (EN/ES)",
+        "Spanish: cogiste la mano, tú esperas, procura que dure, Premium, ya se espera, os llamáis entre vosotros, dibujos animados",
+        "Polish: Nature capitalised, 'Opinion is split', sitios de brunch, Enciclopedia Británica, FAQ trio varied"
+      ],
+      "rejected": [
+        "Reader polish: survey year not added, because the source page gives no survey date",
+        "Reader polish: a separate tonight-only pick not added; the card idea already needs nothing booked"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three round-one fixes made. It's the page to send a friend: ideas, the exact words for each, a rain and booking checklist and honest advice on whether to use the 14th, where the usual lists only name ideas."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every fact holds against the code and the sources, all round-one fixes are made, and the post gives what top results don't: dated 2027 timing, the real survey split, and lines a person would actually say, in natural Spain Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A decision guide, not a bare list: real dates, poll data, a ring-safety checklist, speeches to borrow and an answer to every People Also Ask question, which none of the jeweller and wedding-site pages combine."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: a tonight-only line in the checklist; the survey year if the source gave one",
+        "Editor: takeaway 'Keep the ring on you or in its box'; ES 'me alegro de que se retrasara'; 'Their best friend on a video call'",
+        "Search: name 'what to do on Valentine's Day' in the out-section intro; a sunrise or picnic idea"
+      ]
+    }
+  ]
+}

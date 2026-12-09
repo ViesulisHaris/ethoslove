@@ -1,0 +1,99 @@
+{
+  "slug": "valentines-day-quotes",
+  "keyword": "valentine's day quotes",
+  "change": "Valentine links (seo-backlog, Valentine item part 3): one sentence in the first third, both languages, linking /gifts/valentines-ecards (\"valentine ecard\" / \"tarjeta de San Valentín virtual\") and /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\"); updated 2026-12-09.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The new sentence's ending \"so the words are the quote and yours\" is clumsy; say \"all that's left to write is the quote and your line\" (and the same in Spanish)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote has a real, named source and the debunking section is the post's edge; the new sentence is true of the ecards and occasion pages and both links resolve. Polish: plainer ending, \"regalo digital de San Valentín\" word order."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Point \"virtual valentine\" at the how-to post instead of the occasion page; plainer ending for the new sentence; the short-quotes table (6 rows) is thin against page one's 60 to 150 quotes and the People-also-ask \"short love quotes\": add two or three sourced rows."
+        }
+      ],
+      "applied": [
+        "Ending in both languages: \"so all you write is the quote and your line\" / \"así que solo te queda escribir la frase y tu línea\"; Spanish anchor reordered to \"regalo digital de San Valentín\" (the occasion page's own title)",
+        "Two sourced short quotes in the table, both languages: Robert Burns, \"A Red, Red Rose\" (1794); Lord Byron, \"She Walks in Beauty\" (1815)"
+      ],
+      "rejected": [
+        "Linking \"virtual valentine\" to /blog/how-to-send-a-virtual-valentine instead of /occasions/valentines: the owner's backlog item asks for the occasion page with the searched words as link text (it sits at 10 to 18 for the \"virtual valentine\" searches), and the occasion page is titled \"Virtual valentines and digital gifts\""
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote has a named source, there's a 'check who said it' section, and each quote comes with a line you could write under it; last round's ending fix is made and the Burns and Byron rows are accurate."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Burns's 'A Red, Red Rose' (first printed 1794) and Byron's 'She Walks in Beauty' (Hebrew Melodies, 1815) checked against poets.org and RPO; every row still under fifteen words; the Spanish translations are natural and covered by the post's translation note. Polish only: an echo of 'the quote and your line'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A short list of sourced quotes sorted by who they're for, how to add a line of your own, and which famous quotes were never said by the people credited, where page one is unsourced lists of 60 to 150; the occasion-page link rejection is reasonable, the table is now eight rows."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "'so that's all you write' to avoid the echo (editor)",
+        "'For her, any night' in Byron's Best-for cell (reader)",
+        "A modern, casual quote row (search)"
+      ]
+    }
+  ],
+  "sources": [
+    "https://poets.org/poem/red-red-rose",
+    "https://poets.org/poem/she-walks-beauty"
+  ]
+}
