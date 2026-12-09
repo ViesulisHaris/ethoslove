@@ -3645,3 +3645,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-09T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: valentine link targets |
 | 2026-12-09T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
 | 2026-12-09T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: valentine links |
+| 2026-12-09T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |
+| 2026-12-09T06:19Z | on_page/content_parsing/live | 0.00015 | blog: valentines-letter-to-girlfriend |

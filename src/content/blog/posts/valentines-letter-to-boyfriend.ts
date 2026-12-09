@@ -35,7 +35,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For the craft of any love letter, from the first line to the sign-off, see our guide to [how to write a love letter](/blog/how-to-write-a-love-letter). This is the Valentine's version: what changes when the letter is for the 14th. For four more letters he could get on any day of the year, see our [love letters for your boyfriend](/blog/love-letter-for-boyfriend).",
+          text: "For the craft of any love letter, from the first line to the sign-off, see our guide to [how to write a love letter](/blog/how-to-write-a-love-letter). This is the Valentine's version: what changes when the letter is for the 14th. For four more letters he could get on any day of the year, see our [love letters for your boyfriend](/blog/love-letter-for-boyfriend). Writing to a girlfriend instead? See our [Valentine's letter to your girlfriend](/blog/valentines-letter-to-girlfriend).",
         },
         {
           type: "p",
@@ -222,7 +222,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para escribir cualquier carta de amor, de la primera línea a la despedida, tienes nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter). Esta es la versión de San Valentín: lo que cambia cuando la carta es para el 14. Y si quieres cuatro cartas más para cualquier día del año, mira nuestras [cartas de amor para tu novio](/blog/love-letter-for-boyfriend).",
+          text: "Para escribir cualquier carta de amor, de la primera línea a la despedida, tienes nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter). Esta es la versión de San Valentín: lo que cambia cuando la carta es para el 14. Y si quieres cuatro cartas más para cualquier día del año, mira nuestras [cartas de amor para tu novio](/blog/love-letter-for-boyfriend). ¿Le escribes a tu novia? Mira nuestra [carta de San Valentín para tu novia](/blog/valentines-letter-to-girlfriend).",
         },
         {
           type: "p",

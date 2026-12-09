@@ -1,0 +1,90 @@
+{
+  "slug": "valentines-letter-to-girlfriend",
+  "keyword": "valentines letter to girlfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers at once and the five-part table, three full letters and delivery list can be acted on tonight; the Paston and Ohio State details add what other pages lack. Polish only: an optional text-length line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for: the FAQ to say 'oldest known Valentine letter in English', not the oldest love letter (both languages); the takeaway to match the Ohio State measure (felt less close, not liked less), in both languages; a Spanish grammar fix in the study sentence; the Spanish heading 'tu novia de hace años', which can read as an ex, changed to 'cuando lleváis años juntos'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the quote lists and tip pages that rank now: a five-part table with first lines, three full letters by stage, every People-also-ask question answered, and no overlap with the existing love-letter and Valentine posts."
+        }
+      ],
+      "applied": [
+        "FAQ: 'oldest known Valentine letter in English' (en and es)",
+        "Takeaway on the Ohio State study: 'felt less close to a friend' (en and es)",
+        "Spanish study sentence: 'Quienes creían que una IA... en qué punto estaban'",
+        "Spanish heading: 'Una carta de San Valentín cuando lleváis años juntos'",
+        "Polish taken to head off a fix: the Spanish Paston line quotes the English 'my right well-beloved Valentine' before translating it"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the quote lists that rank: a lead that answers at once, a five-part table with first lines, three full letters by stage and a delivery plan for the 14th. Polish only (in the record, not the post): 'favourite' to 'favorite', 'post' to 'mail'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-one fixes are in and correct; every product, template, scheduling and source claim checks out, and the Spanish reads as native. Polish only (in the record): 'no podría haberse escrito' in the Spanish lead."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Goes beyond The Knot, Hallmark, Grammarly and AOL's card lines and tips with three full letters, a five-part table and a delivery plan, answers every People-also-ask question, and doesn't overlap the existing posts."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
