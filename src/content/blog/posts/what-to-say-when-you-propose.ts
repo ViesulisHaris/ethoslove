@@ -173,7 +173,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Want it to feel original? That comes from what you say more than the setting, but a few ways work well: where you first met, the last card of a [scratch card](/templates/scratch-card), or the film you always watch, paused at the scene you both know by heart. Our [Christmas proposal ideas](/blog/christmas-proposal-ideas) cover more places and timing, and the [wedding](/occasions/wedding) page has more for what comes next.",
+          text: "Want it to feel original? That comes from what you say more than the setting, but a few ways work well: where you first met, the last card of a [scratch card](/templates/scratch-card), or the film you always watch, paused at the scene you both know by heart. Our [Christmas proposal ideas](/blog/christmas-proposal-ideas) and [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) cover more places and timing, and the [wedding](/occasions/wedding) page has more for what comes next.",
         },
       ],
       faq: [
@@ -365,7 +365,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Estás pensando también en el sitio? Nuestras [ideas para pedir matrimonio en Navidad](/blog/christmas-proposal-ideas) hablan de lugares y momentos, y en la página de [bodas](/occasions/wedding) tienes más para lo que viene después.",
+          text: "¿Estás pensando también en el sitio? Nuestras [ideas para pedir matrimonio en Navidad](/blog/christmas-proposal-ideas) y en [San Valentín](/blog/valentines-proposal-ideas) hablan de lugares y momentos, y en la página de [bodas](/occasions/wedding) tienes más para lo que viene después.",
         },
       ],
       faq: [
