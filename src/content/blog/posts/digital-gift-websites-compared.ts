@@ -115,7 +115,7 @@ export const post: BlogPost = {
         { type: "h3", text: "LovePage.io" },
         {
           type: "p",
-          text: "You tell it the occasion, how long you've been together, a few photos and what you want them to read, and its AI builds two finished designs to choose from, such as a newspaper front page or a streaming-series page. It's free to publish, but a free page lasts 48 hours; Lifetime Premium (US$8.99 in the US, UK and EU, less in most other countries) keeps it for good and adds a password and a printable poster. Good for a love page tonight, and the free trial tells you whether it's worth paying for.",
+          text: "You tell it the occasion, how long you've been together, a few photos and what you want them to read, and its AI builds two finished designs to choose from, such as a newspaper front page or a streaming-series page. It's free to publish, but a free page lasts 48 hours; Lifetime Premium (US$8.99 in the US, UK and EU, less in most other countries) keeps it for good and adds a password and a printable poster. Good for a love page tonight, and the free trial tells you whether it's worth paying for. For more love page makers side by side, see our [YourLovePage alternatives](/blog/yourlovepage-alternatives).",
         },
         { type: "h3", text: "Sendly" },
         {
@@ -301,7 +301,7 @@ export const post: BlogPost = {
         { type: "h3", text: "LovePage.io" },
         {
           type: "p",
-          text: "Le cuentas la ocasión, cuánto tiempo lleváis juntos, unas fotos y lo que quieres que lea, y su IA monta dos diseños terminados para que elijas, como una portada de periódico o la página de una serie. Publicarla es gratis, pero la página gratis dura 48 horas; Lifetime Premium (8,99 US$ en EE. UU., Reino Unido y la UE, menos en la mayoría de los demás países) la mantiene para siempre y añade contraseña y un póster para imprimir. Va bien para una página de amor esta misma noche, y la prueba gratis te dice si merece la pena pagar.",
+          text: "Le cuentas la ocasión, cuánto tiempo lleváis juntos, unas fotos y lo que quieres que lea, y su IA monta dos diseños terminados para que elijas, como una portada de periódico o la página de una serie. Publicarla es gratis, pero la página gratis dura 48 horas; Lifetime Premium (8,99 US$ en EE. UU., Reino Unido y la UE, menos en la mayoría de los demás países) la mantiene para siempre y añade contraseña y un póster para imprimir. Va bien para una página de amor esta misma noche, y la prueba gratis te dice si merece la pena pagar. Para ver más webs de páginas de amor juntas, mira nuestras [alternativas a YourLovePage](/blog/yourlovepage-alternatives).",
         },
         { type: "h3", text: "Sendly" },
         {
