@@ -1,6 +1,7 @@
 import { devices, expect, test, webkit, type Page } from "@playwright/test";
 import { measure, settle } from "./page-design";
 import { mockTowns, typeTown } from "./rooms-world";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * The rooms' new sections held to the ruler of a designed page (DESIGN-LESS-TEXT.md, "Every
@@ -232,10 +233,13 @@ test("an iPhone in Safari: nothing off the side, the choices a thumb tall, no zo
   try {
     const origin = new URL(baseURL ?? "http://localhost:3000").origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     for (const path of [TOOL, `/es${TOOL}`]) {
       await page.goto(path);
       await expect(page.locator("[data-halfway-tool]")).toBeVisible();
+      // The page as people see it, not its bare HTML: a page whose stylesheets did not load says nothing about its width.
+      expect(await page.evaluate(() => getComputedStyle(document.querySelector("[data-halfway-tool]")!).borderTopLeftRadius), path).not.toBe("0px");
       const m = await page.evaluate(() => ({
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         fonts: [...document.querySelectorAll("[data-halfway-tool] input")].map((el) => parseFloat(getComputedStyle(el).fontSize)),

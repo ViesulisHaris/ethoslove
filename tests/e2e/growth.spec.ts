@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { CREATOR_DISCOUNT_PCT } from "../../src/lib/commerce/creator-price";
 
 test.describe("the front page by arrival link", () => {
   for (const ref of ["", "tt-couple", "tt-ideas", "tt-him", "watermark", "newsletter"]) {
@@ -122,10 +123,15 @@ test.describe("the creator programme", () => {
     await page.goto("/creators");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Share Ethos.");
     await expect(page.getByText("#ad", { exact: false }).first()).toBeVisible();
-    // Link only: no code, no follower discount, and the creator's own purchases don't count.
+    // A creator's code and link are one thing, and the creator's own purchases don't count.
     await expect(page.getByText("tryethos.io/?ref=c-maya").first()).toBeVisible();
     await expect(page.getByText("Your own purchases don’t count", { exact: false })).toBeVisible();
-    await expect(page.getByText("% off", { exact: false })).toHaveCount(0);
+    // Followers get what checkout takes off for the code (the owner's call of 2 Dec 2026), and no other figure.
+    await expect(page.getByText(`${CREATOR_DISCOUNT_PCT}% off for your followers`, { exact: false })).toBeVisible();
+    for (const said of await page.getByText("% off", { exact: false }).allTextContents()) expect(said.match(/\d+(?=% off)/g)).toEqual([String(CREATOR_DISCOUNT_PCT)]);
+    // "How we count" agrees with the steps above it: a code typed at checkout counts.
+    await expect(page.getByText("typed your code at checkout", { exact: false })).toBeVisible();
+    await expect(page.getByText("not a code typed at checkout", { exact: false })).toHaveCount(0);
     const apply = page.locator("main").getByRole("link", { name: "Apply by email" }).first();
     await expect(apply).toHaveAttribute("href", /^mailto:[^?]+\?subject=Creator%20program%20application&body=/);
   });

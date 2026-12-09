@@ -2636,9 +2636,9 @@
       "count": {
         "eyebrow": "How we count",
         "title": "Your code and your link are the whole count. No cookies.",
-        "link": "A sale is yours when the buyer arrived through your link and paid in that same visit. That’s all we look at: not a code typed at checkout, and not a cookie that runs out after 30 days.",
+        "link": "A sale is yours when the buyer typed your code at checkout, or arrived through your link and paid in that same visit. That’s all we look at: not a cookie that runs out after 30 days.",
         "browsers": "Nothing is stored on their phone, so it works in TikTok’s and Instagram’s in-app browsers and nobody has to accept a cookie banner for you to get paid.",
-        "forget": "The flip side: if someone closes the page and comes back another way later, we can’t tell the sale was yours. Keep the link easy to find.",
+        "forget": "Your code is what catches someone who saw your video and comes back another way later: say it out loud and put it in the caption.",
         "own": "Your own purchases don’t count, even through your own link: the commission is for people you bring.",
         "base": "Your {commission}% is worked out on what the buyer paid, not counting VAT. If a sale is refunded or disputed, its commission goes with it."
       },

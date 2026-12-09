@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { needPreviews } from "./server-state";
 
 /**
  * The second fix round on the preview (docs/marketing/growth-build/reports/view-fix-2-brief.md): each
@@ -104,7 +105,9 @@ test.describe("make-3: a checkout that could not be confirmed", () => {
     });
   }
 
-  test("the paid page keeps its green tick", async ({ page }) => {
+  test("the paid page keeps its green tick", async ({ page, request }) => {
+    // The paid page is drawn here by its development-only preview: no test finishes a real checkout.
+    await needPreviews(request);
     await page.goto("/checkout/success/preview");
     await expect(page.locator(".container-narrow svg.text-moss")).toBeVisible();
     await expect(page.locator("[data-success-mark=alert]")).toHaveCount(0);

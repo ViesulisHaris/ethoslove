@@ -45,8 +45,13 @@ for (const path of PAGES) {
 test("the dates page's search box fits its screen with room for a town's name", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await page.goto("/dates");
+  // The page's HTML carries a copy of this screen, shown until the app has loaded and draws its own in
+  // its place (lib/dates/early.ts). On a production build that swap came between finding the copy's
+  // box and measuring it, and a box that has left the page has no size: measure the app's, which stays.
+  await expect(page.locator("main h1", { hasText: "Where are you two?" })).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator("[data-dates-early]")).toHaveCount(0);
   const field = page.getByRole("combobox").first();
-  await expect(field).toBeVisible({ timeout: 60_000 });
+  await expect(field).toBeVisible();
   const box = await field.boundingBox();
   // Still a field to type in: at least a dozen characters wide beside the pin and "Near me".
   expect(box!.width).toBeGreaterThan(110);

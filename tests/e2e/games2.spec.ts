@@ -7,6 +7,7 @@ import { DECK_IDS, DECKS } from "../../src/lib/games/questions";
 import { THIS_PAIRS } from "../../src/lib/games/this-or-that";
 import { encodeWeekly, weekOf, weekStart, weeklyAskGame, weeklyCards, weeklySet } from "../../src/lib/games/weekly";
 import { measure, settle } from "./page-design";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * games2: the games at the words people search for them (every old address one permanent redirect
@@ -488,6 +489,7 @@ test("W13: an iPhone in Safari", async ({ baseURL, isMobile }) => {
   try {
     const origin = new URL(baseURL ?? "http://localhost:3000").origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     await open(page, "/games/weekly");
     const first = await page.evaluate(() => ({

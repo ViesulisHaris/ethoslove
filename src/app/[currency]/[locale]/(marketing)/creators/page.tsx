@@ -11,7 +11,8 @@ import { Cutout, FloralFrame, TornEdge } from "@/components/marketing/home/cutou
 /**
  * The standard deal, as the creators table defaults it (commission_pct): a creator with different
  * terms is set up by hand and told so. Earnings carry over until they pass the minimum, so a payout
- * is never eaten by the transfer fee. There is no follower discount: the price is everyone's price.
+ * is never eaten by the transfer fee. Followers get CREATOR_DISCOUNT_PCT off for the creator's code
+ * (lib/commerce/creator-price.ts; the page's copy says the figure in words).
  */
 const COMMISSION_PCT = CREATOR_COMMISSION_PCT;
 const TERMS = { commission: COMMISSION_PCT, min: CREATOR_PAYOUT_MIN_EUR };
@@ -33,10 +34,11 @@ export async function generateMetadata({ params }: Omit<PageProps<"/[currency]/[
 }
 
 /**
- * The creator programme. Attribution is the creator's personal link and nothing else: the ref rides
- * along in memory to checkout (no cookie, so no consent to ask for). No codes and no discount: a code
- * shown to every viewer is a public price cut, and typed codes leak. Applying is an email with the
- * questions already in it; there is no form to keep or secure.
+ * The creator programme. Attribution is the creator's code: typed at checkout, or carried by their
+ * personal link as the ref, which rides along in memory to checkout (no cookie, so no consent to ask
+ * for). The code takes a discount off for the buyer, a public price cut by design (the owner's call,
+ * 2 Dec 2026; lib/commerce/creators.ts). Applying is an email with the questions already in it;
+ * there is no form to keep or secure.
  */
 export default async function CreatorsPage({ params }: PageProps<"/[currency]/[locale]/creators">) {
   const { locale } = await params;

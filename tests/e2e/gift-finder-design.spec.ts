@@ -1,5 +1,6 @@
 import { devices, expect, test, webkit } from "@playwright/test";
 import { measure, settle } from "./page-design";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * The gift finder as a designed page (docs/marketing/growth-build/DESIGN-LESS-TEXT.md, "The finder
@@ -289,6 +290,7 @@ test("an iPhone in Safari: the first question on one screen, the picks one card 
   try {
     const origin = new URL(baseURL ?? "http://localhost:3000").origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     await page.goto("/gifts/finder");
     await expect(page.locator("#finder-question")).toBeVisible();

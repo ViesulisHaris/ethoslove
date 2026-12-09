@@ -1,5 +1,6 @@
 import { devices, expect, test, webkit } from "@playwright/test";
 import { measure, settle } from "./page-design";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * The pages by kind of date as designed pages (docs/marketing/growth-build/DESIGN-LESS-TEXT.md),
@@ -166,6 +167,7 @@ test("D7 the city page in an iPhone's Safari: nothing off the side, a card opens
   try {
     const origin = new URL(baseURL ?? "http://localhost:3000").origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     await page.goto("/dates/london");
     await settle(page);
@@ -192,6 +194,7 @@ test("D5 an iPhone in Safari: nothing off the side, a card opens, the choices ar
   try {
     const origin = new URL(baseURL ?? "http://localhost:3000").origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     for (const where of MAIN) {
       await page.goto(where);

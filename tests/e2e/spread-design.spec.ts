@@ -3,6 +3,7 @@ import { OCCASIONS } from "../../src/config/occasions";
 import { measure, settle } from "./page-measure";
 import en from "../../messages/en.json";
 import es from "../../messages/es.json";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * /digital-cards, the gift pages by kind and the idea lists of the occasion pages, laid out as the
@@ -793,6 +794,7 @@ test("WebKit as an iPhone 13: no sideways scroll, one card to a screen, and a ca
   try {
     const origin = new URL(baseURL!).origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     const thrown: string[] = [];
     page.on("pageerror", (error) => thrown.push(error.message));

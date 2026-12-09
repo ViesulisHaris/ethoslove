@@ -1,6 +1,7 @@
 import { devices, expect, test, webkit, type Page } from "@playwright/test";
 import { MONTHS, monthSlug } from "../../src/content/month-anniversaries";
 import { measure, settle } from "./page-measure";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * The pages of the gifts2 area (BRIEF-gifts2.md): the 24 anniversary months and the five pages by name, held to
@@ -130,6 +131,7 @@ test("WebKit as an iPhone 13: a month page and a page by name", async ({ baseURL
   try {
     const origin = new URL(baseURL!).origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     const thrown: string[] = [];
     page.on("pageerror", (error) => thrown.push(error.message));

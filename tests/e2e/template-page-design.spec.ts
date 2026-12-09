@@ -4,6 +4,7 @@ import { serverNoteShare } from "./server-settings";
 import { templateFilmStart } from "../../src/content/template-film-starts";
 import { TEMPLATE_SLUGS } from "../../src/templates/manifests";
 import { measure, settle } from "./page-measure";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * A gift's page as the owner's mock-up lays it out (docs/marketing/growth-build/
@@ -1218,6 +1219,7 @@ test("WebKit as an iPhone 13: no sideways scroll, no flower under words, the gif
   try {
     const origin = new URL(baseURL!).origin;
     const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+    await loadOverHttp(context, baseURL);
     const page = await context.newPage();
     const thrown: string[] = [];
     page.on("pageerror", (error) => thrown.push(error.message));

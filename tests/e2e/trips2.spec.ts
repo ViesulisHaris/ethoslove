@@ -1,6 +1,7 @@
 import { devices, expect, test, webkit, type APIRequestContext, type Page } from "@playwright/test";
 import { measure, settle } from "./page-design";
 import { clickInPlace, countEvents, mockTowns, typeTown, watchErrors } from "./rooms-world";
+import { loadOverHttp } from "./safari-on-http";
 
 /**
  * The trips room's second pass (docs/marketing/growth-build/BRIEF-trips2.md): the pages by where
@@ -739,6 +740,7 @@ test.describe("300 words a page, and the designed pages' ruler", () => {
     try {
       const origin = new URL(baseURL ?? "http://localhost:3000").origin;
       const context = await browser.newContext({ ...devices["iPhone 13"], baseURL, storageState: { cookies: [], origins: [{ origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] } });
+      await loadOverHttp(context, baseURL);
       const page = await context.newPage();
       await page.route("https://tiles.openfreemap.org/**", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify({ version: 8, sources: {}, layers: [] }) }));
       for (const path of ["/trips/from-london", "/trips/ideas/road-trips", "/trips/baltic-coast"]) {

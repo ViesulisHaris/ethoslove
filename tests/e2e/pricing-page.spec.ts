@@ -7,6 +7,7 @@ import { pricingGifts, specialGifts, withCurrencyAnswer, withFreeAnswer } from "
 import { createTranslator } from "next-intl";
 import { measure, settle } from "./page-measure";
 import { serverNoteShare } from "./server-settings";
+import { needSubscriptions } from "./server-state";
 
 /**
  * /pricing remade in the site's new look (docs/marketing/growth-build/PLAN-pricing.md, 24 Nov 2026): a
@@ -423,7 +424,16 @@ test("the editor's pick-three link opens the picker once: back from checkout sho
   await page.route("**/api/stripe/checkout", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ url: "/about" }) }));
   await page.goto(`/pricing?template=bouquet&plan=pick3&${FROM_EDITOR}`);
   const dialog = page.getByRole("dialog");
-  test.skip((await dialog.count()) === 0 && (await paymentsOff(page)), "payments are off on this server (no Stripe key): the picker does not open");
+  // Once the page's script has run the picker is open, if it is going to be. Where payments are off it
+  // never opens by itself and nothing on the page says why until a button is pressed: press one to ask.
+  const head = page.getByTestId("head-buy-single");
+  await expect(head).toHaveAttribute("data-ready", "");
+  if ((await dialog.count()) === 0) {
+    await head.click();
+    const soon = page.getByText("Payments open soon");
+    await expect(soon.or(dialog).first()).toBeVisible();
+    test.skip((await soon.count()) > 0, "payments are off on this server (no Stripe key): the picker does not open");
+  }
   await expect(dialog.getByRole("heading", { name: "Choose 3" })).toBeVisible();
   // The address keeps the gift and the way back, and loses the order to open the picker.
   await expect.poll(() => new URL(page.url()).searchParams.has("plan")).toBe(false);
@@ -533,10 +543,13 @@ test("the band's buttons show a cream focus ring to a keyboard, not wine on wine
 });
 
 for (const [prefix, messages] of [["", en], ["/es", es]] as const) {
-  test(`${prefix}/pricing: the band has its one line, as the plan on sale has it (pricing-C10)`, async ({ page }) => {
-    for (const [subs, key] of [["on", "forTwoLine"], ["off", "forTwoLinePass"]] as const) {
+  // One test for each way Ethos for Two is sold: a production build sells one of them and ignores
+  // ?subscriptions=, so there the other skips (server-state.ts) and this one still holds the line.
+  for (const [subs, key] of [["on", "forTwoLine"], ["off", "forTwoLinePass"]] as const) {
+    test(`${prefix}/pricing: the band has its one line, as the plan on sale has it (pricing-C10, subscriptions ${subs})`, async ({ page, request }) => {
+      await needSubscriptions(request, subs);
       await page.goto(`${prefix}/pricing?subscriptions=${subs}`);
       await expect(page.getByTestId("membership-hero").getByText(messages.pricing.page[key], { exact: true })).toBeVisible();
-    }
-  });
+    });
+  }
 }
