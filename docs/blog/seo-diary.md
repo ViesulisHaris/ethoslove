@@ -3,6 +3,30 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-09 (second run): galentines-day answers where it came from and what it was for, and links the Valentine pages
+- **Page:** /blog/galentines-day (for /occasions/valentines and /gifts/valentines-ecards)
+- **Why:** Second run of a Wednesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan; part (3) named galentines-day next, with its origin answer. "galentines
+  day" 40,500 a month (US, KD 7; 368,000 in February 2026), "galentines day ideas" 8,100 (KD 0), "when is galentines day"
+  2,900, "what is galentines day" and "galentines day meaning" 1,300 each. Not in the US mobile top 30. Search Console (28
+  days, brand left out): about 155 impressions for the page, nearly all long AI-written questions on the origin and
+  "original intended purpose" at 9 to 30 ("...original intended purpose... when it was first created?" 23 at 25.5;
+  "...original core purpose..." 12 at 15.1; "...origin and core purpose?" 10 at 13.4), no clicks. Page one is history pages
+  and idea lists under an AI overview (Parks and Recreation, Schur, 11 Feb 2010, "ladies celebrating ladies"); People also
+  ask: when to celebrate, is Feb 13 Galentine's, the guy version, the colour, is Feb 14 pagan.
+- **What changed:** A section "Where Galentine's Day came from, and what it was for" opening with a 56-word answer, then
+  Merriam-Webster and Dictionary.com (read today) and how it became real (some celebrations swap small gifts over waffles;
+  Target's Galentine's section, January 2017). Every h2 opens with a 40 to 60 word answer. The 2027 date section links
+  "virtual valentine" and "valentine ecards" ("regalo de San Valentín digital", "tarjetas de San Valentín virtuales") at
+  about a fifth of the post; the FAQ answers the guy version. Both languages, `updated` 2026-12-09.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/galentines-day-2026-12-09.json`); round 1 kept
+  Dictionary.com's "some", fixed a Spanish template name and two intros that echoed their lists; round 2 one more echoed
+  phrase. Blog tests, lint, type check, `npm run test` (339 files) and the build pass; both languages prerender with the
+  new section and links, in the sitemap and llms.txt.
+- **Cost:** $0.03 (one keyword overview, three top 10s, one top 30, page reads); balance $22.23
+- **Check on:** 2026-12-30 whether the origin questions move from 9 to 30 toward page one and draw a click, and whether
+  "galentines day" reaches the top 30 (US); again in mid-February.
+
 ## 2026-12-09: valentines-day-quotes and valentines-day-wishes link the ecards and occasion pages in their first third
 - **Pages:** /blog/valentines-day-quotes, /blog/valentines-day-wishes (for /gifts/valentines-ecards and /occasions/valentines)
 - **Why:** First run of a Wednesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet. The first

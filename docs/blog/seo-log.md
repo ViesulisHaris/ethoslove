@@ -3738,3 +3738,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-09T14:41Z | on_page/content_parsing/live | 0.0015 | blog: yourlovepage-alternatives |
 | 2026-12-09T14:41Z | on_page/content_parsing/live | 0.0015 | blog: yourlovepage-alternatives |
 | 2026-12-09T14:41Z | on_page/content_parsing/live | 0.0015 | blog: yourlovepage-alternatives |
+| 2026-12-09T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.0138 | seo: galentines-day |
+| 2026-12-09T16:42Z | serp/google/organic/live/advanced | 0.002 | seo: galentines-day |
+| 2026-12-09T16:42Z | serp/google/organic/live/advanced | 0.002 | seo: galentines-day |
+| 2026-12-09T16:43Z | serp/google/organic/live/regular | 0.006 | seo: galentines-day |
+| 2026-12-09T16:43Z | serp/google/organic/live/advanced | 0.002 | seo: galentines-day |
+| 2026-12-09T16:43Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day |
+| 2026-12-09T16:43Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day |
+| 2026-12-09T16:47Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T16:47Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T16:50Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T16:50Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T16:53Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |
+| 2026-12-09T16:53Z | on_page/content_parsing/live | 0.00015 | seo: galentines-day review |

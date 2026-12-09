@@ -1,0 +1,42 @@
+{
+  "slug": "galentines-day",
+  "keyword": "galentines day",
+  "change": "Refresh (seo-backlog, Valentine item parts 2 and 3): a new section \"Where Galentine's Day came from, and what it was for\" opening with a 40-60 word answer (Parks and Recreation, aired 11 Feb 2010, Leslie Knope, February 13, a morning for friends, not partners), sourced to Merriam-Webster and Dictionary.com, with how it became real (some celebrations swap small gifts over a waffle brunch; Target's Galentine's section, January 2017); a 40-60 word answer opening every h2; links in the first third to /occasions/valentines (\"virtual valentine\" / \"regalo de San Valentín digital\") and /gifts/valentines-ecards (\"valentine ecards\" / \"tarjetas de San Valentín virtuales\"); the FAQ answers the People-also-ask \"guy version\"; description names origin and purpose. Both languages; updated 2026-12-09.",
+  "sources": [
+    { "url": "https://www.dictionary.com/e/slang/galentine/", "checked": "2026-12-09" },
+    { "url": "https://www.merriam-webster.com/dictionary/Galentine%27s%20Day", "checked": "2026-12-09" }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The new origin section answers the AI-style 'original purpose' searches first, then sources them; the 2027 booking window, planning table, card shape and four sample lines are things a reader acts on tonight. Polish: don't say 'ladies celebrating ladies' a third time." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Dictionary.com says 'some' celebrations swap small gifts over brunch, not that they 'took the episode's shape': keep the hedge (EN and ES). Spanish template name is 'frasco de razones'. The out-of-the-house intro repeated the list's 'brunch, the classic, book early'; the far-away intro echoed its list word for word." }
+        ,
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The origin section matches the Search Console origin and purpose questions and the AI overview, with dictionary sources; the time-and-budget table, card lines, make-ahead brunch and far-away section are more than page one gives, and every People-also-ask question that belongs to this post is answered." }
+      ],
+      "applied": ["Dictionary.com line rewritten with 'some' (EN, ES)", "ES 'frasco de razones'", "Out-of-the-house intro no longer repeats the brunch item", "Far-away intro no longer echoes the list", "Polish: origin answer ends 'a morning for friends, not partners'; the PLOS paragraph moved to the end of the origin section; parentheses around the 'one main thing' examples; an ES comma"],
+      "rejected": ["Search polish 'Palentine's Day': no source read for it", "Reader polish 'in the mail' and 'four to eight': older text outside this change, not needed"]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead answers what, when and where it came from in three sentences, and the origin section answers 'what was it for' plainly; nothing reads as an ad." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "Round 1 fixes all made correctly. The new out-of-the-house intro reuses the walk item's own 'side by side rather than across a table' line: say the outings 'give you something to do together' (ES 'os dan algo que hacer juntas')." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Page one (Dictionary.com, Adobe Express, Calm, Hallmark, The Week) gives idea lists and history; this gives those plus a plan by time and budget, card wording and a far-away plan, with the Valentine links in the first third." }
+      ],
+      "applied": ["Out-of-the-house intro: 'give you something to do together' (EN, ES)", "Polish: ES 'normalmente entre mujeres', 'muchas veces con un brunch' (matching 'usually')"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Answers the search at once and the origin questions directly, with a plan, a menu and card lines to act on tonight; the product appears only where it helps." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim checks out against Dictionary.com, Merriam-Webster and the code (scheduling is premium; jar of reasons and music box suit a friend), the hedges are kept, and the Spanish reads as written in Spain." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "A sourced 40-60 word origin answer for the Search Console questions, plus a time-and-budget plan, card lines and a far-away plan that the ranking idea lists don't have." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
