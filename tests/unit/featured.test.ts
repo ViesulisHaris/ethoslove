@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { featuredFor, galleryShelves, HOME_PICKS, LATER_SLUGS, NEW_SLUGS, POPULAR_SLUGS, sectionTemplates } from "@/config/featured";
+import { featuredFor, FUNNY_SLUGS, galleryShelves, HOME_PICKS, LATER_SLUGS, NEW_SLUGS, POPULAR_SLUGS, sectionTemplates } from "@/config/featured";
 import { listManifests } from "@/templates/manifests";
 
 describe("what the gallery leads with", () => {
@@ -67,8 +67,27 @@ describe("what the gallery leads with", () => {
     expect(galleryShelves([{ slug: "bouquet", features: g }]).map((s) => s.id)).toEqual(["popular"]);
   });
 
-  it("leaves the gallery as it was where there is no group card, and shelves the real catalogue once each", () => {
-    const plain = manifests.filter((m) => !m.features.group);
+  it("gives the funny gifts a shelf of their own above the rest, in the list's order, each gift still listed once", () => {
+    const funny: readonly string[] = FUNNY_SLUGS;
+    for (const slug of funny) {
+      expect(slugs.has(slug), slug).toBe(true);
+      expect(featuredFor(slug), slug).toBeUndefined();
+    }
+    expect(new Set(funny).size).toBe(funny.length);
+    const items = [{ slug: "the-letter" }, { slug: "arcade" }, { slug: "nice-list" }, { slug: "bouquet" }, { slug: "the-award" }, { slug: "seance" }];
+    const shelves = galleryShelves(items);
+    expect(shelves.map((s) => s.id)).toEqual(["popular", "new", "funny", "all"]);
+    expect(shelves[2].items.map((m) => m.slug)).toEqual(["the-award", "arcade"]);
+    expect(shelves.flatMap((s) => s.items.map((m) => m.slug)).sort()).toEqual(items.map((m) => m.slug).sort());
+    // With nothing else left, the funny gifts are the whole gallery.
+    expect(galleryShelves([{ slug: "arcade" }]).map((s) => s.id)).toEqual(["funny"]);
+    // The real catalogue: every funny gift on the shelf, in the list's order.
+    expect(galleryShelves(manifests).find((s) => s.id === "funny")?.items.map((m) => m.slug)).toEqual([...funny]);
+  });
+
+  it("leaves the gallery as it was where there is no group card and no funny gift, and shelves the real catalogue once each", () => {
+    const funnySlugs: readonly string[] = FUNNY_SLUGS;
+    const plain = manifests.filter((m) => !m.features.group && !funnySlugs.includes(m.slug));
     expect(galleryShelves(plain)).toEqual(sectionTemplates(plain));
     const shelves = galleryShelves(manifests);
     const all = shelves.flatMap((s) => s.items.map((m) => m.slug));
@@ -76,7 +95,7 @@ describe("what the gallery leads with", () => {
     expect(new Set(all).size).toBe(manifests.length);
     const group = manifests.filter((m) => m.features.group).map((m) => m.slug);
     expect(shelves.find((s) => s.id === "group")?.items.map((m) => m.slug) ?? []).toEqual(group);
-    if (group.length) expect(shelves.map((s) => s.id)).toEqual(["popular", "group", "new", "all"]);
+    if (group.length) expect(shelves.map((s) => s.id)).toEqual(["popular", "group", "new", "funny", "all"]);
   });
 
   it("puts three gifts that exist and are sold under the front page's buttons", () => {

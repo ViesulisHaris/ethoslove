@@ -158,6 +158,30 @@ export const TEMPLATE_STEPS: Record<string, TemplateSteps> = {
       { picture: "phone", en: "Send the link", es: "Envía el enlace" },
     ],
   },
+  "do-not-press": {
+    line: { en: "They lift the cover and press it anyway. The plate answers back.", es: "Levantan la tapa y lo pulsan igualmente. La placa contesta." },
+    steps: [
+      { picture: "note", quote: "fields.warnings", en: "Write the warnings", es: "Escribe los avisos" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-announcement": {
+    line: { en: "They hold a finger down to find out, and a cat appears.", es: "Mantienen el dedo pulsado para saberlo, y aparece un gato." },
+    steps: [
+      { picture: "note", quote: "fields.buildup", en: "Write the serious lines", es: "Escribe las frases serias" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-award": {
+    line: { en: "A drum roll, a gold trophy, and a plaque they rub clean.", es: "Redoble, trofeo de oro y una placa que frotan hasta limpiarla." },
+    steps: [
+      { picture: "note", quote: "fields.award", sample: { en: "Best Hugs Before Coffee", es: "Mejores abrazos antes del café" }, en: "Write the award", es: "Escribe el premio" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
   "doodle-note": {
     line: { en: "They unfold the note and tick a box. Both say yes.", es: "Abren la notita y marcan una casilla. Las dos dicen sí." },
     steps: [

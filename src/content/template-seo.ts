@@ -887,6 +887,48 @@ export const TEMPLATE_SEO: Record<string, Record<GiftLocale, TemplateSeo>> = {
       howTo: "Cómo enviar una rosa virtual",
     },
   },
+  "do-not-press": {
+    en: {
+      keyword: "Funny anniversary ecard",
+      title: "Do Not Press: A Funny Ecard With a Big Red Button",
+      description: "A funny anniversary ecard: a big red button that says DO NOT PRESS. They press it anyway, the plate answers back in your words, then the lights go out.",
+      howTo: "How to send a funny ecard with a red button",
+    },
+    es: {
+      keyword: "Tarjeta de aniversario divertida",
+      title: "No pulsar: una tarjeta divertida con un gran botón rojo",
+      description: "Una tarjeta de aniversario divertida: un gran botón rojo que dice NO PULSAR. Lo pulsan igualmente, la placa contesta con tus palabras y se apaga la luz.",
+      howTo: "Cómo enviar una tarjeta divertida con un botón rojo",
+    },
+  },
+  "the-announcement": {
+    en: {
+      keyword: "Funny birthday ecard",
+      title: "Funny Birthday Ecard With a Cat: The Announcement",
+      description: "A funny birthday ecard: serious lines on a dark stage, a drum roll, then a white cat gives them the finger. Then your real message and photos.",
+      howTo: "How to send a funny birthday ecard",
+    },
+    es: {
+      keyword: "Tarjeta de cumpleaños divertida",
+      title: "Tarjeta de cumpleaños divertida con gato: El anuncio",
+      description: "Una tarjeta de cumpleaños divertida: frases serias en un escenario a oscuras, un redoble y un gato blanco que hace una peineta. Luego, tu mensaje y fotos.",
+      howTo: "Cómo enviar una tarjeta de cumpleaños divertida",
+    },
+  },
+  "the-award": {
+    en: {
+      keyword: "Funny award for boyfriend",
+      title: "Funny Award for Your Boyfriend or Best Friend, Digital",
+      description: "A funny award for your boyfriend or best friend: a drum roll, a gold trophy, and a dusty plaque they rub clean to read what it is for. Then your speech.",
+      howTo: "How to give a funny award",
+    },
+    es: {
+      keyword: "Premio divertido para tu pareja",
+      title: "Un premio divertido para tu pareja o tu mejor amistad",
+      description: "Un premio divertido para tu pareja o tu mejor amistad: redoble, trofeo de oro y una placa con polvo que frota para leer por qué es. Luego, tu discurso.",
+      howTo: "Cómo dar un premio divertido",
+    },
+  },
   "doodle-note": {
     en: {
       keyword: "Will you be my Valentine card",

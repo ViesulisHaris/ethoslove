@@ -1129,6 +1129,10 @@
         "title": "Recién llegadas",
         "blurb": "Una lista repasada dos veces, un año que desenvolver, una bola de nieve, una ventana con escarcha, luces que colgar y una casa de jengibre. Y dos para la mesa de Acción de Gracias."
       },
+      "funny": {
+        "eyebrow": "Para reírse",
+        "title": "Los divertidos"
+      },
       "tierFree": {
         "eyebrow": "{count, plural, one {# regalo} other {# regalos}}",
         "title": "Regalos gratis"

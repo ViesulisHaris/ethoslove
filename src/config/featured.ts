@@ -40,12 +40,21 @@ export const HOME_PICKS = ["bouquet", "xoxo", "coquette"] as const;
  */
 export const MOVE_TO_SLUGS = ["bouquet", "xoxo", "birthday-cinema"] as const;
 
+/**
+ * FUNNY is the gallery's shelf of gifts that are a joke first (the owner, 9 Dec 2026: "a Funny section, with funny
+ * templates, not ones that stop being funny with each meme cycle"): the three built for it that week, then the
+ * playful ones the catalogue already had. Hand-kept, because funny is an editorial call no manifest makes. The
+ * Council is funny too and stays with the best sellers: a gift stands on one shelf.
+ */
+export const FUNNY_SLUGS = ["the-announcement", "the-award", "do-not-press", "sticker-bomb", "party-animals", "fortune-cookie", "arcade"] as const;
+
 export type Featured = "popular" | "new";
-export type GallerySection<T> = { id: Featured | "group" | "all"; items: T[] };
+export type GallerySection<T> = { id: Featured | "group" | "funny" | "all"; items: T[] };
 
 const POPULAR: readonly string[] = POPULAR_SLUGS;
 const NEW: readonly string[] = NEW_SLUGS;
 const LATER: readonly string[] = LATER_SLUGS;
+const FUNNY: readonly string[] = FUNNY_SLUGS;
 
 /** The badge a card wears, if any. A best seller that is also new is, first of all, a best seller. */
 export const featuredFor = (slug: string): Featured | undefined => (POPULAR.includes(slug) ? "popular" : NEW.includes(slug) ? "new" : undefined);
@@ -78,13 +87,23 @@ export function sectionTemplates<T extends { slug: string }>(items: T[]): Galler
  * and the gallery is the three shelves it was. They stood at the foot of "Everything else", sixty
  * cards down, where half the visitors never arrive. Only the gallery asks for this: the template
  * chooser lists every gift in one run and keeps its order (sectionTemplates).
+ *
+ * The funny gifts (FUNNY_SLUGS) have a shelf too, in the list's order, above "Everything else": under what is new
+ * while what is new is the Christmas gifts in December, where half the visitors stop before the fifteenth card.
  */
 export function galleryShelves<T extends { slug: string; features?: { group?: unknown } }>(items: T[]): GallerySection<T>[] {
   const sections = sectionTemplates(items);
   const isGroup = (item: T) => Boolean(item.features?.group) && !POPULAR.includes(item.slug);
   const group = items.filter(isGroup);
-  if (group.length === 0) return sections;
-  const rest = sections.map((section) => (section.id === "popular" ? section : { ...section, items: section.items.filter((item) => !isGroup(item)) })).filter((section) => section.items.length > 0);
-  const at = rest[0]?.id === "popular" ? 1 : 0;
-  return [...rest.slice(0, at), { id: "group", items: group }, ...rest.slice(at)];
+  const bySlug = new Map(items.map((item) => [item.slug, item]));
+  const funny = FUNNY.flatMap((slug) => bySlug.get(slug) ?? []).filter((item) => !POPULAR.includes(item.slug) && !isGroup(item));
+  if (group.length === 0 && funny.length === 0) return sections;
+  const own = new Set([...group, ...funny].map((item) => item.slug));
+  const shelves = sections.map((section) => (section.id === "popular" ? section : { ...section, items: section.items.filter((item) => !own.has(item.slug)) })).filter((section) => section.items.length > 0);
+  if (group.length > 0) shelves.splice(shelves[0]?.id === "popular" ? 1 : 0, 0, { id: "group", items: group });
+  if (funny.length > 0) {
+    const all = shelves.findIndex((section) => section.id === "all");
+    shelves.splice(all < 0 ? shelves.length : all, 0, { id: "funny", items: funny });
+  }
+  return shelves;
 }

@@ -250,7 +250,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   "front-page": {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     why: {
       base: {
         en: "A newspaper front page with their name on the masthead: your headline in 80 characters, a weather box, a horoscope, and up to eight classified ads for the inside jokes.",
@@ -268,7 +268,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   "fortune-cookie": {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     why: {
       base: {
         en: "Fortunes you wrote, three to twenty of them, one inside each cookie they crack. Specific beats wise: \"you will be asked to pick the movie, and refuse\".",
@@ -300,7 +300,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   arcade: {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     why: {
       base: {
         en: "They drag a basket to catch falling hearts, stars or cakes in a small retro game. Each level clears one of your photos, and the last shows your message.",
@@ -393,7 +393,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   "trick-or-treat": {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     only: HALLOWEEN,
     why: {
       base: {
@@ -912,7 +912,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   cauldron: {
     for: [...PARTNER, "best-friend", "someone"],
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     only: HALLOWEEN,
     why: {
       base: {
@@ -983,7 +983,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   wishbone: {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     only: THANKSGIVING,
     why: {
       base: {
@@ -1043,7 +1043,7 @@ export const FINDER_FITS: Record<string, FinderFit> = {
   },
   "gingerbread-house": {
     for: EVERYONE,
-    feels: ["funny", "unusual"],
+    feels: ["unusual", "funny"],
     only: CHRISTMAS,
     why: {
       base: {
@@ -1071,6 +1071,56 @@ export const FINDER_FITS: Record<string, FinderFit> = {
       sentimental: {
         en: "It is quiet and slow: one candle, one rose, a few petals on the wooden base. Then your letter, read by candlelight, with up to six photos.",
         es: "Es tranquilo y lento: una vela, una rosa, unos pétalos sobre la base de madera. Después, tu carta a la luz de la vela, con hasta seis fotos.",
+      },
+    },
+  },
+  "do-not-press": {
+    for: EVERYONE,
+    feels: ["funny", "romantic"],
+    why: {
+      base: {
+        en: "A big red button on a dark control desk, with DO NOT PRESS engraved under it. They lift the safety cover and press it anyway.",
+        es: "Un gran botón rojo en una consola a oscuras, con NO PULSAR grabado debajo. Levantan la tapa de seguridad y lo pulsan igualmente.",
+      },
+      funny: {
+        en: "Each press changes what the plate says, in your words, up to five warnings of 26 characters. The lamps turn red before the last one.",
+        es: "Cada pulsación cambia lo que dice la placa, con tus palabras: hasta cinco avisos de 26 caracteres. Antes del último, las luces se ponen rojas.",
+      },
+      romantic: {
+        en: "The last press puts the lights out, and in the dark your line comes up: what you really meant, in up to 70 characters. Then your letter.",
+        es: "La última pulsación lo apaga todo y, a oscuras, aparece tu frase: lo que querías decir de verdad, en hasta 70 caracteres. Después, tu carta.",
+      },
+    },
+  },
+  "the-announcement": {
+    for: [...PARTNER, "best-friend"],
+    feels: ["unusual", "funny"],
+    why: {
+      base: {
+        en: "Serious lines on a dark stage, one at a time. They hold a finger down, a drum rolls, and a white cat on a velvet cushion gives them the finger.",
+        es: "Frases serias en un escenario a oscuras, de una en una. Mantienen el dedo pulsado, suena un redoble y un gato blanco sobre un cojín les hace una peineta.",
+      },
+      funny: {
+        en: "Write up to four straight-faced lines that build to something big. The spotlight comes up on a bored cat, then they read your real message and photos.",
+        es: "Escribe hasta cuatro frases muy serias que anuncian algo gordo. Se enciende el foco sobre un gato aburrido, y luego leen tu mensaje de verdad y tus fotos.",
+      },
+    },
+  },
+  "the-award": {
+    for: EVERYONE,
+    feels: ["funny", "sentimental"],
+    why: {
+      base: {
+        en: "An awards night for one: a drum roll, a spotlight, a gold trophy. They rub the dust off its brass plaque with a finger to read what it is for.",
+        es: "Una gala de premios para una sola persona: redoble, foco y un trofeo de oro. Frota con el dedo el polvo de la placa para leer por qué se lo dan.",
+      },
+      funny: {
+        en: "Write what the award is for, up to 64 characters: something small and true, like stealing the blanket. It is cut into the plaque in capitals, with their name under it.",
+        es: "Escribe por qué es el premio, hasta 64 caracteres: algo pequeño y cierto, como robar la manta. Queda grabado en mayúsculas en la placa, con su nombre debajo.",
+      },
+      sentimental: {
+        en: "Under the joke, your real words: after the trophy they read your speech, with up to six photos under the heading the highlights.",
+        es: "Debajo de la broma, tus palabras de verdad: después del trofeo leen tu discurso, con hasta seis fotos bajo el título los mejores momentos.",
       },
     },
   },
@@ -1381,6 +1431,20 @@ export const FINDER_SHORT: Record<string, Partial<Record<FinderRecipient | Finde
     base: { en: "Light the candle, lift the glass and touch the rose.", es: "Encienden la vela, levantan el cristal y tocan la rosa." },
     romantic: { en: "A few petals fall and your line comes up over the window.", es: "Caen unos pétalos y tu frase aparece sobre la ventana." },
     sentimental: { en: "One candle, one rose, then your letter by candlelight.", es: "Una vela, una rosa y luego tu carta a la luz de la vela." },
+  },
+  "do-not-press": {
+    base: { en: "A red button they are told not to press, and they press it.", es: "Un botón rojo que no deben pulsar, y lo pulsan." },
+    funny: { en: "The plate answers back after every press, in your words.", es: "La placa contesta tras cada pulsación, con tus palabras." },
+    romantic: { en: "The lights go out and you say what you really meant.", es: "Se apaga la luz y dices lo que querías decir de verdad." },
+  },
+  "the-announcement": {
+    base: { en: "A drum roll, a spotlight, and a white cat giving them the finger.", es: "Redoble, foco y un gato blanco que les hace una peineta." },
+    funny: { en: "Serious lines build up to a bored cat, then your real message.", es: "Frases serias que acaban en un gato aburrido, y luego tu mensaje." },
+  },
+  "the-award": {
+    base: { en: "A drum roll, a gold trophy, and a dusty plaque to rub clean.", es: "Redoble, trofeo de oro y una placa con polvo que frotar." },
+    funny: { en: "A grand ceremony for a tiny crime, cut into the plaque.", es: "Una gran gala por un delito diminuto, grabado en la placa." },
+    sentimental: { en: "After the trophy, your speech and your photos.", es: "Después del trofeo, tu discurso y tus fotos." },
   },
   "doodle-note": {
     base: { en: "A folded note where a pen draws you both holding hands.", es: "Una notita doblada donde un boli os dibuja de la mano." },

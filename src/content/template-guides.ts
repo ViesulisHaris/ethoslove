@@ -5582,6 +5582,240 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
       faq: [],
     },
   },
+  "do-not-press": {
+    en: {
+      ideas: {
+        title: "What to write on the plate",
+        items: [
+          {
+            heading: "An anniversary",
+            how: "Each press changes the plate: up to five warnings of 26 characters, cut in capitals.",
+            borrow: { field: "fields.warnings", line: "SIX YEARS OF THIS" },
+          },
+          {
+            heading: "A birthday",
+            how: "Make the second warning their name alone with a full stop, said through your teeth.",
+            borrow: { field: "fields.warnings", line: "HAPPY BIRTHDAY. STOP." },
+          },
+          {
+            heading: "Just because",
+            how: "The tape under the plate is handwritten, up to 26 characters, there from the start.",
+            borrow: { field: "fields.tape", line: "(seriously, I mean it)" },
+          },
+          {
+            heading: "Saying it in the dark",
+            how: "After the last press the lights go out and your line appears, up to 70 characters.",
+            borrow: { field: "fields.final", line: "Fine. You win. I love you." },
+          },
+          {
+            heading: "Someone who never listens",
+            how: "From the last-but-one warning every lamp turns red and an alarm beeps quietly under the song.",
+            borrow: { field: "fields.warnings", line: "THIS IS NOT A DRILL" },
+          },
+          {
+            heading: "The photos after",
+            how: "Up to six photos come after the letter, each with its caption in italics.",
+            borrow: { field: "caption", line: "the cake you checked too early" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en la placa",
+        items: [
+          {
+            heading: "Un aniversario",
+            how: "Cada pulsación cambia la placa: hasta cinco avisos de 26 caracteres, en mayúsculas.",
+            borrow: { field: "fields.warnings", line: "SEIS AÑOS DE ESTO" },
+          },
+          {
+            heading: "Un cumpleaños",
+            how: "Que el segundo aviso sea solo su nombre con un punto. Suena a dicho entre dientes.",
+            borrow: { field: "fields.warnings", line: "FELIZ CUMPLE. PARA YA." },
+          },
+          {
+            heading: "Porque sí",
+            how: "La cinta bajo la placa va escrita a mano, hasta 26 caracteres, desde el principio.",
+            borrow: { field: "fields.tape", line: "(lo digo muy en serio)" },
+          },
+          {
+            heading: "Decirlo a oscuras",
+            how: "Tras la última pulsación se apaga la luz y aparece tu frase, hasta 70 caracteres.",
+            borrow: { field: "fields.final", line: "Vale. Ganas tú. Te quiero." },
+          },
+          {
+            heading: "Para quien nunca hace caso",
+            how: "Desde el penúltimo aviso las luces se ponen rojas y suena una alarma bajita.",
+            borrow: { field: "fields.warnings", line: "ESTO NO ES UN SIMULACRO" },
+          },
+          {
+            heading: "Las fotos del final",
+            how: "Tus fotos van después de la carta, hasta seis, cada una con su pie en cursiva.",
+            borrow: { field: "caption", line: "el bizcocho que abriste antes de tiempo" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "the-announcement": {
+    en: {
+      ideas: {
+        title: "What to announce with a straight face",
+        items: [
+          {
+            heading: "A birthday",
+            how: "Your serious lines come up one at a time on the dark curtain, up to four.",
+            borrow: { field: "fields.buildup", line: "there is something about your age we need to discuss." },
+          },
+          {
+            heading: "An anniversary",
+            how: "The punchline takes 40 characters and appears over the curtain once the cat is up.",
+            borrow: { field: "fields.punchline", line: "Still here. That is all." },
+          },
+          {
+            heading: "Just because",
+            how: "The small line comes a beat after the punchline, smaller and upright, in a softer color.",
+            borrow: { field: "fields.kicker", line: "(kidding. I just miss you.)" },
+          },
+          {
+            heading: "After a silly argument",
+            how: "Write {name} in a line and their name is filled in for you.",
+            borrow: { field: "fields.buildup", line: "{name}, we need to talk about the dishwasher." },
+          },
+          {
+            heading: "For your best friend",
+            how: "They hold a finger down through a drum roll, then the cat gives them the finger.",
+            borrow: { field: "fields.punchline", line: "Friendship renewed. That is all." },
+          },
+          {
+            heading: "The real message",
+            how: "After the cat come your letter and photos, each photo with its caption.",
+            borrow: { field: "caption", line: "proof that you laugh at my jokes" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué anunciar sin que se te escape la risa",
+        items: [
+          {
+            heading: "Un cumpleaños",
+            how: "Tus frases serias salen de una en una sobre el telón oscuro, hasta cuatro.",
+            borrow: { field: "fields.buildup", line: "tenemos que hablar de tu edad." },
+          },
+          {
+            heading: "Un aniversario",
+            how: "El remate admite 40 caracteres y aparece sobre el telón cuando ya está el gato.",
+            borrow: { field: "fields.punchline", line: "Sigo aquí. Eso es todo." },
+          },
+          {
+            heading: "Porque sí",
+            how: "La frase pequeña llega tras el remate, más pequeña, recta y más suave.",
+            borrow: { field: "fields.kicker", line: "(es broma. te echo de menos.)" },
+          },
+          {
+            heading: "Después de una discusión tonta",
+            how: "Escribe {name} en una frase y se rellena con su nombre.",
+            borrow: { field: "fields.buildup", line: "{name}, tenemos que hablar del lavavajillas." },
+          },
+          {
+            heading: "Para tu mejor amigo o amiga",
+            how: "Mantienen el dedo pulsado durante un redoble y el gato les hace una peineta.",
+            borrow: { field: "fields.punchline", line: "Amistad renovada. Eso es todo." },
+          },
+          {
+            heading: "El mensaje de verdad",
+            how: "Después del gato llegan tu carta y tus fotos, cada una con su pie.",
+            borrow: { field: "caption", line: "prueba de que te ríes de mis chistes" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "the-award": {
+    en: {
+      ideas: {
+        title: "What to give them an award for",
+        items: [
+          {
+            heading: "A birthday",
+            how: "Your award is cut into the brass plaque in capitals, in up to 64 characters.",
+            borrow: { field: "fields.award", line: "Most Improved Parallel Parking, Age 34" },
+          },
+          {
+            heading: "An anniversary",
+            how: "The line before the drum roll appears over the dark curtain: up to 60 characters.",
+            borrow: { field: "fields.intro", line: "For services to our sofa, the award goes to…" },
+          },
+          {
+            heading: "Just because",
+            how: "The plaque is dusty until they rub it with a finger, so the award comes last.",
+            borrow: { field: "fields.award", line: "Coldest Feet in the Northern Hemisphere" },
+          },
+          {
+            heading: "For your best friend",
+            how: "The plaque adds awarded to and their name, so the award can be only the crime.",
+            borrow: { field: "fields.award", line: "Outstanding Contribution to the Group Chat at 2am" },
+          },
+          {
+            heading: "After they fixed something",
+            how: "Once the plaque is clean the room applauds and their name comes up above it.",
+            borrow: { field: "fields.award", line: "Services to the Wobbly Shelf, Above and Beyond" },
+          },
+          {
+            heading: "The speech",
+            how: "After the trophy, your letter, then your photos under the highlights, each with its caption.",
+            borrow: { field: "caption", line: "exhibit A: the blanket, on your side again" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Por qué darle un premio",
+        items: [
+          {
+            heading: "Un cumpleaños",
+            how: "Tu premio queda grabado en mayúsculas en la placa de latón, en hasta 64 caracteres.",
+            borrow: { field: "fields.award", line: "Mejor aparcamiento en batería del barrio" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "La frase antes del redoble aparece sobre el telón oscuro: hasta 60 caracteres.",
+            borrow: { field: "fields.intro", line: "Por sus servicios al sofá, el premio es para…" },
+          },
+          {
+            heading: "Porque sí",
+            how: "La placa tiene polvo hasta que la frotan con el dedo: el premio va al final.",
+            borrow: { field: "fields.award", line: "Los pies más fríos del hemisferio norte" },
+          },
+          {
+            heading: "Para tu mejor amistad",
+            how: "La placa añade otorgado a y su nombre: el premio puede ser solo el delito.",
+            borrow: { field: "fields.award", line: "Aportación destacada al grupo de WhatsApp de madrugada" },
+          },
+          {
+            heading: "Cuando arregla algo",
+            how: "Cuando la placa queda limpia, el público aplaude y su nombre aparece encima.",
+            borrow: { field: "fields.award", line: "Servicios al estante cojo, más allá del deber" },
+          },
+          {
+            heading: "El discurso",
+            how: "Después del trofeo, tu carta y luego tus fotos, cada una con su pie.",
+            borrow: { field: "caption", line: "prueba A: la manta, otra vez en tu lado" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
   "doodle-note": {
     en: {
       ideas: {

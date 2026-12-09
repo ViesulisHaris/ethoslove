@@ -90,6 +90,12 @@ export const TEMPLATE_PAGE_THEMES: Record<string, PageTheme> = {
   xoxo: { ground: "#f5e6de", raised: "#faf0ea", band: "#ebd2ca", ink: "#2f1216", body: "#6c4c4d", accent: "#8f1a2c", badge: "#d1a99d", footer: "#3a0a14", footerText: "#dfbfc0", flowers: "wine" },
   // A red rose and a candle in a dark room: a pale candlelit rose cream, deep wine, the brown-black of the room.
   "rose-dome": { ground: "#f5e4de", raised: "#fbf0ec", band: "#eacdc4", ink: "#2b1612", body: "#5f4540", accent: "#a1202f", badge: "#eebcb8", footer: "#1c120d", footerText: "#e4d0c4", flowers: "wine" },
+  // A dark control desk: pale steel-grey paper, the button's red, hazard-stripe yellow, the black of the desk.
+  "do-not-press": { ground: "#f2ebe3", raised: "#f9f5f0", band: "#e6dcd0", ink: "#1c1a1d", body: "#55504f", accent: "#b0202f", badge: "#e8c25a", footer: "#151417", footerText: "#d9d4c8", flowers: "ivory" },
+  // A crimson stage curtain, a spotlight, a white cat on a velvet cushion: pale programme cream, curtain red, the dark of the house.
+  "the-announcement": { ground: "#f4e2e0", raised: "#faefed", band: "#e9cac7", ink: "#2a1218", body: "#5e4248", accent: "#a11d36", badge: "#efc0bd", footer: "#1a0b10", footerText: "#e3ccd0", flowers: "wine" },
+  // A gold trophy on black marble before a red curtain: pale brass cream, an old-gold accent, the black of the stage.
+  "the-award": { ground: "#f3ead9", raised: "#f9f4ea", band: "#e7d9bc", ink: "#241a0f", body: "#5c4d3a", accent: "#7d5f12", badge: "#e8cf8a", footer: "#160d0e", footerText: "#e6d6b6", flowers: "ivory" },
   // Pink notepaper, blue biro, a red felt-pen heart.
   "doodle-note": { ground: "#f7e3e3", raised: "#fbefee", band: "#eccfd0", ink: "#212a4a", body: "#544c63", accent: "#a3263c", badge: "#efbcc4", footer: "#1b2242", footerText: "#c8cbe0", flowers: "blush" },
   // A blush paper sky, red cut-paper hearts, the dusk-plum night they fall into.

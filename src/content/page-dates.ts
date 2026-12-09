@@ -134,6 +134,9 @@ export const PAGE_UPDATED: Readonly<Record<string, string>> = {
   "/templates/string-the-lights": GUIDES_LIVE,
   // Added 6 Dec 2026. No template page may be dated apart from GUIDES_LIVE (crawl.test.ts), so it takes that date.
   "/templates/rose-dome": GUIDES_LIVE,
+  "/templates/the-announcement": GUIDES_LIVE,
+  "/templates/do-not-press": GUIDES_LIVE,
+  "/templates/the-award": GUIDES_LIVE,
   "/templates/doodle-note": GUIDES_LIVE,
   "/templates/paper-hearts": GUIDES_LIVE,
   "/templates/paper-moon": GUIDES_LIVE,

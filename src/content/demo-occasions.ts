@@ -33,6 +33,7 @@ export const DEMO_MARKS: Readonly<Record<string, readonly DemoMark[]>> = {
   "popup-card": ["birthday"],
   sketchbook: ["birthday"],
   "party-animals": ["birthday"],
+  "the-announcement": ["birthday"],
   museum: ["parent"],
   bloom: ["parent"],
   "recipe-box": ["parent"],

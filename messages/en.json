@@ -1129,6 +1129,10 @@
         "title": "Just arrived",
         "blurb": "A list checked twice, a year to unwrap, a snow globe, a frosted window, lights to hang and a gingerbread house. And two for the Thanksgiving table."
       },
+      "funny": {
+        "eyebrow": "For a laugh",
+        "title": "The funny ones"
+      },
       "tierFree": {
         "eyebrow": "{count, plural, one {# gift} other {# gifts}}",
         "title": "Free gifts"

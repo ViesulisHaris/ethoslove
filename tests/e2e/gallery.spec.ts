@@ -4,8 +4,8 @@ import { filedUnder } from "../../src/components/templates/gallery-sort";
 import { NEW_SLUGS } from "../../src/config/featured";
 import { CELEBRATE_GIFTS_LIVE } from "../../src/templates/held";
 
-/** The default gallery's shelves: the best sellers, the group cards where the server has them on (templates/held.ts), what is new, the rest. */
-const SHELVES = CELEBRATE_GIFTS_LIVE ? 4 : 3;
+/** The default gallery's shelves: the best sellers, the group cards where the server has them on (templates/held.ts), what is new, the funny ones, the rest. */
+const SHELVES = CELEBRATE_GIFTS_LIVE ? 5 : 4;
 // The row of occasions: "All occasions", the "Group cards" tile while group cards are live, then the thirteen occasions.
 const GROUP_TILE = CELEBRATE_GIFTS_LIVE ? ["group"] : [];
 const TILES = 14 + GROUP_TILE.length;
@@ -27,7 +27,10 @@ test.describe("the template gallery", () => {
     const fresh = page.locator("[data-shelf=new]");
     await expect(fresh.getByRole("heading", { level: 3 })).toHaveText(["The Nice List", "Unwrapped", "Snow Globe", "Frosted Window", "String the Lights", "Gingerbread House", "Light the Candles", "Wishbone"]);
     // An older arrival is back in the catalogue below, and so is last season's batch.
-    await expect(page.locator("[data-shelf=all]").getByRole("heading", { level: 3, name: "Party Animals" })).toBeVisible();
+    // The funny gifts have their shelf above the rest (FUNNY_SLUGS, in its order).
+    const funny = page.locator("[data-shelf=funny]");
+    await expect(funny.getByRole("heading", { level: 2, name: "The funny ones" })).toBeVisible();
+    await expect(funny.getByRole("heading", { level: 3 })).toHaveText(["The Announcement", "The Award", "Do Not Press", "Sticker Bomb", "Party Animals", "Fortune Cookie", "Arcade"]);
     await expect(page.locator("[data-shelf=all]").getByRole("heading", { level: 3, name: "Bat Swarm" })).toBeVisible();
     await expect(page.locator("[data-shelf=all]").getByRole("heading", { level: 3, name: "Coquette" })).toBeVisible();
 
@@ -40,7 +43,7 @@ test.describe("the template gallery", () => {
     test.skip(!CELEBRATE_GIFTS_LIVE, "group cards are held back on this server (GROUP_GIFTS_ENABLED)");
     await page.goto("/templates");
     const ids = await page.locator("[data-shelf]").evaluateAll((els) => els.map((el) => el.getAttribute("data-shelf")));
-    expect(ids).toEqual(["popular", "group", "new", "all"]);
+    expect(ids).toEqual(["popular", "group", "new", "funny", "all"]);
     const group = page.locator("[data-shelf=group]");
     await expect(group.getByRole("heading", { level: 2, name: "Group cards" })).toBeVisible();
     await expect(group.getByRole("heading", { level: 3 })).toHaveText(["The Wish Jar", "A Candle Each", "The Signed Book"]);

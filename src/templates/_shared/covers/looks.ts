@@ -493,6 +493,9 @@ export function defaultCoverFor(slug: string): CoverId {
     case "paper-hearts":
     case "heart-popup":
     case "rose-dome":
+    case "do-not-press":
+    case "the-announcement":
+    case "the-award":
     case "gingerbread-house":
     case "string-the-lights":
     case "light-the-candles":

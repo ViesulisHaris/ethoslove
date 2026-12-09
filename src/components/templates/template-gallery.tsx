@@ -4,7 +4,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState, useSyncExternal
 import { ChevronDown, Plus } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { NEW_SLUGS, featuredFor, galleryShelves, sectionTemplates } from "@/config/featured";
+import { NEW_SLUGS, featuredFor, galleryShelves } from "@/config/featured";
 import type { Occasion } from "@/config/occasions";
 import type { GiftLocale } from "@/lib/gift/schema";
 import type { TemplateManifest } from "@/templates/types";
@@ -121,8 +121,8 @@ export function TemplateGallery({
   // "Free" is what can be sent free as the site stands (sendsFree), not the template's price class.
   const filtered = useMemo(() => manifests.filter((m) => tier === "all" || sendsFree(m) === (tier === "free")), [manifests, tier]);
   const shelves = useMemo(() => {
-    // The group cards have their shelf where the page brought its words.
-    const shelve = (items: TemplateManifest[]) => (groupWords ? galleryShelves(items) : sectionTemplates(items));
+    // The gallery's own shelves: the group cards' where the list has any (held back, it has none), and the funny gifts'.
+    const shelve = (items: TemplateManifest[]) => galleryShelves(items);
     if (single) return [{ id: "all" as const, items: filtered }];
     // With Free or Premium on, the gallery is one list under what it is ("Free gifts", and how many), in the order chosen:
     // its shelves said "Everything else" and "Every gift" over two free gifts (walk-choose-5).
@@ -132,7 +132,7 @@ export function TemplateGallery({
     }
     if (sort === "popular") return shelve(filtered);
     return [{ id: sort === "new" ? ("sortedNew" as const) : ("sortedAz" as const), items: sortTemplates(filtered, sort, locale, added, NEW_SLUGS) }];
-  }, [filtered, single, sort, locale, added, tier, groupWords]);
+  }, [filtered, single, sort, locale, added, tier]);
   const occasions = useMemo(() => occasionRow(today), [today]);
   // The first row on a desk: the six in season, and the open occasion in the last place where it is not one of them.
   const lead = useMemo(() => {

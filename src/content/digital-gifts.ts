@@ -28,7 +28,7 @@ export type DigitalGiftGuide = {
 
 const GROUPS: { key: "romantic" | "funny" | "memories" | "far" | "days"; templates: string[] }[] = [
   { key: "romantic", templates: ["the-letter", "bouquet", "jar-of-reasons", "music-box", "constellations", "xoxo", "vinyl", "keepsake"] },
-  { key: "funny", templates: ["the-council", "sticker-bomb", "party-animals", "fortune-cookie", "arcade"] },
+  { key: "funny", templates: ["the-council", "the-announcement", "the-award", "do-not-press", "sticker-bomb", "party-animals", "fortune-cookie", "arcade"] },
   { key: "memories", templates: ["scrapbook", "our-timeline", "museum", "photo-booth", "digicam", "front-page", "on-repeat"] },
   { key: "far", templates: ["passport", "halfway", "midnight-countdown", "text-thread", "pack-your-bags"] },
   { key: "days", templates: ["birthday-cinema", "balloons", "cap-toss", "the-toast", "snow-globe"] },

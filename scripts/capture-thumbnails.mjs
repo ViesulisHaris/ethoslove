@@ -723,6 +723,102 @@ const SCRIPTS = {
     await page.waitForTimeout(800);
     return poster;
   },
+  "do-not-press": async (page) => {
+    await hideControls(page);
+    // The prompt is an instruction, not part of the picture.
+    await page.addStyleTag({ content: '[data-testid="dnp-hint"]{visibility:hidden!important}' });
+    const cover = page.getByRole("button", { name: /lift the cover/i });
+    await cover.waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1400);
+    await cover.click({ force: true });
+    // The poster: the cover up, the button bare, and the plate saying DO NOT PRESS.
+    const button = page.getByRole("button", { name: /the red button/i });
+    await button.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(900);
+    const poster = await page.screenshot();
+    // The film: pressed anyway, the plate answering back each time, the lamps turning red, the lights going out.
+    for (let i = 0; i < 5; i++) {
+      const box = await button.boundingBox();
+      if (!box) break;
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+      await page.mouse.down();
+      await page.waitForTimeout(180);
+      await page.mouse.up();
+      await page.waitForTimeout(i < 4 ? 1100 : 0);
+    }
+    await page.getByRole("button", { name: /read the letter/i }).waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1200);
+    return poster;
+  },
+  "the-award": async (page) => {
+    await hideControls(page);
+    // The hints are instructions, not part of the picture.
+    await page.addStyleTag({ content: '[data-testid="award-hint"]{visibility:hidden!important}' });
+    const drum = page.getByRole("button", { name: /tap for a drum roll/i });
+    await drum.waitFor({ timeout: 20000 });
+    await page.waitForTimeout(1800);
+    await drum.click({ force: true });
+    // The drum roll, the spotlight, then in close on the plaque.
+    const plaque = page.getByRole("button", { name: /tap the plaque/i });
+    await plaque.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(1200);
+    await plaque.click({ force: true });
+    const dust = page.getByRole("button", { name: /rub the plaque clean/i });
+    await dust.waitFor({ timeout: 10000 });
+    await page.waitForTimeout(500);
+    // A finger rubbing the dust off, back and forth down the plaque, in small steps so the film is smooth.
+    const box = await dust.boundingBox();
+    await page.mouse.move(box.x + box.width * 0.1, box.y + box.height * 0.2);
+    await page.mouse.down();
+    const rows = [0.2, 0.36, 0.52, 0.68, 0.84];
+    for (let r = 0; r < rows.length; r++) {
+      for (let i = 0; i <= 40; i++) {
+        const t = i / 40;
+        const u = r % 2 ? 0.92 - 0.84 * t : 0.08 + 0.84 * t;
+        const v = rows[r] + (rows[Math.min(rows.length - 1, r + 1)] - rows[r]) * (i === 40 ? 0.5 : 0);
+        await page.mouse.move(box.x + box.width * u, box.y + box.height * v);
+        await page.waitForTimeout(9);
+      }
+    }
+    await page.mouse.up();
+    // The poster is the plaque rubbed clean: the award, their name, and the line above it.
+    await page.getByRole("button", { name: /read the speech/i }).waitFor({ timeout: 10000 });
+    await page.waitForTimeout(900);
+    // The button is a control, not part of the picture.
+    await page.addStyleTag({ content: '[data-testid="award-read"]{visibility:hidden!important}' });
+    const poster = await page.screenshot();
+    await page.waitForTimeout(600);
+    return poster;
+  },
+  "the-announcement": async (page) => {
+    await hideControls(page);
+    const stage = page.getByTestId("ann-press");
+    await stage.waitFor({ timeout: 20000 });
+    await page.locator(`[data-testid="ann-line"][data-shown="1"]`).first().waitFor({ state: "attached", timeout: 10000 });
+    // The film: the serious lines, one tap at a time.
+    await page.waitForTimeout(1400);
+    for (let i = 0; i < 6 && (await page.getByTestId("the-announcement").getAttribute("data-phase")) === "lines"; i++) {
+      await stage.click({ force: true });
+      await page.waitForTimeout(1100);
+    }
+    await page.waitForTimeout(900);
+    // Then a finger held down on the stage, in small steps so the film is smooth, until the cymbal.
+    const box = await stage.boundingBox();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height * 0.7;
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    for (let i = 0; i < 340; i++) {
+      await page.mouse.move(x + (i % 2), y);
+      await page.waitForTimeout(9);
+    }
+    await page.mouse.up();
+    // The poster is the cat, the punchline and the small line.
+    await page.getByRole("button", { name: /read the real message/i }).waitFor({ timeout: 15000 });
+    await page.addStyleTag({ content: `[data-testid="ann-read"]{visibility:hidden!important}` });
+    await page.waitForTimeout(600);
+    return page.screenshot();
+  },
   "doodle-note": async (page) => {
     await hideControls(page);
     const unfold = page.getByRole("button", { name: /unfold it/i });
