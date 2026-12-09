@@ -1,0 +1,235 @@
+{
+  "slug": "yourlovepage-alternatives",
+  "keyword": "yourlovepage alternatives",
+  "sources": [
+    {
+      "maker": "YourLovePage",
+      "url": "https://www.yourlovepage.com/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "YourLovePage",
+      "url": "https://www.yourlovepage.com/pricing",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "YourLovePage",
+      "url": "https://www.yourlovepage.com/alternatives",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "2luv",
+      "url": "https://2-luv.com/en",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LoveLetter.digital",
+      "url": "https://loveletter.digital/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePage.io",
+      "url": "https://lovepage.io/",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "LovePage.io",
+      "url": "https://lovepage.io/pricing",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "QLovy",
+      "url": "https://www.qlovy.com/en",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "WhatsApp Help Center (export chat, Android, English)",
+      "url": "https://faq.whatsapp.com/1180414079177245/?locale=en_US&cms_platform=android",
+      "checked": "2026-12-09"
+    },
+    {
+      "maker": "WhatsApp Help Center (export chat, Android, Spanish)",
+      "url": "https://faq.whatsapp.com/1180414079177245/?locale=es_ES&cms_platform=android",
+      "checked": "2026-12-09"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The lead says QLovy suits 'your places', but QLovy has no map; only 2luv does. Fix the lead in both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Lead wrongly grouped QLovy with 'your places'; LovePage.io 'the fastest' and 'front page/streaming' not on its pages; note LovePage.io showed EUR 7.99 on a re-read; add LoveLetter.digital to who charges to send; WhatsApp export line overstated 'whole chat'. Same fixes in Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result is an honest, dated, fact-by-fact comparison with prices, free limits, expiry or opening time; this post beats that field and YourLovePage's own alternatives page, which compares itself only to generic builders. Polish only: mention unchecked small makers, link the general gift comparison."
+        }
+      ],
+      "applied": [
+        "Lead (EN/ES): 2luv for song and places on a map, QLovy for photos with a YouTube song",
+        "LovePage.io section: 'quickest by its own count, about three minutes'; designs named as on its site",
+        "Method paragraph: prices vary by location; LovePage.io showed EUR 7.99 on a second visit",
+        "Price section: LoveLetter.digital added to the sites that charge to send",
+        "WhatsApp list: export doesn't ask which dates, rather than 'whole chat'",
+        "Polish taken: 'don't mind', ES 'la mayoría', ES 'regalo animado que se va abriendo', YourLovePage chat insights marked Premium only",
+        "ES lead trimmed to the 90-word limit the test sets, same content"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the one page that settles which alternative to pick by what the page has to do, with dated facts from each maker's own site and the writer's own weak points stated plainly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes all correct. Ethos rows said voice, video, scheduling and password come 'with any paid option', but 'A note with your photos' is paid without them; say 'any template unlock or Make it special' (EN and ES)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No ranking page compares couple-page makers on price, free tier, duration, music, opening time and privacy; this post is the best answer on the page, and the round-1 changes didn't regress."
+        }
+      ],
+      "applied": [
+        "Ethos rows (EN/ES): voice/video, scheduling and password 'with any template unlock or Make it special'",
+        "Same wording in the pick list's midnight item (heads off the same fix)",
+        "Polish taken: WhatsApp export described as 'a text file of your messages', not 'every message'"
+      ],
+      "rejected": [
+        "Polish not taken: LovePage.io 'quick by its own count' wording (current line attributes the claim); older post's LovePage.io price left for the 60-day recheck"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A dated, source-only comparison across five makers with prices, free-tier limits, expiry, opening time and password, naming one fit per need, warning about WhatsApp exports and honest about Ethos's gaps; no top result does this."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes correct. Five more places (takeaway, opening-time intro, pick-list intro, two FAQ answers; EN and ES) still said 'paid Ethos gifts' open at a set time; 'A note with your photos' is paid but can't be scheduled, so use 'with a template unlock or Make it special'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10,
+            "overall": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against the current first page (makers' own compare pages and YourLovePage's alternatives page), this is the only one that names its maker up front, dates every fact, uses 'not stated' and fills the same columns for every site, plus a WhatsApp-export checklist and lines to write."
+        }
+      ],
+      "applied": [
+        "'paid Ethos gifts' -> Ethos gifts 'with a template unlock or Make it special' in the takeaway, opening-time intro, pick-list intro and two FAQ answers, EN and ES"
+      ],
+      "rejected": [
+        "Polish not taken (final-round rule applies from here): '(a paid feature)' in the lead; a clause on unchecked smaller makers; extra link to digital-gift-websites-compared"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Names the closest match, the free options and their expiry, and who opens at midnight in the first screen, then backs each with a dated per-maker table that the makers' own listicles don't give."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim re-checked against the makers' pages today and the Ethos code; the round-3 wording is accurate in both languages, and the Spanish reads as written in Spain. It is the only dated, fully sourced comparison of love-page makers."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Fresh searches return only directories, link-in-bio builders and dating sites; no page compares love-page makers, so this dated, sourced six-maker comparison with Ethos's weak points is the page to send a friend."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept in the record, not the post: qualifier on the Ethos h3 midnight line; a clause on unchecked smaller makers; a link to digital-gift-websites-compared"
+      ]
+    }
+  ]
+}

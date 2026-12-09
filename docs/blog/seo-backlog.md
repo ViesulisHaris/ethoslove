@@ -57,6 +57,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     9 to 30 for about 110 impressions of long, AI-written questions on Galentine's Day's origin and original purpose
     ("what was the original intended purpose of galentine's day when it was first created?"). When it is refreshed, give
     the origin section a 40 to 60 word answer that says it plainly (Parks and Recreation, 2010, 13 February, Leslie Knope).
+  - 2026-12-09 (second run): galentines-day done: an origin section that answers "what was it for" in 56 words, sourced,
+    40 to 60 word openings under every h2, and both Valentine links in its first fifth (the valentine ecards suited to a
+    friend). Still to do for (3): valentines-letter-to-boyfriend, long-distance-valentines-day-ideas,
+    last-minute-valentines-gifts (the occasion link earlier); then the Christmas twins. (2) resumes with
+    virtual-flowers-for-girlfriend from 19 Dec.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
