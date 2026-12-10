@@ -3,6 +3,28 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-10: valentines-letter-to-boyfriend links the ecards and occasion pages in its first fifth
+- **Page:** /blog/valentines-letter-to-boyfriend (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** First run of a Thursday: rank check (6 of 402 phrases in the top 10, 13 in the top 30, up from 3 and 7 on 7
+  Dec; `seo-ranks.md`) and AI answers (`ai-answers.md`). No comparison post is 60 days old yet. The first open backlog
+  item is the owner's Valentine plan, part (3), the links; next on its list was this post, which linked the occasion
+  page only at 78% and the ecards page not at all. "virtual valentine" 2,900 a month (US, KD 12; 33,100 in February
+  2026), "valentine ecards" 2,400 (KD 1; 22,200). Search Console (28 days to 8 Dec, brand left out): /occasions/valentines
+  at 10 to 18 for "virtual valentine's day gifts" (17 impressions at 18.2), "virtual valentines gifts" (11 at 14.5),
+  "virtual valentine" (7 at 10.4). The post's own phrases: "valentine letter for boyfriend" and "valentines day letter
+  to boyfriend" 390 each (3,600 in February, KD 0); not in the US mobile top 30 yet. Page one is templates, sample
+  letters and a Reddit thread, no AI overview; People also ask: what to write, a romantic love letter, making a guy feel
+  special (all answered in the FAQ).
+- **What changed:** One sentence after the letters study, both languages, linking "valentine ecard" and "virtual
+  valentine" ("tarjeta de San Valentín virtual", "regalo de San Valentín digital") at 21 to 22% of the post. Every h2
+  already opened with a 53 to 62 word answer. `updated` 2026-12-10.
+- **Panel:** 10/10/10 after 1 round (`docs/blog/reviews/refresh/valentines-letter-to-boyfriend-2026-12-10.json`); polish
+  left in the record. Blog tests, lint, type check, `npm run test` (339 files) and the build pass; both languages
+  prerender with the new links, in the sitemap and llms.txt.
+- **Cost:** $2.48 (rank check $2.41 with volumes, AI answers $0.06, this change $0.01); balance $19.68
+- **Check on:** 2026-12-31 whether /occasions/valentines moves up from 10 to 18 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "valentine letter for boyfriend".
+
 ## 2026-12-09 (second run): galentines-day answers where it came from and what it was for, and links the Valentine pages
 - **Page:** /blog/galentines-day (for /occasions/valentines and /gifts/valentines-ecards)
 - **Why:** Second run of a Wednesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet. The first

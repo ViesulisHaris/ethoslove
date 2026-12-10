@@ -62,6 +62,9 @@ only then moves the "Updated" date: the date changes when the words are better, 
     friend). Still to do for (3): valentines-letter-to-boyfriend, long-distance-valentines-day-ideas,
     last-minute-valentines-gifts (the occasion link earlier); then the Christmas twins. (2) resumes with
     virtual-flowers-for-girlfriend from 19 Dec.
+  - 2026-12-10: valentines-letter-to-boyfriend now links both pages at about a fifth of the post. Still to do for (3):
+    long-distance-valentines-day-ideas, last-minute-valentines-gifts (the occasion link earlier); then the Christmas
+    twins linking their Valentine twins.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

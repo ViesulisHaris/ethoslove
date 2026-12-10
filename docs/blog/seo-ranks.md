@@ -4,6 +4,51 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-10
+
+The Thursday check: Google's mobile top 30 for 402 phrases (209 US, 45 UK for the product phrases, 148
+Spain), built as before plus every post since. $2.35. Matched on the `breadcrumb` (tryethos.io), the address or
+a title ending "- Ethos"; nine phrases came back with no organic results, "alternativas a gifft.me" among
+them, so its place is unknown this time (Search Console still has the Spanish gifft.me post at 4.2).
+
+**Top 10: 6 of 402. Top 30: 13 of 402** (7 Dec: 3 and 7 of 384).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| virtual bouquet | US | 6 | /templates/bouquet | 390 |
+| virtual christmas gift | US | 8 | /occasions/christmas (title "Virtual Christmas Cards and Digital Gifts That Arrive on Time") | 70 |
+| digital scratch card | UK | 8 | /templates/scratch-card | 50 |
+| ideas para el primer aniversario con mi novio | Spain | 8 | /es/blog/first-anniversary-ideas-for-boyfriend | – |
+| flores virtuales para mi novia | Spain | 8 | /es/blog/virtual-flowers-for-girlfriend | – |
+| preguntas para mi marido | Spain | 9 | /es/blog/questions-to-ask-your-husband | – |
+| happy birthday niece | US | 12 | /blog/happy-birthday-niece | 22,200 |
+| carta de navidad para mi mamá | Spain | 12 | /es/blog/christmas-letter-to-mom | 10 |
+| digital flower bouquet | UK | 13 | /blog/digital-bouquet-makers-compared | 320 |
+| felicitaciones de san valentín | Spain | 14 | /es/blog/valentines-day-wishes | 480 |
+| gifft.me alternatives | US | 17 | /blog/digital-gift-websites-compared | – |
+| mensaje de perdón para mi novia | Spain | 21 | /es/blog/sorry-message-for-girlfriend | 10 |
+| happy birthday beautiful | US | 22 | /blog/happy-birthday-beautiful | 27,100 |
+
+**What moved since 7 Dec:** new on page one: "virtual bouquet" at 6 (US), "virtual christmas gift" at 8,
+"digital scratch card" (UK) at 8 (19 on 3 Dec, out on 7 Dec), "ideas para el primer aniversario con mi novio"
+at 8, "flores virtuales para mi novia" at 8 (20 on 3 Dec), "preguntas para mi marido" at 9. New in the top 30:
+"happy birthday niece" at 12 (22,200 a month), "happy birthday beautiful" at 22 (27,100), "felicitaciones de san
+valentín" at 14, "digital flower bouquet" (UK) at 13, "gifft.me alternatives" (US) at 17, "carta de navidad
+para mi mamá" at 12, "mensaje de perdón para mi novia" at 21. Out of the top 30: "preguntas picantes para mi
+novio" (2; the page is now all Pinterest), "crear ramo de flores online" (9), "what to get a girlfriend who has
+everything" (14), "scratch card maker" (15, US and UK), "regalo digital" (18), "regalos virtuales" (22). As on 7
+Dec, half the list swings between checks; Search Console's averages below are the steadier measure. (Page for
+each hit inferred from its title: the results page hides the address.)
+
+`ranked_keywords` (US) still sees 52 keywords, the love-language-test phrases at 73 to 94 and "words of
+affirmation" (49,500) at 78; nothing new for the list.
+
+**Search Console (28 days to 8 Dec, brand left out)**: 19,709 impressions, 205 clicks (15,760 and 178 to 5
+Dec). Blog pages: /es/blog/gifft-me-alternatives 5,442 at 4.2 (51 clicks); /blog/monthiversary-ideas 1,512 at
+10.1 (2 clicks); /blog/deep-questions-to-ask-your-boyfriend 523 at 22.8 (2); /blog/birthday-letter-to-best-friend
+461 at 15.3, no clicks; /blog/the-5-love-languages 381 at 70.7; /es/blog/fortune-cookie-messages 368 at 7.5 (12
+clicks); /es/blog/graduation-message-for-daughter 270 at 9.2; /blog/galentines-day 193 at 18.4.
+
 ## 2026-12-07
 
 The Monday check: Google's mobile top 30 for 384 phrases (197 US, 51 UK for the product phrases, 136
