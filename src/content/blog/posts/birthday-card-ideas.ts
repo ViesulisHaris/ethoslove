@@ -119,7 +119,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Happy birthday, Dad. Thank you for driving me everywhere, always ten minutes early. Love, Ella" },
         {
           type: "p",
-          text: "Draft it on your phone first and read it once out loud: anything that sounds stiff said aloud looks stiff in ink. For a partner, there are 31 more lines in [what to write in your boyfriend's birthday card](/blog/what-to-write-in-boyfriends-birthday-card).",
+          text: "Draft it on your phone first and read it once out loud: anything that sounds stiff said aloud looks stiff in ink. For a partner, there are 31 more lines in [what to write in your boyfriend's birthday card](/blog/what-to-write-in-boyfriends-birthday-card). If they speak French, open with *joyeux anniversaire*: here's [how to say happy birthday in French](/blog/happy-birthday-in-french), with wishes to copy.",
         },
         { type: "h2", text: "Which birthday card idea to pick" },
         {
@@ -309,7 +309,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Feliz cumpleaños, papá. Gracias por llevarme a todas partes, siempre diez minutos antes de la hora. Te quiere, Ella" },
         {
           type: "p",
-          text: "Escribe el borrador en el móvil y léelo una vez en voz alta: lo que suena rígido dicho en voz alta queda rígido en tinta. Para tu pareja, tienes 31 frases más en [qué escribir en la tarjeta de cumpleaños de tu novio](/blog/what-to-write-in-boyfriends-birthday-card).",
+          text: "Escribe el borrador en el móvil y léelo una vez en voz alta: lo que suena rígido dicho en voz alta queda rígido en tinta. Para tu pareja, tienes 31 frases más en [qué escribir en la tarjeta de cumpleaños de tu novio](/blog/what-to-write-in-boyfriends-birthday-card). Si habla francés, empieza con *joyeux anniversaire*: aquí tienes [cómo se dice feliz cumpleaños en francés](/blog/happy-birthday-in-french), con felicitaciones para copiar.",
         },
         { type: "h2", text: "Qué tarjeta de cumpleaños elegir" },
         {
