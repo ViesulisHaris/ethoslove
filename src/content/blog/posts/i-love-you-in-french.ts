@@ -191,7 +191,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO and Passport are paid once ({price:single}) and can be set to open at a time you choose in their time zone, so *bonne nuit, je t'aime* arrives at their bedtime, not yours. Each has a free demo to try first. For more ways to say it on an ordinary day, see the [just because page](/occasions/just-because), and for a French birthday, [happy birthday in French](/blog/happy-birthday-in-french).",
+          text: "XOXO and Passport are paid once ({price:single}) and can be set to open at a time you choose in their time zone, so *bonne nuit, je t'aime* arrives at their bedtime, not yours. Each has a free demo to try first. For more ways to say it on an ordinary day, see the [just because page](/occasions/just-because), and for a French birthday, [happy birthday in French](/blog/happy-birthday-in-french). If the person you love speaks German instead, [I love you in German](/blog/i-love-you-in-german) does the same for *ich liebe dich*.",
         },
       ],
       faq: [
@@ -402,7 +402,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "XOXO y Pasaporte son de pago único ({price:single}) y se pueden programar para abrirse a la hora que elijas en su zona horaria, para que *bonne nuit, je t'aime* llegue cuando se va a dormir, no cuando te vas tú. Cada uno tiene una demo gratis para probarlo antes. Para más formas de decirlo un día cualquiera, mira la [página de porque sí](/occasions/just-because), y para un cumpleaños en francés, [feliz cumpleaños en francés](/blog/happy-birthday-in-french).",
+          text: "XOXO y Pasaporte son de pago único ({price:single}) y se pueden programar para abrirse a la hora que elijas en su zona horaria, para que *bonne nuit, je t'aime* llegue cuando se va a dormir, no cuando te vas tú. Cada uno tiene una demo gratis para probarlo antes. Para más formas de decirlo un día cualquiera, mira la [página de porque sí](/occasions/just-because), y para un cumpleaños en francés, [feliz cumpleaños en francés](/blog/happy-birthday-in-french). Si la persona a la que quieres habla alemán, [te quiero en alemán](/blog/i-love-you-in-german) hace lo mismo con *ich liebe dich*.",
         },
       ],
       faq: [
