@@ -1,0 +1,142 @@
+{
+  "slug": "i-love-you-in-french",
+  "keyword": "i love you in french",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results by answering at once (je t'aime, zhuh-TEM) and then warning about the traps they skip: je t'aime bien, je t'adore, tu me manques and je t'aime plus. Polish only: a 'je t'aime tellement' row, typing coeur without the œ key."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual count error: 'Rentre vite' is two words, but EN says 'Three words for someone away for the week' (it reads as counting the French) and ES says 'Tres palabras' right after 'Vuelve pronto', which is also two words."
+          ],
+          "summary": "Every product and template claim checked against the code. Asked to fix 'Three words' to 'Two words' (EN and ES), 'justo lo que ocupa' (je t'aime is 9 of 10 characters) and 'Three spellings' to 'Three details'. Polish: the Spanish title's 'la'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All seven People-also-ask questions answered; the ladder table and tu me manques note beat the top pages. Asked the je t'adore FAQ to also cover j'adore used for things, the People-also-ask 'je t'aime vs j'adore' question."
+        }
+      ],
+      "applied": [
+        "'Three words' to 'Two words' for Rentre vite (EN), 'Tres palabras' to 'Dos palabras' (ES)",
+        "XOXO note: je t'aime fits the 10-character script word with one to spare (EN and ES)",
+        "'Three spellings' to 'Three details'",
+        "je t'adore FAQ answer (EN and ES): j'adore on its own is for things, as in j'adore cette chanson",
+        "Polish taken: Spanish title now 'je t'aime y lo que cambia su sentido', heading off a Spanish fix"
+      ],
+      "rejected": [
+        "The search fix's 'j'adore Sarah is the classic learner slip': j'adore Sarah is correct French (I adore Sarah), so calling it a slip would add an error. The rest of the fix was applied."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 edits in place and nothing broken; the ladder table, the tu me manques reversal and the reply list beat the top results. Polish only, carried over: a 'je t'aime tellement' row and typing coeur without œ."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual overstatement in the je t'adore FAQ (EN and ES): 'j'adore on its own is for things' / 'j'adore a secas es para cosas'. j'adore also takes people (j'adore ma sœur, and the round-1 record itself rejects a fix because 'j'adore Sarah is correct French'). What the t' changes is who it's said to, not whether the object is a thing."
+          ],
+          "summary": "All round-1 fixes made correctly. Asked the j'adore line (EN and ES) to say that without the t' it's about something or someone else, not only things. Polish: 'rhymes with them without the th' doesn't work."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The j'adore fix is in, and all seven People-also-ask questions are answered. The ladder table, the tu me manques note and the je t'aime plus warning go beyond Berlitz, Busuu, Preply and Mosalingua."
+        }
+      ],
+      "applied": [
+        "je t'adore FAQ (EN and ES): without the t', j'adore is about something or someone else",
+        "Polish taken to head off a fix: 't'aime rhymes with them without the th' is now 't'aime sounds like tem'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results: it answers at once (je t'aime, zhuh-TEM), then catches the traps the list pages skip (je t'aime bien, je t'adore, tu me manques, je t'aime plus), with lines to copy and their meaning."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, pricing and scheduling code and the three sources, and the Spanish is the same post in natural Spain Spanish; the round-2 j'adore fix is correct in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Covers everything the ranking list pages do and adds the je t'aime bien ladder, the tu me manques reversal, the encore plus trap and copy-ready lines, with every People-also-ask question answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: a 'je t'aime tellement' row; typing coeur without the œ on a phone",
+        "Editor: say the XOXO script word shows on the second polaroid with two or more photos"
+      ]
+    }
+  ]
+}

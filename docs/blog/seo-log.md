@@ -4234,3 +4234,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-10T10:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-in-french |
 | 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
 | 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T14:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: i-love-you-in-french |
+| 2026-12-10T14:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: i-love-you-in-french |
+| 2026-12-10T14:18Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |

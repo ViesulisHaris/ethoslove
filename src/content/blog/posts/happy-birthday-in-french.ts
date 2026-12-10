@@ -137,6 +137,10 @@ export const post: BlogPost = {
             "*Je suis tellement heureuse de fêter ça avec toi.* I'm so happy to celebrate this with you. (A man writes *heureux*.)",
           ],
         },
+        {
+          type: "p",
+          text: "For *je t'aime* on its own, how to say it and why *je t'aime bien* means less, see [I love you in French](/blog/i-love-you-in-french).",
+        },
         { type: "h3", text: "For a friend" },
         {
           type: "quote",
@@ -379,6 +383,10 @@ export const post: BlogPost = {
             "*Bon anniversaire à l'homme de ma vie.* Feliz cumpleaños al hombre de mi vida. (Para ella: *à la femme de ma vie*.)",
             "*Je suis tellement heureuse de fêter ça avec toi.* Estoy tan feliz de celebrarlo contigo. (Si escribe un hombre: *heureux*.)",
           ],
+        },
+        {
+          type: "p",
+          text: "Para *je t'aime* a secas, cómo se dice y por qué *je t'aime bien* es menos, mira [te quiero en francés](/blog/i-love-you-in-french).",
         },
         { type: "h3", text: "Para un amigo o una amiga" },
         {
