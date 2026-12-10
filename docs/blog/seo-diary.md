@@ -3,6 +3,28 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-10 (second run): long-distance-valentines-day-ideas links the ecards and occasion pages in its first seventh
+- **Page:** /blog/long-distance-valentines-day-ideas (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** Second run of a Thursday (the rank check and AI answers ran this morning). No comparison post is 60 days old
+  yet. The first open backlog item is the owner's Valentine plan, part (3), the links; next on its list was this post,
+  which linked the occasion page only at 77% with "Valentine's Day" as the text, and the ecards page not at all.
+  "virtual valentine" 2,900 a month (US, KD 12; 33,100 in February 2026), "valentine ecards" 2,400 (KD 1; 22,200).
+  Search Console (28 days to 8 Dec, brand left out): /occasions/valentines at 10 to 18 for "virtual valentine's day
+  gifts" (17 impressions at 18.2), "virtual valentines gifts" (11 at 14.5), "virtual valentine" (7 at 10.4); nothing yet
+  for the post (published 7 Dec). Its phrase "long distance valentines day ideas" 590 (4,400 in February, KD 0), not in
+  the US mobile top 30; page one is Reddit, Quora, Facebook and idea lists (activitygift, thedecorforum, Elite Daily, E!
+  Online) under an AI overview (a shared call date plus a surprise in the mail); People also ask: making a boyfriend feel
+  special long distance, what couples do on 14 February.
+- **What changed:** A paragraph after the time-zone section's opening answer, before the New York/Lisbon timetable, both
+  languages: the message at their midnight can be a "valentine ecard" or a "virtual valentine" ("tarjeta de San Valentín
+  virtual", "regalo de San Valentín digital"), with how-to-send-a-virtual-valentine beside them, at 14% of the post. The
+  generic occasion link near the end went, so the product is still mentioned twice in the text. `updated` 2026-12-10.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/long-distance-valentines-day-ideas-2026-12-10.json`);
+  round 1 moved the paragraph before the timetable, dropped its repeat of the scheduling pitch and added the how-to link.
+- **Cost:** $0.02 (one top 30 with the AI overview, one keyword overview); balance $19.53
+- **Check on:** 2026-12-31 whether /occasions/valentines moves up from 10 to 18 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "long distance valentines day ideas".
+
 ## 2026-12-10: valentines-letter-to-boyfriend links the ecards and occasion pages in its first fifth
 - **Page:** /blog/valentines-letter-to-boyfriend (for /gifts/valentines-ecards and /occasions/valentines)
 - **Why:** First run of a Thursday: rank check (6 of 402 phrases in the top 10, 13 in the top 30, up from 3 and 7 on 7

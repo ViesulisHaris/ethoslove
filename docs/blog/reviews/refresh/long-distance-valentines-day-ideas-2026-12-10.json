@@ -1,0 +1,106 @@
+{
+  "slug": "long-distance-valentines-day-ideas",
+  "keyword": "long distance valentines day ideas",
+  "change": "Refresh (seo-backlog, Valentine item part 3, the links): a paragraph after the time-zone section's opening answer, before the New York/Lisbon timetable, both languages, linking \"valentine ecard\" (/gifts/valentines-ecards) and \"virtual valentine\" (/occasions/valentines) at about a seventh of the post (\"tarjeta de San Valentín virtual\", \"regalo de San Valentín digital\"), plus how-to-send-a-virtual-valentine; the generic occasion link near the end removed; updated 2026-12-10. Every h2 already opened with a 40 to 60 word answer.",
+  "sources": [],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The new paragraph after the timetable repeated the closing section's scheduling pitch and its occasion link, a third product mention against VOICE.md's two; fold the scheduling point into the closing section."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checked against the code (scheduling needs an unlock, opens at the chosen minute and time zone; both linked pages exist and fit their link text), the 2027 dates and time-zone gaps hold, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Move the paragraph ahead of the timetable so the searched-word links come earlier and answer 'what do I send at their midnight'; link how-to-send-a-virtual-valentine, which targets 'virtual valentine', from it."
+        }
+      ],
+      "applied": [
+        "Moved the paragraph to follow the time-zone section's opening answer, before the timetable (search)",
+        "Dropped its scheduling clause and pointed to the closing section instead, so the pitch appears once (reader, and the editor's polish on the same sentence)",
+        "Added a link to how-to-send-a-virtual-valentine in both languages (search)",
+        "Removed the generic \"[Valentine's Day](/occasions/valentines) page has the rest\" link near the end, now linked earlier with the searched words (reader)"
+      ],
+      "rejected": [
+        "Reader: cut the paragraph entirely. Rejected: the owner's link rule (seo-backlog, 6 Dec) needs both pages linked in the first third with the searched words; the paragraph now carries no pitch, only the links."
+      ],
+      "polish": [
+        "search: a FAQ for the People-also-ask 'How do I make my boyfriend feel special long distance?'",
+        "search: a title naming the contents ('dates, gifts and a midnight plan')",
+        "search: say the 'one thing to open, one thing to do' pairing in the gifts section",
+        "reader: one link per sentence"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A three-part plan in the first lines, then a worked New York/Lisbon timetable with correct 2027 clock maths and the Los Angeles/Sydney edge case, which the generic idea lists don't have; the links paragraph now reads as help, and the product appears within VOICE.md's two mentions."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim in the moved paragraph checks against the ecards and occasion pages and the how-to post (a five-step walkthrough in both languages); the pointer to the closing section holds, the two languages match, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One plan you can act on (a three-part day, an hour-by-hour timetable across time zones, gift timing by border, lines to borrow) against a Reddit thread, listicles and Quora answers, while still covering the AI overview's dinner, film, takeout, first-date and mailed-surprise ideas; both round 1 fixes made correctly."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "editor: 'send the link early and it opens exactly at their midnight' in the closing section (ES likewise)",
+        "editor: ES 'Lo que le llegue a su medianoche no tiene por qué ser un mensaje de texto'",
+        "search: a FAQ for 'How do I make my boyfriend feel special long distance?'",
+        "search: a title naming the contents",
+        "reader: the 'further down' signpost could go if ever trimmed"
+      ]
+    }
+  ]
+}

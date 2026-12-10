@@ -4244,3 +4244,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
 | 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
 | 2026-12-10T14:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: long-distance-valentines-day-ideas |
+| 2026-12-10T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: long-distance-valentines-day-ideas |
