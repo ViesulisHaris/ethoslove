@@ -1,49 +1,5 @@
 [
  {
-  "slug": "joygram-alternatives",
-  "keyword": "joygram alternatives",
-  "keyword_es": "alternativas a joygram",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bouquet",
-   "scratch-card"
-  ],
-  "angle": "People who look for an alternative to Joygram: first find Joygram's own site and read what it offers, then compare it with the real alternatives that show up for the search, and Ethos. If Joygram's own site cannot be found or read, skip this entry and say so in the diary. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where Joygram is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
-  "for": "ai-answers",
-  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: find the maker's own site from the search results before writing."
- },
- {
-  "slug": "myheartcraft-alternatives",
-  "keyword": "myheartcraft alternatives",
-  "keyword_es": "alternativas a myheartcraft",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bouquet",
-   "keepsake"
-  ],
-  "angle": "People who look for an alternative to MyHeartCraft: read what MyHeartCraft offers on its own site first, then compare it with the real alternatives that show up for the search, and Ethos. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where MyHeartCraft is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
-  "for": "ai-answers",
-  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: https://myheartcraft.com."
- },
- {
-  "slug": "birthday-card-ideas",
-  "keyword": "birthday card ideas",
-  "keyword_es": "ideas para tarjetas de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "popup-card",
-   "birthday-cinema",
-   "scratch-card"
-  ],
-  "angle": "Birthday card ideas you can make tonight: handmade ones with paper and pens, ones for kids to make, funny ones, and cards that open on a phone, with what to write inside each.",
-  "volume": 27100,
-  "difficulty": 0,
-  "rd": 1,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
   "slug": "happy-birthday-in-french",
   "keyword": "happy birthday in french",
   "keyword_es": "feliz cumpleaños en francés",
@@ -411,5 +367,33 @@
   "volume_es": 0,
   "difficulty": null,
   "group": "long-distance"
+ },
+ {
+  "slug": "joygram-alternatives",
+  "keyword": "joygram alternatives",
+  "keyword_es": "alternativas a joygram",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "scratch-card"
+  ],
+  "angle": "People who look for an alternative to Joygram: first find Joygram's own site and read what it offers, then compare it with the real alternatives that show up for the search, and Ethos. If Joygram's own site cannot be found or read, skip this entry and say so in the diary. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where Joygram is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
+  "for": "ai-answers",
+  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: find the maker's own site from the search results before writing. Skipped 10 Dec 2026: no Joygram site found in search (Google shows none for \"joygram\"; joygram.io did not answer the page reader), and this run's web fetch could not open any outside site."
+ },
+ {
+  "slug": "myheartcraft-alternatives",
+  "keyword": "myheartcraft alternatives",
+  "keyword_es": "alternativas a myheartcraft",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "keepsake"
+  ],
+  "angle": "People who look for an alternative to MyHeartCraft: read what MyHeartCraft offers on its own site first, then compare it with the real alternatives that show up for the search, and Ethos. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where MyHeartCraft is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
+  "for": "ai-answers",
+  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: https://myheartcraft.com. Skipped 10 Dec 2026: this run's web fetch could not open any outside site, and the page reader returned nothing for myheartcraft.com, so no maker's own page could be checked."
  }
 ]

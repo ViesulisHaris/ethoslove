@@ -4197,3 +4197,21 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-10T04:58Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | seo: rank check volumes |
 | 2026-12-10T04:58Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | seo: rank check volumes |
 | 2026-12-10T04:58Z | dataforseo_labs/google/ranked_keywords/live | 0.01824 | seo: rank check |
+| 2026-12-10T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: joygram-alternatives |
+| 2026-12-10T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.012 | blog: joygram-alternatives |
+| 2026-12-10T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:21Z | on_page/content_parsing/live | 0.00015 | blog: joygram-alternatives |
+| 2026-12-10T06:21Z | on_page/content_parsing/live | 0.00015 | blog: myheartcraft-alternatives |
+| 2026-12-10T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: birthday-card-ideas |
+| 2026-12-10T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-card-ideas |
+| 2026-12-10T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:34Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |

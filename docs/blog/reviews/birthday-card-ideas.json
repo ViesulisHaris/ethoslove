@@ -1,0 +1,145 @@
+{
+  "slug": "birthday-card-ideas",
+  "keyword": "birthday card ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results' long galleries with no times or wording, it sorts every idea by minutes and materials, gives exact lines for each card, and brings in Ethos only at the end for when paper won't arrive in time."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every template, price-token, scheduling, demo and link claim verified against the code and the two sources. Two Spanish fixes: 'algo que te fijaste' should be 'algo en lo que te fijaste', and the funny-cards answer paragraph dropped the English 'so the card ends warm'. Polish: the pop-up steps' 'above' was unclear, and 'most are bought in a shop' isn't in the source."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are template-tool pages and generic lists of 20 to 50 ideas; this gives a time-sorted choice, a working pop-up tutorial, a scratch-off recipe, borrowable funny formats, a chooser table and sample lines backed by a study, and answers the PAA questions a card maker needs."
+        }
+      ],
+      "applied": [
+        "Spanish: 'algo en lo que te fijaste este año'",
+        "Spanish funny-cards paragraph: added 'para que la tarjeta acabe con cariño' to match the English",
+        "Both languages: 'most of those are bought in a shop' became 'those come ready-made' (the source doesn't say where cards are bought)",
+        "Both languages: rewrote pop-up cake steps 2 and 3 as nested cuts (each tier cut from the previous tab's fold); the old wording would have made three side-by-side boxes, not a stacked cake"
+      ],
+      "rejected": [
+        "Search polish (description shortening, 'DIY' in an h2) and reader polish (wording leanings) not taken: optional, and the description is within limits"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the search in the first paragraph and sorts every idea by time, with step-by-step instructions, a comparison table and lines to copy, where the top results are mostly image galleries and bare lists; the phone card appears only as the late or long-distance option."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Advice that would mislead the reader if they followed it: the rewritten pop-up steps 2-3 (both languages) make a staircase, not a cake. A tab cut from the fold of a tab you've already pushed through sits on that tab's front-top edge, which is a mountain fold. Pushing it through turns it into a valley, so it cuts a notch into the first tier instead of standing up as a second one. The result is a flat-topped block with narrower steps sunk into its front. A tiered cake needs nested pairs of cuts all made from the card's main fold, with the inner pairs narrower and longer."
+          ],
+          "summary": "Round-1 fixes confirmed. The new pop-up steps were wrong: the tiers must be nested pairs of cuts from the main fold, the inner ones narrower and longer. Also: the message goes on the insert, not the cover; the handprint cake needs its fingers pointing up ('del revés' was wrong too)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 changes didn't regress. One fix: the PAA question 'What are the greeting card trends for 2026?' is unanswered; add it to the FAQ in both languages. Polish: get 'DIY' into an h2."
+        }
+      ],
+      "applied": [
+        "Pop-up steps 2-3 rewritten as the editor gave them: three nested pairs of cuts from the main fold, the inner ones narrower and longer, in both languages",
+        "The message goes on the insert, above the cake, in both languages",
+        "Handprint cake: fingers pointing up, palm as the cake, in both languages",
+        "New FAQ in both languages: 2026 greeting card trends, answered from Printed.com's 2026 trend roundup, which the writer read this run (handwritten revival; bold geometrics with embossing), with no link, because it's a print shop's blog",
+        "h2 'Handmade and DIY birthday card ideas worth an evening', heading off the search reviewer's repeated polish"
+      ],
+      "rejected": [
+        "Search's proposed trends answer text (die-cut shapes, digital as the greener option): replaced with claims the writer could check on the page itself"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the search in the first paragraph, sorts ideas by the time you have, gives steps you can follow tonight (pop-up, scratch-off recipe) and lines to borrow that most top results lack, and offers the phone card only as an honest fallback at the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only top answer that sorts ideas by the time you have and gives working steps, including a pop-up cake whose nested cuts really make a tiered cake. Every product claim is backed by the code, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The ranking pages are generic lists of 10 to 50 design ideas for template tools. This post is sorted by time, with working steps, a decision table, borrowable lines, kids' cards and every People-also-ask question answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": [
+        "Editor: trends FAQ wording 'lettering that looks handwritten'; 'sweet wrapper' to 'candy wrapper'; ES kids h2 'hechas por niños'",
+        "Reader: make the certificate/chart time agree (ten vs 15 minutes); 'measure from the fold'",
+        "Search: description with 'DIY pop-ups'; a more specific 'which to pick' h2"
+      ]
+    }
+  ]
+}
