@@ -1,22 +1,5 @@
 [
  {
-  "slug": "happy-birthday-sister",
-  "keyword": "happy birthday sister",
-  "keyword_es": "feliz cumpleaños hermana",
-  "occasion": "birthday",
-  "templates": [
-   "popup-card",
-   "birthday-cinema",
-   "balloons"
-  ],
-  "angle": "Birthday wishes for a sister: funny ones only a sibling can send, soft ones, for an older or younger sister, from a brother, and a few lines to put inside a card she opens on her phone.",
-  "volume": 60500,
-  "volume_es": 49500,
-  "difficulty": 1,
-  "rd": 15,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "birthday-wishes-for-a-friend",
   "keyword": "birthday wishes for a friend",
   "keyword_es": "feliz cumpleaños amiga",

@@ -92,7 +92,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Sending something to your mother or father this year? The pages of digital gifts [for your mother](/gifts/for-mom) and [for your father](/gifts/for-dad) list the templates that suit a parent, each sent as a link they can open from anywhere.",
+          text: "Sending something to your mother or father this year? The pages of digital gifts [for your mother](/gifts/for-mom) and [for your father](/gifts/for-dad) list the templates that suit a parent, each sent as a link they can open from anywhere. For a sister, our [happy birthday sister](/blog/happy-birthday-sister) post has wishes for an older or younger sister, a twin and a soul sister.",
         },
         { type: "h2", text: "Birthday messages for a friend" },
         {
@@ -337,7 +337,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Le mandas algo a tu madre o a tu padre este año? En las páginas de regalos digitales [para tu madre](/gifts/for-mom) y [para tu padre](/gifts/for-dad) están las plantillas que le van a un padre o una madre, cada una en un enlace que puede abrir desde donde esté.",
+          text: "¿Le mandas algo a tu madre o a tu padre este año? En las páginas de regalos digitales [para tu madre](/gifts/for-mom) y [para tu padre](/gifts/for-dad) están las plantillas que le van a un padre o una madre, cada una en un enlace que puede abrir desde donde esté. Para una hermana, nuestro post de [feliz cumpleaños, hermana](/blog/happy-birthday-sister) tiene frases para una hermana mayor o pequeña, una gemela y una hermana del alma.",
         },
         { type: "h2", text: "Mensajes de cumpleaños para un amigo o una amiga" },
         {
