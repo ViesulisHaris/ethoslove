@@ -3,6 +3,29 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-11 (second run): christmas-proposal-ideas links its Valentine twin and answers how common Christmas proposals are
+- **Page:** /blog/christmas-proposal-ideas (for /blog/valentines-proposal-ideas)
+- **Why:** Second run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): the Christmas twins link their Valentine twins, and no Christmas
+  post linked one. This twin first: it is the Christmas post Search Console shows nearest page one, "christmas proposal
+  ideas" 6 impressions at 16.3 and "...at home" 4 at 21.8 (28 days, brand left out), and valentines-proposal-ideas (9 Dec)
+  already links back. "christmas proposal ideas" 390 a month (US, KD 0; 2,400 in December 2025), "christmas proposal" 480
+  (2,900), "proposing on christmas" 110 (720), "christmas eve proposal ideas" 40 (320). Not in the US mobile top 30
+  (wedissimo, The Knot, Pinterest, Reddit, hitched, onefabday: long idea lists); People also ask: is proposing on Christmas
+  a good idea, do people get engaged at Christmas, how common are Christmas proposals, what days not to propose. The
+  "at home" AI overview cites the ornament, stocking, advent calendar and a gift trail.
+- **What changed:** The early tip ("Will a Christmas engagement take over Christmas?") links Valentine's Day proposal ideas
+  as the date kept apart, both languages, at about a tenth of the post. 40 to 60 word openings under the four h2s that
+  began with a list; the first h2 is now "Proposing on Christmas: Eve, Day or the week after?"; a Christmas Eve present and
+  a gift trail in the at-home list; FAQs "How common are Christmas proposals?" (Facebook's data on 2.5 million users and The
+  Knot's 2019 study, both linked) and "Are there days you shouldn't propose?". `updated` 2026-12-11.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/christmas-proposal-ideas-2026-12-11.json`); round 1 asked
+  for an honest, Christmas-specific "how common" answer, the Eve and gift-trail ideas and the h2; round 2 for a line that
+  clashed with the FAQ's hiding advice and a repeated phrase. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.03 (two top 30s with People also ask, one keyword overview, four page reads); balance $18.94
+- **Check on:** 2026-12-28 whether "christmas proposal ideas" moves up from 16.3 and "...at home" from 21.8 (this
+  season's peak is the week before Christmas); in February whether valentines-proposal-ideas gains from the link.
+
 ## 2026-12-11: last-minute-valentines-gifts links the occasion and ecards pages in its first fifth
 - **Page:** /blog/last-minute-valentines-gifts (for /occasions/valentines and /gifts/valentines-ecards)
 - **Why:** First run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet (the oldest

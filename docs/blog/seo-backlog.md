@@ -72,6 +72,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     so every published Valentine post links them in its first third. Still to do for (3): the Christmas twins
     (`merry-christmas-wishes`, `christmas-proposal-ideas`, the Christmas letters and messages) linking their Valentine
     twins. (2) resumes with virtual-flowers-for-girlfriend from 19 Dec.
+  - 2026-12-11 (second run): the Christmas twins started with christmas-proposal-ideas, which now links
+    valentines-proposal-ideas in its early tip (both languages; the Valentine post already linked back), with People
+    also ask FAQs and 40 to 60 word openings. Still to do for (3), one a run: merry-christmas-wishes →
+    valentines-day-wishes, christmas-message-for-boyfriend → valentines-day-messages-for-him,
+    christmas-message-for-girlfriend → valentines-day-messages-for-her, christmas-letter-to-boyfriend →
+    valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
+    last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend (published 9 Dec).
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

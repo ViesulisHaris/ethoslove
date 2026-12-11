@@ -4316,3 +4316,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
 | 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
 | 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T16:42Z | serp/google/organic/live/advanced | 0.00615 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:42Z | serp/google/organic/live/advanced | 0.00615 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01284 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.0015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:45Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
