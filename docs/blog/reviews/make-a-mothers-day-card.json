@@ -1,0 +1,191 @@
+{
+  "slug": "make-a-mothers-day-card",
+  "keyword": "make a mother's day card",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Tulip steps closed the ring and left no free halves; 'not one she took / fewer of those' was muddled; the 4-year-old FAQ promised a fingerprint bunch the post never describes; 'mom' in prose should be 'mother' (VOICE.md)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "British Library paraphrase went beyond the page (procession to the mother church; daughters' visits and simnel cake are separate customs); 'lift' and 'loft' are UK-only; pop-up slit length unclear; Spanish 'Toda tarjeta… son' and 'Átalo a… me manda el tiempo' read as calques."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The PAA question 'What are some good Mother's Day greeting cards?' was unanswered; the photo-strip order 'her at your age now' was confusing; 'lift', 'loft' and 'film' read British for a US search."
+        }
+      ],
+      "applied": [
+        "Tulip steps rewritten so the first and last shapes keep a free half (EN/ES)",
+        "Photo-she's-in line explains she is usually behind the camera (EN/ES)",
+        "4-year-old FAQ no longer mentions a fingerprint bunch (EN/ES)",
+        "'mom' to 'mother' in the description, recipe item, table and gifts link text",
+        "British Library sentence matched to the page: procession to the mother church; daughters in service visiting; simnel cake (EN/ES)",
+        "'lift' to 'drive home' (three places), 'loft' to 'attic'",
+        "Pop-up slits: 'each as long as the gap between them' (EN/ES)",
+        "Spanish: 'se hace en los mismos cuatro pasos', 'Relaciónalo con', 'la previsión del tiempo'",
+        "Last FAQ replaced by the PAA question 'What are some good Mother's Day greeting cards?', keeping the homemade ideas in its answer (EN/ES)",
+        "Photo strip order: her as a girl, her holding you as a baby (EN/ES)",
+        "Polish taken: Jarvis's printed-card quote from the National Geographic page (via Women Who Made a Difference); Argentina's 2027 date; age bands no longer overlap; cupcake liners; 'Many' free design apps; 'something a shop card never has'; Spanish 'tú y ella', 'Que haga dos', 'Con entre veinte minutos y una hora'"
+      ],
+      "rejected": [
+        "Search: add a sixth FAQ; replaced the fifth instead, since the playbook caps the FAQ at five",
+        "Search: 'movie' for 'film'; 'film' reads naturally in both US and UK English"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made correctly. One fix: the table gave the recipe card 15 minutes in a section that promises ten."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes and the polish taken are correct, the Jarvis quote is word for word from the National Geographic page. One fix: the Spanish British Library sentence mixed a subjunctive clause and a bare infinitive."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made; all eight PAA questions now answered. One fix: 'shop', 'post' and 'film' still read British for a US search; use 'store-bought', 'mail', 'movie'."
+        }
+      ],
+      "applied": [
+        "Recipe card time in the table set to 10 minutes (EN/ES)",
+        "Spanish British Library sentence rebuilt with two nouns: 'la visita ... y el regalo ...'",
+        "'shop card' to 'store-bought card' (two places), 'by post' to 'by mail', 'the post won't make it' to 'the mail won't make it', 'film' to 'movie'",
+        "Cut 'None of these needs a craft shop.' (and its Spanish twin), which repeated the sentence before it",
+        "Link-in sentence in letter-to-mom-from-daughter: 'a card you make yourself'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 2 fix made. One fix: the photo strip glued at one end only would hang instead of unfolding; glue the first and last panels to either side of the card."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code and the two sources, the Jarvis quote is word for word, and the Spanish reads natively; better than the top results because it pairs working step-by-step cards with sourced history, real lines to borrow and correct 2027 dates."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Covers every People-also-ask question with timed, illustrated-in-words steps, an age-by-age child section, a time/supplies table and dated per-country list, where the top 10 are thin lists and videos."
+        }
+      ],
+      "applied": [
+        "Photo strip: first panel glued to the left inside, last to the right (EN/ES)",
+        "Polish taken to head off fixes: 'eighteen shapes in all' for three tulips; 'what you call her … turn one letter into a flower' (and the FAQ to match); 'she shakes the phone to stir' and Spanish 'ella agita el móvil', 'ella rompe un sello' in the template notes"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every card can be made tonight from the text alone (pop-up, tulips, photo strip), with timed choices, age-matched child cards and specific lines to borrow, where the top results are videos and thin lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code, the two sources and the calendar, and the Spanish reads natively; the sourced Jarvis story and dated country list are details no ranking card post has."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Working text instructions, a time/supplies chooser table, age-by-age ideas, sample lines and 2027 dates answer every People-also-ask question on one page, where the top 10 are video-led listicles and Pinterest."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: add the voucher/fill-in to the table; 'Mom' for 'Mommy' in the interview sample",
+        "Editor: Spanish 'una de las letras'; Spanish grandchild signature",
+        "Search: trim the description; tissue-paper bloom card; move the Jarvis paragraph lower"
+      ]
+    }
+  ]
+}

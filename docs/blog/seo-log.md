@@ -4306,3 +4306,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
 | 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
 | 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
