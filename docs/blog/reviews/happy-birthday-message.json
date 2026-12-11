@@ -1,0 +1,101 @@
+{
+  "slug": "happy-birthday-message",
+  "keyword": "happy birthday message",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Two fixes: the partner line 'Our first year of your birthdays...' reads garbled; 'fire brigade' is UK-only. Polish: the for-mom link sentence promises a father page, a muddled pen joke, a belated line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The for-mom sentence claimed a far-away-parent focus the page doesn't have and offered a father without his page (link /gifts/for-dad too); two 'senior' jokes in a row; Spanish 'ojalá ... terminas' needs the subjunctive; Spanish child line dropped the age."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One gap against Photobook Worldwide (top AI-overview citation) and Grammarly: no milestone-birthday messages (18th to 60th). Polish: the Spanish voice-note joke said the opposite of the English."
+        }
+      ],
+      "applied": [
+        "Partner line rewritten: 'Your birthday is already my favourite day of the year to plan.' (both languages)",
+        "Funny line: 'Go easy on the candles. The smoke alarm has been warned.' (both)",
+        "Parent sentence now links /gifts/for-mom and /gifts/for-dad and drops the far-away claim (both)",
+        "Second 'senior' joke replaced with 'You don't look a day over whatever you're telling people.' (both)",
+        "Spanish: 'termines'; 'Feliz octavo cumpleaños, Leo'",
+        "New section: milestone birthday messages for 18th, 30th, 40th, 50th and 60th, with a link to the golden birthday post (both)",
+        "Polish taken: voice-note line made unambiguous in both languages; pen joke tightened; 'a card sent by post'; Spanish 'a primera hora'"
+      ],
+      "rejected": [
+        "Reader polish to drop Lisbon from the far-away friend line: kept, it reads as a real example and VOICE.md names Lisbon for European cities."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made correctly. Better than the top results: the three-part formula and a sendable line answer the search in the first paragraph, then specific lines by relationship and milestone, a belated line and sending times that list pages skip."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four round-1 fixes made correctly. It's the only result built on one method (name, one specific thing, a wish) with sourced reasons to trust it, specific lines by relationship, milestone and tone, and timing advice by time zone, in Spanish that reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Milestone section added well. Every People-also-ask question is answered; the post covers everything Photobook Worldwide, Adobe and Grammarly cover and adds a pattern, real quote lines, tone rules per recipient and a rule for sending late."
+        }
+      ],
+      "applied": [
+        "None: the round-2 version is the published one."
+      ],
+      "rejected": [],
+      "polish": [
+        "Reader: 'queue' and 'film' read British to US readers (optional).",
+        "Editor: 'Por más cosas de esas que te hacen reír' a little stiff; 'señalados' over 'redondos' since 18 isn't round; 'contaría un chiste'; 'by post' reads British.",
+        "Search: confirm the four-experiment count against the paper (the UChicago release says four); a 21st line; a teen line; a caption line for 'birthday status'."
+      ]
+    }
+  ]
+}

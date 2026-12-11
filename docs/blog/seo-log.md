@@ -4289,3 +4289,20 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
 | 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
 | 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-message |
+| 2026-12-11T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |

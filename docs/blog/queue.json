@@ -1,21 +1,5 @@
 [
  {
-  "slug": "happy-birthday-message",
-  "keyword": "happy birthday message",
-  "keyword_es": "mensaje de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "popup-card",
-   "birthday-cinema",
-   "the-letter"
-  ],
-  "angle": "Happy birthday messages by how close you are (partner, family, friend, coworker, someone you haven't spoken to in a while), short, long and funny, and a three-line pattern for writing your own.",
-  "volume": 27100,
-  "difficulty": 10,
-  "rd": 23,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
   "slug": "make-a-mothers-day-card",
   "keyword": "make a mother's day card",
   "keyword_es": "tarjeta para el día de la madre",
