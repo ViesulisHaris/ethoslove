@@ -1,37 +1,5 @@
 [
  {
-  "slug": "good-morning-beautiful",
-  "keyword": "good morning beautiful",
-  "keyword_es": "buenos días hermosa",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bloom",
-   "text-thread"
-  ],
-  "angle": "Good morning beautiful texts for her: short ones for a weekday, long-distance ones for a different time zone, funny ones, and ones for after a fight, plus how not to send the same line every day.",
-  "volume": 22200,
-  "difficulty": 0,
-  "rd": 2,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
-  "slug": "happy-birthday-quotes",
-  "keyword": "happy birthday quotes",
-  "keyword_es": "frases de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "birthday-cinema",
-   "popup-card",
-   "balloons"
-  ],
-  "angle": "Happy birthday quotes sorted by who they are for and by mood (funny, wise, short enough for a caption), with who said each and a line of your own to add under it.",
-  "volume": 22200,
-  "difficulty": 5,
-  "rd": 23,
-  "note": "Owner, 3 Dec 2026: 1,000 visits a day. Broad searches first, where the pages that rank have almost no links; narrower ones follow from what gets impressions."
- },
- {
   "slug": "happy-birthday-message",
   "keyword": "happy birthday message",
   "keyword_es": "mensaje de cumpleaños",
@@ -347,5 +315,21 @@
   "angle": "People who look for an alternative to MyHeartCraft: read what MyHeartCraft offers on its own site first, then compare it with the real alternatives that show up for the search, and Ethos. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where MyHeartCraft is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
   "for": "ai-answers",
   "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: https://myheartcraft.com. Skipped 10 Dec 2026: this run's web fetch could not open any outside site, and the page reader returned nothing for myheartcraft.com, so no maker's own page could be checked."
+ },
+ {
+  "slug": "good-morning-beautiful",
+  "keyword": "good morning beautiful",
+  "keyword_es": "buenos días hermosa",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bloom",
+   "text-thread"
+  ],
+  "angle": "Good morning beautiful texts for her: short ones for a weekday, long-distance ones for a different time zone, funny ones, and ones for after a fight, plus how not to send the same line every day.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11)."
  }
 ]
