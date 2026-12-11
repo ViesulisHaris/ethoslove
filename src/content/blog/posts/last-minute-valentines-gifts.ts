@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "last-minute-valentines-gifts",
   published: "2026-12-08",
+  updated: "2026-12-11",
   occasion: "valentines",
   templates: ["xoxo", "scratch-card", "the-letter"],
   content: {
@@ -36,7 +37,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "This year the 14th is a Sunday, and plenty of deliveries don't run on Sundays, so read \"arrives by Valentine's Day\" as \"arrives by Friday\", which leaves Saturday if it's late. If it's down to hours, our [last-minute gifts page](/gifts/last-minute) has eight you can make on your phone, and the [Valentine ecards](/gifts/valentines-ecards) open on theirs.",
+          text: "This year the 14th is a Sunday, and plenty of deliveries don't run on Sundays, so read \"arrives by Valentine's Day\" as \"arrives by Friday\", which leaves Saturday if it's late. Same-day delivery can still save you, but check the shop's order cut-off and whether it delivers at the weekend before you pay. If it's down to hours, a [virtual valentine](/occasions/valentines) or a [valentine ecard](/gifts/valentines-ecards) is made on your phone and opens on theirs, and our [last-minute gifts page](/gifts/last-minute) has eight you can send today.",
         },
         { type: "h2", text: "A few days left: last-minute gifts to buy" },
         {
@@ -115,7 +116,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "On a [premium](/pricing) template, \"Schedule the reveal\" sets the hour it opens, in their time zone, say 7:30 on Sunday morning, and until then the link shows a countdown. If you're spending the day apart, our [long-distance Valentine's ideas](/blog/long-distance-valentines-day-ideas) go further. There's more on the [Valentine's Day](/occasions/valentines) page and on the pages of digital gifts [for a boyfriend](/gifts/for-boyfriend) and [for a girlfriend](/gifts/for-girlfriend).",
+          text: "On a [premium](/pricing) template, \"Schedule the reveal\" sets the hour it opens, in their time zone, say 7:30 on Sunday morning, and until then the link shows a countdown. If you're spending the day apart, our [long-distance Valentine's ideas](/blog/long-distance-valentines-day-ideas) go further. There are digital gifts [for a boyfriend](/gifts/for-boyfriend) and [for a girlfriend](/gifts/for-girlfriend) too.",
         },
         {
           type: "template",
@@ -175,6 +176,10 @@ export const post: BlogPost = {
       ],
       faq: [
         {
+          q: "What is a good last-minute Valentine's gift?",
+          a: "One thing that is clearly about them, with a line on the tag saying why: something they mentioned, a print of a photo from this year, or a booked plan written on a card. With a few days left, buy it locally. With hours left, write a letter, or send a link that opens on their phone. The note is what makes it look planned.",
+        },
+        {
           q: "What is a thoughtful but inexpensive Valentine's gift?",
           a: "A plan with a date on it, a letter, or a print of a photo from this year in a simple frame. The thought is in the detail, not the price: a note saying when they mentioned the thing, or which day the photo is from. Love coupons with real dates cost nothing but an evening.",
         },
@@ -226,7 +231,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Este año el 14 cae en domingo, y muchas entregas no se hacen en domingo, así que lee «llega antes de San Valentín» como «llega como tarde el viernes», y si se retrasa te queda el sábado. Si ya vas con las horas contadas, en nuestra [página de regalos de última hora](/gifts/last-minute) tienes ocho que se hacen desde el móvil, y las [tarjetas de San Valentín virtuales](/gifts/valentines-ecards) se abren en el suyo.",
+          text: "Este año el 14 cae en domingo, y muchas entregas no se hacen en domingo, así que lee «llega antes de San Valentín» como «llega como tarde el viernes», y si se retrasa te queda el sábado. La entrega en el mismo día aún puede salvarte, pero antes de pagar mira la hora límite para pedir y si la tienda entrega en fin de semana. Si ya vas con las horas contadas, un [regalo de San Valentín digital](/occasions/valentines) o una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) se hace desde tu móvil y se abre en el suyo, y en nuestra [página de regalos de última hora](/gifts/last-minute) tienes ocho para enviar hoy.",
         },
         { type: "h2", text: "Quedan unos días: regalos de última hora para comprar" },
         {
@@ -305,7 +310,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Con una plantilla [premium](/pricing), «Programar la apertura» fija la hora a la que se abre, en su zona horaria, por ejemplo a las 7:30 del domingo, y hasta entonces el enlace muestra una cuenta atrás. Si pasáis el día separados, nuestras [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) van más allá. Hay más en la página de [San Valentín](/occasions/valentines) y en las de regalos digitales [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend).",
+          text: "Con una plantilla [premium](/pricing), «Programar la apertura» fija la hora a la que se abre, en su zona horaria, por ejemplo a las 7:30 del domingo, y hasta entonces el enlace muestra una cuenta atrás. Si pasáis el día separados, nuestras [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) van más allá. También hay regalos digitales [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend).",
         },
         {
           type: "template",
@@ -364,6 +369,10 @@ export const post: BlogPost = {
         },
       ],
       faq: [
+        {
+          q: "¿Qué es un buen regalo de San Valentín de última hora?",
+          a: "Una sola cosa que sea claramente para esa persona, con una frase en la etiqueta que diga por qué: algo que mencionó, una foto de este año impresa o un plan reservado y escrito en una tarjeta. Si quedan unos días, cómpralo en una tienda cerca de casa. Si quedan horas, escribe una carta o manda un enlace que se abra en su móvil. La nota es lo que hace que parezca pensado.",
+        },
         {
           q: "¿Qué regalo de San Valentín es detallista pero barato?",
           a: "Un plan con fecha, una carta o una foto de este año impresa en un marco sencillo. El detalle está en lo concreto, no en el precio: una nota que diga cuándo te mencionó esa cosa, o de qué día es la foto. Unos vales de amor con fechas de verdad no cuestan más que una tarde.",

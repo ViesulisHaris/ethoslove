@@ -3,6 +3,28 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-11: last-minute-valentines-gifts links the occasion and ecards pages in its first fifth
+- **Page:** /blog/last-minute-valentines-gifts (for /occasions/valentines and /gifts/valentines-ecards)
+- **Why:** First run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet (the oldest
+  was checked 16 Nov). The first open backlog item is the owner's Valentine plan, part (3), the links; the last Valentine
+  post on its list was this one, which linked the ecards page at 19% but the occasion page only at 62%, as "Valentine's
+  Day". Search Console (28 days, brand left out): /occasions/valentines at 10 to 19 for "virtual valentine's day gifts"
+  (18 impressions at 18.6), "virtual valentines gifts" (11 at 14.5), "virtual valentine" (7 at 10.4); the post one
+  impression ("late valentines gifts", 21). Its phrase "last minute valentines gifts" 590 a month (US, KD 0; 6,600 in
+  February 2026), "...for her" 1,300 (14,800), "...for him" 1,000 (12,100); not in the US mobile top 30. Page one is
+  product roundups (Amazon, same-day delivery, "70 gifts"), a products block and images, no AI overview; People also
+  ask: a good last-minute gift, simple gifts, small gifts.
+- **What changed:** The paragraph after the time-left table, both languages, now links "virtual valentine" and
+  "valentine ecard" ("regalo de San Valentín digital", "tarjeta de San Valentín virtual") with the last-minute gifts page
+  beside them ("eight you can send today"); the later occasion link went. From the panel: a same-day delivery sentence
+  and a first FAQ, "What is a good last-minute Valentine's gift?". `updated` 2026-12-11.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/last-minute-valentines-gifts-2026-12-11.json`); round 1
+  asked for the FAQ, the same-day line and "eight you can send today" in place of "eight more". Blog tests, lint, type
+  check, `npm run test` (339 files) and the build pass; both languages prerender with the new links and FAQ.
+- **Cost:** $0.02 (one top 30 with People also ask, one keyword overview); balance $19.48
+- **Check on:** 2027-01-01 whether /occasions/valentines moves up from 10 to 19 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "last minute valentines gifts" and its for-him/for-her forms.
+
 ## 2026-12-10 (second run): long-distance-valentines-day-ideas links the ecards and occasion pages in its first seventh
 - **Page:** /blog/long-distance-valentines-day-ideas (for /gifts/valentines-ecards and /occasions/valentines)
 - **Why:** Second run of a Thursday (the rank check and AI answers ran this morning). No comparison post is 60 days old
