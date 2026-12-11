@@ -1,0 +1,205 @@
+import type { EcardPage } from "../types";
+
+export const page: EcardPage = {
+  slug: "birthday-ecards",
+  added: "2026-12-11",
+  occasion: "birthday",
+  photo: "p3",
+  cover: "front-page",
+  en: {
+    title: "Happy Birthday Ecards: Funny, Animated, One Free",
+    description: "Happy birthday ecards for their phone, one of them free: a newspaper front page about them, stickers to slap, a court of cats. Each has a line to copy.",
+    h1: "Birthday ecards that start with a tap",
+    label: "Birthday ecards",
+    hero: {
+      line: "An animated birthday card they tap, scratch, pop or scroll through.",
+      sentence: "Write any of these on your phone and send it as a single link. The Letter is free, and a paid one can stay shut until midnight.",
+    },
+    ideasTitle: "Seven to send today",
+    craft: "Before you press send",
+    film: "sticker-bomb",
+    lead: [
+      "Each of these seven animated birthday ecards gives them something to do on their phone as your words arrive: open a front page about themselves, cover a page in stickers, stand trial before a court of cats, watch a chat type itself out. You write the words, add photos and a song where the card takes them, and the link goes out by text, email or the group chat.",
+      "{note:The Letter costs nothing as a short note: up to 500 characters and a song.|The Letter costs nothing.} The other six cost one payment each, settled when you publish; nothing renews, and the design stays yours from then on. Build any of them start to finish and play it through before you decide. A paid card can also be set to open at midnight on the day.",
+    ],
+    ideas: [
+      {
+        template: "the-letter",
+        heading: "The free one: a birthday note under a seal",
+        body: "There is an envelope on a desk, twine around it and your initial pressed into the seal. One tap there and the twine goes, the flap lifts and the letter opens out, carrying the date they open it. Under “Dear” and their name, {note:your note, 500 characters at most|your letter} types itself out, with music from the library under it or {note:30 seconds of a real song|a real song} they tap to hear.{note: The free note is words and a song, with no photos.|} Instead of a list of wishes, tell them what happened on their last birthday and what you have planned for this one.",
+        line: { field: "freeNote", where: "The whole note", text: "Happy birthday. Last year you spent it carrying boxes into the new place and still made pancakes for everyone who helped. This year the only thing you’re lifting is a fork. Breakfast out on Sunday at eleven, my treat." },
+      },
+      {
+        template: "front-page",
+        heading: "A newspaper where they are the only story",
+        body: "A folded newspaper waits on a table by some glasses, a pen and a coffee cup. One tap opens it into a front page: The Daily and their name across the top, or any title you give the paper, today’s date, your headline in capitals, a lead photo with its caption and your message set as the story. Then the weather, which forecasts cake at 100% until you write your own, up to eight classified ads and a horoscope if you write one. Make the headline a small failing everyone who knows them has seen, reported dead straight.",
+        line: { field: "headline", where: "The headline", text: "Maya, 35, leaves the house without her keys three times a week" },
+      },
+      {
+        template: "sticker-bomb",
+        heading: "Twelve taps, twelve stickers, then the card",
+        body: "An empty page with one line on it: their name and an order to slap some stickers. Each tap sticks one on where they touched: cats in shark hats, a hamster with cake, your photos as polaroids, and under some a label-maker strip of up to 28 characters, written by you. After the twelfth comes confetti and a button to read the card, which slides up in handwriting. Fill the strips with the habits your group already teases them about.",
+        line: { field: "labels", where: "One of the label-maker strips", text: "texts back in 4 to 6 weeks" },
+      },
+      {
+        template: "the-council",
+        heading: "The funny one: a court of cats passes sentence",
+        body: "A bench of cats hears the case against the birthday person. The charge is yours to write. They tap through the hearing: the cats read out your findings, up to six of 90 characters, then the ruling comes with a rubber stamp, guilty, approved, certified icon or pardoned, as you choose. Your photos go in as exhibits, up to six, and the full ruling is your letter. For a birthday, charge them with the year they just had.",
+        line: { field: "charge", where: "The charge", text: "a whole year of “I’ll call you back”" },
+      },
+      {
+        template: "text-thread",
+        heading: "Their phone lights up with your messages",
+        body: "Three messages from you land on their lock screen, the last one saying you made them something. They tap, the chat opens, and your messages arrive one by one, typing dots between them and a small pop as each lands, with a photo wherever you typed [photo], up to twelve. Your name is in the header and your letter is the final message. Keep the first lines as ordinary as a real text, so the last one lands.",
+        line: { field: "lines", where: "The first message of the chat", text: "it’s 12:01 and I wanted to be the first" },
+      },
+      {
+        template: "scratch-card",
+        heading: "The present, under the foil of the last card",
+        body: "A ticket with their name printed on it lies on a counter, a coin beside it. They tap to begin and rub the foil off each card with a finger; when it clears, confetti bursts and one of your photos shows with its caption, up to twelve of them. Then a last card carries your big line, up to 60 characters, with your message under it. Put the actual present there, written as plainly as a booking.",
+        line: { field: "finalTitle", where: "The big line on the last card", text: "Saturday, 10 a.m.: the pottery class you keep mentioning" },
+      },
+      {
+        template: "balloons",
+        heading: "Balloons to pop, with your photos inside",
+        body: "Balloons float up into the room, under their age in gold foil numbers if you add it. Their name is handwritten on the wall. Bunting spells out a line of yours, one letter to a pennant, up to 24. Each balloon with a photo drops it as a captioned polaroid when they pop it, up to eight; two or three others burst into confetti. The biggest waits until no others are left, and it is holding your letter. Leave their name on the wall and give the bunting the joke.",
+        line: { field: "banner", where: "The bunting", text: "30 and in bed by ten" },
+      },
+    ],
+    sections: [
+      {
+        heading: "Which card for which person",
+        body: "Someone who laughs at themselves gets the front page or the court of cats. A group of friends that lives in one chat gets the stickers, with labels only they understand. Someone far away gets the text thread, because it looks like the conversation you already have. Someone who swears they want no fuss gets the balloons anyway: the fuss is theirs to pop, and your photos fall out.",
+      },
+      {
+        heading: "Make it open at midnight",
+        body: "A card that opens at midnight can be the first thing on their phone that day. A paid card can wait for that hour: under Extras in the editor, turn on Schedule the reveal, then pick the day and hour, in the time zone they will be in. Send the link the evening before; anyone who opens it early gets a countdown.",
+      },
+      {
+        heading: "How to send a birthday ecard by text, email or group chat",
+        body: "Drop the link into the group chat, a text or an email, and everyone who gets it can open it. It opens in the browser with nothing to install. Print the QR code as well if there is a paper card or a present to tuck it into, and pointing a phone camera at it brings up the same card.",
+      },
+    ],
+    faq: [
+      {
+        q: "Are there any truly free birthday ecards?",
+        a: "{note:Yes, one here: The Letter, sent as a note of 500 characters or fewer, with a song and a small “Made with Ethos” footer.|Yes: {free:names}, each with a small “Made with Ethos” footer.} The other six cards on this page are paid for once, not by subscription, and you keep the design after that. You can finish the card and play it through before paying.",
+      },
+      { q: "How can I send a birthday card online for free?", a: "Open The Letter, put their name on it and {note:write a note of up to 500 characters, then pick a song|write your letter and add at least one photo}. Publish, and you get the link to send by text, email or chat. You can also build any of the other six and watch it in full before deciding whether to pay." },
+      { q: "Where can I send free birthday emails?", a: "From this page. Make The Letter{note: as a short note|}, publish it and paste the link into an email: they tap it and the card opens in their browser, with nothing attached and nothing to install. The paid cards travel the same way, and so does a text or a chat message. You also get a QR code to print for the inside of a paper card." },
+      { q: "What are the best birthday ecards?", a: "The ones only you could have sent. A joke from your group chat, a photo from this year or the present written inside beats any stock picture. To pick from the seven above: the front page or the court of cats for someone who laughs at their own habits, the stickers for a group of friends, the text thread for someone far away, the balloons for someone who says they want no fuss, and The Letter, free, for a few honest lines with a song." },
+      { q: "How do I write a simple but thoughtful birthday message?", a: "One thing from this year that only the two of you know about, then what you hope the next year holds for them. For example: “The week the car died, you drove me to work at six every morning and never once brought it up. I hope this year someone does that for you.”" },
+      { q: "Where can I find free birthday wishes?", a: "Right here, free to copy whether or not you make a card. Each of the seven cards above has a line to borrow, and here are three more: “Happy birthday to the one person who knows my coffee order and my mother’s birthday.” “Happy birthday. I still owe you a pizza and a rematch from the game night you won by cheating.” “You remembered eleven birthdays this year, including the dog’s. Today it’s yours.” Change one detail to something only you know, and it reads as yours." },
+      { q: "How do I write a funny birthday card?", a: "Tease them about something they already laugh at themselves: the plant they keep killing, the alarm they snooze five times. Say it with a straight face and keep it to one joke. The front page and the court of cats are built for exactly that. For example: “Every week this year you’ve said you’ll start running on Monday. The shoes still have the tags on.”" },
+      { q: "Can a birthday ecard arrive on the day, at midnight?", a: "Yes. Any card arrives the moment you send the link; to have one open by itself at midnight, use a paid card. Open Extras in the editor, turn on Schedule the reveal, then set the day, the hour and the time zone they are in. Before that hour, the link opens on a countdown." },
+      { q: "Can I send a free ecard without signing up?", a: "Not quite: you can make the card and play it start to finish with no account, but to send {note:the free note|The Letter free} you sign in; for a paid card, your account is made from the email you give at checkout. The person who gets it signs up for nothing: they just open the link." },
+      { q: "Do they need an app to open a birthday ecard?", a: "No. The link opens it in whatever browser their phone or computer already has, and so does the QR code. There is nothing to sign up for." },
+      { q: "Are these animated birthday cards videos?", a: "No. Each is a page that plays in their browser as they tap through it, not a file to download, which is why it travels as a link that opens from any chat. For a clip to post, record your screen as you tap through it." },
+      { q: "What images work best in a birthday ecard?", a: "The card brings its own scene, so the only pictures you choose are your photos. Pick unposed ones from this year: a blurry night out, the trip that went wrong, them asleep on the sofa. Put the one that makes them laugh first, and save for the end the one that makes them pick up the phone." },
+    ],
+    related: [
+      { href: "/occasions/birthday", label: "Birthday gift ideas" },
+      { href: "/gifts/interactive-birthday-card", label: "Interactive birthday cards" },
+      { href: "/gifts/virtual-birthday-cake", label: "Virtual birthday cakes" },
+      { href: "/digital-cards", label: "Digital cards" },
+    ],
+  },
+  es: {
+    title: "Tarjetas de cumpleaños virtuales, una gratis",
+    description: "Tarjetas de cumpleaños virtuales para el móvil, una de ellas gratis: una portada de periódico sobre quien cumple, stickers que pegar, un tribunal de gatos.",
+    h1: "Tarjetas de cumpleaños virtuales que empiezan con un toque",
+    label: "Tarjetas de cumpleaños virtuales",
+    hero: {
+      line: "Una tarjeta animada para tocar, rascar, reventar globos o leer como un chat.",
+      sentence: "La escribes desde el móvil y la mandas en un solo enlace. La carta es gratis, y una de pago puede seguir cerrada hasta medianoche.",
+    },
+    ideasTitle: "Siete para mandar hoy",
+    craft: "Antes de darle a enviar",
+    film: "sticker-bomb",
+    lead: [
+      "Cada una de estas siete tarjetas animadas le da algo que hacer en el móvil mientras le llegan tus palabras: abrir una portada que habla de quien cumple, cubrir una página de stickers, comparecer ante un tribunal de gatos, ver cómo un chat se escribe solo. Tú escribes, añades fotos y una canción donde la tarjeta las admite, y el enlace sale por mensaje, por correo o al chat del grupo.",
+      "{note:La carta no cuesta nada como nota corta: hasta 500 caracteres y una canción.|La carta no cuesta nada.} Las otras seis se pagan una sola vez, al publicarlas; nada se renueva y el diseño es tuyo desde ese momento. Puedes hacer cualquiera de principio a fin y verla entera antes de decidir. Si es de pago, puedes hacer que se abra sola a medianoche, cuando empieza su cumpleaños.",
+    ],
+    ideas: [
+      {
+        template: "the-letter",
+        heading: "La gratis: una nota de cumpleaños bajo un sello",
+        body: "Sobre un escritorio hay un sobre con cordel y un sello con tu inicial. Basta un toque en el sello: el cordel cae, sube la solapa y aparece la carta, fechada el mismo día en que la abre. Debajo de su nombre, {note:tu nota, de 500 caracteres como mucho|tu carta} aparece letra a letra, con música de la biblioteca de fondo o {note:30 segundos de una canción de verdad|una canción de verdad} que escucha con un toque.{note: La nota gratis lleva palabras y canción, sin fotos.|} En vez de una lista de deseos, cuéntale qué pasó en su último cumpleaños y qué tienes preparado para este.",
+        line: { field: "freeNote", where: "La nota entera", text: "Feliz cumpleaños. El año pasado te tocó subir cajas a la casa nueva y aun así hiciste tortitas para toda la gente que vino a ayudar. Este año lo único que vas a levantar es el tenedor. El domingo desayunamos fuera a las once, invito yo." },
+      },
+      {
+        template: "front-page",
+        heading: "Un periódico donde la única noticia es quien cumple",
+        body: "Sobre la mesa, junto a unas gafas, un boli y una taza de café, hay un periódico doblado. Con un toque se abre en una portada: en la cabecera, «El Diario de» y su nombre (o el nombre que le pongas al periódico), la fecha de hoy, tu titular en mayúsculas, una foto principal con su pie y tu mensaje contado como la noticia. Luego, el tiempo, que da tarta al 100 % hasta que escribas tu previsión, hasta ocho anuncios clasificados y un horóscopo, si lo escribes. Pon en el titular un pequeño desastre que todo su entorno ha visto, contado muy en serio.",
+        line: { field: "headline", where: "El titular", text: "Maya, 35 años, sale de casa sin las llaves tres veces por semana" },
+      },
+      {
+        template: "sticker-bomb",
+        heading: "Doce toques, doce stickers y luego la tarjeta",
+        body: "Una página vacía con una sola frase: su nombre y la orden de pegar unos stickers. Cada toque pega uno donde ha puesto el dedo: gatos con gorro de tiburón, un hámster con tarta, tus fotos en forma de polaroid y, debajo de algunos, una tira de rotuladora con tus palabras, de hasta 28 caracteres. Con el último salta el confeti y aparece un botón para leer la tarjeta, que sube escrita a mano. Llena las tiras con las manías por las que vuestro grupo ya le toma el pelo.",
+        line: { field: "labels", where: "Una de las tiras de rotuladora", text: "contesta en 4-6 semanas" },
+      },
+      {
+        template: "the-council",
+        heading: "La divertida: un tribunal de gatos dicta sentencia",
+        body: "Un tribunal de gatos juzga a quien cumple años. El cargo lo escribes tú. La vista avanza con cada toque: los gatos leen tus conclusiones, hasta seis de 90 caracteres, y luego llega la sentencia con un sello de goma, culpable, visto bueno, icono certificado o indulto, a tu elección. Tus fotos entran como pruebas, hasta seis, y la sentencia completa es tu carta. En un cumpleaños, el cargo puede ser el año entero.",
+        line: { field: "charge", where: "El cargo", text: "un año entero de «luego te llamo»" },
+      },
+      {
+        template: "text-thread",
+        heading: "Su móvil se enciende con tus mensajes",
+        body: "Tres mensajes tuyos llegan a su pantalla de bloqueo, y el último dice que le has hecho algo. Con un toque se abre el chat y tus mensajes llegan uno a uno, con los puntitos de «escribiendo» entre ellos y un pequeño pop al llegar, y una foto donde hayas escrito [photo], hasta doce. Tu nombre va en la cabecera y tu carta es el último mensaje. Que los primeros sean tan normales como un mensaje de verdad; así el último le pilla por sorpresa.",
+        line: { field: "lines", where: "El primer mensaje del chat", text: "son las 00:01 y quería felicitarte antes que nadie" },
+      },
+      {
+        template: "scratch-card",
+        heading: "El regalo, bajo el metalizado de la última tarjeta",
+        body: "Un rasca y gana espera en un mostrador, con una moneda al lado y su nombre impreso. Se toca para empezar y se rasca la capa metalizada de cada tarjeta con el dedo; cuando se ve lo que hay debajo, salta el confeti y aparece una de tus fotos con su pie, hasta doce. Luego, una última tarjeta lleva tu frase grande, de hasta 60 caracteres, con tu mensaje debajo. Pon ahí el regalo de verdad, escrito tan claro como una reserva.",
+        line: { field: "finalTitle", where: "La frase grande de la última tarjeta", text: "Sábado, 10:00: el taller de cerámica del que tanto hablas" },
+      },
+      {
+        template: "balloons",
+        heading: "Globos que reventar, con tus fotos dentro",
+        body: "Los globos suben flotando por la habitación, bajo su edad en números dorados si la añades. Su nombre va escrito a mano en la pared. Una guirnalda deletrea una frase tuya, una letra por banderín, hasta 24. Cada globo con foto la suelta al reventar, como una polaroid con su pie, hasta ocho; otros dos o tres solo sueltan confeti. El más grande espera a que no quede ninguno y es el que guarda tu carta. Deja su nombre en la pared y pon la broma en los banderines.",
+        line: { field: "banner", where: "Los banderines", text: "30 y a la cama a las 10" },
+      },
+    ],
+    sections: [
+      {
+        heading: "Qué tarjeta para quién",
+        body: "A quien sabe reírse de sus cosas, la portada o el tribunal de gatos. A una pandilla que vive en un chat, los stickers, con tiras que nadie más entiende. A quien está lejos, el hilo de mensajes, porque se parece a la conversación que ya tenéis. A quien jura que no quiere fiesta, los globos de todos modos: la fiesta la revienta con el dedo y caen tus fotos.",
+      },
+      {
+        heading: "Que se abra a medianoche",
+        body: "Una tarjeta que se abre a medianoche puede ser lo primero que vea en el móvil ese día. Una tarjeta de pago puede esperar a esa hora: en Extras, dentro del editor, activa «Programar la apertura» y fija el día y la hora, en la zona horaria donde esté. Manda el enlace la víspera; si lo abre antes, verá una cuenta atrás.",
+      },
+      {
+        heading: "Cómo mandar una tarjeta de cumpleaños por mensaje, correo o al grupo",
+        body: "Pega el enlace en el chat del grupo, en un mensaje o en un correo, y cualquiera que lo reciba puede abrirla. Se abre en el navegador sin instalar nada. Imprime también el código QR si hay una tarjeta de papel o un regalo donde meterlo, y basta con apuntar la cámara del móvil para ver la misma tarjeta.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Hay tarjetas de cumpleaños virtuales gratis de verdad?",
+        a: "{note:Sí, una aquí: La carta, mandada como nota de 500 caracteres como mucho, con una canción y un pequeño pie que dice «Hecho con Ethos».|Sí: {free:names}, con un pequeño pie que dice «Hecho con Ethos».} Las otras seis de esta página tienen un solo pago, sin suscripción, y el diseño se queda contigo. Puedes terminar la tarjeta y verla de principio a fin antes de pagar.",
+      },
+      { q: "¿Cómo mando una tarjeta de cumpleaños online gratis?", a: "Abre La carta, pon su nombre y {note:escribe una nota de hasta 500 caracteres y elige una canción|escribe tu carta y añade al menos una foto}. Al publicar recibes el enlace para mandarla por mensaje, correo o chat. Las otras seis también puedes montarlas y verlas enteras antes de decidir si pagas." },
+      { q: "¿Dónde puedo mandar felicitaciones de cumpleaños gratis por correo?", a: "Desde esta página. Haz La carta{note: como nota corta|}, publícala y pega el enlace en un correo: con un toque se abre la tarjeta en su navegador, sin adjuntos y sin instalar nada. Las de pago se mandan igual, y también por mensaje o por chat. Además te llevas un código QR para imprimirlo y meterlo en una felicitación de papel." },
+      { q: "¿Cuáles son las mejores tarjetas de cumpleaños virtuales?", a: "Las que solo podrías haber mandado tú. Una broma de vuestro chat, una foto de este año o el regalo escrito dentro valen más que cualquier imagen de catálogo. Para elegir entre las siete de arriba: la portada o el tribunal de gatos para quien se ríe de sus manías, los stickers para una pandilla, el hilo de mensajes para quien está lejos, los globos para quien dice que no quiere fiesta, y La carta, gratis, para unas líneas sinceras con una canción." },
+      { q: "¿Cómo escribo una felicitación sencilla pero con detalle?", a: "Algo de este año que nadie más sabe, y luego lo que le deseas para el año que empieza. Por ejemplo: «La semana que se me murió el coche me llevaste al trabajo a las seis cada mañana y nunca me lo echaste en cara. Ojalá este año alguien haga eso por ti.»" },
+      { q: "¿Dónde encuentro felicitaciones de cumpleaños gratis?", a: "Aquí mismo, para copiar hagas o no una tarjeta. Cada una de las siete de arriba trae una frase, y aquí van tres más: «Feliz cumpleaños a la única persona que sabe cómo tomo el café y cuándo es el cumpleaños de mi madre.» «Feliz cumpleaños. Te debo una pizza y la revancha de aquella noche de juegos que ganaste haciendo trampas.» «Este año te has acordado de once cumpleaños, el del perro incluido. Hoy te toca a ti.» Cambia un detalle por algo que solo sepas tú, y sonará a ti." },
+      { q: "¿Cómo se escribe una tarjeta de cumpleaños divertida?", a: "Tómale el pelo con algo de lo que ya se ríe: la planta que siempre se le muere, la alarma que pospone cinco veces. Dilo muy en serio, y con una broma basta. La portada y el tribunal de gatos están hechos justo para eso. Por ejemplo: «Llevas todo el año diciendo que empiezas a correr el lunes. Las zapatillas siguen con la etiqueta.»" },
+      { q: "¿Puede llegar el día de su cumpleaños, a medianoche?", a: "Sí. Cualquier tarjeta llega en cuanto mandas el enlace; para que se abra sola a medianoche, usa una de pago. Abre Extras en el editor, activa «Programar la apertura» y marca el día, la hora y la zona horaria donde esté. Antes de esa hora, el enlace abre una cuenta atrás." },
+      { q: "¿Se puede mandar una tarjeta gratis sin registrarse?", a: "No del todo: puedes hacer la tarjeta completa y probarla sin crear cuenta, pero para mandar {note:la nota gratis|La carta gratis} inicias sesión; en una de pago, la cuenta se crea con el correo que das al pagar. Quien la recibe no tiene que registrarse en nada: solo abre el enlace." },
+      { q: "¿Hace falta una app para abrir una tarjeta de cumpleaños?", a: "No. El enlace la abre en el navegador que ya tenga su móvil u ordenador, igual que el código QR, y no hay que crearse ninguna cuenta." },
+      { q: "¿Estas tarjetas animadas son vídeos?", a: "No. Cada una es una página que se mueve en su navegador a medida que la toca, no un archivo que descargar, y por eso viaja como un enlace que se abre desde cualquier chat. Si quieres un vídeo para publicar, graba la pantalla mientras la recorres." },
+      { q: "¿Qué imágenes quedan mejor en una tarjeta de cumpleaños?", a: "La tarjeta trae su propio escenario, así que lo único que eliges son tus fotos. Elige fotos de este año y sin posar: una noche borrosa, el viaje que salió mal, una siesta en el sofá. Pon primero la que hace reír y deja para el final la que hace que te llame." },
+    ],
+    related: [
+      { href: "/occasions/birthday", label: "Ideas de regalo de cumpleaños" },
+      { href: "/gifts/interactive-birthday-card", label: "Tarjetas de cumpleaños interactivas" },
+      { href: "/gifts/virtual-birthday-cake", label: "Tartas de cumpleaños virtuales" },
+      { href: "/digital-cards", label: "Tarjetas digitales" },
+    ],
+  },
+};

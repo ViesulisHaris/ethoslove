@@ -4284,3 +4284,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
 | 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
 | 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T08:21Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | ecards: valentines-for-* measure |
+| 2026-12-11T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: valentines-for-* top10 |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
