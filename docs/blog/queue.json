@@ -1,22 +1,5 @@
 [
  {
-  "slug": "happy-birthday-mom",
-  "keyword": "happy birthday mom",
-  "keyword_es": "feliz cumpleaños mamá",
-  "occasion": "birthday",
-  "templates": [
-   "birthday-cinema",
-   "popup-card",
-   "the-letter"
-  ],
-  "angle": "Birthday wishes for a mom, from a son or a daughter, short texts and a longer letter, funny and tearful, for a mom far away and for a first birthday as a grandma.",
-  "volume": 33100,
-  "volume_es": 27100,
-  "difficulty": 0,
-  "rd": 3,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "happy-birthday-brother",
   "keyword": "happy birthday brother",
   "keyword_es": "feliz cumpleaños hermano",
