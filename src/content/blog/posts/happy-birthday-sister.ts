@@ -87,7 +87,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Birthday wishes for a sister from a brother" },
         {
           type: "p",
-          text: "Brothers tend to write one line and stop, and that's fine: a short wish from a brother can hit harder than a long one, because she knows it cost him something. Keep the joke, then add one sentence you'd never say at dinner. That sentence is the gift.",
+          text: "Brothers tend to write one line and stop, and that's fine: a short wish from a brother can hit harder than a long one, because she knows it cost him something. Keep the joke, then add one sentence you'd never say at dinner. That sentence is the gift. Writing for your brother too? Our [happy birthday brother](/blog/happy-birthday-brother) guide has wishes for an older or younger brother.",
         },
         { type: "quote", text: "Happy birthday, sis. I don't say it much, so I'm putting it in writing where you can't argue: you're the best of us." },
         { type: "quote", text: "Happy birthday to the only person allowed to call me by my childhood nickname. Don't push it." },
@@ -299,7 +299,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Felicitaciones para una hermana de parte de su hermano" },
         {
           type: "p",
-          text: "Los hermanos suelen escribir una línea y ya, y está bien: una felicitación corta de un hermano puede llegar más hondo que una larga, porque ella sabe lo que le cuesta. Mantén la broma y añade una frase que nunca dirías en una comida familiar. Esa frase es el regalo.",
+          text: "Los hermanos suelen escribir una línea y ya, y está bien: una felicitación corta de un hermano puede llegar más hondo que una larga, porque ella sabe lo que le cuesta. Mantén la broma y añade una frase que nunca dirías en una comida familiar. Esa frase es el regalo. ¿También tienes que felicitar a tu hermano? Nuestra guía de [feliz cumpleaños, hermano](/blog/happy-birthday-brother) tiene felicitaciones para un hermano mayor o pequeño.",
         },
         { type: "quote", text: "Feliz cumpleaños, hermana. No lo digo mucho, así que lo pongo por escrito para que no puedas discutirlo: eres la mejor de los dos." },
         { type: "quote", text: "Feliz cumpleaños a la única persona que puede llamarme por mi mote de pequeño. No te pases." },

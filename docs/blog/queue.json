@@ -1,22 +1,5 @@
 [
  {
-  "slug": "happy-birthday-brother",
-  "keyword": "happy birthday brother",
-  "keyword_es": "feliz cumpleaños hermano",
-  "occasion": "birthday",
-  "templates": [
-   "party-animals",
-   "balloons",
-   "popup-card"
-  ],
-  "angle": "Birthday wishes for a brother: older, younger, from a sister, the teasing ones he'll actually read, and a few that say the thing you never say out loud.",
-  "volume": 33100,
-  "volume_es": 27100,
-  "difficulty": 5,
-  "rd": 3,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "happy-belated-birthday",
   "keyword": "happy belated birthday",
   "keyword_es": "feliz cumpleaños atrasado",
