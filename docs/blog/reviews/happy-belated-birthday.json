@@ -1,0 +1,36 @@
+{
+  "slug": "happy-belated-birthday",
+  "keyword": "happy belated birthday",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It answers the search in the first paragraph with a line you can send tonight, then gives copy-ready wishes for each relationship, a how-late table and a make-up plan with a date, where the top results are generic lists of greeting-card lines. Polish only (US/UK wording of two sample lines)." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Asked to soften the line tying the APA reach-out study to late wishes ('exactly that kind of surprise' overstated it), in both languages; to correct the Balloons note (2 or 3 balloons hold only confetti, per Template.tsx), in both languages; and to fix two Spanish phrasings ('Cuánto tarde' table head, the garbled sister line). Polish on a few Spanish calques." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "It beats the first page because it gives the grammar answer, the etymology, lines by recipient and a table of how late-to-what-to-send, where the ranking pages offer lists of lines or grammar notes alone, and it ends with a make-up plan the sender can act on tonight." }
+      ],
+      "applied": [
+        "EN/ES: the study line now says a late wish 'is a surprise too, and the surprise was part of what people valued'",
+        "EN/ES Balloons note: 'most drop one of your photos (a few just burst into confetti)'",
+        "ES table head 'Con cuánto retraso'; ES sister line rewritten",
+        "ES polish taken to head off fixes: 'Reconócelo, en pocas palabras' (matches 'briefly'), 'perdonándome el olvido' (gender-neutral like the English), the 'persona favorita para llegar tarde' calque, the ambiguous 'cuando lo toca' in the Party Animals note"
+      ],
+      "rejected": [
+        "Editor polish to cut the lead's last sentence: kept, because it tells the searcher what the page holds (not an 'in this article' line) and the lead stays within limits",
+        "Reader polish on 'Pub' and 'round of golf', search polish on PAA lead-ins: polish, not needed"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Most top results are lists of wishes; this post also gives a three-part method, a table of what to send by how late you are, and lines for each relationship, so you can send something good tonight and know why it works." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All round-1 fixes made exactly; every claim checked against the templates' manifest, schema and Template.tsx, messages/en.json, products.ts and the two sources. Better than the top results because it sits honestly on its sources and gives Spanish that reads native, with a usable method and table. Polish only: a Balloons edge case with 1 to 3 photos, two Spanish collocations." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Beats the top results (Pinterest boards, card-site lists, grammar answers) because it answers every People also ask question, gives a one-line fix for each relationship, and adds a how-late-is-too-late table and a make-it-special section none of them have." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish goes in the record, not the post (RUBRIC step 4): Balloons wording for 1 to 3 photos, 'Ponle el esfuerzo', a simpler 'persona favorita' line, 'Drinks' for 'Pub', optional PAA lead-ins"
+      ]
+    }
+  ]
+}

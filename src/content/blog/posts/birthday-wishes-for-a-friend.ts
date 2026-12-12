@@ -164,7 +164,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "A [digital gift](/gifts) carries your message, photos and a song, and opens on their phone from a link. On Ethos, a premium gift costs {price:single} once and can be scheduled to unlock at a time you choose in their time zone, midnight included. There are more ideas on our [gifts for a best friend](/gifts/for-best-friend) page and the [birthday page](/occasions/birthday).",
+          text: "A [digital gift](/gifts) carries your message, photos and a song, and opens on their phone from a link. On Ethos, a premium gift costs {price:single} once and can be scheduled to unlock at a time you choose in their time zone, midnight included. There are more ideas on our [gifts for a best friend](/gifts/for-best-friend) page and the [birthday page](/occasions/birthday). Already missed the day? Our [happy belated birthday](/blog/happy-belated-birthday) guide has lines that own the lateness and a plan to make it up.",
         },
         {
           type: "template",
@@ -363,7 +363,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Un [regalo digital](/gifts) lleva tu mensaje, tus fotos y una canción, y se abre en su móvil desde un enlace. En Ethos, un regalo premium cuesta {price:single} una sola vez y puede programarse para abrirse a la hora que elijas en su zona horaria, medianoche incluida. Tienes más ideas en nuestra página de [regalos para tu mejor amiga](/gifts/for-best-friend) y en la [página de cumpleaños](/occasions/birthday).",
+          text: "Un [regalo digital](/gifts) lleva tu mensaje, tus fotos y una canción, y se abre en su móvil desde un enlace. En Ethos, un regalo premium cuesta {price:single} una sola vez y puede programarse para abrirse a la hora que elijas en su zona horaria, medianoche incluida. Tienes más ideas en nuestra página de [regalos para tu mejor amiga](/gifts/for-best-friend) y en la [página de cumpleaños](/occasions/birthday). ¿Ya se te pasó el día? Nuestra guía de [feliz cumpleaños atrasado](/blog/happy-belated-birthday) tiene frases que reconocen el retraso y un plan para compensarlo.",
         },
         {
           type: "template",
