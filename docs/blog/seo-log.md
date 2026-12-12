@@ -4338,3 +4338,6 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
 | 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
 | 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
+| 2026-12-12T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: merry-christmas-wishes |
+| 2026-12-12T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: merry-christmas-wishes |
+| 2026-12-12T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: merry-christmas-wishes |

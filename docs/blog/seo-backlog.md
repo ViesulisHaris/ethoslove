@@ -80,6 +80,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
     last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
     long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend (published 9 Dec).
+  - 2026-12-12: merry-christmas-wishes now links valentines-day-wishes in its partner section (both languages, about a
+    quarter of the post), with 40 to 60 word openings under every h2, a section for one message to everyone and two People
+    also ask FAQs. Still to do for (3), one a run: christmas-message-for-boyfriend → valentines-day-messages-for-him,
+    christmas-message-for-girlfriend → valentines-day-messages-for-her, christmas-letter-to-boyfriend →
+    valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
+    last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

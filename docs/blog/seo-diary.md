@@ -3,6 +3,29 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-12: merry-christmas-wishes links its Valentine twin and opens every section with the answer
+- **Page:** /blog/merry-christmas-wishes (for /blog/valentines-day-wishes)
+- **Why:** First run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was merry-christmas-wishes →
+  valentines-day-wishes, untouched by this routine since it was published on 4 Dec. "merry christmas wishes" 90,500 a month
+  (US, KD 0; 1,220,000 in December 2025), "christmas wishes" 22,200 (KD 10), "christmas greetings" 12,100, "short christmas
+  wishes" 3,600; "valentines day wishes" 4,400 (49,500 in February). Not in the US mobile top 30 for either Christmas phrase:
+  page one is lists of 90 to 190 lines, images and short videos, no AI overview references. People also ask: the best
+  message for Christmas, how to wish merry Christmas to someone, a simple Christmas wish, simple words, short and sweet.
+  Search Console (28 days, brand left out): a handful of impressions, mostly the Spanish version for "feliz navidad para
+  todos" (8.5), "deseos de feliz navidad" (9), "felices navidades a todos" (10). Only two of its 14 h2s opened with 40
+  words or more.
+- **What changed:** The partner section links "Valentine's Day wishes follow the same one-detail rule" at about a quarter
+  of the post (both languages). Every h2 opens with a 40 to 60 word answer. From the panel: a new section for one message
+  to everyone (family chat, a card for a household), two plain ready-to-send lines, FAQs "What is the best message for
+  Christmas?" and "How do you wish merry Christmas in simple words?". `updated` 2026-12-12.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/merry-christmas-wishes-2026-12-12.json`); round 1 asked for
+  the two People-also-ask FAQs, plain lines and a group section, and for openers that didn't repeat the tip box or the
+  list below; round 2 for four repeated phrases. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.02 (one keyword overview, two top 30s with People also ask); balance $18.88
+- **Check on:** 2026-12-28 whether the post enters the top 30 for "merry christmas wishes" or "christmas wishes" (the peak
+  is 20 to 25 Dec) and the Spanish "feliz navidad para todos" moves from 8.5; in February whether valentines-day-wishes gains.
+
 ## 2026-12-11 (second run): christmas-proposal-ideas links its Valentine twin and answers how common Christmas proposals are
 - **Page:** /blog/christmas-proposal-ideas (for /blog/valentines-proposal-ideas)
 - **Why:** Second run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
