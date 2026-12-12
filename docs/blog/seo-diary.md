@@ -3,6 +3,30 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-12 (second run): christmas-message-for-boyfriend links its Valentine twin and answers the sweet, flirty and short searches
+- **Page:** /blog/christmas-message-for-boyfriend (for /blog/valentines-day-messages-for-him)
+- **Why:** Second run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was christmas-message-for-boyfriend →
+  valentines-day-messages-for-him, last touched by this routine on 24 Nov. "christmas message for boyfriend" and "...messages
+  for boyfriend" 210 a month each (US, KD 0; 2,400 in December 2025), "christmas wishes for boyfriend" 170 (1,900),
+  "christmas card message for boyfriend" 170 (1,600), "merry christmas message for boyfriend" 110 (1,300); "valentines day
+  messages for him" 880. Not in the US mobile top 30 for "christmas message for boyfriend" or "christmas wishes for
+  boyfriend": page one is lists of 30 to 100+ lines, most titled romantic or sweet. People also ask: what to write to a
+  boyfriend for Christmas, flirty Christmas quotes, what to write on a card, a short and sweet message, the sweetest thing
+  to say to your boyfriend, how to wish merry Christmas to your love. Search Console (28 days to 10 Dec, brand left out):
+  no impressions for either post. No h2 opened with 40 words; the first began with a table.
+- **What changed:** The card section links "Valentine's Day messages for him" at about a quarter of the post (both
+  languages). Every h2 opens with a 40 to 60 word answer. A sendable line in the lead and in the table's card row; a new
+  section "Sweet and romantic Christmas wishes for your boyfriend" with four lines; the Christmas Eve heading says "flirty";
+  FAQs for a short and sweet message, how to wish him merry Christmas and a flirty text (the hiding-place FAQ went, as the
+  section covers it and the test allows six). Descriptions say sweet, flirty and funny. `updated` 2026-12-12.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/christmas-message-for-boyfriend-2026-12-12.json`); round 1
+  asked for the sweet section, two People-also-ask FAQs, a line in the lead and the table, and openers that didn't share
+  one shape or copy the list; round 2 for one repeated idea. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.03 (one keyword overview, two top 30s with People also ask); balance $18.76
+- **Check on:** 2026-12-28 whether the post shows for "christmas message for boyfriend" or "christmas wishes for boyfriend"
+  (the peak is 20 to 25 Dec); in February whether valentines-day-messages-for-him gains.
+
 ## 2026-12-12: merry-christmas-wishes links its Valentine twin and opens every section with the answer
 - **Page:** /blog/merry-christmas-wishes (for /blog/valentines-day-wishes)
 - **Why:** First run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first

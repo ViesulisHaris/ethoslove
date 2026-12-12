@@ -1,0 +1,40 @@
+{
+  "slug": "christmas-message-for-boyfriend",
+  "keyword": "christmas message for boyfriend",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the card section now links /blog/valentines-day-messages-for-him (\"the same rule works for his Valentine's card\" / \"la misma regla sirve para su tarjeta de San Valentín\") at about a quarter of the post. Every h2 now opens with a 40 to 60 word answer (the first began with a table, the rest with 18 to 36 words; the last section's paragraph split). From the panel: a sendable line in the lead and the table's card row, a new h2 \"Sweet and romantic Christmas wishes for your boyfriend\" with four lines, \"flirty\" in the Christmas Eve heading, FAQs \"What is a short and sweet Christmas message for my boyfriend?\", \"How do I wish my boyfriend a merry Christmas?\" and \"What's a flirty Christmas text to send my boyfriend?\" (People also ask) in place of the hiding-place FAQ (the section covers it; the test allows six), and descriptions with sweet, flirty and funny. Both languages; updated 2026-12-12.",
+  "sources": [],
+  "sources_note": "No new outside facts. The Send Later (iOS 18) and Google Messages line is unchanged from the published post.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "The lead gave no line to send until the table; the table's card row said 'See the card messages below' instead of a line." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 8, "spanish": 9 }, "overall": 8, "dealbreakers": [], "summary": "Two openers in a row used the shape 'What to write ...: <answer>'; the flirty FAQ copied a list item and the section intro; the EN description's 'a first Christmas or apart' was ungrammatical and the ES 'la primera' ambiguous; ES calques ('nómbralo', 'más suena a ti'). Polish on the Valentine line, two colons in the morning opener, tenses and idiom in ES." },
+        { "reviewer": "search", "scores": { "better": 8, "search": 8 }, "overall": 8, "dealbreakers": [], "summary": "People also ask 'What is the sweetest thing to say to your boyfriend?' and 'How to wish Merry Christmas to your love?' unanswered, and no sweet or romantic section though most top-10 titles are built on those words; the description lacked the tone words." }
+      ],
+      "applied": ["A line to send in the lead (both languages) and a real line in the table's card row", "Card opener rewritten without the 'What to write' shape; ES 'cuéntalo tal cual', 'más se nota que es tuyo'", "New flirty FAQ line ('One more sleep. It would go faster if you were here.')", "Descriptions fixed and given sweet, flirty and funny (EN); 'la primera Navidad' (ES)", "New h2 'Sweet and romantic Christmas wishes for your boyfriend' with four lines", "New FAQ 'How do I wish my boyfriend a merry Christmas?'", "Polish: Valentine line, morning opener full stop and 'cuándo vais a hablar', the Christmas Eve intro allows him beside you, 'has tardado', 'por encima del hombro'", "To fit the test: lead trimmed, hiding-place FAQ dropped"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A sendable line in the first sentences, a real line in every table row and moment-by-moment sections no top list has; polish only." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "The sweet section's opener repeated the card opener's 'sounds like you'. Polish: 'holiday' reads as a trip in the UK, a hard-to-follow 'every Christmas ... the one', 'cualquiera ... cualquier', 'reach into' a phone." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every People-also-ask question now has an h2 or FAQ in the searcher's words, and the when-he-reads-it table, family-meal texts, hiding places and scheduled send beat the 30 to 100-line lists." }
+      ],
+      "applied": ["'plain ones are the ones he'll believe' (ES 'las sencillas son las que se va a creer')", "Polish that heads off a fix: 'any celebration', 'From now on, I want every Christmas with you next to me', 'a la mejor fiesta sin ti', 'one he'll open without thinking'"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Earlier fixes in place; the specific, sendable lines and the practical timing and hiding advice make it the page to send a friend over any top list." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim checks against the templates, scheduling code and links, and the Spanish reads as written in Spain; better than the top results because every line is tied to a moment and a real detail." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Covers the card, wishes and merry Christmas variants and all six People-also-ask questions, with a structure and specifics none of the generic top-10 lists give." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": ["Reader: 'even one in late January' vs the sample's eleven days (early January): 'even a far-off one'", "Editor: ES 'meter la mano' still doesn't fit a phone ('uno que va a abrir sin pensar')", "Editor: ES description could carry the tone words", "Search: optional link to what-to-write-in-a-christmas-card"]
+    }
+  ]
+}
