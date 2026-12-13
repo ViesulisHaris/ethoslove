@@ -1,0 +1,40 @@
+{
+  "slug": "christmas-message-for-girlfriend",
+  "keyword": "christmas message for girlfriend",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the card section now links /blog/valentines-day-messages-for-her (\"Her Valentine's card is next, in February, and the rule doesn't change\" / \"Su tarjeta de San Valentín llega en febrero, y la regla no cambia\") at about a fifth of the post. Every h2 now opens with a 40 to 60 word answer (the old openers ran 10 to 30 words, and 'What to leave out' began with a list). A sendable line in the lead; the card heading in the People-also-ask wording, 'What to write in a Christmas card to your girlfriend', with five short one-liners; new sections 'Sweet and romantic Christmas wishes for your girlfriend' and 'A flirty Christmas Eve text for her'; FAQs 'What is a short and sweet Christmas message for my girlfriend?' and 'How do I wish my girlfriend a merry Christmas?'; titles and descriptions with sweet, flirty and funny. Both languages; updated 2026-12-13.",
+  "sources": [],
+  "sources_note": "No new outside facts. The Send Later and Google Messages scheduling line is unchanged from the published post, split into its own paragraph.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A method (one true detail plus one dated plan) and a swappable line for each moment, sendable tonight, where the first-page lists are generic lines that fit anyone." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "The 'What to leave out' opener repeated three of the four bullets; the flirty opener stacked two triads and counted off its list; ES 'tenéis horas distintas' unclear and 'provócala' / 'tomar prestados' off. Polish: 'como te encanto yo', a repeated line in the short FAQ, 'Mensajes de Google', a comma after 'Gratis'." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "People also ask 'What are some short and sweet Christmas wishes?' and the card-message searches were served by one FAQ example; the top pages give a batch of short lines. Add four or five plain one-liners under the card heading. Polish: card heading in the People-also-ask wording." }
+      ],
+      "applied": ["Leave-out and flirty openers rewritten (EN+ES)", "ES time-zone line ('husos horarios distintos')", "Five short one-liners under the card heading (EN+ES)", "Card heading renamed to 'What to write in a Christmas card to your girlfriend' (polish)", "'como te encanto yo', new short-FAQ line, 'Mensajes de Google', 'Gratis,' (polish)"],
+      "rejected": ["Cutting the Valentine paragraph (reader polish): it is the backlog's required link", "A title over 60 characters (search polish): the test caps titles at 60"]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Built on one rule shown in every sample with a swappable detail, so it can be sent tonight without sounding like a list site; last round's changes read well." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "Lines too close to sibling posts: the sweet and flirty openers followed christmas-message-for-boyfriend beat for beat, the 'Seven weeks later' Valentine line is in two siblings, and four of five new one-liners opened with 'Merry Christmas' (one echoing the lead, 'last chocolate' in both siblings)." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Where the 100-plus-line lists give interchangeable lines, this post shows how to build one from a real detail and a dated plan, with scheduling steps, a time-zone tip and a sendable line in the lead." }
+      ],
+      "applied": ["Sweet opener rewritten (EN+ES), with one sentence added to keep it at 40 to 60 words", "Flirty opener rewritten (EN+ES)", "Valentine line rewritten (EN+ES)", "Three one-liners rewritten (EN+ES)", "Polish: 'vale más que', ES card heading 'para tu novia', 'Tomorrow I get to see your face' / 'Mañana por fin te veo la cara'"],
+      "rejected": ["Cutting 'her name, the detail and the plan' from the card opener (polish): it keeps the opener at 40 words and answers the heading"]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A repeatable formula (name, detail, plan) with a fill-in quote for every moment, where the usual results are lists of generic lines." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All round-2 fixes made in both languages; nothing now follows the sibling posts; template notes match the code and the Spanish reads as Spain." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "A two-part method run through card, sweet, flirty, morning, apart, funny and years-together moments, with scheduling steps, against undated lists of 45 to 200 interchangeable lines; every People-also-ask question in intent is answered." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": ["Move the Valentine paragraph below the one-liners", "A clause reconciling the late flirty text with the morning text", "'veré tu cara' in the ES flirty line", "A first-Christmas line"]
+    }
+  ]
+}

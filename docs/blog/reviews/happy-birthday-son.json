@@ -1,0 +1,147 @@
+{
+  "slug": "happy-birthday-son",
+  "keyword": "happy birthday son",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Two fixes: the funny section said 'never about his looks' while its own lines joke about looks; a sendable line carried an instruction in brackets ('Only son? Still counts.'). Polish: biscuit is UK-only, the dad claim read as a statistic, a row for older milestones."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 6,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 6,
+          "dealbreakers": [
+            "Factual error on the Pew survey: \"a call is what most parents of grown children say they'd like more of, even when they talk often\" (ES: \"una llamada es lo que muchos padres de hijos mayores dicen que querrían más\"). Pew asked about communication in general, not calls, and only 36% said they communicate less often than they'd like, against 59% who said it is about as often as they'd like. That is a minority and it says nothing about calls."
+          ],
+          "summary": "Fix the Pew overclaim in both languages; the sample letter is about 100 words, not 120; Party Animals shouts are capped at 40 characters, so the funny wishes don't fit as written; ambiguous 'they keep the message'; UK 'biscuit'; Spanish headings 'para un hijo de su madre/padre' read as a set phrase; Spanish dropped two English sentences; a calque ('lo mejor que he visto nunca desde primera fila'); 'habla' narrowed Pew's 'communicate'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One fix: the age table started at 3, so a parent of a baby turning one or two got nothing, which top results cover. Polish: a faith line, the word 'quotes' in a heading."
+        }
+      ],
+      "applied": [
+        "Pew line rewritten in both languages to say only what the survey says; takeaway now gives the real 'over a third' figure",
+        "Letter described as about 100 words (EN and ES)",
+        "Party Animals notes now say each line is a few words long and to cut the funny wishes to their punchlines",
+        "'and sons keep the message'; 'biscuit' replaced with 'sandwich' (ES 'bocadillo')",
+        "Spanish headings now 'de una madre a su hijo' / 'de un padre a su hijo'; restored the missing reason sentence and 'deja que conteste cuando quiera'; fixed the calque; 'se comunica' for Pew",
+        "Funny section: 'never about his weight, his skin or his love life'; dropped the bracketed aside from the line in both languages",
+        "Added a 'Turning 1 or 2' row to the table in both languages",
+        "Polish taken to head off fixes: softened the two unsourced claims about sons and 'I'm proud of you'; 'quinto de primaria' and a less literal quote of the praise; 'si habláis así'; 'rival favorito'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made correctly. A 10 because it gives one workable formula ('I saw how you…') with lines by sender and by age, where the top results are piles of generic quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes verified. Two Spanish fixes: 'cumpleaños redondos' is wrong for 18 and 21 (use 'señalados'); the short-texts paragraph dropped 'or fits under a photo'. Polish: 'atento' is masculine only, an ambiguous photo line, 'hombrecito'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The 1-or-2 row is in. Answers every People-also-ask question; the age table, sourced Pew and Dweck facts, timing advice and a full letter give more than the flat 60-to-200-line lists ranking now."
+        }
+      ],
+      "applied": [
+        "ES 'cumpleaños señalados'",
+        "ES short-texts paragraph restored 'o cabe debajo de una foto'",
+        "Polish taken to head off fixes: 'sigues prestando atención', 'Busca una foto en la que le llevas en brazos de bebé', 'mi pequeño'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed. The page to send a friend: one workable formula, a table by age, separate lines for Mom and Dad and a full letter, where typical results are lists of generic quotes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes in and correct. Every line is a specific, sendable message sorted by sender and age, backed by two sourced facts and timing advice, where the top results are long lists of generic card verses."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All eight People-also-ask questions answered; the age table from a first birthday to a son who is now a dad, the far-away timing and a full letter beat the flat lists on page one."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "'quotes' in a heading",
+        "one faith-based line",
+        "'hasta diez frases de unas pocas palabras'",
+        "vary one section opener",
+        "a 30s/40s table row",
+        "a note after the letter for a little boy",
+        "favourite/football spelling"
+      ]
+    }
+  ]
+}
