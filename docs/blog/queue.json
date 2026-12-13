@@ -1,22 +1,5 @@
 [
  {
-  "slug": "happy-birthday-son",
-  "keyword": "happy birthday son",
-  "keyword_es": "feliz cumpleaños hijo",
-  "occasion": "birthday",
-  "templates": [
-   "birthday-cinema",
-   "popup-card",
-   "party-animals"
-  ],
-  "angle": "Birthday wishes for a son from a mom or a dad, by age (little boy, teenager, grown man), proud, funny and short, and what to write when he's far from home.",
-  "volume": 33100,
-  "volume_es": 27100,
-  "difficulty": 0,
-  "rd": 25,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "happy-birthday-daughter",
   "keyword": "happy birthday daughter",
   "keyword_es": "feliz cumpleaños hija",

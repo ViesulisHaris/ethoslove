@@ -4410,3 +4410,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
 | 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
 | 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
+| 2026-12-13T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-son |
+| 2026-12-13T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-son |
+| 2026-12-13T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-son |
+| 2026-12-13T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-son |
+| 2026-12-13T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
+| 2026-12-13T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-son |
