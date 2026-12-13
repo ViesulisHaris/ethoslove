@@ -1,0 +1,30 @@
+{
+  "slug": "christmas-letter-to-boyfriend",
+  "keyword": "christmas letter to boyfriend",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the first section now links /blog/valentines-letter-to-boyfriend (\"The same four parts carry over to February\" / \"Las mismas cuatro partes te sirven en febrero\") at about a tenth of the post. Every h2 now opens with a 40 to 60 word answer ('What to leave out' and 'How to give him a Christmas letter' began with lists). A third, cute card line; the funny section says cute; FAQs in the People-also-ask wording, 'What can I write to my boyfriend for Christmas?' and 'What's a cute Christmas message I can send my boyfriend?' (replacing 'What should I write…' and 'When should I give…', which the sections answer). Descriptions say cute and funny. Both languages; updated 2026-12-13.",
+  "sources": [],
+  "sources_note": "No new outside facts.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A four-part shape and four full letters for different situations with specific details, where The Knot and Virgin Experience Days give generic one-liners and Pinterest and the Odyssey a single letter." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "The card FAQ still said 'two you can adapt' in both languages after a third card line was added; a Spanish-only Reyes sentence in 'En Nochebuena, tarde'. Polish: 'ticket regalo', 'no pasó nada especial', the opener repeating the lead, card lines in the ES description." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Against one essay, Pinterest boards and 40-message lists, it gives a method, four letters in different situations, card lines and ways to hand it over, and answers all four People-also-ask questions." }
+      ],
+      "applied": ["FAQ 'two' -> 'three' (EN+ES)", "Removed the Spanish-only Reyes sentence", "Polish: 'ticket regalo', 'no pasó nada especial'"],
+      "rejected": ["Cutting the first h2's opening sentence (polish): it keeps the opener at 40 to 60 words", "Card lines in the ES description (polish): the description is at 158 of 160 characters"]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead answers at once, and the year-in letter shrinking into its card shows how to do it; the funny letter's 'That part isn't a joke.' is the line to screenshot." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All round-1 fixes in and correct in both languages; template notes and free/paid wording match the code; the Spanish matches the English section for section." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Where the top results are sample dumps, it answers 'what to write' with a shape, four situational letters, card lines, what to leave out and how to give it, with no overlap with christmas-message-for-boyfriend." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": ["A date in the years-in letter's promise", "Cutting the fifth 'leave out' item", "A second sample line in the cute FAQ", "Renaming 'What to leave out'", "ES 'Aquí tienes una escrita así'"]
+    }
+  ]
+}

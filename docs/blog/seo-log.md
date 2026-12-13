@@ -4441,3 +4441,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-13T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-dad |
 | 2026-12-13T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-dad |
 | 2026-12-13T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-dad |
+| 2026-12-13T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.0132 | seo: christmas-letter-to-boyfriend |
+| 2026-12-13T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | seo: christmas-letter-to-boyfriend |
+| 2026-12-13T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-letter-to-boyfriend |
+| 2026-12-13T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-letter-to-boyfriend |
+| 2026-12-13T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-letter-to-boyfriend |

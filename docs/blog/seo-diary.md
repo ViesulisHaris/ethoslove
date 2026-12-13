@@ -3,6 +3,30 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-13 (second run): christmas-letter-to-boyfriend links its Valentine twin and answers the People also ask questions
+- **Page:** /blog/christmas-letter-to-boyfriend (for /blog/valentines-letter-to-boyfriend)
+- **Why:** Second run of a Sunday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was christmas-letter-to-boyfriend →
+  valentines-letter-to-boyfriend, last touched by this routine on 17 Nov. "christmas letter to boyfriend" and "...for
+  boyfriend" 170 a month each (US, KD 0; 1,900 in December 2025), "christmas love letter" 1,000 (KD 5; 6,600 in December,
+  but page one is mostly a 2019 TV film of that name), "christmas love letter to boyfriend" 40 (480); "valentines letter to
+  boyfriend" 70 (720 in February 2026, 2,400 in February 2025). Not in the US mobile top 22 for "christmas letter to
+  boyfriend" or "christmas love letter", nor in Spain for "carta de navidad para mi novio" (140 in December, KD 43). Page
+  one is the Odyssey's single letter, The Knot's and Virgin Experience Days' 40-message lists, Pinterest, Reddit and Quora;
+  no AI overview. People also ask: a cute Christmas message for a boyfriend, what to write to him for Christmas, what to
+  write in a Christmas love letter, a good message for a partner. Search Console (28 days to 11 Dec, brand left out): 3
+  impressions, all Spanish, at 6 to 14. Two h2s began with a list, the rest opened with 20 to 40 words.
+- **What changed:** The first section links "Valentine's letter to your boyfriend" at about a tenth of the post (both
+  languages). Every h2 opens with a 40 to 60 word answer. A third, cute card line; FAQs in the People also ask wording
+  ("What can I write to my boyfriend for Christmas?", "What's a cute Christmas message I can send my boyfriend?") in place of
+  two the sections already answer. Descriptions say cute and funny. `updated` 2026-12-13.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/christmas-letter-to-boyfriend-2026-12-13.json`); round 1
+  asked for the card FAQ's count ("three", not "two") and to drop a Spanish-only line about Reyes. Blog tests, lint, type
+  check, `npm run test` and the build pass.
+- **Cost:** $0.04 (two keyword overviews, three top 30s with People also ask); balance $18.56
+- **Check on:** 2026-12-28 whether the post shows for "christmas letter to boyfriend" or "christmas love letter to
+  boyfriend" (the peak is 20 to 25 Dec); in February whether valentines-letter-to-boyfriend gains.
+
 ## 2026-12-13: christmas-message-for-girlfriend links its Valentine twin and answers the card, sweet and flirty searches
 - **Page:** /blog/christmas-message-for-girlfriend (for /blog/valentines-day-messages-for-her)
 - **Why:** First run of a Sunday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet (the oldest
