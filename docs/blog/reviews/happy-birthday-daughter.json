@@ -1,0 +1,105 @@
+{
+  "slug": "happy-birthday-daughter",
+  "keyword": "happy birthday daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "10: the lead gives the formula and a line to copy, then an age table from 1 to a daughter who is a mother, a full letter and distinct Mom and Dad sections, where top lists give an undifferentiated pile of quotes. Polish only: a joint Mom-and-Dad line, favourite/favorite, 'that morning'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Six fixes: 'how awkward they'd feel' pointed at the writers, not the readers (UChicago source); not every Balloons balloon drops a photo (Template.tsx has confetti-only ones); 'leave this to Mom' in prose breaks VOICE.md; nine section openers in the same pattern; Spanish takeaway dropped 'on letters'; 'colegio sin dientes' ambiguous. Polish: several Spanish calques, 'change a flat', add Mum."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One fix: the People-also-ask question 'What are 10 best birthday wishes?' was unanswered. Polish: a line signed by both parents, an optional poem, don't pad toward 100+ lines."
+        }
+      ],
+      "applied": [
+        "UChicago line now says 'how awkward that person would feel'",
+        "Balloons note: 'most of them drop one of your photos' (ES 'la mayoría deja caer')",
+        "'Dads often leave this to her mother'",
+        "Funny and blessings section openers rewritten in both languages to break the repeated pattern",
+        "ES takeaway: 'Según un estudio sobre cartas'",
+        "ES 'con la sonrisa mellada'",
+        "Spanish calques fixed: Papás, hijo adulto, Me parece justo, te ayudan con la otra gran tarjeta del año, domingo al mes sin hacer nada, que le llegue por la mañana, van a juego con esta; redundant 'felicitación de feliz cumpleaños' removed",
+        "'fix the chain when it slipped off' (ES 'poner la cadena cuando se salía'); 'Mom, Mum, Mama'",
+        "First FAQ rewritten in both languages as 'What are the best birthday wishes for a daughter?' with the formula and ten copyable lines from the post"
+      ],
+      "rejected": [
+        "Search fix as worded (a sixth FAQ entry): PLAYBOOK step 3 caps the FAQ at five, so the first FAQ was rewritten to answer both 'best message' and '10 best birthday wishes' instead; round 2's search reviewer confirmed it answers the question",
+        "ES title 'por edad': would exceed the 60-character limit"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "10: the page to send a friend: a formula plus a real line in the lead, then mother, father, every age, funny, short texts, a full letter and timing in one place, with ten lines ready to copy and one honest product mention. Nothing regressed."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "10: every claim checks out against the code and the saved Pew and UChicago pages, all six round-1 fixes are in and correct in both languages, and the post combines lines by age, by parent and by format with two sourced facts and a letter to copy, which top results don't."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "10: the first page is 50-200 line listicles and image packs with no formula or age guidance; this post teaches what to write, gives lines by sender and age, a letter and ten best-wishes lines, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Balloons note: say a few balloons hold only confetti (editor)",
+        "Son post ES link: 'van a juego con esta' instead of 'son la pareja de esta' (editor)",
+        "ES lead 'lo que eso dice de ella' (editor)",
+        "One masculine 'orgulloso' in the ES FAQ lines (editor)",
+        "A joint Mom-and-Dad line; 'favorite'; 'that morning'; ten FAQ lines as a list (reader, search)",
+        "Optional short poem (search)"
+      ]
+    }
+  ]
+}
