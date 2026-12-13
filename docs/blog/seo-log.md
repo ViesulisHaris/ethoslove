@@ -4406,3 +4406,7 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
 | 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
 | 2026-12-12T18:27Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-13T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01332 | seo: christmas-message-for-girlfriend |
+| 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
+| 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
+| 2026-12-13T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-girlfriend |
