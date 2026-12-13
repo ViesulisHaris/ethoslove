@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-message-for-girlfriend",
   published: "2026-11-08",
-  updated: "2026-11-25",
+  updated: "2026-12-13",
   occasion: "christmas",
   templates: ["snow-globe", "fireside", "the-letter"],
   content: {
     en: {
-      title: "Christmas messages for your girlfriend, card to morning text",
-      description: "Christmas messages for your girlfriend for a card, a Christmas morning text, a Christmas apart or a laugh, each built on one detail from your year together.",
+      title: "Sweet Christmas messages for your girlfriend, card to text",
+      description: "Sweet, flirty and funny Christmas messages for your girlfriend: for her card, a Christmas morning text or a Christmas apart, built on one detail from your year.",
       keyword: "christmas message for girlfriend",
-      lead: "A Christmas message for your girlfriend sounds like you when it holds one thing that only happened to the two of you this year, and one small plan for the next. Everything else is optional. Below are messages for a card, a text on Christmas morning, a Christmas apart, a funny one and a romantic one for when you've been together for years, each with the detail to swap for yours.",
+      lead: "A Christmas message for your girlfriend sounds like you when it holds one thing that only happened to the two of you this year, and one small plan for the next. If you need one to send now: \"Merry Christmas, love. I'd live this whole year again just for the parts with you in it.\" Below are sweet, flirty, funny and romantic messages for her card, Christmas morning and a Christmas apart, each with the detail to swap for yours.",
       takeaways: [
         "Use one detail from this year that only the two of you would know.",
         "Add one small plan for next year that you could put in a calendar.",
@@ -22,7 +22,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What makes a Christmas message sound like you" },
         {
           type: "p",
-          text: "Most Christmas messages online could be sent by anyone to anyone, which is why they land so softly. The fix is small. Before you write, find two things:",
+          text: "What to write to your girlfriend for Christmas comes down to two things: one detail from this year that only the two of you share, and one small plan for next year with a month or a place in it. Most lines online land softly because anyone could send them to anyone. Before you write, find:",
         },
         {
           type: "list",
@@ -35,10 +35,10 @@ export const post: BlogPost = {
           type: "p",
           text: "Put your name for her at the start, the detail next and the plan last. The examples below use that shape, cut down or bent to fit the moment.",
         },
-        { type: "h2", text: "Short Christmas card messages for your girlfriend" },
+        { type: "h2", text: "What to write in a Christmas card to your girlfriend" },
         {
           type: "p",
-          text: "Two or three lines fit in a card. Write them in pen, after one try on scrap paper:",
+          text: "Two or three lines fit in a Christmas card, and that's all it needs: her name, the detail and the plan. Write them in pen after one try on scrap paper, and sign with what she calls you, not your full name. Short and sweet works when the detail is small and true:",
         },
         {
           type: "quote",
@@ -48,10 +48,59 @@ export const post: BlogPost = {
           type: "quote",
           text: "My first Christmas with you and I already know it's the best one. Thank you for the scarf you said you didn't knit. I know you knitted it.",
         },
+        {
+          type: "p",
+          text: "Shorter still, for a gift tag, a text or the bottom of the card:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"I'd pick you again, every single time. Merry Christmas.\"",
+            "\"Thank you for being mine this year. That was the present.\"",
+            "\"Merry Christmas to the only person I'd give the good pillow to.\"",
+            "\"Home is wherever you're sitting. Merry Christmas.\"",
+            "\"Merry Christmas, Lu. Same time next year?\"",
+          ],
+        },
+        {
+          type: "p",
+          text: "Her Valentine's card is next, in February, and the rule doesn't change: our [Valentine's Day messages for her](/blog/valentines-day-messages-for-her) have lines for a new girlfriend, a girlfriend of years and a Valentine's apart.",
+        },
+        { type: "h2", text: "Sweet and romantic Christmas wishes for your girlfriend" },
+        {
+          type: "p",
+          text: "The sweetest thing to say to your girlfriend at Christmas is a small thing you noticed and never mentioned, or the moment this year you knew you were staying. Say it in your ordinary words, the ones she'd recognise as yours. Four to send as they are, or with your detail swapped in:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Merry Christmas, my love. You make the ordinary days the ones I look forward to.\"",
+            "\"You saved me the last cookie and pretended you weren't hungry. I noticed. Merry Christmas. I love you.\"",
+            "\"Thank you for this year: the hard weeks, the easy ones, and every time you made me laugh when I didn't want to.\"",
+            "\"Every Christmas from now on, I want you on the other side of the table.\"",
+          ],
+        },
+        { type: "h2", text: "A flirty Christmas Eve text for her" },
+        {
+          type: "p",
+          text: "Save the flirty text for Christmas Eve, when her present is under the tree and she has a whole night to wonder what's in it. Keep it warm rather than crude. Wait until nobody is reading over her shoulder, or whisper it if she's beside you:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Your present is wrapped. Badly. You'll love it anyway, the way you love me.\"",
+            "\"All I want under the tree this year is you, preferably in those reindeer socks.\"",
+            "\"Tomorrow I get to see your face when you open it. I've practised looking casual.\"",
+          ],
+        },
         { type: "h2", text: "A Christmas morning text for your girlfriend" },
         {
           type: "p",
-          text: "Time it for when she wakes, so it's the first thing she reads, not something buried under the family group chat. You can write it on Christmas Eve and schedule it. On an iPhone with iMessage, use Send Later in Messages; on Android, hold the send button in Google Messages and pick a time. Our [good morning messages for her](/blog/good-morning-messages-for-her) have the steps. If you're together, leave the text for later and say it out loud.",
+          text: "Time the Christmas morning text for when she wakes, so it's the first thing she reads and not something buried under the family group chat. You can write it on Christmas Eve and schedule it. If you're waking up together, say it out loud instead, and keep the text for later in the day.",
+        },
+        {
+          type: "p",
+          text: "On an iPhone with iMessage, use Send Later in Messages; on Android, hold the send button in Google Messages and pick a time. Our [good morning messages for her](/blog/good-morning-messages-for-her) have the steps.",
         },
         {
           type: "quote",
@@ -60,7 +109,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Long distance Christmas messages for your girlfriend" },
         {
           type: "p",
-          text: "When you can't be there, let her see where you are. Describe the room you're in, guess at hers, and finish on when you'll see her:",
+          text: "When you can't be there for Christmas, let her see where you are: describe the room you're in, guess at hers, and finish on the day you'll see her. A real date beats \"soon\", because she can count down to it. If you're in different time zones, schedule it for her morning, not yours:",
         },
         {
           type: "quote",
@@ -73,7 +122,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A funny Christmas message for her" },
         {
           type: "p",
-          text: "Funny works if it's about something real. Tease the habit, not the person, and end on something warm so it doesn't read as a joke and nothing else:",
+          text: "A funny Christmas message works if it's about something real: the way she wraps presents, the film she makes you watch every December, the yearly argument about when the tree goes up. Tease the habit, not the person, and end on something warm so it doesn't read as a joke and nothing else:",
         },
         {
           type: "quote",
@@ -82,7 +131,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A romantic Christmas message when you've been together for years" },
         {
           type: "p",
-          text: "After a few Christmases, the detail can be a habit of hers you've come to love as well as one night from the year, and the message can run a little longer:",
+          text: "After a few Christmases together, the detail can be a habit of hers you've come to love as well as one night from the year, and the message can run a little longer: a short paragraph in the card, or the first thing she reads on the 25th. Name the habit, the night and the plan:",
         },
         {
           type: "quote",
@@ -91,9 +140,17 @@ export const post: BlogPost = {
         { type: "h2", text: "When a message should be a letter" },
         {
           type: "p",
-          text: "If you've got more than four lines to say, a card or a quick text will squash it. A letter gives it room for a whole evening from the year, something you've seen in her that she doesn't know you saw, and what you want next year. Our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend) show how to make it longer without losing her in it, and the [Christmas letter guide](/blog/christmas-letter-to-boyfriend) has the shape of a full letter. It's written for a boyfriend, but nothing in it changes for a girlfriend.",
+          text: "If you've got more than four lines to say, a card or a quick text will squash it. A letter gives it room for a whole evening from the year, something you've seen in her that she doesn't know you saw, and what you want next year with her. It also gives her something to keep in a drawer.",
+        },
+        {
+          type: "p",
+          text: "Our [paragraphs for your girlfriend](/blog/paragraphs-for-your-girlfriend) show how to make it longer without losing her in it, and the [Christmas letter guide](/blog/christmas-letter-to-boyfriend) has the shape of a full letter. It's written for a boyfriend, but nothing in it changes for a girlfriend.",
         },
         { type: "h2", text: "What to leave out" },
+        {
+          type: "p",
+          text: "Leave out anything that turns the message into something else. A Christmas message has one job: telling her what this year with her meant, in words only you would use. These four things get in its way, and each is easy to slip in without noticing:",
+        },
         {
           type: "list",
           items: [
@@ -129,6 +186,14 @@ export const post: BlogPost = {
           a: "One detail from this year that only the two of you would know, one small plan for next year with a place or month in it, and your name for her. Two or three lines are enough for a card or a text.",
         },
         {
+          q: "What is a short and sweet Christmas message for my girlfriend?",
+          a: "Her name, one true thing and merry Christmas: \"Merry Christmas, Lu. You're my favourite thing about this year.\" Under twenty words fits a card, a text or a note on the bathroom mirror.",
+        },
+        {
+          q: "How do I wish my girlfriend a merry Christmas?",
+          a: "Say it first thing on the 25th, in person if you're together or as her first text if you're not, and add one detail from your year so it couldn't have come from anyone else. \"Merry Christmas, my love\" and one sentence about her is enough.",
+        },
+        {
           q: "When should I send my girlfriend a Christmas text?",
           a: "When she wakes up on Christmas morning, so it's the first thing she reads. If you'll be together, say it in person and keep the text for later in the day.",
         },
@@ -143,10 +208,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Mensajes de Navidad para tu novia, de la tarjeta al día 25",
-      description: "Mensajes de Navidad para tu novia para una tarjeta, un mensaje la mañana de Navidad, unas fiestas lejos o para hacerla reír, con un detalle de vuestro año.",
+      title: "Mensajes de Navidad bonitos para tu novia, tarjeta y móvil",
+      description: "Mensajes de Navidad bonitos, pícaros y con humor para tu novia: para su tarjeta, la mañana de Navidad o unas fiestas lejos, con un detalle de vuestro año.",
       keyword: "mensaje de navidad para mi novia",
-      lead: "Un mensaje de Navidad para tu novia suena a ti cuando lleva algo que solo os ha pasado a vosotros este año y un plan pequeño para el siguiente. Lo demás es opcional. Aquí tienes mensajes para una tarjeta, para la mañana de Navidad, para cuando pasáis la Navidad separados, uno con humor y uno romántico para cuando lleváis años juntos, cada uno con el detalle que tienes que cambiar por el vuestro.",
+      lead: "Un mensaje de Navidad para tu novia suena a ti cuando lleva algo que solo os ha pasado a vosotros este año y un plan pequeño para el siguiente. Si necesitas uno para mandarlo ya: «Feliz Navidad, cariño. Volvería a vivir este año entero solo por los ratos contigo». Aquí tienes mensajes bonitos, pícaros, con humor y románticos para su tarjeta, la mañana de Navidad y unas fiestas separados, cada uno con el detalle que tienes que cambiar por el vuestro.",
       takeaways: [
         "Usa un detalle de este año que solo sepáis vosotros dos.",
         "Añade un plan pequeño para el año que viene que se pueda apuntar en el calendario.",
@@ -157,7 +222,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué hace que un mensaje de Navidad suene a ti" },
         {
           type: "p",
-          text: "Casi todos los mensajes de Navidad de internet podría mandarlos cualquiera a cualquiera, y por eso llegan con tan poca fuerza. El arreglo es pequeño. Antes de escribir, busca dos cosas:",
+          text: "Qué escribirle a tu novia en Navidad se reduce a dos cosas: un detalle de este año que solo compartís vosotros y un plan pequeño para el año que viene, con un mes o un sitio. Casi todas las frases de internet llegan con poca fuerza porque podría mandarlas cualquiera a cualquiera. Antes de escribir, busca:",
         },
         {
           type: "list",
@@ -170,10 +235,10 @@ export const post: BlogPost = {
           type: "p",
           text: "Pon al principio el nombre que usas con ella, después el detalle y al final el plan. Los ejemplos de abajo usan esa forma, recortada o adaptada a cada momento.",
         },
-        { type: "h2", text: "Mensajes de Navidad cortos para la tarjeta de tu novia" },
+        { type: "h2", text: "Qué escribir en una tarjeta de Navidad para tu novia" },
         {
           type: "p",
-          text: "Una tarjeta da para dos o tres frases. Escríbelas a boli, después de probarlas una vez en sucio:",
+          text: "Una tarjeta de Navidad da para dos o tres frases, y no necesita más: su nombre, el detalle y el plan. Escríbelas a boli después de probarlas una vez en sucio, y firma con el nombre que ella usa contigo, no con el completo. Lo corto y bonito funciona cuando el detalle es pequeño y verdadero:",
         },
         {
           type: "quote",
@@ -183,10 +248,59 @@ export const post: BlogPost = {
           type: "quote",
           text: "Mi primera Navidad contigo y ya sé que es mi favorita. Gracias por la bufanda que dices que no has hecho tú. Sé que la has hecho tú.",
         },
+        {
+          type: "p",
+          text: "Más cortos todavía, para la etiqueta de un regalo, un mensaje o el final de la tarjeta:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Te volvería a elegir, todas las veces. Feliz Navidad».",
+            "«Gracias por este año a mi lado. Ese ha sido mi regalo».",
+            "«Feliz Navidad a la única persona a la que le dejaría la almohada buena».",
+            "«Mi casa es donde estés tú. Feliz Navidad».",
+            "«Feliz Navidad, Lu. ¿Repetimos el año que viene?»",
+          ],
+        },
+        {
+          type: "p",
+          text: "Su tarjeta de San Valentín llega en febrero, y la regla no cambia: en nuestros [mensajes de San Valentín para ella](/blog/valentines-day-messages-for-her) tienes frases para una novia reciente, una novia de años y un San Valentín a distancia.",
+        },
+        { type: "h2", text: "Frases de Navidad bonitas y románticas para tu novia" },
+        {
+          type: "p",
+          text: "Lo más bonito que puedes decirle a tu novia en Navidad es algo pequeño en lo que te fijaste y nunca le comentaste, o el momento de este año en que supiste que te quedabas. Dilo con tus palabras de siempre, las que ella reconocería como tuyas. Cuatro para mandar tal cual o con tu detalle:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Feliz Navidad, mi amor. Contigo, los días normales son los que más espero».",
+            "«Me guardaste la última galleta y dijiste que no tenías hambre. Me di cuenta. Feliz Navidad. Te quiero».",
+            "«Gracias por este año: por las semanas difíciles, por las fáciles y por cada vez que me hiciste reír cuando no tenía ganas».",
+            "«A partir de ahora, quiero todas las Navidades contigo al otro lado de la mesa».",
+          ],
+        },
+        { type: "h2", text: "Un mensaje pícaro de Nochebuena para ella" },
+        {
+          type: "p",
+          text: "Guarda el mensaje pícaro para Nochebuena, cuando su regalo ya está debajo del árbol y le queda toda la noche para preguntarse qué hay dentro. Que sea cariñoso, no grosero. Espera a que nadie lea por encima de su hombro, o susúrraselo si está a tu lado:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Tu regalo ya está envuelto. Fatal. Te va a encantar igual, como te encanto yo».",
+            "«Lo único que quiero debajo del árbol eres tú, a poder ser con esos calcetines de reno».",
+            "«Mañana por fin te veo la cara cuando lo abras. He ensayado poner cara de nada».",
+          ],
+        },
         { type: "h2", text: "Un mensaje de Navidad para tu novia por la mañana" },
         {
           type: "p",
-          text: "Que le llegue cuando se despierte, para que sea lo primero que lea y no algo enterrado bajo el grupo de la familia. Puedes escribirlo en Nochebuena y programarlo. En un iPhone con iMessage, usa «Enviar más tarde» en Mensajes; en Android, mantén pulsado el botón de enviar en Google Mensajes y elige una hora. En nuestros [mensajes de buenos días para ella](/blog/good-morning-messages-for-her) tienes los pasos. Si estáis juntos, guarda el mensaje para más tarde y díselo en voz alta.",
+          text: "Que el mensaje de la mañana de Navidad le llegue cuando se despierte, para que sea lo primero que lea y no algo enterrado bajo el grupo de la familia. Puedes escribirlo en Nochebuena y programarlo. Si os despertáis juntos, díselo en voz alta y guarda el mensaje para más tarde.",
+        },
+        {
+          type: "p",
+          text: "En un iPhone con iMessage, usa «Enviar más tarde» en Mensajes; en Android, mantén pulsado el botón de enviar en Mensajes de Google y elige una hora. En nuestros [mensajes de buenos días para ella](/blog/good-morning-messages-for-her) tienes los pasos.",
         },
         {
           type: "quote",
@@ -195,7 +309,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Mensajes de Navidad para tu novia a distancia" },
         {
           type: "p",
-          text: "Cuando no puedes estar con ella, deja que vea dónde estás. Describe la habitación donde estás, adivina la suya y termina con cuándo la vas a ver:",
+          text: "Cuando no puedes estar con ella en Navidad, deja que vea dónde estás: describe la habitación en la que estás, adivina la suya y termina con el día en que la vas a ver. Una fecha de verdad vale más que un «pronto», porque puede ir tachando días. Si estáis en husos horarios distintos, prográmalo para su mañana, no para la tuya:",
         },
         {
           type: "quote",
@@ -208,7 +322,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Un mensaje de Navidad con humor para ella" },
         {
           type: "p",
-          text: "El humor funciona si va de algo real. Bromea con la costumbre, no con la persona, y termina con algo cariñoso para que no se quede solo en chiste:",
+          text: "Un mensaje de Navidad con humor funciona si va de algo real: cómo envuelve los regalos, la película que te hace ver cada diciembre, la discusión de todos los años sobre cuándo se pone el árbol. Bromea con la costumbre, no con la persona, y termina con algo cariñoso para que no se quede solo en chiste:",
         },
         {
           type: "quote",
@@ -217,7 +331,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Un mensaje de Navidad romántico cuando lleváis años juntos" },
         {
           type: "p",
-          text: "Después de unas cuantas Navidades, el detalle puede ser una costumbre suya que has aprendido a querer, además de una noche del año, y el mensaje puede alargarse un poco:",
+          text: "Después de unas cuantas Navidades juntos, el detalle puede ser una costumbre suya que has aprendido a querer, además de una noche del año, y el mensaje puede alargarse un poco: un párrafo corto en la tarjeta, o lo primero que lea el día 25. Nombra la costumbre, la noche y el plan:",
         },
         {
           type: "quote",
@@ -226,9 +340,17 @@ export const post: BlogPost = {
         { type: "h2", text: "Cuando un mensaje debería ser una carta" },
         {
           type: "p",
-          text: "Si tienes más de cuatro líneas que decir, una tarjeta o un mensaje rápido se quedan cortos. Una carta le da espacio para una tarde entera del año, algo que has notado en ella sin que sepa que te diste cuenta y lo que quieres para el año que viene. Nuestros [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend) enseñan a alargarlo sin perderla por el camino, y la [guía de cartas de Navidad](/blog/christmas-letter-to-boyfriend) tiene la forma de una carta entera. Está escrita para un novio, pero nada cambia si es para una novia.",
+          text: "Si tienes más de cuatro líneas que decir, una tarjeta o un mensaje rápido se quedan cortos. Una carta le da espacio para una tarde entera del año, algo que has notado en ella sin que sepa que te diste cuenta y lo que quieres para el año que viene con ella. Y es algo que puede guardar en un cajón.",
+        },
+        {
+          type: "p",
+          text: "Nuestros [textos largos para tu novia](/blog/paragraphs-for-your-girlfriend) enseñan a alargarlo sin perderla por el camino, y la [guía de cartas de Navidad](/blog/christmas-letter-to-boyfriend) tiene la forma de una carta entera. Está escrita para un novio, pero nada cambia si es para una novia.",
         },
         { type: "h2", text: "Qué dejar fuera" },
+        {
+          type: "p",
+          text: "Deja fuera todo lo que convierta el mensaje en otra cosa. Un mensaje de Navidad tiene un solo trabajo: decirle lo que ha significado este año con ella, con palabras que solo usarías tú. Estas cuatro cosas le estorban, y es fácil colar cualquiera sin darte cuenta:",
+        },
         {
           type: "list",
           items: [
@@ -255,13 +377,21 @@ export const post: BlogPost = {
         {
           type: "template",
           slug: "the-letter",
-          note: "Para un mensaje que quiere ser carta: ella rompe un sello de lacre y tus palabras aparecen escritas a mano, con unas cuantas fotos que caen como polaroids. {note:Gratis lleva una nota corta y una canción; las fotos vienen con «Hazlo especial», con un solo pago ([precios](/pricing)).|Se envía gratis, con fotos y todo.}",
+          note: "Para un mensaje que quiere ser carta: ella rompe un sello de lacre y tus palabras aparecen escritas a mano, con unas cuantas fotos que caen como polaroids. {note:Gratis, lleva una nota corta y una canción; las fotos vienen con «Hazlo especial», con un solo pago ([precios](/pricing)).|Se envía gratis, con fotos y todo.}",
         },
       ],
       faq: [
         {
           q: "¿Qué le escribo a mi novia en un mensaje de Navidad?",
           a: "Un detalle de este año que solo sepáis vosotros, un plan pequeño para el año que viene con un sitio o un mes, y el nombre que usas con ella. Con dos o tres frases basta para una tarjeta o un mensaje.",
+        },
+        {
+          q: "¿Qué mensaje de Navidad corto y bonito le mando a mi novia?",
+          a: "Su nombre, una cosa verdadera y feliz Navidad: «Feliz Navidad, Lu. Eres lo mejor de mi año». Con menos de veinte palabras cabe en una tarjeta, un mensaje o una nota en el espejo del baño.",
+        },
+        {
+          q: "¿Cómo le deseo feliz Navidad a mi novia?",
+          a: "Díselo lo primero el día 25, en persona si estáis juntos o como su primer mensaje si no, y añade un detalle de vuestro año para que no pudiera venir de nadie más. «Feliz Navidad, mi amor» y una frase sobre ella bastan.",
         },
         {
           q: "¿Cuándo le mando a mi novia el mensaje de Navidad?",

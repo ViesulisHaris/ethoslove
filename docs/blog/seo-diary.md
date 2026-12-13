@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-13: christmas-message-for-girlfriend links its Valentine twin and answers the card, sweet and flirty searches
+- **Page:** /blog/christmas-message-for-girlfriend (for /blog/valentines-day-messages-for-her)
+- **Why:** First run of a Sunday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet (the oldest
+  was checked 16 Nov). The first open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was
+  christmas-message-for-girlfriend → valentines-day-messages-for-her, last touched by this routine on 25 Nov. "christmas
+  message for girlfriend" 70 a month (US, KD 0; 880 in December 2025), "christmas card message for girlfriend" 70 (720),
+  "christmas wishes for girlfriend" 50 (590), "merry christmas message for girlfriend" 30 (320), "christmas paragraph for
+  girlfriend" 20 (170); "valentines day messages for her" 480 (KD 6). Not in the US mobile top 30 for "christmas message for
+  girlfriend" or "christmas wishes for girlfriend": page one is lists of 36 to 200 lines (wishgram, lovewishesquotes,
+  messagevalley, shayarguru), most titled sweet or romantic. People also ask: short and sweet Christmas wishes, what to
+  write in a Christmas card to your girlfriend, flirty Christmas quotes, how to wish merry Christmas to your love. Search
+  Console (28 days to 11 Dec, brand left out): no impressions for this post; the Valentine twin 1 at 42. The old h2s
+  opened with 10 to 30 words.
+- **What changed:** The card section links "Valentine's Day messages for her" at about a fifth of the post (both
+  languages). Every h2 opens with a 40 to 60 word answer. A sendable line in the lead; the card heading in the People
+  also ask wording with five short one-liners; new sections "Sweet and romantic Christmas wishes for your girlfriend" and
+  "A flirty Christmas Eve text for her"; FAQs for a short and sweet message and how to wish her merry Christmas.
+  Titles and descriptions say sweet, flirty and funny. `updated` 2026-12-13.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/christmas-message-for-girlfriend-2026-12-13.json`); round 1
+  asked for a batch of short lines and two openers that repeated their lists; round 2 for four lines too close to
+  christmas-message-for-boyfriend and merry-christmas-wishes. Blog tests, lint, type check, `npm run test` and the build
+  pass (the prerendered pages are now under `.next/server/app/eur/<locale>/blog/`).
+- **Also found:** monthiversary-ideas is still seen but not clicked: 1,589 impressions at 10.2 with 2 clicks in 28 days
+  ("monthiversary" 731 at 8.6, "month anniversary" 187 at 8.9, "monthaversary" 98 at 6.1, all unclicked). Its backlog item
+  (seen but not clicked, open since 11 Dec) is waiting behind the Valentine item; birthday-letter-to-best-friend shows 451
+  at 15.3 with none ("birthday letter for friend" 73 at 9.4).
+- **Cost:** $0.03 (one keyword overview, three top 30s with People also ask); balance $18.69
+- **Check on:** 2026-12-28 whether the post shows for "christmas message for girlfriend" or "christmas card message for
+  girlfriend" (the peak is 20 to 25 Dec); in February whether valentines-day-messages-for-her gains.
+
 ## 2026-12-12 (second run): christmas-message-for-boyfriend links its Valentine twin and answers the sweet, flirty and short searches
 - **Page:** /blog/christmas-message-for-boyfriend (for /blog/valentines-day-messages-for-him)
 - **Why:** Second run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
