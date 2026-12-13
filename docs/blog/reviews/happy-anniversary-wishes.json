@@ -1,0 +1,105 @@
+{
+  "slug": "happy-anniversary-wishes",
+  "keyword": "happy anniversary wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the by-year heading and description to say 1st to 60th, to drop the repeated 'marry you again tomorrow' ending in the paper row, to soften 'the most quoted' verses, and to stop the thank-you line claiming more than the study shows."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Unlock time is picked in quarter hours, so 'at the minute you choose' became 'at the time you choose'; 'the most quoted' unsupported; Spanish fixes: 'en casa de Marco' means a home, 'bodas de estaño/rubí', the Letter note in third person, 'son bonitos' means good-looking, a more natural opening for the lead."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The top pages lead with short 'my love' wishes, which this post lacked for a spouse; asked for a short list of one-line texts in both languages and a link to the closest post, what-to-write-in-an-anniversary-card."
+        }
+      ],
+      "applied": [
+        "Heading and description now 'by year: 1st to 60th' in both languages",
+        "Paper row rewritten so it no longer repeats the rice quote",
+        "Verses 'often read at weddings', 1 Corinthians given with 'Love' as subject (reader polish)",
+        "Thank-you line now matches the cited study",
+        "'at the time you choose' / 'a la hora que elijas'",
+        "Short one-line texts for a partner added, with a link to what-to-write-in-an-anniversary-card, in both languages",
+        "Spanish: Marco's restaurant, bodas de estaño and rubí, Letter note in third person, 'hacen buena pareja', new lead opening, 'canto bien en la ducha', 'esa misma mañana'",
+        "Editor polish: 'For the biggest milestones there is an official greeting too'",
+        "One 'favourite' sample line varied (reader polish)"
+      ],
+      "rejected": [
+        "Search polish: a fifth FAQ for husband and wife questions, left out to keep new unreviewed text down; the husband or wife section answers it",
+        "Reader polish: 'flat-pack wardrobes', kept the wording that works in US and UK",
+        "Reader polish: a 30th row, left out; the table is sourced from the Wikipedia list, which doesn't give the 30th"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made; it gives a usable wish in the first paragraph, then a who/where/how-long table, specific lines for every case and send-time advice, which the long wish lists don't."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, the scheduling code and the two sources, and the Spanish reads as native; the sourced gratitude advice and the official greetings are what the top results lack."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People also ask questions with lines to send, covers every audience the top pages cover, and adds what they don't (a length table, sourced research, official greetings); the page to send a friend instead of a 100-wish list."
+        }
+      ],
+      "applied": [
+        "Nothing: the version the panel passed is published"
+      ],
+      "rejected": [],
+      "polish": [
+        "Editor: label 'To a coworker and their partner'; Spanish Letter note with a clearer subject; one sentence fewer announcing the research; 'el pelo plateado'",
+        "Search: Spanish 'Feliz aniversario a nosotros' to match 'to us'",
+        "Reader: a 30th (pearl) row"
+      ]
+    }
+  ]
+}

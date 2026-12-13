@@ -163,6 +163,10 @@ export const post: BlogPost = {
             "\"Wishing you both a quiet dinner, a good bottle and nobody calling you about anything.\"",
           ],
         },
+        {
+          type: "p",
+          text: "For short wishes to text rather than write in a card, sorted by year from the first to the 60th, see our [happy anniversary wishes](/blog/happy-anniversary-wishes).",
+        },
         { type: "h2", text: "Milestone anniversaries: 1, 10, 25, 40, 50 and 60 years" },
         {
           type: "p",
@@ -415,6 +419,10 @@ export const post: BlogPost = {
             "«Gracias por dejarnos ser parte de vuestra historia. Feliz aniversario, con cariño de todos nosotros».",
             "«Os deseamos una cena tranquila, una buena botella y que nadie os llame para nada».",
           ],
+        },
+        {
+          type: "p",
+          text: "Si buscas felicitaciones cortas para mandar por mensaje en vez de escribir en una tarjeta, ordenadas por años del primero al 60, mira nuestras [felicitaciones de aniversario](/blog/happy-anniversary-wishes).",
         },
         { type: "h2", text: "Aniversarios redondos: 1, 10, 25, 40, 50 y 60 años" },
         {
