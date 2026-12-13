@@ -102,7 +102,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For the rest of the family, our [happy birthday message guide](/blog/happy-birthday-message) has short lines for everyone else on the list.",
+          text: "For your father, our [happy birthday Dad](/blog/happy-birthday-dad) wishes are the companion to these, and for the rest of the family, our [happy birthday message guide](/blog/happy-birthday-message) has short lines for everyone else on the list.",
         },
         { type: "h2", text: "Birthday blessings and prayers for your mother" },
         {
@@ -296,7 +296,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para el resto de la familia, nuestra [guía de mensajes de feliz cumpleaños](/blog/happy-birthday-message) tiene frases cortas para todos los demás.",
+          text: "Para tu padre, nuestras felicitaciones de [feliz cumpleaños, papá](/blog/happy-birthday-dad) son la pareja de estas, y para el resto de la familia, nuestra [guía de mensajes de feliz cumpleaños](/blog/happy-birthday-message) tiene frases cortas para todos los demás.",
         },
         { type: "h2", text: "Bendiciones y oraciones de cumpleaños para tu madre" },
         {

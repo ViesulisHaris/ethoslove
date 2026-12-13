@@ -131,7 +131,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short messages for dad from daughter, for a card or a text" },
         {
           type: "p",
-          text: "When it's a birthday card, a Father's Day text or a note in his coat pocket, two lines are enough. Borrow these, then swap in your own detail:",
+          text: "When it's a birthday card, a Father's Day text or a note in his coat pocket, two lines are enough, and our [happy birthday Dad](/blog/happy-birthday-dad) wishes have more for his birthday. Borrow these, then swap in your own detail:",
         },
         {
           type: "list",
@@ -327,7 +327,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases cortas para tu padre, para una tarjeta o un mensaje" },
         {
           type: "p",
-          text: "Para una tarjeta de cumpleaños, un mensaje el Día del Padre o una nota en el bolsillo de su abrigo, dos líneas bastan. Cógelas y cambia el detalle por uno tuyo:",
+          text: "Para una tarjeta de cumpleaños, un mensaje el Día del Padre o una nota en el bolsillo de su abrigo, dos líneas bastan, y nuestras felicitaciones de [feliz cumpleaños, papá](/blog/happy-birthday-dad) tienen más para su cumpleaños. Cógelas y cambia el detalle por uno tuyo:",
         },
         {
           type: "list",

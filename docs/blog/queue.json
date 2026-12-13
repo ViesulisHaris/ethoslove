@@ -1,21 +1,5 @@
 [
  {
-  "slug": "happy-birthday-dad",
-  "keyword": "happy birthday dad",
-  "keyword_es": "feliz cumpleaños papá",
-  "occasion": "birthday",
-  "templates": [
-   "birthday-cinema",
-   "popup-card",
-   "the-letter"
-  ],
-  "angle": "Birthday wishes for a dad from a son or a daughter: the funny dad-joke ones, the thank-you ones, and what to write to a dad who says he wants nothing.",
-  "volume": 22200,
-  "difficulty": 0,
-  "rd": 13,
-  "note": "Owner, 3 Dec 2026: more visitors now, from big searches where the pages that rank have few links."
- },
- {
   "slug": "happy-anniversary-wishes",
   "keyword": "happy anniversary wishes",
   "keyword_es": "feliz aniversario amor",

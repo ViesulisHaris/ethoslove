@@ -1,0 +1,97 @@
+{
+  "slug": "happy-birthday-dad",
+  "keyword": "happy birthday dad",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are long lists of generic wishes; this gives the same lines plus a method, a tone table by age and relationship, a letter to copy and a plan for the dad who wants nothing. Polish: one short text was exactly fifteen words under a 'under fifteen words' heading."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to fix four Spanish lines (a literal 'house style', a person switch in the 60th line, the Latin American 'viejo', and milestone ages missing from the Spanish description), to say exactly what Merriam-Webster says (first known use, not an official birth date), and to replace the British 'lift' in the lead. Polish: 'deposit' reads differently in the US; two Spanish phrasings."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an FAQ answering the People-also-ask question 'What are some good birthday wishes and quotes for my dad?'. Polish: famous quotes, 'quotes' in the description."
+        }
+      ],
+      "applied": [
+        "All six editor fixes, in both languages where they apply",
+        "Replaced the funny-card FAQ (not a People-also-ask question) with 'What are some good birthday wishes and quotes for my dad?' in both languages, keeping the FAQ at five questions as the playbook requires",
+        "Polish: 'deposit' to 'the money for a house'; 'mañana para dormir hasta tarde'; 'pulgar hacia arriba'; trimmed the fifteen-word short text to fit 'under fifteen words' in both languages",
+        "Shortened the Spanish description to stay within 160 characters after adding the milestone ages"
+      ],
+      "rejected": [
+        "Search: adding a sixth FAQ question, because the playbook allows three to five; the question replaced the funny-card one instead",
+        "Search polish: famous father quotes, not taken, because unverifiable attributed quotes would risk an invented quote"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top results are 100-line lists of generic lines, this gives a method, wishes sorted by who is writing and the tone, a milestone and relationship table, a sourced answer for the dad who wants nothing and a letter to copy. Polish: 'Grandad' vs 'Grandpa'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-one fixes made correctly; every product claim checks against the manifests, pricing and editor code, and both sources are stated as they say. Polish: two Spanish phrasings (a doubled 'para', 'Su historia, preguntada')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every relevant People-also-ask question is now answered, and the post gives what the top lists don't: a formula, the son and daughter split, a stepdad, father-in-law and far-away table, sourced facts and a letter. Polish: a link to happy-birthday-quotes."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Grandad to Grandpa (reader)",
+        "'para darle las gracias a papá' heading and 'Pregúntale por su vida' (editor)",
+        "link to /blog/happy-birthday-quotes (search); final-round polish goes in the record, not the post (RUBRIC.md, The loop, 4)"
+      ]
+    }
+  ]
+}
