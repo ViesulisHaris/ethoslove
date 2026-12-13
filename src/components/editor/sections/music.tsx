@@ -173,12 +173,18 @@ export function MusicSection() {
                       {trackNote(tr, locale)} · {t(`mood.${tr.mood}`)}
                     </span>
                   </button>
-                  <span
+                  {/* The circle reads as a radio button, so it is one: the same choice as the name beside
+                      it, for a finger only (a keyboard and a screen reader already have the name). */}
+                  <button
+                    type="button"
+                    tabIndex={-1}
+                    aria-hidden="true"
+                    onClick={() => setLibraryTrack(selected ? null : tr)}
+                    data-testid="track-pick"
                     className={cn(
-                      "size-4 rounded-full border",
+                      "relative size-4 shrink-0 rounded-full border after:absolute after:-inset-y-3 after:-left-1.5 after:-right-3",
                       selected ? "border-coral bg-coral" : "border-border",
                     )}
-                    aria-hidden="true"
                   />
                 </li>
               );
@@ -263,22 +269,25 @@ export function MusicSection() {
                         selected && "bg-accent/60",
                       )}
                     >
-                      <img
-                        src={song.artwork}
-                        alt=""
-                        className="size-10 shrink-0 rounded-md object-cover"
-                        loading="lazy"
-                      />
+                      {/* The cover is part of the button: people tap the picture as often as the name. */}
                       <button
                         type="button"
                         onClick={() => setCatalogTrack(selected ? null : song)}
-                        className="flex min-w-0 flex-1 flex-col items-start text-left"
+                        className="flex min-w-0 flex-1 items-center gap-3 text-left"
                         data-testid="song-result"
                       >
-                        <span translate="no" className="max-w-full truncate text-sm font-medium">{song.title}</span>
-                        <span translate="no" className="max-w-full truncate text-xs text-muted-foreground">
-                          {song.artist}
-                          {song.album ? ` · ${song.album}` : ""}
+                        <img
+                          src={song.artwork}
+                          alt=""
+                          className="size-10 shrink-0 rounded-md object-cover"
+                          loading="lazy"
+                        />
+                        <span className="flex min-w-0 flex-1 flex-col items-start">
+                          <span translate="no" className="max-w-full truncate text-sm font-medium">{song.title}</span>
+                          <span translate="no" className="max-w-full truncate text-xs text-muted-foreground">
+                            {song.artist}
+                            {song.album ? ` · ${song.album}` : ""}
+                          </span>
                         </span>
                       </button>
                       <AppleMusicLink href={appleMusicTrackUrl({ externalUrl: song.url, trackId: song.id }, storefront)} label={t("songListen", { title: song.title })} />
@@ -294,12 +303,16 @@ export function MusicSection() {
                           <Play className="ml-0.5 size-3.5" />
                         )}
                       </button>
-                      <span
+                      <button
+                        type="button"
+                        tabIndex={-1}
+                        aria-hidden="true"
+                        onClick={() => setCatalogTrack(selected ? null : song)}
+                        data-testid="song-pick"
                         className={cn(
-                          "size-4 shrink-0 rounded-full border",
+                          "relative size-4 shrink-0 rounded-full border after:absolute after:-inset-y-3 after:-left-1.5 after:-right-3",
                           selected ? "border-coral bg-coral" : "border-border",
                         )}
-                        aria-hidden="true"
                       />
                     </li>
                   );
