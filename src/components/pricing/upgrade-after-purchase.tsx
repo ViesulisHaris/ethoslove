@@ -11,11 +11,19 @@ import { formatAmount, type Currency } from "@/lib/pricing/products";
 import type { AheadOccasion } from "@/lib/lifecycle/occasions-ahead";
 import { useCheckoutError } from "./checkout";
 import { checkoutErrorKey } from "./offers";
-import { errorOf, postJson } from "./requests";
+import { errorOf, postJson, type PostResult } from "./requests";
 
 /** Set while the card's checkout is opening: the way back to the gift doesn't go by itself then. */
 let upgradeStarted = false;
 export const upgradeStarting = () => upgradeStarted;
+
+/**
+ * The page's background sign-in (SignInWhileHere) while its answer is still on the way. Supabase
+ * keeps one sign-in link per account, so a second sign-in started meanwhile replaces the first
+ * one's link and one of the two is refused: the way back and the card wait for this one instead of
+ * starting their own beside it. Null once it has answered.
+ */
+let signingIn: Promise<PostResult> | null = null;
 
 /** What the success page knows about the upgrade it offers (lib/commerce/after-checkout.ts UpgradeAfter). */
 export type UpgradeAfterCard = {
@@ -78,6 +86,8 @@ export function UpgradeAfterPurchase({ sessionId, returnTo, upgrade }: { session
     upgradeStarted = true;
     setBusy(true);
     track("pay_clicked", { product: "upgrade", source: "success" });
+    // The background sign-in first, when it is still on its way: then this request finds the browser signed in.
+    if (signingIn) await signingIn;
     const result = await postJson("/api/money/upgrade/after-checkout", { sessionId, returnTo, locale });
     const url = result.json.url;
     if (typeof url === "string" && url.length > 0) return void window.location.assign(url);
@@ -139,7 +149,11 @@ export function SignInWhileHere({ sessionId, returnTo }: { sessionId: string; re
   useEffect(() => {
     if (asked.current) return;
     asked.current = true;
-    void postJson("/api/checkout/continue", { sessionId, returnTo, locale });
+    const asking = postJson("/api/checkout/continue", { sessionId, returnTo, locale });
+    signingIn = asking;
+    void asking.then(() => {
+      if (signingIn === asking) signingIn = null;
+    });
   }, [sessionId, returnTo, locale]);
   return null;
 }
@@ -161,7 +175,11 @@ export function BackToGift({ sessionId, returnTo, label, autoAfterMs }: { sessio
     if (going.current) return;
     going.current = true;
     setBusy(true);
-    const result = await postJson("/api/checkout/continue", { sessionId, returnTo, locale });
+    // The background sign-in still on its way is the same question (SignInWhileHere): its answer is
+    // this one's when it is the gift, which the server gives only once the browser is signed in.
+    // Asked alongside it, one of the two was refused and this page could be sent to sign in.
+    const early = signingIn ? await signingIn : null;
+    const result = early?.json.url === returnTo ? early : await postJson("/api/checkout/continue", { sessionId, returnTo, locale });
     const url = result.json.url;
     // Without an answer, the gift's own page: its draft is on this device, and it asks for a sign-in itself.
     window.location.assign(typeof url === "string" && url.startsWith("/") ? url : returnTo);

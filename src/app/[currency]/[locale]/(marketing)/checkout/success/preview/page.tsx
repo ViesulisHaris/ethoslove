@@ -4,7 +4,7 @@ import { Check } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
-import { BackToGift, UpgradeAfterPurchase } from "@/components/pricing/upgrade-after-purchase";
+import { BackToGift, SignInWhileHere, UpgradeAfterPurchase } from "@/components/pricing/upgrade-after-purchase";
 import { isUpgradePreviewState, previewUpgrade } from "@/components/pricing/upgrade-preview-fixtures";
 import { PairSuccessButtons } from "../pair-success";
 
@@ -16,8 +16,9 @@ const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
  * Development only: the success page after a single, a pick three or "make it special", with the
  * upgrade card in each of its states (?state=single|pick3|extras|birthday|earlier|until; ?state=pair
  * for the ending after two more gifts, which has no card,
- * ?currency=eur|usd|gbp, ?guest=1 for a guest's way back to the gift, and ?auto=<ms> for that way
- * back going by itself), for screenshots and the e2e tests, which never finish a real checkout (the
+ * ?currency=eur|usd|gbp, ?guest=1 for a guest's way back to the gift, ?auto=<ms> for that way
+ * back going by itself, and ?here=1 for the background sign-in the real page starts as it opens
+ * beside it), for screenshots and the e2e tests, which never finish a real checkout (the
  * dev server's database is production). The card's button talks to the real route, which a test
  * answers itself. NODE_ENV is inlined at build: in production this page is a 404.
  */
@@ -46,7 +47,11 @@ export default async function UpgradePreviewPage({ params, searchParams }: PageP
       <h1 className="mt-6 display-lg">{t("paid.title")}</h1>
       <p className="mt-3 max-w-md text-muted-foreground">{t("paid.detail")}</p>
       {one(query.guest) === "1" ? (
-        <BackToGift sessionId={sessionId} returnTo={returnTo} label={tm("toGift")} autoAfterMs={autoAfterMs} />
+        <>
+          {/* As the real page draws a guest with the card: the background sign-in, then the way back. */}
+          {one(query.here) === "1" ? <SignInWhileHere sessionId={sessionId} returnTo={returnTo} /> : null}
+          <BackToGift sessionId={sessionId} returnTo={returnTo} label={tm("toGift")} autoAfterMs={autoAfterMs} />
+        </>
       ) : (
         <Button asChild className="mt-8 h-12 rounded-full px-6">
           <Link href={returnTo}>{tm("toGift")}</Link>

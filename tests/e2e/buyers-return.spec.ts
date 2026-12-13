@@ -115,6 +115,77 @@ test.describe("every template for the difference, on the success page", () => {
     expect(asked).toEqual([{ sessionId: "cs_test_previewpreviewpreview", returnTo: "/create/bouquet?resume=publish", locale: "en" }]);
   });
 
+  /**
+   * The real page for a guest with the card (?here=1): a sign-in asked in the background as it opens,
+   * and the way back to the gift 900 ms later. Supabase keeps one sign-in link per account, so the
+   * two asked side by side voided each other's link: one was refused for 14 of 64 buyers in the
+   * twelve days to 13 Dec 2026, and 5 of them were sent to the sign-in page having just paid.
+   */
+  test("going back while the page's own sign-in is still on its way asks once, and goes where that answer says", async ({ page }) => {
+    const asked = await answer(page, "**/api/checkout/continue", { status: 200, body: { url: "/create/bouquet?resume=publish" } }, 1500);
+    await page.goto("/checkout/success/preview?state=single&guest=1&here=1&auto=400");
+    await page.waitForURL(/\/create\/bouquet\?resume=publish/);
+    expect(asked).toEqual([{ sessionId: "cs_test_previewpreviewpreview", returnTo: "/create/bouquet?resume=publish", locale: "en" }]);
+  });
+
+  test("a tap while the page's own sign-in is still on its way waits for it too", async ({ page }) => {
+    const asked = await answer(page, "**/api/checkout/continue", { status: 200, body: { url: "/create/bouquet?resume=publish" } }, 1500);
+    await page.goto("/checkout/success/preview?state=single&guest=1&here=1");
+    await page.getByTestId("back-to-gift").click();
+    await expect(page.getByTestId("back-to-gift")).toBeDisabled();
+    await page.waitForURL(/\/create\/bouquet\?resume=publish/);
+    expect(asked).toHaveLength(1);
+  });
+
+  test("when the page's own sign-in couldn't sign them in, the way back asks again, after it and never beside it", async ({ page }) => {
+    // What each request was answered, and whether another was still open when it came.
+    const seen: { overlapped: boolean; url: string }[] = [];
+    let open = 0;
+    await page.route("**/api/checkout/continue", async (route) => {
+      const overlapped = open > 0;
+      open++;
+      const url = seen.length === 0 ? "/login?next=%2Fcreate%2Fbouquet%3Fresume%3Dpublish" : "/pricing?from=asked-again";
+      seen.push({ overlapped, url });
+      await new Promise((r) => setTimeout(r, 1200));
+      open--;
+      await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ url }) });
+    });
+    await page.goto("/checkout/success/preview?state=single&guest=1&here=1&auto=300");
+    await page.waitForURL(/\/pricing\?from=asked-again/);
+    expect(seen).toEqual([
+      { overlapped: false, url: "/login?next=%2Fcreate%2Fbouquet%3Fresume%3Dpublish" },
+      { overlapped: false, url: "/pricing?from=asked-again" },
+    ]);
+  });
+
+  test("a way back taken after the page's own sign-in has answered asks afresh, as it always has", async ({ page }) => {
+    const asked = await answer(page, "**/api/checkout/continue", { status: 200, body: { url: "/pricing?from=asked-afresh" } });
+    await page.goto("/checkout/success/preview?state=single&guest=1&here=1");
+    await expect.poll(() => asked.length).toBe(1);
+    await page.waitForTimeout(300);
+    await page.getByTestId("back-to-gift").click();
+    await page.waitForURL(/\/pricing\?from=asked-afresh/);
+    expect(asked).toHaveLength(2);
+  });
+
+  test("the offer tapped while the page's own sign-in is still on its way opens its checkout after it, not beside it", async ({ page }) => {
+    const order: string[] = [];
+    await page.route("**/api/checkout/continue", async (route) => {
+      order.push("sign-in asked");
+      await new Promise((r) => setTimeout(r, 1200));
+      order.push("sign-in answered");
+      await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ url: "/create/bouquet?resume=publish" }) });
+    });
+    await page.route("**/api/money/upgrade/after-checkout", async (route) => {
+      order.push("checkout asked");
+      await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ url: "/pricing?from=upgrade-after-sign-in" }) });
+    });
+    await page.goto("/checkout/success/preview?state=single&guest=1&here=1");
+    await page.getByTestId("upgrade-after-buy").click();
+    await page.waitForURL(/\/pricing\?from=upgrade-after-sign-in/);
+    expect(order).toEqual(["sign-in asked", "sign-in answered", "checkout asked"]);
+  });
+
   test("a double tap opens one checkout", async ({ page }) => {
     const asked = await answer(page, "**/api/money/upgrade/after-checkout", { status: 429, body: { error: "rate_limited" } }, 800);
     await page.goto("/checkout/success/preview?state=single");

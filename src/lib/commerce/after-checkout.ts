@@ -96,21 +96,51 @@ export async function buyerOfCheckout(session: Stripe.Checkout.Session, user: Pi
   return { ok: true, userId: user.id, email: user.email ?? null, sold, signIn: false };
 }
 
+/** A link that another sign-in for the same account replaced is made again, this many links at most. */
+const SIGN_IN_TRIES = 3;
+/** Before trying again: this long times the try, plus up to the spread, so two that collided part ways. */
+const SIGN_IN_RETRY_MS = 150;
+const SIGN_IN_RETRY_SPREAD_MS = 250;
+
+/**
+ * Supabase's answer for a link that is no longer the account's current one. It keeps one magic link
+ * per account, and a newer one replaces it: a link made a moment ago and refused this way was
+ * replaced by another sign-in for the same account, not left to expire.
+ */
+const linkReplaced = (refused: { code?: string; message: string }) => refused.code === "otp_expired" || /invalid or has expired/i.test(refused.message);
+
 /**
  * Signs this browser in as `email`, as the success page's one-time link would (a magic link made and
  * spent at once, so it never travels). Only for a CheckoutBuyer with `signIn`. The session cookies go
  * out with the response; false when Supabase refuses.
+ *
+ * Two sign-ins for one account that overlap void each other's link: the success page asks in the
+ * background as it opens and again on the way back to the gift, and in the twelve days to 13 Dec
+ * 2026 that refused one request of the two for 14 of 64 buyers; for 5 it was the request that says
+ * where the buyer goes, and it sent them to the sign-in page having just paid. So a replaced link is
+ * made again, a moment later, for the same address and nobody else: who may be signed in was decided
+ * before this was called (buyerOfCheckout).
  */
-export async function signInBrowser(email: string): Promise<boolean> {
+export async function signInBrowser(email: string, wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))): Promise<boolean> {
   const admin = getSupabaseAdminClient();
   const supabase = await getSupabaseServerClient();
   if (!admin || !supabase) return false;
-  const { data, error } = await admin.auth.admin.generateLink({ type: "magiclink", email });
-  const tokenHash = data?.properties?.hashed_token;
-  if (error || !tokenHash) return false;
-  const { error: refused } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: "magiclink" });
-  if (refused) console.error("[upgrade] sign-in after checkout refused", refused.message);
-  return !refused;
+  for (let tries = 1; ; tries++) {
+    const { data, error } = await admin.auth.admin.generateLink({ type: "magiclink", email });
+    const tokenHash = data?.properties?.hashed_token;
+    if (error || !tokenHash) return false;
+    const { error: refused } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: "magiclink" });
+    if (!refused) {
+      // Counted to see how often the page's requests still overlap; nobody was turned away.
+      if (tries > 1) console.info("[upgrade] sign-in after checkout: link replaced by another sign-in, signed in on try", tries);
+      return true;
+    }
+    if (!linkReplaced(refused) || tries >= SIGN_IN_TRIES) {
+      console.error("[upgrade] sign-in after checkout refused", refused.message);
+      return false;
+    }
+    await wait(SIGN_IN_RETRY_MS * tries + Math.random() * SIGN_IN_RETRY_SPREAD_MS);
+  }
 }
 
 /**
