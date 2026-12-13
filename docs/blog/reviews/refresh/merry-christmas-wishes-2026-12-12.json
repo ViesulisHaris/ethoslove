@@ -1,0 +1,40 @@
+{
+  "slug": "merry-christmas-wishes",
+  "keyword": "merry christmas wishes",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the partner section now links /blog/valentines-day-wishes (\"Valentine's Day wishes follow the same one-detail rule\" / \"felicitaciones de San Valentín siguen la misma regla del detalle\") at about a quarter of the post. Every h2 now opens with a 40 to 60 word answer (two sections began with a list, the rest with 17 to 39 words; the merry/happy and phone sections split). From the panel: a new h2 \"Merry Christmas wishes for everyone at once\" with three group lines, two plain lines in the short list, FAQs \"What is the best message for Christmas?\" and \"How do you wish merry Christmas in simple words?\" (People also ask) in place of \"What do you wish someone on Christmas Day?\", and repeated phrases removed. Both languages; updated 2026-12-12.",
+  "sources": [],
+  "sources_note": "No new outside facts. The Grammarphobia, OED and royal-broadcast facts are unchanged from the post's own record; the editor confirmed the OED dates and 1932 broadcast through WebSearch on 12 Dec 2026 (grammarphobia.com itself can't be fetched from the cloud).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The two-line formula and sample line answer the search at once, and the who/where/how-long table, the hard-Christmas section and the sourced merry/happy answer beat the top lists; polish only (a plain simple-words line, the sibling opener repeating the tip box)." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "The new sibling opener repeated the tip box, and the When-to-send opener copied the list below it phrase for phrase, in both languages. Polish: ES 'esperáis' ambiguous, the partner opener asked for a looking-forward line no quote has, 'devuelva', 'one line of your own' twice, scheduling as an option ('can unlock')." },
+        { "reviewer": "search", "scores": { "better": 8, "search": 9 }, "overall": 8, "dealbreakers": [], "summary": "The People-also-ask 'best message for Christmas' and 'simple words' had no FAQ; the short list had no plain ready-to-send lines; nothing served one message to a whole group, though the title promises everyone and Search Console shows 'feliz navidad para todos'." }
+      ],
+      "applied": ["Both editor fixes in EN and ES, and all its polish", "New h2 'Merry Christmas wishes for everyone at once' / 'Frases de Navidad para todos a la vez' with a 40-60 word answer and three lines", "Two plain lines in the short list", "FAQ 'What is the best message for Christmas?' (rule first) and 'How do you wish merry Christmas in simple words?' replacing 'What do you wish someone on Christmas Day?', keeping six"],
+      "rejected": ["Reader polish: a combined Christmas and New Year line (the FAQ has the saying and the post links happy-new-year-wishes)"]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round-1 polish handled; the group section and plain lines answer the family-chat and hurried searcher the top lists serve, with more useful specifics." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "New lines repeated older ones: a fourth 'thinking of you', 'Wishing you a slow morning' twice, ES 'día tranquilo' near-copying the hard-Christmas line, and the Cards/Texts items repeating the new opener. Polish: the 'then in private' advice a third time, 'on holiday', 'que sea cálido'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "All six People-also-ask questions now answered; the one-detail rule, the who/where table and the grief, coworker, far-away and group cases beat the undifferentiated 100-plus lists." }
+      ],
+      "applied": ["All four editor fixes in EN and ES (lists and FAQ)", "All three polish items; the ES group opener trimmed to stay within 60 words"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The formula, the table and lines sorted by person, tone and timing make it the page to send a friend over any 100-line list." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every round-2 fix made in both languages; template, scheduling and link claims match the code, every opener is 40-60 words, and the Spanish reads as written in Spanish." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The only result that teaches the three-part formula and then gives lines sorted by relationship, tone and timing, including a hard Christmas and a group chat." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": ["'call us when the dishes are done' (table twice)", "'an easy, happy day' / «Que disfrutes mucho del día»", "ES coworkers item: 'último día laborable antes de las fiestas'", "'short and sweet' in the short-texts opener; PAA wording in the simple-words FAQ"]
+    }
+  ]
+}

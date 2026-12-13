@@ -66,6 +66,10 @@ export const post: BlogPost = {
             "**Test the pen.** Gel ink smudges on a glossy finish, so try it on the back of the envelope first.",
           ],
         },
+        {
+          type: "p",
+          text: "No card yet? These [birthday card ideas](/blog/birthday-card-ideas) take ten minutes to an evening with paper and glue, from a giant number to a pop-up cake.",
+        },
         { type: "h2", text: "Short things to write in your boyfriend's birthday card" },
         {
           type: "p",
@@ -288,6 +292,10 @@ export const post: BlogPost = {
             "**Escribe alrededor del texto impreso, no encima.** Si la tarjeta ya dice algo, empieza debajo y no lo repitas.",
             "**Prueba el boli.** La tinta de gel se emborrona en el papel brillante, así que pruébalo antes en el dorso del sobre.",
           ],
+        },
+        {
+          type: "p",
+          text: "¿Aún no tienes tarjeta? Estas [ideas para tarjetas de cumpleaños](/blog/birthday-card-ideas) se hacen con papel y pegamento en diez minutos o en una tarde, desde un número gigante hasta una tarta pop-up.",
         },
         { type: "h2", text: "Frases cortas para la tarjeta de cumpleaños de tu novio" },
         {

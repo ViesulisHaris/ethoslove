@@ -3,13 +3,13 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-proposal-ideas",
   published: "2026-11-10",
-  updated: "2026-11-25",
+  updated: "2026-12-11",
   occasion: "wedding",
   templates: ["scratch-card", "snow-globe", "the-letter"],
   content: {
     en: {
       title: "Christmas proposal ideas, at home, outdoors or with family",
-      description: "Christmas proposal ideas at home, outdoors or with family, how to keep the ring secret all December, what to say, and what to have ready for the hour after.",
+      description: "Christmas proposal ideas at home, outdoors or with family: where to hide the ring all December, what to say, and five things to have ready for the hour after.",
       keyword: "christmas proposal ideas",
       lead: "The best Christmas proposal ideas use what the season already gives you: the last ornament on the tree, the walk to see the lights, the quiet hour before anyone else is up. First decide whether your partner would want an audience or just you, then pick the moment. Below are ideas at home, outdoors and with family, plus how to keep it secret all December and what to say.",
       takeaways: [
@@ -19,7 +19,7 @@ export const post: BlogPost = {
         "Say three sentences: what they are to you, one moment that proved it, and the question.",
       ],
       body: [
-        { type: "h2", text: "Christmas Day, or close to it?" },
+        { type: "h2", text: "Proposing on Christmas: Eve, Day or the week after?" },
         {
           type: "p",
           text: "Christmas brings lights, time off and people you love in the same room. It also brings travel, tired relatives and a day already full of plans. Pick the moment that suits the person you're asking:",
@@ -38,17 +38,23 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "Will a Christmas engagement take over Christmas?",
-          text: "For some people that's the point: every 25th becomes your anniversary too. Others would rather keep the two apart. If you're not sure which your partner is, pick a day in the week after Christmas. You still get the lights and the time off, and the date belongs to you.",
+          text: "For some people that's the point: every 25th becomes your anniversary too. Others would rather keep the two apart. If you're not sure which your partner is, pick a day in the week after Christmas. You still get the lights and the time off, and the date belongs to you. If even the week after feels too close, our [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) give you the same planning seven weeks later.",
         },
         { type: "h2", text: "Christmas proposal ideas at home" },
+        {
+          type: "p",
+          text: "The easiest Christmas proposals at home hide the ring inside something you'd do anyway: decorating the tree, opening presents, breakfast on the 25th. Nobody suspects a stocking. Pick the ritual your partner loves most, decide where you'll be standing when they find the box, and keep the rest of the day ordinary.",
+        },
         {
           type: "list",
           items: [
             "**The last ornament.** Decorate the tree together and keep one ornament back. When everything else is hung, hand them the last one: a clear glass ornament with a note inside, or one with the date written on it. Kneel while they're still holding it.",
             "**The final present.** Leave one small box under the tree after the others are open, with a tag in your handwriting. Have them open it with you sitting next to them, not across the room.",
+            "**Christmas Eve, the one present you're allowed to open.** If your family opens one gift on the 24th, make sure it's yours, and that it's just the two of you in the room when they open it.",
             "**The stocking.** Put the ring box at the bottom of their stocking, under the usual chocolate and socks. When they reach it, be beside them, not still in the kitchen.",
             "**The last door of the advent calendar.** Make one with a small note in each door, a memory for every day of December. The 24th asks the question.",
             "**A film you love, paused.** Put on the Christmas film you watch every year and pause it at the scene you both quote. Turn to them with the box.",
+            "**A gift trail.** Hide five or six small notes around the house, each with a memory, the last one by the tree with the box. Set it up while they're out, and leave the first note where they make their morning coffee or tea.",
             "**Breakfast on the 25th.** Make what they love, set it out before they're up, and put the ring box next to their cup.",
           ],
         },
@@ -57,6 +63,10 @@ export const post: BlogPost = {
           text: "Wherever you hide it, be there when they find it. A ring in a stocking with you in the next room is a puzzle; with you beside them, it's a proposal.",
         },
         { type: "h2", text: "Christmas proposal ideas outdoors and away" },
+        {
+          type: "p",
+          text: "Outside, the season gives you the setting for free: lights, frost, or a quiet beach if Christmas falls in summer where you live. Choose a place that already means something to you both, go when it's least crowded, and check the weather the day before, because an icy path or rain can change the plan.",
+        },
         {
           type: "list",
           items: [
@@ -81,6 +91,10 @@ export const post: BlogPost = {
           ],
         },
         { type: "h2", text: "Keeping it secret all December" },
+        {
+          type: "p",
+          text: "December is the hardest month to keep a ring secret: presents get moved, the house fills with guests, and everyone asks what you're planning. Keep the ring, the receipt and the messages somewhere only you touch, and tell as few people as you can until the day itself.",
+        },
         {
           type: "list",
           items: [
@@ -112,6 +126,10 @@ export const post: BlogPost = {
           text: "If the words come easier in writing, put the long version in a letter and give it to them after the yes. For the structure, borrow from [how to write a love letter](/blog/how-to-write-a-love-letter). For the words themselves, with examples for other kinds of couple, see [what to say when you propose](/blog/what-to-say-when-you-propose).",
         },
         { type: "h2", text: "Have these ready" },
+        {
+          type: "p",
+          text: "The question takes ten seconds; the hour after it is what you'll both remember. Most of what goes wrong is small and avoidable, like a box opened the wrong way round or nobody to call, so sort out these five things the night before, while the house is still quiet:",
+        },
         {
           type: "list",
           items: [
@@ -160,11 +178,19 @@ export const post: BlogPost = {
           q: "What should I say when I propose at Christmas?",
           a: "Keep it to three short parts: what they are to you, one moment that proved it, and the question, with their name in it. For example: \"Every Christmas for four years, you've made my family feel like yours. I want every Christmas with you. Will you marry me?\"",
         },
+        {
+          q: "How common are Christmas proposals?",
+          a: "Common, and the busiest days fall right around it. In [Facebook's data on more than 2.5 million users](https://www.elitedaily.com/social-news/most-popular-day-engaged-facebook/1330028), Christmas Eve was the day the most engagements were announced, followed by Christmas Day and New Year's Day. In [The Knot's 2019 Jewelry & Engagement Study](https://www.theknotww.com/press-releases/theknot-jewelry-engagement-study-2019), of more than 21,000 engaged or recently married people, November to February was the most popular time of year to get engaged: 37% of couples did, in the stretch The Knot calls proposal season. So a Christmas date alone won't make yours stand out: what makes yours feel like yours is the place, the words and the memory you choose.",
+        },
+        {
+          q: "Are there days you shouldn't propose?",
+          a: "Avoid a day that already belongs to someone else: a friend's wedding, a sibling's birthday, a family member's big news, or the anniversary of a loss. Skip a day when your partner is exhausted, ill or stressed about work too. At Christmas that can mean the 25th itself, if they're cooking for twelve.",
+        },
       ],
     },
     es: {
       title: "Ideas para pedir matrimonio en Navidad, en casa o fuera",
-      description: "Ideas para pedir matrimonio en Navidad en casa, fuera o con la familia, cómo esconder el anillo en diciembre, qué decir y qué tener preparado después.",
+      description: "Ideas para pedir matrimonio en Navidad en casa, fuera o con la familia: dónde esconder el anillo todo diciembre, qué decir y cinco cosas que tener preparadas.",
       keyword: "ideas para pedir matrimonio en navidad",
       lead: "Las mejores ideas para pedir matrimonio en Navidad aprovechan lo que la época ya trae: el último adorno del árbol, el paseo para ver las luces, la hora tranquila antes de que se levante nadie. Primero decide si tu pareja querría público o solo a ti, y después elige el momento. Aquí tienes ideas en casa, fuera y con la familia, cómo guardar el secreto todo diciembre y qué decir.",
       takeaways: [
@@ -174,7 +200,7 @@ export const post: BlogPost = {
         "Di tres frases: qué es para ti, un momento que lo demuestra y la pregunta.",
       ],
       body: [
-        { type: "h2", text: "¿El día de Navidad, o cerca?" },
+        { type: "h2", text: "Pedir matrimonio en Navidad: ¿Nochebuena, el 25 o la semana después?" },
         {
           type: "p",
           text: "La Navidad trae luces, días libres y a la gente que quieres en la misma habitación. También trae viajes, familiares cansados y un día que ya está lleno de planes. Elige el momento que encaje con la persona a la que se lo vas a pedir:",
@@ -193,17 +219,23 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "¿Se comerá la pedida a la Navidad?",
-          text: "Para algunas personas esa es la gracia: cada 25 pasa a ser también vuestro aniversario. Otras prefieren no mezclarlo. Si no sabes cuál es tu caso, elige un día de la semana después de Navidad. Sigues teniendo las luces y los días libres, y la fecha es solo vuestra.",
+          text: "Para algunas personas esa es la gracia: cada 25 pasa a ser también vuestro aniversario. Otras prefieren no mezclarlo. Si no sabes cuál es tu caso, elige un día de la semana después de Navidad. Sigues teniendo las luces y los días libres, y la fecha es solo vuestra. Si prefieres separarla del todo de la Navidad, nuestras [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) te ayudan a planearla igual, siete semanas después.",
         },
         { type: "h2", text: "Ideas para pedir matrimonio en Navidad en casa" },
+        {
+          type: "p",
+          text: "Las pedidas más fáciles en casa esconden el anillo dentro de algo que haríais de todos modos: decorar el árbol, abrir los regalos, el desayuno del 25. Nadie sospecha de un calcetín de Navidad. Elige el ritual que más le gusta a tu pareja, decide dónde vas a estar cuando encuentre la caja y deja que el resto del día sea normal.",
+        },
         {
           type: "list",
           items: [
             "**El último adorno.** Decorad el árbol juntos y guárdate un adorno. Cuando esté todo colgado, dale el último: una bola transparente con una nota dentro, o una con la fecha escrita. Arrodíllate mientras aún lo tiene en la mano.",
             "**El último regalo.** Deja una cajita bajo el árbol cuando ya se hayan abierto los demás, con una etiqueta escrita a mano. Que la abra contigo al lado, no desde la otra punta del salón.",
+            "**Nochebuena, el único regalo que se puede abrir antes.** Si en tu familia se abre un regalo el día 24, que sea el tuyo, y que estéis los dos solos en la habitación cuando lo abra.",
             "**El calcetín de Navidad.** Pon la caja del anillo al fondo de su calcetín de Navidad, debajo del chocolate y los calcetines de siempre. Cuando llegue a ella, tienes que estar a su lado y no seguir en la cocina.",
             "**La última ventana del calendario de adviento.** Haz uno con una notita en cada ventana, un recuerdo por cada día de diciembre. La del 24 lleva la pregunta.",
             "**Una película que os encanta, en pausa.** Pon la película de Navidad que veis cada año y párala en la escena que siempre citáis. Gírate hacia tu pareja con la caja.",
+            "**Un rastro de notas.** Esconde cinco o seis notitas por la casa, cada una con un recuerdo, y la última junto al árbol con la caja. Prepáralo mientras está fuera y deja la primera nota en la cafetera.",
             "**El desayuno del 25.** Prepara lo que más le gusta, ponlo en la mesa antes de que se levante y deja la caja del anillo junto a su taza.",
           ],
         },
@@ -212,6 +244,10 @@ export const post: BlogPost = {
           text: "Lo escondas donde lo escondas, tienes que estar cuando lo encuentre. Un anillo en un calcetín contigo en la habitación de al lado es un acertijo; contigo al lado, es una pedida.",
         },
         { type: "h2", text: "Ideas para pedir matrimonio en Navidad fuera de casa" },
+        {
+          type: "p",
+          text: "Fuera, la época te regala el escenario: luces, escarcha o una playa tranquila si donde vives la Navidad cae en verano. Elige un sitio que ya signifique algo para los dos, id cuando haya menos gente y mira el tiempo el día antes, porque un camino helado o la lluvia pueden cambiar el plan.",
+        },
         {
           type: "list",
           items: [
@@ -236,6 +272,10 @@ export const post: BlogPost = {
           ],
         },
         { type: "h2", text: "Cómo guardar el secreto todo diciembre" },
+        {
+          type: "p",
+          text: "Diciembre es el mes más difícil para guardar un anillo en secreto: los regalos se mueven, la casa se llena de gente y todo el mundo pregunta qué planeas. Guarda el anillo, el tique y los mensajes donde solo tú metas la mano, y cuéntaselo a la menor gente posible hasta el día.",
+        },
         {
           type: "list",
           items: [
@@ -267,6 +307,10 @@ export const post: BlogPost = {
           text: "Si las palabras te salen mejor por escrito, pon la versión larga en una carta y dásela después del sí. Para la estructura, tira de [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter). Para las palabras en sí, con ejemplos para otros tipos de pareja, mira nuestras [frases para pedir matrimonio](/blog/what-to-say-when-you-propose).",
         },
         { type: "h2", text: "Ten esto preparado" },
+        {
+          type: "p",
+          text: "La pregunta dura diez segundos; la hora siguiente es lo que vais a recordar los dos. Casi todo lo que sale mal es pequeño y evitable, como una caja abierta al revés o no saber a quién llamar, así que repasa estas cinco cosas la noche antes, con la casa aún en silencio:",
+        },
         {
           type: "list",
           items: [
@@ -314,6 +358,14 @@ export const post: BlogPost = {
         {
           q: "¿Qué digo al pedir matrimonio en Navidad?",
           a: "Bastan tres partes cortas: qué es para ti, un momento que lo demuestra y la pregunta, con su nombre. Por ejemplo: «Cada Navidad, durante cuatro años, has hecho de mi familia la tuya. Quiero todas las Navidades contigo. ¿Quieres casarte conmigo?».",
+        },
+        {
+          q: "¿Es habitual pedir matrimonio en Navidad?",
+          a: "Sí, y los días con más pedidas caen justo alrededor. En [los datos de Facebook sobre más de 2,5 millones de usuarios](https://www.elitedaily.com/social-news/most-popular-day-engaged-facebook/1330028), Nochebuena fue el día en que más compromisos se anunciaron, seguida de Navidad y Año Nuevo. En el [estudio de joyería y compromisos de The Knot de 2019](https://www.theknotww.com/press-releases/theknot-jewelry-engagement-study-2019), con más de 21.000 personas comprometidas o recién casadas, de noviembre a febrero fue la época del año con más pedidas: el 37 % de las parejas se comprometió entonces, en lo que The Knot llama la temporada de pedidas. Así que la fecha sola no hace especial una pedida en Navidad: lo que la hace tuya es el sitio, las palabras y el recuerdo que elijas.",
+        },
+        {
+          q: "¿Hay días en los que no conviene pedir matrimonio?",
+          a: "Evita un día que ya sea de otra persona: la boda de una amiga, el cumpleaños de un hermano, una gran noticia de alguien de la familia o el aniversario de una pérdida. Evita también un día en que tu pareja esté agotada, enferma o agobiada por el trabajo. En Navidad, eso puede ser el propio 25, si le toca cocinar para doce.",
         },
       ],
     },

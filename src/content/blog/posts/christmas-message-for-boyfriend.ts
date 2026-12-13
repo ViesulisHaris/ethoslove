@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-message-for-boyfriend",
   published: "2026-11-11",
-  updated: "2026-11-25",
+  updated: "2026-12-12",
   occasion: "christmas",
   templates: ["snow-globe", "fireside", "the-letter"],
   content: {
     en: {
       title: "Christmas messages for your boyfriend, hour by hour",
-      description: "Christmas messages for your boyfriend for each part of the day: the card, Christmas Eve, the morning, his family's meal, a first Christmas or one apart.",
+      description: "Sweet, flirty and funny Christmas messages for your boyfriend for each moment: the card, Christmas Eve, the morning, his family's meal, or a Christmas apart.",
       keyword: "christmas message for boyfriend",
-      lead: "The right Christmas message for your boyfriend depends on when he'll read it. A card under the tree can be tender, a Christmas Eve text can be a little flirty, and a message in the middle of his family's meal should make him laugh into his plate. Below are messages for each moment of the day, from the 24th to the last text at night, plus where to hide one so he finds it without looking.",
+      lead: "The right Christmas message for your boyfriend depends on when he'll read it. If you need one to send now: \"Merry Christmas, love. This year was better because you were in it.\" A card under the tree can be tender, a Christmas Eve text can be a little flirty, and a message in the middle of his family's meal should make him laugh into his plate. Below are messages for each moment, from the 24th to the last text at night, and where to hide one.",
       takeaways: [
         "Match the message to the moment he'll read it, not just to the day.",
         "Two lines in his card beat a page. Save the page for a letter.",
@@ -21,12 +21,16 @@ export const post: BlogPost = {
       body: [
         { type: "h2", text: "Christmas messages for him, from the 24th to the last text" },
         {
+          type: "p",
+          text: "What to write to your boyfriend for Christmas: one small, true thing from your year together, in words that fit the moment he reads them. The same \"I love you\" lands differently in a card at breakfast and in a text sent while his uncle carves the turkey. Find the row for when he'll see it.",
+        },
+        {
           type: "table",
           head: ["When he reads it", "What it should do", "Example"],
           rows: [
             ["Christmas Eve, late", "Make tomorrow feel close", "\"Last night of waiting. I'm worse than a kid about this.\""],
             ["Christmas morning", "Be the first nice thing of the day", "\"Merry Christmas. You're the best present and I didn't even have to wrap you.\""],
-            ["In the card", "Say one true thing he can keep", "See the card messages below"],
+            ["In the card", "Say one true thing he can keep", "\"Of everything this year, you're the part I'd keep.\""],
             ["During his family's meal", "Give him a private laugh", "\"Rate the dessert out of ten. Explain your answer.\""],
             ["The last text at night", "Close the day softly", "\"Best Christmas yet. Mostly because of you. Night.\""],
           ],
@@ -34,7 +38,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short Christmas card messages for your boyfriend" },
         {
           type: "p",
-          text: "A card has room for two lines, three at most. Each of these hangs on one small thing he did this year, and the smaller it is, the better:",
+          text: "A card has room for two lines, three at most, built on one small thing he did this year. Pick the moment you'd tell a friend about first, and name it plainly: the smaller the detail, the more it sounds like you. Each of these comes from one:",
         },
         {
           type: "list",
@@ -48,12 +52,26 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one. Wishing his family and your friends too? Our [merry Christmas wishes](/blog/merry-christmas-wishes) have lines for everyone else on your list.",
+          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one. Wishing his family and your friends too? Our [merry Christmas wishes](/blog/merry-christmas-wishes) have lines for everyone else on your list. Seven weeks later, the same rule works for his Valentine's card: our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) go from a new boyfriend to a husband.",
         },
-        { type: "h2", text: "A Christmas Eve text for your boyfriend" },
+        { type: "h2", text: "Sweet and romantic Christmas wishes for your boyfriend" },
         {
           type: "p",
-          text: "Christmas Eve is the evening for something a little warmer and a little playful. Send it once the wrapping is done and the house has gone quiet:",
+          text: "The sweetest thing you can say to your boyfriend is something only you could say: what he does that nobody else notices, or what this Christmas would be without him. Romantic doesn't need big words; plain ones are the ones he'll believe. Four to borrow or rewrite:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Merry Christmas, my love. I'd pick an ordinary Tuesday in the kitchen with you over any celebration without you.\"",
+            "\"You're the only person I've ever wanted to spend the whole of Christmas with, dishes included.\"",
+            "\"Thank you for noticing when something's wrong before I say it, and for never making me explain. Merry Christmas.\"",
+            "\"From now on, I want every Christmas with you next to me.\"",
+          ],
+        },
+        { type: "h2", text: "A flirty Christmas Eve text for your boyfriend" },
+        {
+          type: "p",
+          text: "Christmas Eve is the evening for something a little warmer and a little flirty: the waiting is half the fun, so tease him about tomorrow. Send it late, once the wrapping is done and the house has gone quiet, or say it out loud if he's beside you:",
         },
         {
           type: "list",
@@ -67,7 +85,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A Christmas morning message when you wake up apart" },
         {
           type: "p",
-          text: "If you're each waking up at your own family's, be the first message on his phone. He'll read it before the noise starts:",
+          text: "If you're each waking up at your own family's, be the first message on his phone. Send it as soon as you wake, before the stockings and the kitchen claim you both, and keep it to what a half-awake person reads in one go: where you are, that you love him, when you'll talk.",
         },
         {
           type: "quote",
@@ -76,7 +94,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Funny texts for the middle of his family's Christmas" },
         {
           type: "p",
-          text: "By two in the afternoon he's full, he's been asked about his job three times, and someone has put on the film they watch every year. A message only he can see is a small rescue:",
+          text: "By two in the afternoon he's full, he's been asked about his job three times, and someone has put on the film they watch every year. A message only he can see is a small rescue. Keep it short enough to read under the table, and nothing he'd mind his mother reading over his shoulder:",
         },
         {
           type: "list",
@@ -90,7 +108,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Your first Christmas together" },
         {
           type: "p",
-          text: "The first one can be sweet without being heavy. Say what's new about this Christmas, and keep it light enough that he doesn't feel he has to match it:",
+          text: "The first one can be sweet without being heavy. A first Christmas is full of small firsts: the first tree together, the first time at his family's table, the first present you took a week to choose. Name one, and keep it light enough that he doesn't feel he has to match it:",
         },
         {
           type: "list",
@@ -103,7 +121,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas messages for a long distance boyfriend" },
         {
           type: "p",
-          text: "Apart for the season, the message has to do the work of being in the room. Tell him what you can see right now and give him a day to count down to:",
+          text: "Apart for the season, the message has to do the work of being in the room. Tell him what you can see right now and give him a day to count down to. A real date beats \"soon\", even one in late January, because he can cross the days off:",
         },
         {
           type: "quote",
@@ -116,7 +134,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Where to hide a Christmas message for him" },
         {
           type: "p",
-          text: "A message he finds by surprise feels like a present. A few places he'll reach for without thinking:",
+          text: "A message he finds by surprise feels like a present, and the best hiding place is one he'll open without thinking, so he finds it when he's stopped expecting anything. Write his name on the outside so it isn't mistaken for a receipt or thrown out with the wrapping. Four places that work:",
         },
         {
           type: "list",
@@ -130,7 +148,11 @@ export const post: BlogPost = {
         { type: "h2", text: "A Christmas message that opens on his phone" },
         {
           type: "p",
-          text: "The hidden message can also be a link: a [digital gift](/gifts) holds your words next to the year's photos and a song, and a [premium](/pricing) template's \"Schedule the reveal\" keeps it shut until 8:00 on the 25th in his time zone, or whatever hour he wakes; if he taps it early, he sees a countdown. Browse the [Christmas](/occasions/christmas) ideas, or the [digital gifts for your boyfriend](/gifts/for-boyfriend) for the rest of the year.",
+          text: "The hidden message can also be a link: a [digital gift](/gifts) holds your words next to the year's photos and a song, and a [premium](/pricing) template's \"Schedule the reveal\" keeps it shut until 8:00 on the 25th in his time zone, or whatever hour he wakes; if he taps it early, he sees a countdown.",
+        },
+        {
+          type: "p",
+          text: "Browse the [Christmas](/occasions/christmas) ideas, or the [digital gifts for your boyfriend](/gifts/for-boyfriend) for the rest of the year.",
         },
         {
           type: "template",
@@ -162,16 +184,24 @@ export const post: BlogPost = {
           a: "Describe where you are right now, mention the chair or the moment where he'd be, and give him the day you'll see each other. Across time zones, write it the night before and time it for when he wakes.",
         },
         {
-          q: "Where can I hide a Christmas note for my boyfriend?",
-          a: "Inside the box of his present under the tissue paper, at the bottom of his stocking, or in his wallet behind the card he uses most. Or send a link that opens on his phone on Christmas morning.",
+          q: "What is a short and sweet Christmas message for my boyfriend?",
+          a: "\"Merry Christmas. You're the best part of my year.\" Short works when it is true, so if you have room for one more line, add the moment from the year you'd pick first.",
+        },
+        {
+          q: "How do I wish my boyfriend a merry Christmas?",
+          a: "Say it first, the moment you see him or wake up, then add one true line: \"Merry Christmas, my love. Thank you for this year, and for the next one already.\" A card can carry it, but say it out loud too, before anyone else does.",
+        },
+        {
+          q: "What's a flirty Christmas text to send my boyfriend?",
+          a: "Tease him about the waiting, late on Christmas Eve: \"One more sleep. It would go faster if you were here.\" Keep the flirting for that hour, not the middle of his family's meal, when his phone may not be his alone.",
         },
       ],
     },
     es: {
       title: "Mensajes de Navidad para tu novio, hora a hora",
-      description: "Mensajes de Navidad para tu novio según el momento: la tarjeta, Nochebuena, la mañana, la comida con su familia, la primera Navidad juntos o una a distancia.",
+      description: "Mensajes y felicitaciones de Navidad para tu novio según el momento: la tarjeta, Nochebuena, la mañana, la comida familiar, la primera Navidad o a distancia.",
       keyword: "mensaje de navidad para mi novio",
-      lead: "El mensaje de Navidad para tu novio depende de cuándo lo vaya a leer. Una tarjeta bajo el árbol puede ser tierna, un mensaje en Nochebuena puede ser un poco coqueto y uno en mitad de la comida con su familia debería hacer que se aguante la risa en la mesa. Aquí tienes mensajes para cada momento, del 24 al último mensaje de la noche, y dónde esconder uno para que lo encuentre sin buscarlo.",
+      lead: "El mensaje de Navidad para tu novio depende de cuándo lo vaya a leer. Si necesitas uno ya: «Feliz Navidad, amor. Este año ha sido mejor porque estabas tú». Una tarjeta bajo el árbol puede ser tierna, un mensaje en Nochebuena puede ser un poco coqueto y uno en mitad de la comida con su familia debería hacer que se aguante la risa en la mesa. Aquí tienes mensajes para cada momento, del 24 al último mensaje de la noche, y dónde esconder uno.",
       takeaways: [
         "Ajusta el mensaje al momento en que lo va a leer, no solo al día.",
         "Dos frases en su tarjeta valen más que una página. La página, para una carta.",
@@ -181,12 +211,16 @@ export const post: BlogPost = {
       body: [
         { type: "h2", text: "Mensajes de Navidad para él, de Nochebuena al último mensaje" },
         {
+          type: "p",
+          text: "Qué escribirle a tu novio en Navidad: una cosa pequeña y verdadera de vuestro año, con las palabras que pida el momento en que lo lea. El mismo «te quiero» no suena igual en una tarjeta a la hora del desayuno que en un mensaje mientras su tío trincha el pavo. Busca la fila del momento en que lo verá.",
+        },
+        {
           type: "table",
           head: ["Cuándo lo lee", "Qué tiene que conseguir", "Ejemplo"],
           rows: [
             ["Nochebuena, ya de noche", "Que mañana parezca más cerca", "«Última noche de espera. Estoy peor que una niña»."],
             ["La mañana de Navidad", "Ser lo primero bonito del día", "«Feliz Navidad. Eres el mejor regalo y ni siquiera he tenido que envolverte»."],
-            ["En la tarjeta", "Decir una verdad que pueda guardar", "Mira los mensajes para la tarjeta más abajo"],
+            ["En la tarjeta", "Decir una verdad que pueda guardar", "«De todo este año, tú eres lo que me quedaría»."],
             ["Durante la comida con su familia", "Hacerle reír a escondidas", "«Puntúa el postre del uno al diez. Justifica la respuesta»."],
             ["El último mensaje de la noche", "Cerrar el día con calma", "«La mejor Navidad hasta ahora. Casi todo por ti. Buenas noches»."],
           ],
@@ -194,7 +228,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases cortas para la tarjeta de Navidad de tu novio" },
         {
           type: "p",
-          text: "En una tarjeta caben dos frases, tres como mucho. Cada una de estas gira en torno a algo pequeño que hizo él este año, y cuanto más pequeño, mejor:",
+          text: "En una tarjeta caben dos frases, tres como mucho, en torno a algo pequeño que hizo él este año. Elige el momento que le contarías primero a una amiga y cuéntalo tal cual: cuanto más pequeño el detalle, más se nota que es tuyo. Cada una de estas sale de uno:",
         },
         {
           type: "list",
@@ -208,12 +242,26 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla. ¿Felicitas también a su familia y a tus amigos? Nuestras [frases de Navidad](/blog/merry-christmas-wishes) tienen líneas para todos los demás.",
+          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla. ¿Felicitas también a su familia y a tus amigos? Nuestras [frases de Navidad](/blog/merry-christmas-wishes) tienen líneas para todos los demás. Siete semanas después, la misma regla sirve para su tarjeta de San Valentín: nuestros [mensajes de San Valentín para él](/blog/valentines-day-messages-for-him) van del novio reciente al marido.",
         },
-        { type: "h2", text: "Un mensaje de Nochebuena para tu novio" },
+        { type: "h2", text: "Felicitaciones de Navidad bonitas y románticas para tu novio" },
         {
           type: "p",
-          text: "Nochebuena es la noche para algo un poco más cálido y un poco juguetón. Mándalo cuando ya esté todo envuelto y la casa se haya quedado en silencio:",
+          text: "Lo más bonito que puedes decirle a tu novio es algo que solo podrías decir tú: lo que hace él sin que nadie más se dé cuenta, o cómo sería esta Navidad sin él. Lo romántico no necesita palabras grandes; las sencillas son las que se va a creer. Cuatro para usar tal cual o cambiar:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Feliz Navidad, amor. Prefiero un martes cualquiera en la cocina contigo a la mejor fiesta sin ti».",
+            "«Eres la única persona con la que he querido pasar la Navidad entera, fregar los platos incluido».",
+            "«Gracias por notar cuando algo me pasa aunque no lo diga, y por no pedirme nunca que te lo explique. Feliz Navidad».",
+            "«A partir de ahora, quiero todas las Navidades contigo al lado».",
+          ],
+        },
+        { type: "h2", text: "Un mensaje coqueto de Nochebuena para tu novio" },
+        {
+          type: "p",
+          text: "Nochebuena es la noche para algo un poco más cálido y un poco coqueto: la espera es la mitad de la gracia, así que tómale el pelo con lo de mañana. Mándalo tarde, cuando ya esté todo envuelto y la casa se haya quedado en silencio, o díselo en voz alta si lo tienes al lado:",
         },
         {
           type: "list",
@@ -227,7 +275,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Un mensaje para la mañana de Navidad si os despertáis separados" },
         {
           type: "p",
-          text: "Si cada uno se despierta en casa de su familia, sé el primer mensaje en su móvil. Lo leerá antes de que empiece el jaleo:",
+          text: "Si cada uno se despierta en casa de su familia, sé el primer mensaje en su móvil. Mándalo nada más despertarte, antes de que los regalos y la cocina os acaparen a los dos, y que se lea de una vez aunque esté medio dormido: dónde estás, que le quieres y cuándo vais a hablar.",
         },
         {
           type: "quote",
@@ -236,7 +284,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Mensajes graciosos para mandarle en mitad de la comida con su familia" },
         {
           type: "p",
-          text: "A las cinco de la tarde está lleno, le han preguntado tres veces por el trabajo y alguien ha puesto la misma película de siempre. Un mensaje que solo vea él es un pequeño rescate:",
+          text: "A las cinco de la tarde está lleno, le han preguntado tres veces por el trabajo y alguien ha puesto la misma película de siempre. Un mensaje que solo vea él es un pequeño rescate. Que sea lo bastante corto para leerlo debajo de la mesa, y nada que no quiera que su madre lea por encima del hombro:",
         },
         {
           type: "list",
@@ -250,7 +298,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Vuestra primera Navidad juntos" },
         {
           type: "p",
-          text: "La primera puede ser bonita sin ser intensa. Di qué tiene de nuevo esta Navidad, y que sea lo bastante ligero como para que no sienta que tiene que estar a la altura:",
+          text: "La primera puede ser bonita sin ser intensa. Una primera Navidad está llena de pequeñas primeras veces: el primer árbol juntos, la primera vez en la mesa de su familia, el primer regalo que has tardado una semana en elegir. Nombra una, con un tono lo bastante ligero como para que no sienta que tiene que estar a la altura:",
         },
         {
           type: "list",
@@ -263,7 +311,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Mensajes de Navidad para un novio a distancia" },
         {
           type: "p",
-          text: "Si pasáis las fiestas separados, el mensaje tiene que hacer las veces de estar ahí. Cuéntale lo que ves ahora mismo y dale un día para la cuenta atrás:",
+          text: "Si pasáis las fiestas separados, el mensaje tiene que hacer las veces de estar ahí. Cuéntale lo que ves ahora mismo y dale un día para la cuenta atrás. Una fecha de verdad vale más que «pronto», aunque sea a finales de enero, porque puede ir tachando los días:",
         },
         {
           type: "quote",
@@ -276,7 +324,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Dónde esconder un mensaje de Navidad para él" },
         {
           type: "p",
-          text: "Un mensaje que encuentra por sorpresa es casi un regalo. Algunos sitios donde va a meter la mano sin pensar:",
+          text: "Un mensaje que encuentra por sorpresa es casi un regalo, y el mejor escondite es uno donde va a meter la mano sin pensar, para que lo encuentre cuando ya no espere nada. Escribe su nombre por fuera para que no lo confunda con un tique ni acabe en la basura con el papel de regalo. Cuatro sitios:",
         },
         {
           type: "list",
@@ -290,7 +338,11 @@ export const post: BlogPost = {
         { type: "h2", text: "Un mensaje de Navidad que se abre en su móvil" },
         {
           type: "p",
-          text: "El mensaje escondido también puede ser un enlace: un [regalo digital](/gifts) guarda tus palabras junto a las fotos del año y una canción, y «Programar la apertura», en una plantilla [premium](/pricing), lo mantiene cerrado hasta las 8:00 del 25 en su zona horaria, o la hora a la que se despierte; si lo abre antes, verá una cuenta atrás. Echa un vistazo a las ideas de [Navidad](/occasions/christmas), o a los [regalos digitales para tu novio](/gifts/for-boyfriend) para el resto del año.",
+          text: "El mensaje escondido también puede ser un enlace: un [regalo digital](/gifts) guarda tus palabras junto a las fotos del año y una canción, y «Programar la apertura», en una plantilla [premium](/pricing), lo mantiene cerrado hasta las 8:00 del 25 en su zona horaria, o la hora a la que se despierte; si lo abre antes, verá una cuenta atrás.",
+        },
+        {
+          type: "p",
+          text: "Echa un vistazo a las ideas de [Navidad](/occasions/christmas), o a los [regalos digitales para tu novio](/gifts/for-boyfriend) para el resto del año.",
         },
         {
           type: "template",
@@ -322,8 +374,16 @@ export const post: BlogPost = {
           a: "Cuéntale dónde estás ahora mismo, menciona la silla o el momento en el que estaría él y dale el día en que os vais a ver. Si hay diferencia horaria, escríbelo la noche antes y que le llegue cuando se despierte.",
         },
         {
-          q: "¿Dónde puedo esconder una nota de Navidad para mi novio?",
-          a: "Dentro de la caja de su regalo, debajo del papel de seda; al fondo de su calcetín de Navidad; o en su cartera, detrás de la tarjeta que más usa. O mándale un enlace que se abra en su móvil la mañana de Navidad.",
+          q: "¿Qué mensaje de Navidad corto y bonito le mando a mi novio?",
+          a: "«Feliz Navidad. Eres lo mejor de mi año». Lo corto funciona cuando es verdad, así que si te cabe una frase más, añade el momento del año que elegirías primero.",
+        },
+        {
+          q: "¿Cómo le deseo feliz Navidad a mi novio?",
+          a: "Díselo lo primero, en cuanto le veas o te despiertes, y añade una frase verdadera: «Feliz Navidad, amor. Gracias por este año, y ya de paso por el siguiente». Puede ir en la tarjeta, pero díselo también en voz alta, antes que nadie.",
+        },
+        {
+          q: "¿Qué mensaje coqueto de Navidad le mando a mi novio?",
+          a: "Tómale el pelo con la espera, ya tarde en Nochebuena: «Queda una noche. Se me pasaría más rápido si estuvieras aquí». Guarda el coqueteo para esa hora, no para la comida con su familia, cuando el móvil igual no es solo suyo.",
         },
       ],
     },

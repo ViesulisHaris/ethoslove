@@ -1,0 +1,147 @@
+{
+  "slug": "happy-birthday-sister",
+  "keyword": "happy birthday sister",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to stop promising a real detail in every short line (some have none) and to cover the breakfast-time send the takeaways promise, not only midnight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Balloons card overstated (some balloons hold only confetti, per Template.tsx); 'lifts' reads as elevators in the US; the table section's opener echoed its heading; one Spanish caption broke the twelve-word rule. Polish on a few Spanish calques and a repeated punchline."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Twin, soul sister, mother and sister-in-law h3s sat under the 'from a brother' h2; too few sweet lines against the top results; 'sweetest message' and 'mother sister' PAA questions needed clearer answers."
+        }
+      ],
+      "applied": [
+        "Short-message intro now says 'with one real detail in it where you can fit one' (EN and ES)",
+        "Added a 'Breakfast, her time' bullet before the midnight one (EN and ES)",
+        "Balloons card: 'She pops them one by one, your photos fall out as polaroids' (EN and ES)",
+        "'the lifts' -> 'the driving'",
+        "Table section opener no longer repeats the heading (EN and ES)",
+        "Spanish caption shortened to 12 words with 'flequillo', and the matching later line",
+        "New h2 'Birthday wishes for a twin, soul sister or sister-in-law' with a 40-60 word answer paragraph above the four h3s (EN and ES)",
+        "Three plain sweet lines added to the heart-touching section (EN and ES)",
+        "FAQ 1 now asks and answers the best and sweetest message; the mother h3 now reads 'How to wish a sister who's also a mother'",
+        "Polish taken: 'always' -> 'usually', 'first rental', 'Nearly.', Spanish 'Estas sirven', 'buena excusa para dejar la puerta abierta', 'sincero', 'Más abajo', funny heading 'alguien de la familia'",
+        "Trimmed the short-messages opener to stay under 60 words"
+      ],
+      "rejected": [
+        "Search: two new FAQ items (sweetest; sister who is a mother). The playbook caps the FAQ at five; sweetest was merged into FAQ 1 and the mother question is answered by its own h3, now phrased as the question.",
+        "Reader polish 'try any template free before you pay': the post already says each template has a free live demo; paying is not needed to try a demo, but 'try free before you pay' could read as a free trial of the gift itself.",
+        "Search polish: link to happy-birthday-quotes and a sister-in-law table row: extra text, not needed."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes are in. It beats the top results because the lead gives a usable formula and a real line at once, then sorts the lines by which sister she is, with a lookup table and a send plan for a sister far away."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes verified against the code and sources. One fix: a new sweet line put two 'Happy birthday to the one/only' openers back to back (two 'Feliz cumpleaños a la única' in Spanish). Polish on the Spanish 'most myself with' line and an 'I love you' echo."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People Also Ask question is now answered in the FAQ or a heading. Against long undifferentiated lists of 100 to 300 lines, it gives a three-step formula, a table by type of sister, timing for a sister far away and two sourced facts."
+        }
+      ],
+      "applied": [
+        "EN: 'I never have to explain anything to you. Happy birthday, and thank you for that.'; ES: 'Contigo nunca tengo que explicar nada. Feliz cumpleaños, y gracias por eso.'",
+        "Polish taken to head off a voice/Spanish fix: ES 'Con nadie soy tan yo como contigo. Feliz cumpleaños, hermana.'; EN dropped the repeated 'I love you' from 'You're the person I'm most myself with'"
+      ],
+      "rejected": [
+        "Editor polish: add 'Esa es toda la fórmula.' to the Spanish. It was cut in round 1 to keep the section's answer paragraph within 60 words; the Spanish paragraph says the same thing without it.",
+        "Search polish: a blessing line in the short list; not needed, and it adds unreviewed text."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the top results because the lead gives a real line and a three-step method at once, then sorts the lines by which sister she is and ends with one honest, optional gift mention."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code and both sources, and it beats the long lists that rank today with a formula, lines sorted by sister, a lookup table and a send plan, in Spanish that reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against the 100 to 300 line lists on page one, it gives a formula, wishes sorted by which sister she is, a table, timing for a sister far away and two sourced facts, and answers every People Also Ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept out of the post, per the rubric: ES 'una pequeña disculpa ayuda mucho', ES 'Si quieres más frases para la amiga que es familia', and a blessing line in the short list."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "birthday-wishes-for-a-friend",
+  "keyword": "birthday wishes for a friend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One fix: the far-away table cell 'That distance hasn't moved them in your day' didn't read clearly. Polish: a milestone-birthday row in the table."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Breakfast-time send doesn't make yours the first message read; the far-away table cell didn't parse; all three template notes ended 'For the friend who...' and the Pop-up Card one repeated the sister post; Spanish 'busco los vuelos' should be 'saco los billetes'. Polish on 'tie had weakened' (sources say weak ties), clumsy Spanish verbs, 'un océano', a calque, a repeated 'para ti', 'amiga lejos' and the Spanish back-link wording."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every PAA question across the three variants is answered, and the three-part method, two cited studies, old-friend and far-away sections and the friend table give more than the list-only pages that rank."
+        }
+      ],
+      "applied": [
+        "Breakfast send now 'so it lands while they're awake to read it rather than in the middle of their night' (EN and ES)",
+        "Far-away table cell: 'That they still have a place in your day, wherever they live'",
+        "Pop-up Card note ends 'If your friend keeps every card in a shoebox, this is the one.' (EN and ES)",
+        "Spanish 'yo saco los billetes'",
+        "Polish taken: 'or the two weren't close' (EN and ES, matches the sources), 'quienes mandaban un mensaje breve, una nota o un pequeño detalle', 'con varias horas de diferencia', 'Corto no quiere decir de compromiso', single 'para ti', 'amiga que vive lejos' in the description, back-link in birthday-letter-to-best-friend now 'en [feliz cumpleaños, amiga](...) tienes frases cortas...'",
+        "Three Spanish answer-first paragraphs trimmed to about 60 words"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The round-1 table fix reads clearly; the three-part recipe, the old-friend and far-away sections with sendable lines, and the friend table make it a page you could act on tonight, with the product kept to the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes all made correctly. New: the back-link sentence in birthday-letter-to-best-friend used a three-adjective list and didn't parse (EN and ES); Spanish 'Lo que dices importa menos' should be about wording, not content. Polish: 'despierta' twice in one Spanish sentence, 'holiday' reads as Christmas to US readers."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every PAA question has a matching section and FAQ, and the detail-first method, the friend table, the sourced studies and the old-friend and far-away sections cover what the 120-150-wish lists that rank don't."
+        }
+      ],
+      "applied": [
+        "Back-link in birthday-letter-to-best-friend: 'there are lines to start from in our [birthday wishes for a friend](...)' and 'tienes frases para empezar en [feliz cumpleaños, amiga](...)'",
+        "ES 'Las palabras exactas importan menos de lo que crees.'",
+        "Polish taken: ES 'si sabes que no se habrá acostado'; EN 'the trip that went wrong'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing regressed; the formula, the old-friend and far-away tactics and the friend table with a line for each type give a reader something to send tonight, with the product kept honest and late."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes all made correctly. One voice fix: 'short, warm and free of guilt' is a three-in-a-row shape (EN and ES). Polish: vary section openers in future posts; Pop-up Card also has a tap-to-light step and a swipe fallback."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It teaches the shape of a good wish, with a sourced reason to send it and a table to match the wish to the friend, where the ranking pages only offer 100-200 line lists, and it answers every PAA question."
+        }
+      ],
+      "applied": [
+        "EN 'keep it short and leave the guilt out'; ES 'escribe algo corto y sin culpas'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A rule and a sendable line in the lead, a section for every way people search this, plain specific lines to borrow and a friend table, with the product late and honest: better than the 100-plus-line lists that rank."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product and study claim checks out against the code and the cited pages, the voice stays specific with no filler or machine-written shape, and the Spanish is the same post in natural Spain Spanish written for 'amiga'. Polish (not applied): hedge the Spanish takeaway with 'seguramente', say 'one premium template' for {price:single}, a descriptive Spanish back-link anchor, match the unique-way paragraph to its list."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every PAA question from three variants, and the friend table, the breakfast-their-time advice, the two sourced studies and the believer and non-believer prayer lines are things the AOL, Adobe, CapCut and YourTango lists don't give. Polish: one or two more funny lines."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

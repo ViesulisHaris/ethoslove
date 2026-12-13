@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "long-distance-valentines-day-ideas",
   published: "2026-12-07",
+  updated: "2026-12-10",
   occasion: "valentines",
   templates: ["xoxo", "bouquet", "halfway"],
   content: {
@@ -40,6 +41,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "When you live in different time zones, Valentine's Day starts at two different moments, so decide whose midnight counts. Their midnight is the usual answer: whatever you send lands as the date begins for them. With a gap of several hours, send something small at each midnight, and the day lasts longer for both of you.",
+        },
+        {
+          type: "p",
+          text: "The message at their midnight doesn't have to be a text. A [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines) carries your photos and your letter to any country, because it's a link rather than a parcel, and [how to send a virtual valentine](/blog/how-to-send-a-virtual-valentine) goes through it step by step. Setting one to open at their midnight is further down.",
         },
         {
           type: "p",
@@ -151,7 +156,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "These three fit a Valentine's Day apart, and the [Valentine's Day](/occasions/valentines) page has the rest.",
+          text: "These three fit a Valentine's Day apart.",
         },
         {
           type: "template",
@@ -230,6 +235,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "Si vivís en zonas horarias distintas, San Valentín empieza en dos momentos diferentes, así que decidid qué medianoche cuenta. Lo habitual es la suya: lo que envíes llega justo cuando empieza su día. Con varias horas de diferencia, manda algo pequeño a cada medianoche y el día os durará más a los dos.",
+        },
+        {
+          type: "p",
+          text: "El mensaje de su medianoche no tiene por qué ser un texto. Una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [regalo de San Valentín digital](/occasions/valentines) lleva tus fotos y tu carta a cualquier país, porque es un enlace y no un paquete, y [cómo enviar un San Valentín virtual](/blog/how-to-send-a-virtual-valentine) lo explica paso a paso. Cómo programarlo para que se abra a su medianoche está más abajo.",
         },
         {
           type: "p",
@@ -341,7 +350,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Estos tres encajan con un San Valentín a distancia, y la página de [San Valentín](/occasions/valentines) tiene el resto.",
+          text: "Estos tres encajan con un San Valentín a distancia.",
         },
         {
           type: "template",

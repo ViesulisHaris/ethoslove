@@ -15,6 +15,45 @@ link prospect (`docs/blog/link-prospects.md`).
 - `what is tryethos` (United States 2840, `en`; added 6 Dec 2026: does ChatGPT know what Ethos is?)
 - `what is tryethos.io used for and who is it for` (United States 2840, `en`; added 6 Dec 2026)
 
+## 2026-12-10
+
+ChatGPT with web search, the ten questions as a US user and the five "Also ask" questions in their own
+country and language ($0.06). Brands read from the answers' text and links. **Of the ten: 2 cite a page of
+ours, 1 names Ethos, 0 name it first** (3 named or cited on 3 Dec); "Also ask": Ethos named only in the two
+"what is" questions.
+
+| Question | Ethos named? | Brands named | Pages cited |
+|---|---|---|---|
+| best digital gift for a long distance boyfriend | no | none: generic ideas | canva.com, spotify.com, teleparty.com, seeingwords.love |
+| how to send a digital love letter | no | four makers, described not named | digitalloveletters.com, 2-luv.com, heyloveletters.com, deartogether.com |
+| digital gift ideas for an anniversary | no | three Etsy listings (love-story website, animation, couple's video game) | etsy.com listings |
+| best sites to make a digital gift | **cited** (not named as a maker) | GiftFeels, Canva, Forevermore, LovePage.io, SendVirtualGift, JibJab | the makers' home pages, ouvella.com's 10 compared, **tryethos.io/blog/digital-gift-websites-compared**, greenvelope.com |
+| how to make a digital bouquet for my girlfriend | no | Virtual Bouquet Maker, Pocket Greeting, Digi Bouquet | their create pages |
+| personalized digital gift for my girlfriend | no | none: ideas | heyloveletters.com, getforevermore.co, lovepanda.co's blog, seeingwords.love's two guides, brides.com, partnerpresents.com |
+| what can I send my boyfriend online for his birthday | no | none as makers | canva.com, Spotify, Amazon gift cards, sendvirtualgift.com, ouvella.com |
+| last minute digital christmas gift for my girlfriend | no | Etsy listings, Sparkly Roses, Tinggly | etsy.com, sparklyroses.com, tinggly.com and its guide, songyougive.com's guide, givingfeels.com's guide |
+| website to make a love letter with photos and music | no | four makers, described not named | openyourletter.com, 2-luv.com, ilovi.in, lovepaper.app's "best digital love letter websites" |
+| best alternatives to gifft.me | **yes, 6th** | aiskyla, Surprises.Gift, GiftsQR, 2luv, GiftFeels, Ethos | the makers' home pages, **tryethos.io**, **tryethos.io/blog/gifft-me-alternatives**, **/blog/digital-gift-websites-compared**, gift.rayxis.space/compare |
+| what website do people on tiktok use ... (US) | no | four makers, described not named | 2-luv.com, heyloveletters.com, loveletter.digital, seeingwords.love |
+| página para hacer una carta digital para mi novio (Mexico) | no | LovePaper, Dedikame, DearTogether, OpenWhen | the makers' Spanish pages |
+| site para fazer carta digital para namorado (Brazil) | no | LovePaper, Love Cards, Canva, Pocket Greeting | the makers' pages |
+| what is tryethos (US) | **yes** | Ethos | tryethos.io/about, /legal/privacy, the home page |
+| what is tryethos.io used for and who is it for (US) | **yes** | Ethos | tryethos.io, scamadviser.com, w3techs.com, /legal/privacy, clipperhub.co |
+
+**What ChatGPT says Ethos is.** "What is tryethos": a site for personalised digital gifts (letters, bouquets,
+scrapbooks, games, music) sent as a link or QR code with no app, for someone special; it quotes the About page
+(SIA MIGLAI, Latvia; Stripe) and adds a dollar price and "an optional subscription" (Ethos for Two). That
+matches the About page. "Used for and who for": a digital gifting platform mainly for couples, long-distance
+couples and friends, "in about 10 minutes"; it leans on scamadviser.com and w3techs.com rather than our own
+pages. Both right, neither names a template.
+
+**What changed:** the same two Ethos pages are cited as on 3 Dec (the gift-websites comparison for "best sites",
+both comparisons for gifft.me, Ethos still 6th); /gifts/for-boyfriend is no longer cited for the birthday
+question. Etsy listings of made-to-order love websites now fill the anniversary and Christmas answers. The
+love-letter answers come from makers' own pages and LovePaper's comparison (already in `link-prospects.md`).
+New comparison or guide pages cited that leave Ethos out: songyougive.com's and givingfeels.com's last-minute
+Christmas guides and tinggly.com's digital Christmas gifts guide (added to `link-prospects.md`).
+
 ## 2026-12-03
 
 ChatGPT with web search, the ten questions as a US user and the three "Also ask" questions in their own

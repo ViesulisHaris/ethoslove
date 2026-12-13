@@ -1,0 +1,95 @@
+{
+  "slug": "happy-birthday-brother",
+  "keyword": "happy birthday brother",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Most top results are a bare list of generic wishes; this page tells you what to write and why, covers the awkward cases (falling-out, far away, hates fuss, brother-in-law) with lines to send tonight, and gives a tone table by type of brother."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All product and source claims verified. Asked to re-aim the cross-links between the brother and sister posts (each pointed the reader at lines written for the other direction) and to make one Spanish line about a bossy sibling gender-neutral; polish on other masculine-only Spanish lines, 'chinchar', 'recreada', and saying Siblings Day is a US day in the English too."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "People-also-ask questions 'how do you say happy birthday to a brother', 'what are 10 lines for a happy birthday' and 'how to wish a cute little boy' were not answered; asked for three more FAQ items in both languages."
+        }
+      ],
+      "applied": [
+        "Cross-link sentences in both posts, both languages, now point to wishes the reader can use (older, younger or twin sister; older or younger brother).",
+        "Spanish: bossy-sibling line, takeaway, younger-brother paragraph and table made gender-neutral; lead quote 'Qué orgullo de hermano. Y no te pongas moñas'; 'le chincha'; 'foto antigua recreada'; 'Hermano que acaba de ser padre'; two funny lines usable by a sister.",
+        "English and Spanish: National Siblings Day described as the US day and 'a second chance later' instead of 'in spring'.",
+        "PAA 'how to wish a cute little boy': a paragraph with a line for a brother who is still a little boy, under the younger-brother section.",
+        "PAA 'what are 10 lines': a paragraph in the short-messages section on mixing ten lines from the lists.",
+        "PAA 'how do you say happy birthday to a brother': the 'simple message' FAQ now asks 'How do you say happy birthday to a brother simply?', answering both questions."
+      ],
+      "rejected": [
+        "Adding three FAQ items (eight in all): PLAYBOOK.md step 3 allows three to five questions. The three questions are answered instead in the body and by rewording one FAQ, as listed above."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Most top results are bare lists of generic wishes; this one shows what to write and why, covers the awkward cases (hates a fuss, far away, falling-out, brother-in-law) with lines to send tonight, and gives a tone table by type of brother."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made as worded; every product and source claim verified against the code and the cited pages; the Spanish reads as Spain Spanish throughout. Polish only (kept out of the post, per RUBRIC step 4): 'two thank-yous' could read 'two lines', a doubled 'mucho', 'Qué orgullo me das' in one FAQ answer, 'mediados de los veinte', 'presentación de fotos'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question is now answered on the page; it gives the searcher everything the top lists give in every category, plus answer-first passages, a which-brother table and tactics for a brother who hates a fuss, is far away or has fallen out with you, which the pages ranking now don't."
+        }
+      ],
+      "applied": [
+        "Nothing: the version reviewed in round 2 is the one published."
+      ],
+      "rejected": []
+    }
+  ]
+}

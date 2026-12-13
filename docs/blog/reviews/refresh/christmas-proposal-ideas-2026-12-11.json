@@ -1,0 +1,62 @@
+{
+  "slug": "christmas-proposal-ideas",
+  "keyword": "christmas proposal ideas",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the early tip on whether an engagement takes over Christmas now links /blog/valentines-proposal-ideas (\"ideas para pedir matrimonio en San Valentín\") as the date kept apart, at about a tenth of the post; 40 to 60 word openings under the four h2s that began with a list; two FAQs for People also ask (\"How common are Christmas proposals?\", sourced; \"Are there days you shouldn't propose?\"). From the panel: the first h2 renamed \"Proposing on Christmas: Eve, Day or the week after?\", a Christmas Eve present and a gift trail in the at-home list, a shorter description. Both languages; updated 2026-12-11.",
+  "sources": [
+    { "url": "https://www.theknotww.com/press-releases/theknot-jewelry-engagement-study-2019", "checked": "2026-12-11" },
+    { "url": "https://www.elitedaily.com/social-news/most-popular-day-engaged-facebook/1330028", "checked": "2026-12-11" }
+  ],
+  "sources_note": "Both read on 11 Dec 2026 through DataForSEO's page reader (on_page/content_parsing), since the cloud can't fetch these hosts directly.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 9 }, "overall": 9, "dealbreakers": [], "summary": "The 'How common are Christmas proposals?' FAQ answered 'Very.' with a November-to-February figure, swapping the question; say plainly that the numbers cover the season and that a winter proposal is nothing unusual." },
+        { "reviewer": "editor", "scores": { "accuracy": 8, "voice": 9, "spanish": 9 }, "overall": 8, "dealbreakers": [], "summary": "The FAQ overstated The Knot's release ('Very', 'the wedding industry calls', '21,000 people' instead of engaged or recently married respondents, The Knot's own 'Proposal Season'); 'bags get searched for tape' / 'rebusca celo en tu bolso' contradicted the FAQ's advice to hide the ring in your own bag. Polish: drop a repeated 'rather keep apart', 'el mismo plan', 'rest of the day', 'sort out'." },
+        { "reviewer": "search", "scores": { "better": 8, "search": 8 }, "overall": 8, "dealbreakers": [], "summary": "Give the 'how common' FAQ a Christmas-specific answer (Facebook's data: Christmas Eve, then Christmas Day); rename the first h2 with 'proposing on Christmas' and Eve/Day wording; add a Christmas Eve idea and the gift trail the 'at home' AI overview cites. Polish: a description under the cut, a 'too cliché' FAQ." }
+      ],
+      "applied": [
+        "FAQ rewritten in both languages: Facebook's data (Christmas Eve the day most engagements were announced, then Christmas Day and New Year's Day), then The Knot's 2019 study (more than 21,000 engaged or recently married respondents; November to February the most popular time, 37%, which The Knot calls proposal season); no 'Very'",
+        "The secrecy opening no longer says bags get searched",
+        "h2 'Proposing on Christmas: Eve, Day or the week after?' / 'Pedir matrimonio en Navidad: ¿Nochebuena, el 25 o la semana después?'",
+        "At-home list: a Christmas Eve present item and a gift trail, both languages",
+        "Polish: 'If even the week after feels too close', 'te ayudan a planearla igual', 'rest of the day', 'sort out these five things', a 158-character description"
+      ],
+      "rejected": [
+        "A 'too cliché?' FAQ (polish): the post is at the test's six-FAQ cap, and the takeover tip already meets the doubt"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The FAQ now answers the Christmas question first with sourced data; the timing table, rituals-based ideas, secrecy plan and three sample lines are what a searcher acts on tonight. Polish: the Eve item repeated the final present's wording." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round-1 fixes made, but 'someone goes through every drawer' / 'revuelve toda la casa' still clashed with the FAQ's 'a sock drawer that's yours'; the Eve item repeated 'a small box with a tag in your handwriting'; the Spanish description should match the English. Polish: kettle is a UK habit; 'won't surprise anyone' reads against the secrecy advice." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "All four round-1 fixes made; the only page with a pick-your-moment table, the at-home AI overview's items, a secrecy plan and lines to borrow, answering every People also ask question." }
+      ],
+      "applied": [
+        "'the house fills with guests' / 'la casa se llena de gente'",
+        "Christmas Eve item reworded without the repeated box-and-tag phrase, both languages",
+        "Spanish description with the colon, matching the English",
+        "Polish: the first note 'where they make their morning coffee or tea'; 'So a Christmas date alone won't make yours stand out' / 'Así que la fecha sola no hace especial una pedida en Navidad'"
+      ],
+      "rejected": [
+        "'ready on the day' in place of 'for the hour after' (polish): kept, the description is at 158 of 160 characters and the section is named for the hour after"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every line can be acted on tonight: the timing table, 'be there when they find it', the ring-box mirror check and three plain lines, with the product only where it helps." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All round-2 fixes made in both languages; every template, link and statistic checks out against the code and the two sources. Polish only: 'cuanta menos gente mejor', and the 37% may come from a separate Knot survey than the 21,000-respondent study." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Still the one page with a pick-your-moment table, the at-home AI overview's ideas plus more, a secrecy plan and three lines to borrow, answering all six People also ask questions." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ],
+  "polish_not_applied": [
+    "Spanish 'cuéntaselo a cuanta menos gente mejor' (editor, round 3)",
+    "The Knot's 37% carries an asterisk in the release and may come from another Knot survey; a future pass could say 'The Knot says' without tying it to the 21,000 respondents (editor, round 3)",
+    "Spanish gift trail 'junto a donde se prepara el café o el té' to match the English (search, round 3)"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "happy-birthday-in-french",
+  "keyword": "happy birthday in french",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to number the song table's lines (a Line/Verso column) so the repeats read as the song and the name clearly goes in line 3. Polish: make the pronunciation payoff the liaison, drop the lowercase bullet, re-check the Gens du pays anecdote."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix 'In writing, both France and Quebec use all three' (France doesn't use bonne fête for birthdays) in both languages, and to drop the Spanish FAQ's 'la o queda algo nasal' (the liaison denasalizes it; also absent in the English). Polish: Lawless French is a French-learning site not a dictionary, tidy '(u os)', clarify the rioplatense y/ll, mention the Pop-up Card's editable banner."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to number the song table so repeated rows read as a song, and to add a short hedged paragraph on wishing on the day (the AI overview's early-wish point) and how French birthdays are celebrated (a People also ask question). Polish: a short-message FAQ, the song variant in a heading."
+        }
+      ],
+      "applied": [
+        "Song tables numbered with a Line/Verso column (reader, search)",
+        "Added a paragraph on how the day looks and on wishing on the day rather than early, hedged, in both languages (search)",
+        "'In writing, both France and Quebec use all three' replaced: joyeux anniversaire is understood in Quebec and common on cards (editor, both languages)",
+        "Spanish FAQ: dropped 'la o queda algo nasal' (editor)",
+        "Polish taken: Lawless French called a French-learning site; '(u os)' tidied; rioplatense y/ll clarified; pronunciation payoff now the liaison; Pop-up Card pennants can say joyeux anniversaire (20-character limit, schema.ts)"
+      ],
+      "rejected": [
+        "Search polish: a sixth FAQ on 'best short message' (the playbook asks for three to five questions; the wishes section answers it)",
+        "Reader polish: dropping the lowercase bullet (kept; harmless and true)",
+        "Editor polish: respelling bon as 'baw' (kept 'buh', which matches Lawless French's respelling; IPA given)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly. Better than the top results because it gives the phrase, the sound, the Quebec versus France difference, a numbered song table and wishes with their meanings in one scroll, where the usual results give one phrase and a list of translations."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round 1 fixes and all polish made correctly; the new early-wish paragraph is correctly hedged and the Spanish matches line for line. Every product claim checked against the template, editor and gift-page code; French grammar, liaison and typography clean."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly. Asked for a sentence or two more on how the French celebrate birthdays (where, how big, the name day as a second celebration) so the People also ask question gets as full an answer as the ranking pages give."
+        }
+      ],
+      "applied": [
+        "Added two hedged sentences on how French birthdays are usually celebrated (small, at home with family or close friends, bigger for round numbers; some still mark a name day) in both languages (search)"
+      ],
+      "rejected": [
+        "Editor polish ('banderines sobre la tarta', 'un muy feliz cumpleaños') left for the record: from round two only requested changes go in"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "New sentences are hedged and don't mislead. Better than the top results: it answers in the first line, then covers pronunciation, the Quebec versus France bonne fête trap, both songs and wishes by relationship with their meanings and sign-offs, before it mentions Ethos."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new paragraph on how French birthdays are kept is accurate and hedged, and the Spanish matches it sentence for sentence. Every product claim checks out against the template, editor and gift-page code, and the French is clean throughout."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fix made correctly; every relevant People also ask question is answered. Better than the ranking pages because it covers all they do and adds the France versus Quebec song table, the Gens du pays story, a tu/vous and gender guide, wishes by recipient with their meaning, and a card the reader can send."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Editor: 'celebran también su santo, de forma más discreta' and 'banderines sobre la tarta'",
+        "Search: mention milestone birthdays (18th, 30th, 50th); a sixth FAQ on the best short message"
+      ]
+    }
+  ]
+}

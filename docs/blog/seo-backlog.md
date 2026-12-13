@@ -62,6 +62,38 @@ only then moves the "Updated" date: the date changes when the words are better, 
     friend). Still to do for (3): valentines-letter-to-boyfriend, long-distance-valentines-day-ideas,
     last-minute-valentines-gifts (the occasion link earlier); then the Christmas twins. (2) resumes with
     virtual-flowers-for-girlfriend from 19 Dec.
+  - 2026-12-10: valentines-letter-to-boyfriend now links both pages at about a fifth of the post. Still to do for (3):
+    long-distance-valentines-day-ideas, last-minute-valentines-gifts (the occasion link earlier); then the Christmas
+    twins linking their Valentine twins.
+  - 2026-12-10 (second run): long-distance-valentines-day-ideas now links both pages at about a seventh of the post,
+    before its time-zone timetable, with how-to-send-a-virtual-valentine beside them. Still to do for (3):
+    last-minute-valentines-gifts (the occasion link earlier); then the Christmas twins linking their Valentine twins.
+  - 2026-12-11: last-minute-valentines-gifts now links both pages after its time-left table, at about a fifth of the post,
+    so every published Valentine post links them in its first third. Still to do for (3): the Christmas twins
+    (`merry-christmas-wishes`, `christmas-proposal-ideas`, the Christmas letters and messages) linking their Valentine
+    twins. (2) resumes with virtual-flowers-for-girlfriend from 19 Dec.
+  - 2026-12-11 (second run): the Christmas twins started with christmas-proposal-ideas, which now links
+    valentines-proposal-ideas in its early tip (both languages; the Valentine post already linked back), with People
+    also ask FAQs and 40 to 60 word openings. Still to do for (3), one a run: merry-christmas-wishes →
+    valentines-day-wishes, christmas-message-for-boyfriend → valentines-day-messages-for-him,
+    christmas-message-for-girlfriend → valentines-day-messages-for-her, christmas-letter-to-boyfriend →
+    valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
+    last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend (published 9 Dec).
+  - 2026-12-12: merry-christmas-wishes now links valentines-day-wishes in its partner section (both languages, about a
+    quarter of the post), with 40 to 60 word openings under every h2, a section for one message to everyone and two People
+    also ask FAQs. Still to do for (3), one a run: christmas-message-for-boyfriend → valentines-day-messages-for-him,
+    christmas-message-for-girlfriend → valentines-day-messages-for-her, christmas-letter-to-boyfriend →
+    valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
+    last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
+  - 2026-12-12 (second run): christmas-message-for-boyfriend now links valentines-day-messages-for-him in its card section
+    (both languages, about a quarter of the post), with 40 to 60 word openings, a sweet and romantic section and three
+    People also ask FAQs. Still to do for (3), one a run: christmas-message-for-girlfriend → valentines-day-messages-for-her,
+    christmas-letter-to-boyfriend → valentines-letter-to-boyfriend, what-to-write-in-a-christmas-card →
+    what-to-write-in-a-valentines-card, last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts,
+    long-distance-christmas-gift-ideas → long-distance-valentines-day-ideas; and love-letter-for-girlfriend →
+    valentines-letter-to-girlfriend.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

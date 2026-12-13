@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "merry-christmas-wishes",
   published: "2026-12-04",
+  updated: "2026-12-12",
   occasion: "christmas",
   templates: ["frosted-window", "snow-globe", "nice-list"],
   content: {
@@ -21,7 +22,7 @@ export const post: BlogPost = {
         { type: "h2", text: "How to write a merry Christmas wish that sounds like you" },
         {
           type: "p",
-          text: "Most lists of Christmas wishes give you lines that could go to anyone, which is why they read like a forward. A wish that lands has three parts, and the middle one does the work:",
+          text: "A merry Christmas wish sounds like you when it could only have gone to one person. It needs three things: their name, one detail from this year that only you would mention, and a wish that fits their life. Lines that could go to anyone read like a forward. The detail in the middle does the work.",
         },
         {
           type: "list",
@@ -48,7 +49,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short merry Christmas wishes to text" },
         {
           type: "p",
-          text: "Short is right on the 25th, when everyone's phone is full. These work as they are, and better with one word changed to something of yours:",
+          text: "A short merry Christmas text is one or two lines: \"merry Christmas\", their name, and one small thing that is theirs, such as a joke, a thank-you or a plan for the 26th. Short is right on the 25th, when everyone's phone is full. These work as they are, and better with one word changed to something of yours.",
         },
         {
           type: "list",
@@ -60,12 +61,27 @@ export const post: BlogPost = {
             "\"Wishing you a slow morning, a warm kitchen and nobody asking you to fix the Wi-Fi.\"",
             "\"Merry Christmas. You made this year better, and I'm not only saying that because it's Christmas.\"",
             "\"Merry Christmas. Same paper hats next year?\"",
+            "\"Merry Christmas, Sam. I hope it's a slow, happy day.\"",
+            "\"Merry Christmas. Have a lovely day, and talk soon.\"",
+          ],
+        },
+        { type: "h2", text: "Merry Christmas wishes for everyone at once" },
+        {
+          type: "p",
+          text: "When one message has to reach everyone (the family chat, a card for a whole household), keep it warm and general, and name the group instead of one person. Mention something you all share, like the table, the walk or the quiz that never ends. In a busy chat, two lines get read and a paragraph gets scrolled past.",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Merry Christmas, everyone. Thank you for a year of answering the group chat at all hours.\"",
+            "\"Merry Christmas to you and everyone at your table. Eat well, and call us when the table's cleared.\"",
+            "\"Merry Christmas from all of us to all of you. Same walk on the 26th?\"",
           ],
         },
         { type: "h2", text: "Christmas wishes for your boyfriend, girlfriend or partner" },
         {
           type: "p",
-          text: "For the person closest to you, a wish can be a small letter. Say what this Christmas is in your story: the first one, the one after the move, the first one you finally spend in the same place.",
+          text: "A Christmas wish for your boyfriend, girlfriend or partner can be longer than the rest: a small letter rather than a line. Say what this Christmas is in your story: the first one, the one after the move, the first you finally spend in the same place.",
         },
         {
           type: "quote",
@@ -77,12 +93,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "More lines for him are in our [Christmas messages for your boyfriend](/blog/christmas-message-for-boyfriend), sorted by the hour he'll read them, and for her in our [Christmas messages for your girlfriend](/blog/christmas-message-for-girlfriend).",
+          text: "More lines for him are in our [Christmas messages for your boyfriend](/blog/christmas-message-for-boyfriend), sorted by the hour he'll read them, and for her in our [Christmas messages for your girlfriend](/blog/christmas-message-for-girlfriend). Seven weeks on comes Valentine's Day, and our [Valentine's Day wishes follow the same one-detail rule](/blog/valentines-day-wishes), with lines for your partner and everyone else you love.",
         },
         { type: "h2", text: "Christmas wishes for your mother and father" },
         {
           type: "p",
-          text: "Parents hear \"thanks for everything\" every year. What they rarely hear is the one thing you noticed:",
+          text: "The best Christmas wish for your mother or father names one thing they did this year that you noticed. Parents hear \"thanks for everything\" every year. What they rarely hear is the detail: the long drive, the shelves, the call that came exactly when you needed it. Write three or four lines in a card, then call.",
         },
         {
           type: "quote",
@@ -102,6 +118,10 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Christmas wishes for a sister, brother, niece or nephew" },
         {
+          type: "p",
+          text: "For a sister, brother, niece or nephew, keep the wish short and make it something only your family would get: an old joke, a rematch that's overdue, the bunk bed you shared. Post it in the family chat, then send them a line in private, so it isn't lost under the cousins' photos.",
+        },
+        {
           type: "list",
           items: [
             "**To your sister:** \"Merry Christmas. You're still the only person I'd share a bunk bed with. Barely.\"",
@@ -120,7 +140,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas wishes for friends" },
         {
           type: "p",
-          text: "With friends, the detail can be funny. Name what you did together this year. The worse it went, the better the wish:",
+          text: "A Christmas wish for a friend works best when it names something you did together this year, and with friends the detail can be funny. The worse it went, the better the wish: the wardrobe you built with three screws left over, the cake that collapsed. One or two lines in a text or a voice note is plenty.",
         },
         {
           type: "quote",
@@ -137,7 +157,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Funny Christmas wishes" },
         {
           type: "p",
-          text: "A funny wish works when the person would laugh at the same joke across a table. Aim it at something you both know, never at them:",
+          text: "A funny Christmas wish works when the person would laugh at the same joke across a table. Aim it at something you both know, like the tree that falls over every year or who really did the dishes, never at them. Keep it to one line, and save the jokes for people who send them back.",
         },
         {
           type: "list",
@@ -151,7 +171,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas wishes for coworkers and your boss" },
         {
           type: "p",
-          text: "At work, warm and short beats clever. Thank one person for one thing, by name, and leave out anything you wouldn't say in front of the whole team:",
+          text: "For coworkers and your boss, warm and short beats clever. Thank one person for one piece of work, by name, wish them a proper break, and leave out anything you wouldn't say in front of the whole team. One line in a card or the team chat, sent on the last working day, is right.",
         },
         {
           type: "list",
@@ -169,7 +189,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas wishes for someone far away" },
         {
           type: "p",
-          text: "For someone in another city or country, time the message to their morning, not yours, and end with the next date you'll see them. The date is the warmest part.",
+          text: "For someone far away, time your Christmas message to their morning, not yours, and end it with the next date you'll see them. The date is the warmest part. Two to four lines is enough: what you're doing without them, one thing you miss, and when the wait ends.",
         },
         {
           type: "quote",
@@ -182,7 +202,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas wishes for someone having a hard Christmas" },
         {
           type: "p",
-          text: "For someone grieving, ill or alone this year, don't ask them to be merry. Name what's hard, and offer something real:",
+          text: "For someone grieving, ill or alone this Christmas, don't ask them to be merry. Name what's hard in plain words, tell them they don't need to reply, and offer something real with a date on it: a call on the 27th, a visit on Saturday, lunch in January. Here, kind means specific, not cheerful.",
         },
         {
           type: "list",
@@ -196,7 +216,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Religious Christmas wishes and Christmas sayings" },
         {
           type: "p",
-          text: "If the person you're writing to keeps Christmas as a religious feast, a line from the nativity story fits naturally. These are the lines people quote most, the first two in the King James wording:",
+          text: "A religious Christmas wish suits someone who keeps Christmas as a feast of faith. A line from the nativity story in Luke's Gospel, or Tiny Tim's \"God bless us, every one\", fits naturally. These are the lines people quote most, the first two in the King James wording.",
         },
         {
           type: "list",
@@ -214,7 +234,11 @@ export const post: BlogPost = {
         { type: "h2", text: "Merry Christmas or happy Christmas?" },
         {
           type: "p",
-          text: "Both are correct, and both are heard on both sides of the Atlantic. [Grammarphobia](https://www.grammarphobia.com/blog/2018/01/merry-happy-christmas.html) searched two large collections of American and British English and found \"merry Christmas\" far more common in the US, and \"happy Christmas\" somewhat more common in the UK. \"Merry\" is the older of the two: the Oxford English Dictionary's earliest example is a 1534 letter from John Fisher, Bishop of Rochester, and its first \"happy Christmas\" dates from 1707. In Britain, King George V wished his listeners \"a happy Christmas\" in the first royal Christmas broadcast, in 1932, and Queen Elizabeth II kept the phrase in hers.",
+          text: "Both are correct, and both are heard on both sides of the Atlantic. [Grammarphobia](https://www.grammarphobia.com/blog/2018/01/merry-happy-christmas.html) searched two large collections of American and British English and found \"merry Christmas\" far more common in the US, and \"happy Christmas\" somewhat more common in the UK.",
+        },
+        {
+          type: "p",
+          text: "\"Merry\" is the older of the two: the Oxford English Dictionary's earliest example is a 1534 letter from John Fisher, Bishop of Rochester, and its first \"happy Christmas\" dates from 1707. In Britain, King George V wished his listeners \"a happy Christmas\" in the first royal Christmas broadcast, in 1932, and Queen Elizabeth II kept the phrase in hers.",
         },
         {
           type: "p",
@@ -222,12 +246,16 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "When to send your Christmas wishes" },
         {
+          type: "p",
+          text: "Send Christmas texts on the evening of the 24th or the morning of the 25th, and post cards early enough to arrive before the 24th. The exceptions: coworkers on the last working day, someone abroad in their own morning, and someone grieving a day or two later, when the house goes quiet.",
+        },
+        {
           type: "list",
           items: [
-            "**Cards:** early enough to arrive before the 24th. The last day to send differs by country. Our guide to [what to write in a Christmas card](/blog/what-to-write-in-a-christmas-card) has this year's US and UK dates.",
-            "**Texts:** the evening of the 24th or the morning of the 25th. After lunch, a message lands under a pile of others.",
+            "**Cards:** the last day to post differs by country. Our guide to [what to write in a Christmas card](/blog/what-to-write-in-a-christmas-card) has this year's US and UK dates.",
+            "**Texts:** before lunch on the 25th at the latest. After that, a message lands under a pile of others.",
             "**Someone in another time zone:** their morning, not yours. Schedule it if you'll be asleep.",
-            "**Coworkers:** the last working day before the break, so nobody reads it on holiday.",
+            "**Coworkers:** the last working day before the break, so nobody reads it on their days off.",
             "**Someone who's grieving:** the 26th or 27th can be kinder than the day itself, once the calls stop.",
             "**Running late:** a wish on the 26th still counts. Say so, and name something from their day: \"Belated merry Christmas. Did the turkey survive?\"",
           ],
@@ -239,7 +267,11 @@ export const post: BlogPost = {
         { type: "h2", text: "A Christmas wish that opens on their phone" },
         {
           type: "p",
-          text: "For the people who'll get a forwarded GIF from everyone else, send your wish as a [digital gift](/gifts): your words, your photos and a song, opening on their phone from a link. With a [premium](/pricing) template you can schedule it to unlock at the hour you pick in their time zone, say 7:00 on the 25th, and until then they see a countdown. More ideas for the season are on the [Christmas](/occasions/christmas) page.",
+          text: "A Christmas wish can open on their phone as a [digital gift](/gifts): your words, photos and a song, sent as a link. It suits the people who'll get a forwarded GIF from everyone else. With a [premium](/pricing) template it can unlock at the hour you pick in their time zone, say 7:00 on the 25th, with a countdown until then.",
+        },
+        {
+          type: "p",
+          text: "More ideas for the season are on the [Christmas](/occasions/christmas) page.",
         },
         {
           type: "template",
@@ -259,20 +291,20 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "What is the best way to say merry Christmas?",
+          q: "How do you wish someone a merry Christmas?",
           a: "Use their name and one detail from this year: \"Merry Christmas, Sam. Thanks for the ride in October.\" A wish that could only be for them beats a longer one that could be for anyone. Send it when they'll read it: the evening of the 24th or the morning of the 25th.",
         },
         {
-          q: "What are some good Christmas greeting messages?",
-          a: "Short: \"Merry Christmas. Thank you for being the easiest part of this year.\" For family: \"I'll call at ten, before the kitchen gets busy. Merry Christmas.\" For work: \"Thank you for covering launch week. Merry Christmas and a quiet break.\" Change one word to something of yours.",
+          q: "What is the best message for Christmas?",
+          a: "The best Christmas message has their name, one detail from this year and a wish that fits them. Short: \"Merry Christmas. Thank you for being the easiest part of this year.\" For family: \"I'll call at ten, before the kitchen gets busy. Merry Christmas.\" For work: \"Thank you for covering launch week. Merry Christmas and a quiet break.\" Change one word to something of yours.",
         },
         {
           q: "Do you say happy Christmas or merry Christmas?",
           a: "Both are correct. Americans mostly say \"merry Christmas\", and Britons more often say \"happy Christmas\", the phrase King George V used in the first royal Christmas broadcast in 1932. Write the one the person you're writing to would say.",
         },
         {
-          q: "What do you wish someone on Christmas Day?",
-          a: "A merry Christmas, then one thing that fits their day: rest for the one who hosts, a good call home for the one who's away, a gentle day for someone grieving. One specific wish says more than \"joy, peace and love\" together.",
+          q: "How do you wish merry Christmas in simple words?",
+          a: "Say it plainly and add their name: \"Merry Christmas, Sam. I hope it's a slow, happy day.\" Or, for anyone: \"Merry Christmas. Have a lovely day, and talk soon.\" Simple works because it reads in one glance. If you have one small detail from this year, add it. If not, the name is enough.",
         },
         {
           q: "What are some Christmas sayings?",
@@ -299,7 +331,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo escribir una frase de Navidad que suene a ti" },
         {
           type: "p",
-          text: "Casi todas las listas de frases de Navidad te dan líneas que valen para cualquiera, y por eso suenan a reenviado. Una felicitación que llega tiene tres partes, y la del medio es la que hace el trabajo:",
+          text: "Una frase de Navidad suena a ti cuando solo podía ir dirigida a una persona. Necesita tres cosas: su nombre, un detalle de este año que solo tú mencionarías y un deseo que encaje con su vida. Las líneas que valen para cualquiera suenan a reenviado. El detalle del medio es el que hace el trabajo.",
         },
         {
           type: "list",
@@ -326,7 +358,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad cortas para mandar por el móvil" },
         {
           type: "p",
-          text: "El 25, cuando todos los móviles están llenos, lo corto funciona. Estas valen tal cual, y mejor si cambias una palabra por algo tuyo:",
+          text: "Una frase de Navidad corta para el móvil ocupa una o dos líneas: «feliz Navidad», su nombre y algo pequeño que sea suyo, como una broma, un gracias o un plan para el 26. El 25, cuando todos los móviles están llenos, lo corto funciona. Estas valen tal cual, y mejor si cambias una palabra por algo tuyo.",
         },
         {
           type: "list",
@@ -338,12 +370,27 @@ export const post: BlogPost = {
             "«Te deseo una mañana sin prisa, una cocina calentita y que nadie te pida que arregles el wifi».",
             "«Feliz Navidad. Has hecho que este año sea mejor, y no lo digo solo porque es Navidad».",
             "«Feliz Navidad. ¿Repetimos coronas de papel el año que viene?».",
+            "«Feliz Navidad, Sam. Que pases un día muy feliz».",
+            "«Feliz Navidad. Que lo pases muy bien, y hablamos pronto».",
+          ],
+        },
+        { type: "h2", text: "Frases de Navidad para todos a la vez" },
+        {
+          type: "p",
+          text: "Cuando un solo mensaje tiene que llegar a todos (el grupo de la familia, una tarjeta para una casa entera), hazlo cálido y general, y nombra al grupo, no a una persona. Menciona algo que compartís todos, como la mesa, el paseo o el concurso de siempre. En un grupo animado, dos líneas se leen y un párrafo se salta.",
+        },
+        {
+          type: "list",
+          items: [
+            "«Feliz Navidad a todos. Gracias por un año contestando en el grupo a cualquier hora».",
+            "«Feliz Navidad a ti y a todos los de tu mesa. Comed bien, y llamadnos cuando hayáis recogido».",
+            "«Feliz Navidad de parte de todos nosotros para todos vosotros. ¿El mismo paseo el 26?».",
           ],
         },
         { type: "h2", text: "Frases de Navidad para tu novio, tu novia o tu pareja" },
         {
           type: "p",
-          text: "Para la persona más cercana, la felicitación puede ser una pequeña carta. Di qué es esta Navidad en vuestra historia: la primera, la de después de la mudanza, la primera que por fin pasáis en el mismo sitio.",
+          text: "Una frase de Navidad para tu novio, tu novia o tu pareja puede ser más larga que las demás: una pequeña carta más que una línea. Di qué es esta Navidad en vuestra historia: la primera, la de después de la mudanza, la primera que por fin pasáis en el mismo sitio.",
         },
         {
           type: "quote",
@@ -355,12 +402,12 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Tienes más frases para él en nuestros [mensajes de Navidad para tu novio](/blog/christmas-message-for-boyfriend), ordenados por la hora a la que los leerá, y para ella en los [mensajes de Navidad para tu novia](/blog/christmas-message-for-girlfriend).",
+          text: "Tienes más frases para él en nuestros [mensajes de Navidad para tu novio](/blog/christmas-message-for-boyfriend), ordenados por la hora a la que los leerá, y para ella en los [mensajes de Navidad para tu novia](/blog/christmas-message-for-girlfriend). Siete semanas después llega San Valentín, y nuestras [felicitaciones de San Valentín siguen la misma regla del detalle](/blog/valentines-day-wishes), con frases para tu pareja y para todos los que quieres.",
         },
         { type: "h2", text: "Frases de Navidad para tu madre y tu padre" },
         {
           type: "p",
-          text: "Los padres oyen «gracias por todo» cada año. Lo que casi nunca oyen es eso concreto en lo que te fijaste:",
+          text: "La mejor frase de Navidad para tu madre o tu padre nombra algo de este año en lo que te fijaste. Los padres oyen «gracias por todo» cada año. Lo que casi nunca oyen es el detalle: el viaje largo, las estanterías, la llamada que llegó justo cuando hacía falta. Tres o cuatro líneas en una tarjeta, y luego llama.",
         },
         {
           type: "quote",
@@ -380,6 +427,10 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Frases de Navidad para tu hermana, tu hermano o tus sobrinos" },
         {
+          type: "p",
+          text: "Para tu hermana, tu hermano o tus sobrinos, que la frase sea corta y que solo la entienda tu familia: una broma de siempre, una revancha pendiente, la litera que compartíais. Ponla en el grupo de la familia y mándale luego una línea aparte, en privado, para que no se pierda entre las fotos de los primos.",
+        },
+        {
           type: "list",
           items: [
             "**A tu hermana:** «Feliz Navidad. Sigues siendo la única persona con la que compartiría litera. Por los pelos».",
@@ -398,7 +449,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad para amigos" },
         {
           type: "p",
-          text: "Con los amigos, el detalle puede ser gracioso. Nombra lo que hicisteis juntos este año. Cuanto peor saliera, mejor la frase:",
+          text: "Una frase de Navidad para un amigo funciona mejor cuando nombra algo que hicisteis juntos este año, y con los amigos el detalle puede ser gracioso. Cuanto peor saliera, mejor la frase: el armario que montasteis y al que le sobraron tres tornillos, la tarta que se hundió. Bastan una o dos líneas en un mensaje o un audio.",
         },
         {
           type: "quote",
@@ -415,7 +466,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad graciosas" },
         {
           type: "p",
-          text: "Una frase graciosa funciona cuando esa persona se reiría de la misma broma en la mesa. Apunta a algo que conocéis los dos, nunca a ella:",
+          text: "Una frase de Navidad graciosa funciona cuando esa persona se reiría de la misma broma en la mesa. Apunta a algo que conocéis los dos, como el árbol que se cae todos los años o quién friega de verdad los platos, nunca a ella. Que sea una sola línea, y guarda las bromas para quien te las devuelva.",
         },
         {
           type: "list",
@@ -429,7 +480,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad para compañeros de trabajo y tu jefe" },
         {
           type: "p",
-          text: "En el trabajo, lo cálido y breve gana a lo ingenioso. Dale las gracias a una persona por una cosa, con su nombre, y deja fuera todo lo que no dirías delante del equipo entero:",
+          text: "Para los compañeros de trabajo y tu jefe, lo cálido y breve gana a lo ingenioso. Dale las gracias a una persona por un trabajo concreto, con su nombre, deséale un buen descanso y deja fuera lo que no dirías delante del equipo entero. Basta una línea en una tarjeta o en el chat del equipo, el último día laborable.",
         },
         {
           type: "list",
@@ -447,7 +498,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad para alguien que está lejos" },
         {
           type: "p",
-          text: "Para alguien en otra ciudad u otro país, manda el mensaje a la hora de su mañana, no de la tuya, y termina con la próxima fecha en que os veréis. La fecha es la parte más cálida.",
+          text: "Para alguien que está lejos, manda tu felicitación a la hora de su mañana, no de la tuya, y termínala con la próxima fecha en que os veréis. La fecha es la parte más cálida. Bastan de dos a cuatro líneas: qué estáis haciendo sin esa persona, algo que echas de menos y cuándo se acaba la espera.",
         },
         {
           type: "quote",
@@ -460,7 +511,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad para alguien que lo está pasando mal" },
         {
           type: "p",
-          text: "A alguien que está de duelo, enfermo o solo este año, no le pidas que esté contento. Nombra lo difícil y ofrece algo de verdad:",
+          text: "A alguien que está de duelo, enfermo o solo esta Navidad, no le pidas que esté contento. Nombra lo difícil con palabras sencillas, dile que no hace falta que conteste y ofrece algo de verdad con fecha: una llamada el 27, una visita el sábado, una comida en enero. Aquí, ser amable es ser concreto, no alegre.",
         },
         {
           type: "list",
@@ -474,7 +525,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases de Navidad religiosas y dichos navideños" },
         {
           type: "p",
-          text: "Si la persona a la que escribes vive la Navidad como una fiesta religiosa, una línea del relato del nacimiento encaja sola. Estas son las que más se citan, las dos primeras en la versión Reina-Valera de 1960:",
+          text: "Una frase de Navidad religiosa va bien con quien vive la fiesta con fe. Una línea del relato del nacimiento en el Evangelio de Lucas, o el «Que Dios nos bendiga a todos» de Tiny Tim, encaja sola. Estas son las que más se citan, las dos primeras en la versión Reina-Valera de 1960.",
         },
         {
           type: "list",
@@ -492,7 +543,11 @@ export const post: BlogPost = {
         { type: "h2", text: "¿Merry Christmas o Happy Christmas?" },
         {
           type: "p",
-          text: "Si felicitas en inglés, las dos son correctas y se oyen a ambos lados del Atlántico. [Grammarphobia](https://www.grammarphobia.com/blog/2018/01/merry-happy-christmas.html) buscó en dos grandes corpus de inglés, uno de Estados Unidos y otro del Reino Unido, y encontró «merry Christmas» mucho más en Estados Unidos y «happy Christmas» algo más en el Reino Unido. «Merry» es la más antigua: el primer ejemplo del Oxford English Dictionary es una carta de 1534 de John Fisher, obispo de Rochester, y su primer «happy Christmas» es de 1707. En el Reino Unido, el rey Jorge V deseó «a happy Christmas» en el primer mensaje real de Navidad por la radio, en 1932, e Isabel II mantuvo la fórmula en los suyos.",
+          text: "Si felicitas en inglés, las dos son correctas y se oyen a ambos lados del Atlántico. [Grammarphobia](https://www.grammarphobia.com/blog/2018/01/merry-happy-christmas.html) buscó en dos grandes corpus de inglés, uno de Estados Unidos y otro del Reino Unido, y encontró «merry Christmas» mucho más en Estados Unidos y «happy Christmas» algo más en el Reino Unido.",
+        },
+        {
+          type: "p",
+          text: "«Merry» es la más antigua: el primer ejemplo del Oxford English Dictionary es una carta de 1534 de John Fisher, obispo de Rochester, y su primer «happy Christmas» es de 1707. En el Reino Unido, el rey Jorge V deseó «a happy Christmas» en el primer mensaje real de Navidad por la radio, en 1932, e Isabel II mantuvo la fórmula en los suyos.",
         },
         {
           type: "p",
@@ -500,10 +555,14 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Cuándo mandar tus felicitaciones de Navidad" },
         {
+          type: "p",
+          text: "Manda los mensajes la noche del 24 o la mañana del 25, y las tarjetas a tiempo de llegar antes del 24. Las excepciones: al trabajo, el último día laborable; a quien está fuera, en su mañana; y a quien está de duelo, un día o dos después, cuando la casa se queda en silencio.",
+        },
+        {
           type: "list",
           items: [
-            "**Tarjetas:** con tiempo para que lleguen antes del 24. El último día para enviar cambia según el país. Nuestras [dedicatorias de Navidad](/blog/what-to-write-in-a-christmas-card) tienen las fechas de este año en Estados Unidos y el Reino Unido.",
-            "**Mensajes:** la noche del 24 o la mañana del 25. Después de comer, un mensaje queda enterrado bajo un montón de otros.",
+            "**Tarjetas:** el último día para enviar cambia según el país. Nuestras [dedicatorias de Navidad](/blog/what-to-write-in-a-christmas-card) tienen las fechas de este año en Estados Unidos y el Reino Unido.",
+            "**Mensajes:** como tarde, antes de comer el 25. Después, un mensaje queda enterrado bajo un montón de otros.",
             "**Alguien en otra zona horaria:** a la hora de su mañana, no de la tuya. Prográmalo si vas a estar dormido.",
             "**Compañeros de trabajo:** el último día de trabajo antes de las vacaciones, para que nadie lo lea ya de vacaciones.",
             "**Alguien que está de duelo:** el 26 o el 27 puede ser más amable que el propio día, cuando dejan de llamar.",
@@ -517,7 +576,11 @@ export const post: BlogPost = {
         { type: "h2", text: "Una felicitación de Navidad que se abre en su móvil" },
         {
           type: "p",
-          text: "Para quienes van a recibir el mismo GIF reenviado de todo el mundo, manda tu felicitación como un [regalo digital](/gifts): tus palabras, tus fotos y una canción, que se abren en su móvil desde un enlace. Con una plantilla [premium](/pricing) puedes programarla para que se desbloquee a la hora que elijas en su zona horaria, por ejemplo a las 7:00 del 25, y hasta entonces ve una cuenta atrás. Tienes más ideas para estas fechas en la página de [Navidad](/occasions/christmas).",
+          text: "Una felicitación puede abrirse en su móvil como un [regalo digital](/gifts): tus palabras, tus fotos y una canción, en un enlace. Es para quien va a recibir el mismo GIF reenviado de todos. Con una plantilla [premium](/pricing) se puede desbloquear a la hora que elijas en su zona horaria, como las 7:00 del 25, con una cuenta atrás hasta entonces.",
+        },
+        {
+          type: "p",
+          text: "Tienes más ideas para estas fechas en la página de [Navidad](/occasions/christmas).",
         },
         {
           type: "template",
@@ -537,20 +600,20 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Cuál es la mejor forma de felicitar la Navidad?",
+          q: "¿Cómo se felicita la Navidad a alguien?",
           a: "Con su nombre y un detalle de este año: «Feliz Navidad, Sam. Gracias por llevarme en octubre». Una felicitación que solo puede ser para esa persona gana a una más larga que valdría para cualquiera. Mándala cuando la vaya a leer: la noche del 24 o la mañana del 25.",
         },
         {
-          q: "¿Qué frases bonitas de Navidad puedo mandar?",
-          a: "Cortas: «Feliz Navidad. Gracias por ser la parte más fácil de este año». Para la familia: «Te llamo a las diez, antes de que la cocina se llene. Feliz Navidad». Para el trabajo: «Gracias por cubrirme la semana del lanzamiento. Feliz Navidad y buen descanso». Cambia una palabra por algo tuyo.",
+          q: "¿Cuál es el mejor mensaje de Navidad?",
+          a: "El mejor mensaje de Navidad lleva su nombre, un detalle de este año y un deseo que le encaje. Uno corto: «Feliz Navidad. Gracias por ser la parte más fácil de este año». Para la familia: «Te llamo a las diez, antes de que la cocina se llene. Feliz Navidad». Para el trabajo: «Gracias por cubrirme la semana del lanzamiento. Feliz Navidad y buen descanso». Cambia una palabra por algo tuyo.",
         },
         {
           q: "¿Se dice Merry Christmas o Happy Christmas?",
           a: "Las dos son correctas. En Estados Unidos se dice sobre todo «merry Christmas», y en el Reino Unido se oye más «happy Christmas», la fórmula que usó el rey Jorge V en el primer mensaje real de Navidad, en 1932. Escribe la que diría la persona a la que felicitas.",
         },
         {
-          q: "¿Qué se le desea a alguien el día de Navidad?",
-          a: "Una feliz Navidad, y luego algo que encaje con su día: descanso para quien pone la comida, una buena llamada a casa para quien está fuera, un día tranquilo para quien está de duelo. Un deseo concreto dice más que «paz, amor y alegría» juntos.",
+          q: "¿Cómo felicitar la Navidad con palabras sencillas?",
+          a: "Dilo claro y añade su nombre: «Feliz Navidad, Sam. Que pases un día muy feliz». O, para cualquiera: «Feliz Navidad. Que lo pases muy bien, y hablamos pronto». Lo sencillo funciona porque se lee de un vistazo. Si tienes un pequeño detalle de este año, añádelo. Si no, basta con el nombre.",
         },
         {
           q: "¿Cuáles son los dichos de Navidad más conocidos?",

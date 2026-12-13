@@ -1,0 +1,148 @@
+{
+  "slug": "happy-birthday-mom",
+  "keyword": "happy birthday mom",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One fix: a short-text line ran over the section's fifteen-word promise (fitted sheet line), in both languages. Polish: name the mother-in-law in the table heading."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error: the Science News follow-up used a new sample (68 girls), not 'the same mothers'; Spanish repeats it ('esas mismas madres')."
+          ],
+          "summary": "Fix the 'same mothers' error and the takeaway that overclaimed what the studies show; 'stayed calm when you were sure she wasn't' contradicted itself; UK-only 'washing up' and 'lift'; the Spanish lead doubled 'felicitación de feliz cumpleaños'. Polish on a few Spanish calques and the voice-note line leaning on the study."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People Also Ask question for the keyword and its variants with specific lines, a how-to, a 120-word letter, a life-stage table and a sourced call-versus-text point that none of the padded 50-to-120-wish lists ranking now offer."
+        }
+      ],
+      "applied": [
+        "Fitted-sheet line cut under fifteen words (EN and ES)",
+        "'from the same mothers' corrected to 'from their mothers'; Spanish 'mensajes instantáneos de sus madres'",
+        "Takeaway now says what the study showed (EN and ES)",
+        "'about to explode' replaces the contradictory line",
+        "'doing the dishes' for 'washing up' twice; 'every time you drove me somewhere' for 'every lift'",
+        "Spanish lead: 'felicitación de cumpleaños para tu madre'",
+        "Polish taken: 'madre primeriza', Spanish 'persona a la que más me gusta llamar', voice-note line no longer leans on the study, mother-in-law named in the table heading (EN and ES)"
+      ],
+      "rejected": [
+        "'favourite' to 'favorite' (polish): house style across the blog is 'favourite', and wording is meant to work for US and UK readers alike",
+        "Varying section openers (polish): the answer-first openers are the owner's rule (6 Dec 2026)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines with real detail (the car, the slippers, the stove, 'because I said so'), a three-step card method, a letter to copy and a 7am time-zone tip make it a page you can act on tonight, where the ranking lists only stack generic wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly and every claim checks out. Two Spanish fixes: round 1's polish took one short text to 16 words, over the section's promise; 'en su día' reads as 'back then' in Spain. Polish: give the Spanish template notes a subject ('ella sopla'), 'Grandpa' over 'Grandad'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every in-scope People Also Ask question is answered under its own heading and in the FAQ, and the letter, life-stage table and sourced call-versus-text point are things the padded 50-to-120-wish lists from Southern Living, 1-800-Flowers, AOL and Adobe don't offer."
+        }
+      ],
+      "applied": [
+        "Spanish short text cut to 'Feliz cumpleaños a quien más me gusta llamar de camino a casa.'",
+        "'en su día' replaced with 'cuando allí sea una buena hora'",
+        "Polish taken because it heads off a likely fix: 'Ella sopla' and 'ella sopla las velas' in the Spanish template notes; 'Grandpa' for 'Grandad' (flagged by two reviewers)"
+      ],
+      "rejected": [
+        "'favourite' to 'favorite' (polish again): house style, as in round 1",
+        "Other polish ('de bebé en brazos', 'Qué orgullo ver', letter word count, adding new mom to the heading) left out: round two changes only what was asked"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A card method, lines with real detail you could send tonight, a letter to copy, a life-stage table and a 7am tip: more to act on than any wish list ranking now, with the product only after the help."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code and the two sources, the Spanish reads as native Spain Spanish throughout, and the post gives specific lines, a card method, a letter and a sourced call-versus-text point that the generic wish lists ranking for the keyword don't."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Page one (Adobe, AOL, CapCut, MomJunction, Southern Living, 1-800-Flowers) stacks 50 to 120 interchangeable wishes; this page answers every in-scope People Also Ask question and adds a method, lines for daughters and sons, a letter, a situation table and a sourced tip."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "'favourite' to 'favorite' (house style)",
+        "Letter word count 'about 120' to 110/130 (reviewers disagree; it is a rough figure)",
+        "Spanish 'contigo de bebé en brazos' and 'Qué orgullo ver cómo lo has llevado' (final-round polish goes in the record, not the post)"
+      ]
+    }
+  ]
+}

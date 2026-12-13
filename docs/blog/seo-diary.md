@@ -3,6 +3,142 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-12 (second run): christmas-message-for-boyfriend links its Valentine twin and answers the sweet, flirty and short searches
+- **Page:** /blog/christmas-message-for-boyfriend (for /blog/valentines-day-messages-for-him)
+- **Why:** Second run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was christmas-message-for-boyfriend →
+  valentines-day-messages-for-him, last touched by this routine on 24 Nov. "christmas message for boyfriend" and "...messages
+  for boyfriend" 210 a month each (US, KD 0; 2,400 in December 2025), "christmas wishes for boyfriend" 170 (1,900),
+  "christmas card message for boyfriend" 170 (1,600), "merry christmas message for boyfriend" 110 (1,300); "valentines day
+  messages for him" 880. Not in the US mobile top 30 for "christmas message for boyfriend" or "christmas wishes for
+  boyfriend": page one is lists of 30 to 100+ lines, most titled romantic or sweet. People also ask: what to write to a
+  boyfriend for Christmas, flirty Christmas quotes, what to write on a card, a short and sweet message, the sweetest thing
+  to say to your boyfriend, how to wish merry Christmas to your love. Search Console (28 days to 10 Dec, brand left out):
+  no impressions for either post. No h2 opened with 40 words; the first began with a table.
+- **What changed:** The card section links "Valentine's Day messages for him" at about a quarter of the post (both
+  languages). Every h2 opens with a 40 to 60 word answer. A sendable line in the lead and in the table's card row; a new
+  section "Sweet and romantic Christmas wishes for your boyfriend" with four lines; the Christmas Eve heading says "flirty";
+  FAQs for a short and sweet message, how to wish him merry Christmas and a flirty text (the hiding-place FAQ went, as the
+  section covers it and the test allows six). Descriptions say sweet, flirty and funny. `updated` 2026-12-12.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/christmas-message-for-boyfriend-2026-12-12.json`); round 1
+  asked for the sweet section, two People-also-ask FAQs, a line in the lead and the table, and openers that didn't share
+  one shape or copy the list; round 2 for one repeated idea. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.03 (one keyword overview, two top 30s with People also ask); balance $18.76
+- **Check on:** 2026-12-28 whether the post shows for "christmas message for boyfriend" or "christmas wishes for boyfriend"
+  (the peak is 20 to 25 Dec); in February whether valentines-day-messages-for-him gains.
+
+## 2026-12-12: merry-christmas-wishes links its Valentine twin and opens every section with the answer
+- **Page:** /blog/merry-christmas-wishes (for /blog/valentines-day-wishes)
+- **Why:** First run of a Saturday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was merry-christmas-wishes →
+  valentines-day-wishes, untouched by this routine since it was published on 4 Dec. "merry christmas wishes" 90,500 a month
+  (US, KD 0; 1,220,000 in December 2025), "christmas wishes" 22,200 (KD 10), "christmas greetings" 12,100, "short christmas
+  wishes" 3,600; "valentines day wishes" 4,400 (49,500 in February). Not in the US mobile top 30 for either Christmas phrase:
+  page one is lists of 90 to 190 lines, images and short videos, no AI overview references. People also ask: the best
+  message for Christmas, how to wish merry Christmas to someone, a simple Christmas wish, simple words, short and sweet.
+  Search Console (28 days, brand left out): a handful of impressions, mostly the Spanish version for "feliz navidad para
+  todos" (8.5), "deseos de feliz navidad" (9), "felices navidades a todos" (10). Only two of its 14 h2s opened with 40
+  words or more.
+- **What changed:** The partner section links "Valentine's Day wishes follow the same one-detail rule" at about a quarter
+  of the post (both languages). Every h2 opens with a 40 to 60 word answer. From the panel: a new section for one message
+  to everyone (family chat, a card for a household), two plain ready-to-send lines, FAQs "What is the best message for
+  Christmas?" and "How do you wish merry Christmas in simple words?". `updated` 2026-12-12.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/merry-christmas-wishes-2026-12-12.json`); round 1 asked for
+  the two People-also-ask FAQs, plain lines and a group section, and for openers that didn't repeat the tip box or the
+  list below; round 2 for four repeated phrases. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.02 (one keyword overview, two top 30s with People also ask); balance $18.88
+- **Check on:** 2026-12-28 whether the post enters the top 30 for "merry christmas wishes" or "christmas wishes" (the peak
+  is 20 to 25 Dec) and the Spanish "feliz navidad para todos" moves from 8.5; in February whether valentines-day-wishes gains.
+
+## 2026-12-11 (second run): christmas-proposal-ideas links its Valentine twin and answers how common Christmas proposals are
+- **Page:** /blog/christmas-proposal-ideas (for /blog/valentines-proposal-ideas)
+- **Why:** Second run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): the Christmas twins link their Valentine twins, and no Christmas
+  post linked one. This twin first: it is the Christmas post Search Console shows nearest page one, "christmas proposal
+  ideas" 6 impressions at 16.3 and "...at home" 4 at 21.8 (28 days, brand left out), and valentines-proposal-ideas (9 Dec)
+  already links back. "christmas proposal ideas" 390 a month (US, KD 0; 2,400 in December 2025), "christmas proposal" 480
+  (2,900), "proposing on christmas" 110 (720), "christmas eve proposal ideas" 40 (320). Not in the US mobile top 30
+  (wedissimo, The Knot, Pinterest, Reddit, hitched, onefabday: long idea lists); People also ask: is proposing on Christmas
+  a good idea, do people get engaged at Christmas, how common are Christmas proposals, what days not to propose. The
+  "at home" AI overview cites the ornament, stocking, advent calendar and a gift trail.
+- **What changed:** The early tip ("Will a Christmas engagement take over Christmas?") links Valentine's Day proposal ideas
+  as the date kept apart, both languages, at about a tenth of the post. 40 to 60 word openings under the four h2s that
+  began with a list; the first h2 is now "Proposing on Christmas: Eve, Day or the week after?"; a Christmas Eve present and
+  a gift trail in the at-home list; FAQs "How common are Christmas proposals?" (Facebook's data on 2.5 million users and The
+  Knot's 2019 study, both linked) and "Are there days you shouldn't propose?". `updated` 2026-12-11.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/christmas-proposal-ideas-2026-12-11.json`); round 1 asked
+  for an honest, Christmas-specific "how common" answer, the Eve and gift-trail ideas and the h2; round 2 for a line that
+  clashed with the FAQ's hiding advice and a repeated phrase. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.03 (two top 30s with People also ask, one keyword overview, four page reads); balance $18.94
+- **Check on:** 2026-12-28 whether "christmas proposal ideas" moves up from 16.3 and "...at home" from 21.8 (this
+  season's peak is the week before Christmas); in February whether valentines-proposal-ideas gains from the link.
+
+## 2026-12-11: last-minute-valentines-gifts links the occasion and ecards pages in its first fifth
+- **Page:** /blog/last-minute-valentines-gifts (for /occasions/valentines and /gifts/valentines-ecards)
+- **Why:** First run of a Friday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet (the oldest
+  was checked 16 Nov). The first open backlog item is the owner's Valentine plan, part (3), the links; the last Valentine
+  post on its list was this one, which linked the ecards page at 19% but the occasion page only at 62%, as "Valentine's
+  Day". Search Console (28 days, brand left out): /occasions/valentines at 10 to 19 for "virtual valentine's day gifts"
+  (18 impressions at 18.6), "virtual valentines gifts" (11 at 14.5), "virtual valentine" (7 at 10.4); the post one
+  impression ("late valentines gifts", 21). Its phrase "last minute valentines gifts" 590 a month (US, KD 0; 6,600 in
+  February 2026), "...for her" 1,300 (14,800), "...for him" 1,000 (12,100); not in the US mobile top 30. Page one is
+  product roundups (Amazon, same-day delivery, "70 gifts"), a products block and images, no AI overview; People also
+  ask: a good last-minute gift, simple gifts, small gifts.
+- **What changed:** The paragraph after the time-left table, both languages, now links "virtual valentine" and
+  "valentine ecard" ("regalo de San Valentín digital", "tarjeta de San Valentín virtual") with the last-minute gifts page
+  beside them ("eight you can send today"); the later occasion link went. From the panel: a same-day delivery sentence
+  and a first FAQ, "What is a good last-minute Valentine's gift?". `updated` 2026-12-11.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/last-minute-valentines-gifts-2026-12-11.json`); round 1
+  asked for the FAQ, the same-day line and "eight you can send today" in place of "eight more". Blog tests, lint, type
+  check, `npm run test` (339 files) and the build pass; both languages prerender with the new links and FAQ.
+- **Cost:** $0.02 (one top 30 with People also ask, one keyword overview); balance $19.48
+- **Check on:** 2027-01-01 whether /occasions/valentines moves up from 10 to 19 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "last minute valentines gifts" and its for-him/for-her forms.
+
+## 2026-12-10 (second run): long-distance-valentines-day-ideas links the ecards and occasion pages in its first seventh
+- **Page:** /blog/long-distance-valentines-day-ideas (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** Second run of a Thursday (the rank check and AI answers ran this morning). No comparison post is 60 days old
+  yet. The first open backlog item is the owner's Valentine plan, part (3), the links; next on its list was this post,
+  which linked the occasion page only at 77% with "Valentine's Day" as the text, and the ecards page not at all.
+  "virtual valentine" 2,900 a month (US, KD 12; 33,100 in February 2026), "valentine ecards" 2,400 (KD 1; 22,200).
+  Search Console (28 days to 8 Dec, brand left out): /occasions/valentines at 10 to 18 for "virtual valentine's day
+  gifts" (17 impressions at 18.2), "virtual valentines gifts" (11 at 14.5), "virtual valentine" (7 at 10.4); nothing yet
+  for the post (published 7 Dec). Its phrase "long distance valentines day ideas" 590 (4,400 in February, KD 0), not in
+  the US mobile top 30; page one is Reddit, Quora, Facebook and idea lists (activitygift, thedecorforum, Elite Daily, E!
+  Online) under an AI overview (a shared call date plus a surprise in the mail); People also ask: making a boyfriend feel
+  special long distance, what couples do on 14 February.
+- **What changed:** A paragraph after the time-zone section's opening answer, before the New York/Lisbon timetable, both
+  languages: the message at their midnight can be a "valentine ecard" or a "virtual valentine" ("tarjeta de San Valentín
+  virtual", "regalo de San Valentín digital"), with how-to-send-a-virtual-valentine beside them, at 14% of the post. The
+  generic occasion link near the end went, so the product is still mentioned twice in the text. `updated` 2026-12-10.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/long-distance-valentines-day-ideas-2026-12-10.json`);
+  round 1 moved the paragraph before the timetable, dropped its repeat of the scheduling pitch and added the how-to link.
+- **Cost:** $0.02 (one top 30 with the AI overview, one keyword overview); balance $19.53
+- **Check on:** 2026-12-31 whether /occasions/valentines moves up from 10 to 18 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "long distance valentines day ideas".
+
+## 2026-12-10: valentines-letter-to-boyfriend links the ecards and occasion pages in its first fifth
+- **Page:** /blog/valentines-letter-to-boyfriend (for /gifts/valentines-ecards and /occasions/valentines)
+- **Why:** First run of a Thursday: rank check (6 of 402 phrases in the top 10, 13 in the top 30, up from 3 and 7 on 7
+  Dec; `seo-ranks.md`) and AI answers (`ai-answers.md`). No comparison post is 60 days old yet. The first open backlog
+  item is the owner's Valentine plan, part (3), the links; next on its list was this post, which linked the occasion
+  page only at 78% and the ecards page not at all. "virtual valentine" 2,900 a month (US, KD 12; 33,100 in February
+  2026), "valentine ecards" 2,400 (KD 1; 22,200). Search Console (28 days to 8 Dec, brand left out): /occasions/valentines
+  at 10 to 18 for "virtual valentine's day gifts" (17 impressions at 18.2), "virtual valentines gifts" (11 at 14.5),
+  "virtual valentine" (7 at 10.4). The post's own phrases: "valentine letter for boyfriend" and "valentines day letter
+  to boyfriend" 390 each (3,600 in February, KD 0); not in the US mobile top 30 yet. Page one is templates, sample
+  letters and a Reddit thread, no AI overview; People also ask: what to write, a romantic love letter, making a guy feel
+  special (all answered in the FAQ).
+- **What changed:** One sentence after the letters study, both languages, linking "valentine ecard" and "virtual
+  valentine" ("tarjeta de San Valentín virtual", "regalo de San Valentín digital") at 21 to 22% of the post. Every h2
+  already opened with a 53 to 62 word answer. `updated` 2026-12-10.
+- **Panel:** 10/10/10 after 1 round (`docs/blog/reviews/refresh/valentines-letter-to-boyfriend-2026-12-10.json`); polish
+  left in the record. Blog tests, lint, type check, `npm run test` (339 files) and the build pass; both languages
+  prerender with the new links, in the sitemap and llms.txt.
+- **Cost:** $2.48 (rank check $2.41 with volumes, AI answers $0.06, this change $0.01); balance $19.68
+- **Check on:** 2026-12-31 whether /occasions/valentines moves up from 10 to 18 for the "virtual valentine" searches;
+  in early February whether the post reaches the top 30 for "valentine letter for boyfriend".
+
 ## 2026-12-09 (second run): galentines-day answers where it came from and what it was for, and links the Valentine pages
 - **Page:** /blog/galentines-day (for /occasions/valentines and /gifts/valentines-ecards)
 - **Why:** Second run of a Wednesday (no weekly jobs; ranks checked 7 Dec). No comparison post is 60 days old yet. The first

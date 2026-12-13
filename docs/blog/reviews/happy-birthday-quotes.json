@@ -1,0 +1,142 @@
+{
+ "slug": "happy-birthday-quotes",
+ "keyword": "happy birthday quotes",
+ "rounds": [
+  {
+   "round": 1,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Answers the search in the lead with three credited quotes; the wrong-name section is something a reader would screenshot, and the quote-then-your-line samples are sendable tonight. Polish: sibling and coworker rows in the table, context for the Carroll short line."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 8,
+      "voice": 9,
+      "spanish": 8
+     },
+     "overall": 8,
+     "dealbreakers": [
+      "Factual error: \"Browning's \"Grow old along with me\" was written for exactly this.\" (EN) / \"El «Envejece conmigo» de Browning está escrito justo para esto.\" (ES). Rabbi Ben Ezra (Dramatis Personae, 1864) is a monologue in which an old rabbi praises old age. It is not a love poem and was not written for a partner. Couples borrow it, but the post says it was written for them."
+     ],
+     "summary": "Browning's poem was not written for couples (dealbreaker); the Spanish Bilbo translation lost Tolkien's meaning in two places; Jack Benny's line was his only comment on his 80th, not a joke written for it. Polish: Seuss punctuation per the publisher, optional captions, Spanish 'roast', 'refrán', 'apúntala', and 'most shared' sounding like a statistic."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 9,
+      "search": 8
+     },
+     "overall": 8,
+     "dealbreakers": [],
+     "summary": "Two People-also-ask questions for the keyword were unanswered (how to wish someone a happy birthday; how to wish Gen Z a happy birthday), and no heading used the 'inspirational birthday quotes' / 'frases de cumpleaños bonitas' variants. Praised the verified attributions, which no top-10 page has."
+    }
+   ],
+   "applied": [
+    "Browning line now says the poem isn't a love poem (an old rabbi praising old age) but couples have borrowed it (both languages).",
+    "Spanish Bilbo line retranslated to keep Tolkien's meaning, in the quote and the best-friend sample.",
+    "Jack Benny milestone line: 'his only comment on his own 80th' (both languages).",
+    "New FAQ first: how do you wish someone a happy birthday; new FAQ on wishing a Gen Z friend happy birthday; the 'unique way' question dropped to stay within six (both languages).",
+    "New h2 'Inspirational birthday quotes' / 'Frases de cumpleaños bonitas e inspiradoras' with the 1947 Stieglitz original and Gandalf's line from The Fellowship of the Ring.",
+    "Polish taken: sibling and coworker/boss rows in the table; Seuss quoted with the publisher's punctuation ('you-er than you'); captions 'if you write one'; Spanish 'chiste a su costa', 'como se suele decir', 'dicho anónimo', 'Llévala'; 'quotes you'll see everywhere' instead of 'most shared'."
+   ],
+   "rejected": [
+    "Editor polish: linking Quote Investigator's growing-old page as well. The post already has five outside links, the most the test allows; the source is named in the text.",
+    "Search polish: shorter description. The current one is 157 characters, inside the 160 limit.",
+    "Search polish: a famous funny line credited to Bob Hope. Not verified, and the post's strength is checked credits."
+   ]
+  },
+  {
+   "round": 2,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Round-1 polish done (sibling and coworker rows). Better than the top results because it answers at once with credited quotes, shows which famous lines carry the wrong name, and gives a line to send under each quote."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 9,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "All round-1 fixes made correctly. One fix: the new inspirational section called the 1947 ad 'the original' with its 'real author', which claims more than Quote Investigator (earliest strong match, precursors from 1889, tentative credit); say 'real sources' and 'the 1947 wording' (both languages)."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Every People-also-ask question for the keyword is answered and the headings use the searched variants. Beats the top results: about twenty quotes with verified sources, three debunked misattributions and the line to write under each, against hundreds of unsourced quotes."
+    }
+   ],
+   "applied": [
+    "Inspirational section intro: 'real sources' and 'the 1947 wording of the line usually pinned on Lincoln' (both languages)."
+   ],
+   "rejected": [
+    "Polish not taken in round two (rubric: change only what was asked): Carroll context in the short list, a ready-to-send Benny line, Spanish 'Celebra hacerse mayor', Gandalf for the coworker row, a shorter description, extra funny or faith-based quotes."
+   ]
+  },
+  {
+   "round": 3,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "The lead answers the search at once with three credited quotes, and the wrong-name section plus the quote-then-your-line samples give a reader something to send tonight that no top result offers."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Every claim checks against Quote Investigator, the Twain archive, the Gutenberg text, Wikipedia and the template code, and the Spanish reads as Spain Spanish; no other page on the first page of results verifies its attributions like this."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "About twenty quotes with checked sources, three debunked misattributions and a line to write under each, against hundreds of unsourced quotes on BrainyQuote and the list sites; every People-also-ask question is answered."
+    }
+   ],
+   "applied": [],
+   "rejected": [
+    "Final-round polish recorded, not applied (rubric: publish the version that passed): Carroll context in the short list, a ready-to-send Benny line, 'earliest strong match' wording in the Lincoln FAQ, an extra verified inspirational line, more short lines."
+   ]
+  }
+ ]
+}

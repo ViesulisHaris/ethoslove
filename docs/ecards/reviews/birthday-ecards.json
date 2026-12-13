@@ -1,50 +1,17 @@
 {
   "slug": "birthday-ecards",
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "rounds": [
     {
-      "fact": 8,
-      "searcher": 8,
-      "reader": 8,
-      "fixes": [
-        "Balloons: they float up into the room under the gold age numbers; the page said a ceiling of balloons drifted in over them (dealbreaker)",
-        "Sign-up answer: 'the free note' moved into a note token",
-        "Added 'Where can I find free birthday wishes?' (current People also ask); FAQ 1 'Are there really free birthday ecards here?'; 'How do I make a virtual birthday card for free?'",
-        "Lines: running-shoes joke for the 29 cliché, Sunday breakfast for dinner at eight (valentines had it), keys headline for the fitted sheet; balloons advice matched to its line",
-        "Letter description and midnight section reworded away from the valentines page"
-      ]
-    },
-    {
-      "fact": 10,
+      "fact": 9,
       "searcher": 9,
       "reader": 8,
       "fixes": [
-        "Midnight answer: any card arrives when the link is sent; a paid one opens by itself at midnight (it read as if the free one couldn't arrive on the day)",
-        "'Can you send a birthday ecard by email or text?' answered with Yes",
-        "The free note's real song is a 30-second preview, in a note token",
-        "Midnight answer and section, Letter advice and the 'by the person' section reworded away from both sibling pages; Spanish 'que nadie más sabe'"
-      ]
-    },
-    {
-      "fact": 10,
-      "searcher": 9,
-      "reader": 8,
-      "fixes": [
-        "The free answer names the small Made with Ethos footer (both token sides)",
-        "A wish to copy in the free-wishes answer; The Letter is free in the hero; 'newspaper front page' in the descriptions; Spanish h1 adds animadas",
-        "Description, hero, lead, first FAQ, app answer and QR lines reworded so no long run repeats the valentines page",
-        "Tests: description to 160 characters; the paid answer says what a purchase buys (a design for good), not a per-gift payment"
-      ]
-    },
-    {
-      "fact": 8,
-      "searcher": 9,
-      "reader": 8,
-      "fixes": [
-        "The extra wish was introduced as if it were a card's line ('for example'); now 'here are three more' with three wishes",
-        "First FAQ paid sentence reworded again away from valentines",
-        "Letter: 'carrying the date they open it'",
-        "'with no subscription needed', since Ethos for Two can be a subscription"
+        "FAQ worded as People also ask types it: 'Are there any truly free birthday ecards?', 'How can I send a birthday card online for free?', 'Where can I send a free birthday ecard by email?', 'How do I write a simple but thoughtful birthday message?'; new 'What are the best birthday ecards?' about these cards; send section headed 'How to send a birthday ecard by text, email or group chat'",
+        "With the free note off, the free answer names {free:names} (Constellations is free then too), not 'one'",
+        "'Most birthday messages arrive after breakfast' (no source) replaced by 'can be the first thing on their phone that day'; sign-in no longer says 'with your email' (Google too)",
+        "Lead, front-page, sticker-bomb, countdown, sign-up and send wording rewritten away from the valentines, funny-valentines and christmas pages; countdown said once per place",
+        "Balloons: the gold numbers 'if you add it' in the first sentence; third wish made specific (eleven birthdays, the dog's); Spanish 'sin las llaves', shorter h1"
       ]
     },
     {
@@ -52,11 +19,42 @@
       "searcher": 9,
       "reader": 8,
       "fixes": [
-        "Not published: round 5 was the last. Applied to the draft only: 'free' early in both descriptions; the no-sign-up answer starts 'Not quite'; a generic wish replaced (pizza and a rematch); funny example no longer starts like the third wish; Spanish 'debajo' twice; 'se me murió el coche'; with the free note off, The Letter needs at least one photo before it publishes (manifest photos.min 1), now in the B side of the free-card answer"
+        "Sticker Bomb: a sticker lands where they touched, not 'exactly' (the tap is clamped from the edges, Template.tsx:88-89)",
+        "'How do I send a birthday ecard by email?' as an FAQ (People also ask: how to send birthday ecards); FAQ reordered with the searched questions first; 'the other six cards on this page' after {free:names}",
+        "Free sentence in both leads, the description opening, the send section, the app question and the Spanish QR line reworded away from the sibling pages; Spanish lead payment sentence rewritten",
+        "Scratch card's 'it' made clear; Spanish masthead condition in brackets, 'de fondo' for the gerund; images answer opening; balloons for the no-fuss person made a visible joke; two repeated sentences cut from the message answer"
       ]
+    },
+    {
+      "fact": 8,
+      "searcher": 9,
+      "reader": 9,
+      "fixes": [
+        "Lead: 'before they read a word of yours' was false (front page, council charge, balloons bunting and the Letter's title show the sender's words on the cover); now 'as your words arrive' (dealbreaker)",
+        "'Where can I send free birthday emails?' asked in the People also ask wording, answered from this page",
+        "Lead: 'nothing renews' in place of the sibling pages' subscription phrase; 'Build any of them' so 'it' has a referent; free answer and Letter note token reworded away from the valentines page",
+        "Sticker Bomb advice matched to its line (habits the group teases them about); scheduling answer 'then set' / 'marca'"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "'sofa' for 'couch' (US and UK readers)",
+        "Generic last sentence of 'Which card for which person' cut in both languages",
+        "Spanish lead payment sentence without the comma splice",
+        "First FAQ: 'not by subscription' / 'sin suscripción' in place of 'no subscription needed' / 'sin necesidad de suscripción'"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 10,
+      "fixes": []
     }
   ],
-  "result": "not published: 9/9/8 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md",
+  "result": "published at 10/10/10 after five rounds",
   "earlier": [
     {
       "date": "2026-12-02",
@@ -125,6 +123,65 @@
         }
       ],
       "result": "not published: 9/10/9 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md"
+    },
+    {
+      "date": "2026-12-04",
+      "rounds": [
+        {
+          "fact": 8,
+          "searcher": 8,
+          "reader": 8,
+          "fixes": [
+            "Balloons: they float up into the room under the gold age numbers; the page said a ceiling of balloons drifted in over them (dealbreaker)",
+            "Sign-up answer: 'the free note' moved into a note token",
+            "Added 'Where can I find free birthday wishes?' (current People also ask); FAQ 1 'Are there really free birthday ecards here?'; 'How do I make a virtual birthday card for free?'",
+            "Lines: running-shoes joke for the 29 cliché, Sunday breakfast for dinner at eight (valentines had it), keys headline for the fitted sheet; balloons advice matched to its line",
+            "Letter description and midnight section reworded away from the valentines page"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "Midnight answer: any card arrives when the link is sent; a paid one opens by itself at midnight (it read as if the free one couldn't arrive on the day)",
+            "'Can you send a birthday ecard by email or text?' answered with Yes",
+            "The free note's real song is a 30-second preview, in a note token",
+            "Midnight answer and section, Letter advice and the 'by the person' section reworded away from both sibling pages; Spanish 'que nadie más sabe'"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "The free answer names the small Made with Ethos footer (both token sides)",
+            "A wish to copy in the free-wishes answer; The Letter is free in the hero; 'newspaper front page' in the descriptions; Spanish h1 adds animadas",
+            "Description, hero, lead, first FAQ, app answer and QR lines reworded so no long run repeats the valentines page",
+            "Tests: description to 160 characters; the paid answer says what a purchase buys (a design for good), not a per-gift payment"
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "The extra wish was introduced as if it were a card's line ('for example'); now 'here are three more' with three wishes",
+            "First FAQ paid sentence reworded again away from valentines",
+            "Letter: 'carrying the date they open it'",
+            "'with no subscription needed', since Ethos for Two can be a subscription"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "Not published: round 5 was the last. Applied to the draft only: 'free' early in both descriptions; the no-sign-up answer starts 'Not quite'; a generic wish replaced (pizza and a rematch); funny example no longer starts like the third wish; Spanish 'debajo' twice; 'se me murió el coche'; with the free note off, The Letter needs at least one photo before it publishes (manifest photos.min 1), now in the B side of the free-card answer"
+          ]
+        }
+      ],
+      "result": "not published: 9/9/8 after five rounds; the draft with the last fixes is docs/ecards/drafts/birthday-ecards.md"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "slug": "valentines-letter-to-boyfriend",
+  "keyword": "valentines letter to boyfriend",
+  "change": "Refresh (seo-backlog, Valentine item part 3, the links): one sentence at the end of the paragraph on the University of Chicago and Texas letters study, both languages, linking \"valentine ecard\" (/gifts/valentines-ecards) and \"virtual valentine\" (/occasions/valentines) at about a fifth of the post (\"tarjeta de San Valentín virtual\", \"regalo de San Valentín digital\"); updated 2026-12-10. Every h2 already opened with a 53 to 62 word answer, so nothing else changed.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A four-part method, a first line for every stage, four whole letters and a plan for handing it over, apart too, where the top results give templates and generic advice; the new sentence is a short, honest pointer for someone who'd rather send it designed." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim, the new sentence included, matches the code (both pages resolve; the ecards page says you add the words and photos) and the cited sources; the Spanish agrees correctly and reads as written in Spain." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Beats The Knot, MomJunction, Template.net and Hallmark with a method, a stage table, four complete letters, a delivery plan across time zones and sourced research, and answers every in-scope People also ask question; the new links are ones a reader would follow." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "reader and search: open the new sentence with \"If he'll open it on his phone\" instead of \"The same goes for a letter he opens on his phone\" (left: not needed for a 10)",
+        "search: say \"Valentine's Day letter\" in one heading for the 390-a-month variant (left for a later refresh)",
+        "editor: \"una carta que él abre en el móvil\" in the Spanish (left: clear without it)",
+        "editor: the letters study is \"four experiments\" in the linked UChicago story; another post's review said the paper reports three. The post says what its source says (left)"
+      ]
+    }
+  ]
+}

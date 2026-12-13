@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "valentines-letter-to-boyfriend",
   published: "2026-12-07",
+  updated: "2026-12-10",
   occasion: "valentines",
   templates: ["xoxo", "the-letter", "bouquet"],
   content: {
@@ -39,7 +40,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If finding the right words is what's stopping you, it matters less than you think. In four experiments, [researchers at the University of Chicago and the University of Texas](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) had people write a letter of thanks to someone who mattered to them. The writers underestimated how happy the reader would be and overestimated how awkward it would feel. They fretted over wording; the readers noticed the warmth.",
+          text: "If finding the right words is what's stopping you, it matters less than you think. In four experiments, [researchers at the University of Chicago and the University of Texas](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) had people write a letter of thanks to someone who mattered to them. The writers underestimated how happy the reader would be and overestimated how awkward it would feel. They fretted over wording; the readers noticed the warmth. The same goes for a letter he opens on his phone: a [valentine ecard](/gifts/valentines-ecards) or a [virtual valentine](/occasions/valentines) arrives already designed, so the four parts above are all you write.",
         },
         { type: "h2", text: "Valentine's letter prompts for every stage" },
         {
@@ -226,7 +227,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si lo que te frena es encontrar las palabras exactas, importa menos de lo que crees. En cuatro experimentos, [investigadores de la Universidad de Chicago y de la Universidad de Texas](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) pidieron a varias personas que escribieran una carta de agradecimiento a alguien importante para ellas. Quienes escribían se quedaron cortos al imaginar cuánto se alegraría quien la leía, y exageraron lo incómodo que le resultaría. A ellos les preocupaban las palabras; a quien leía le llegaba el cariño.",
+          text: "Si lo que te frena es encontrar las palabras exactas, importa menos de lo que crees. En cuatro experimentos, [investigadores de la Universidad de Chicago y de la Universidad de Texas](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) pidieron a varias personas que escribieran una carta de agradecimiento a alguien importante para ellas. Quienes escribían se quedaron cortos al imaginar cuánto se alegraría quien la leía, y exageraron lo incómodo que le resultaría. A ellos les preocupaban las palabras; a quien leía le llegaba el cariño. Lo mismo vale para una carta que abre en el móvil: una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [regalo de San Valentín digital](/occasions/valentines) llega ya diseñado, así que solo escribes las cuatro partes de arriba.",
         },
         { type: "h2", text: "Ideas para tu carta de San Valentín según la etapa" },
         {

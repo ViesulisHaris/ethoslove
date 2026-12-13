@@ -114,7 +114,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "That's the shape cut to card length: one specific day, one true thing about them, one plan. It works for a good friend, a colleague or a newer friend, where a page would feel like too much.",
+          text: "That's the shape cut to card length: one specific day, one true thing about them, one plan. It works for a good friend, a colleague or a newer friend, where a page would feel like too much. For a card or a text rather than a letter, there are lines to start from in our [birthday wishes for a friend](/blog/birthday-wishes-for-a-friend).",
         },
         { type: "h3", text: "A fill-in-the-blanks birthday letter for a friend" },
         {
@@ -329,7 +329,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Esa es la estructura reducida a tarjeta: un día concreto, una cosa verdadera sobre ella y un plan. Sirve para una buena amiga, una compañera de trabajo o una amiga reciente, cuando una página sería demasiado.",
+          text: "Esa es la estructura reducida a tarjeta: un día concreto, una cosa verdadera sobre ella y un plan. Sirve para una buena amiga, una compañera de trabajo o una amiga reciente, cuando una página sería demasiado. Si buscas algo para una tarjeta o un mensaje y no una carta, tienes frases para empezar en [feliz cumpleaños, amiga](/blog/birthday-wishes-for-a-friend).",
         },
         { type: "h3", text: "Una carta de cumpleaños para una amiga, lista para rellenar" },
         {

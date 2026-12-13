@@ -1,0 +1,137 @@
+{
+  "slug": "i-love-you-in-german",
+  "keyword": "i love you in german",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers in its first sentence with the pronunciation and the ich hab dich lieb distinction, and the ladder table, reply warnings, ch tip and card-writing details make it usable tonight; the product only appears after the full answer. Polish only: a rhyme hint for 'ish' and the lowercase rule's noun exception."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every product claim checked against the manifests, schemas, Template.tsx, pricing and scheduling files. Spanish fixes: drop the Spanish-only line comparing the German b to the soft b of «bebé» (misleading), «literalmente» to «algo así como» for «te tengo cariño», and «página de distancia» to «página de relaciones a distancia». Polish: «tierno» to «juguetón»; add the noun exception to the lowercase rule."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every relevant People-also-ask question (casual German, reply, ich mag dich flirty, most romantic, meaning of dich) and adds what the top results only partly do: one ladder table with who to say each phrase to, replies, pronunciation, sourced pet names, lines to borrow and German letter conventions."
+        }
+      ],
+      "applied": [
+        "es: removed «La *b* es suave, como en «bebé»» from the pronunciation paragraph",
+        "es: «literalmente «te tengo cariño»» to «algo así como «te tengo cariño»»",
+        "es: «página de distancia» to «página de relaciones a distancia»",
+        "polish taken (heads off a likely fix): es ladder row «cuando te pones tierno» to «en un momento juguetón», matching the English",
+        "polish taken (raised by reader and editor): the lowercase rule after Liebe Anna, now says 'unless its first word is a noun', in both languages"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-one polish on the lowercase rule was taken correctly. The lead answers at once, and the ladder table, reply list, lines to copy and card details let the reader write it tonight; the product comes last and reads as help."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes and taken polish confirmed. One fix in both languages: the Halfway card implied the plane turns into a heart; per src/templates/halfway/art.tsx and the manifest, the path turns into a heart when the plane lands. Polish: «las primeras semanas» to «las primeras semanas de relación»; Süße alternative gloss."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Matches or beats the first-page results on every People-also-ask question seen, with a ladder table, replies, sourced pet names, shorthand and card-writing details the top pages lack; no overlap with other posts."
+        }
+      ],
+      "applied": [
+        "en: Halfway card now says the plane rides the dotted path and, when it lands, the path turns into a heart",
+        "es: same correction («al llegar, el camino se convierte en un corazón»)",
+        "polish taken (heads off a likely fix, matches the English): es takeaway «las primeras semanas de relación»"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because the first paragraph gives the phrase, how to say it and when to use ich hab dich lieb instead, and the post then hands over the ladder, replies, lines with translations and card details needed to write it tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because it gives the register ladder, the reply etiquette and the pet names with a cited source, and every German line is correct and comes with its meaning and the gendered forms; round-two Halfway fix confirmed in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People-also-ask question in the searched wording and goes beyond the phrase lists of Berlitz, Lingoda, Preply and FluentU with the ladder, replies, a sourced pet-name statistic, shorthand and card-writing tips."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: '(the ish rhymes with fish)' after the lead's respelling",
+        "search: a line on regional forms (I mog di, ich ha di gärn, i liab di); working 'te amo' into the Spanish description"
+      ]
+    }
+  ]
+}

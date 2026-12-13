@@ -105,7 +105,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Mother's Day isn't the same day everywhere. In the UK it is Mothering Sunday, three weeks before Easter Sunday: 7 March in 2027. In the US it's the second Sunday of May, 9 May in 2027. Check hers before you plan around it. For a December letter, our guide to a [Christmas letter to your mother](/blog/christmas-letter-to-mom) has lines for that, and the same structure works for your father in our [letter to dad from daughter](/blog/letter-to-dad-from-daughter).",
+          text: "Mother's Day isn't the same day everywhere. In the UK it is Mothering Sunday, three weeks before Easter Sunday: 7 March in 2027. In the US it's the second Sunday of May, 9 May in 2027. Check hers before you plan around it, and if the letter will travel inside a card you make yourself, here is [how to make a Mother's Day card](/blog/make-a-mothers-day-card) she'll keep. For a December letter, our guide to a [Christmas letter to your mother](/blog/christmas-letter-to-mom) has lines for that, and the same structure works for your father in our [letter to dad from daughter](/blog/letter-to-dad-from-daughter).",
         },
         { type: "h2", text: "A letter to your mom after a hard year, or when it's complicated" },
         {
@@ -301,7 +301,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "El Día de la Madre no cae el mismo día en todos los países: en el Reino Unido es tres semanas antes del Domingo de Resurrección, el 7 de marzo en 2027, y en Estados Unidos el segundo domingo de mayo, el 9 de mayo en 2027. Mira cuándo es el suyo antes de organizarte. Para diciembre, nuestra guía de [carta de Navidad para tu madre](/blog/christmas-letter-to-mom) tiene frases para eso, y la misma estructura sirve para tu padre en nuestra [carta a mi padre de una hija](/blog/letter-to-dad-from-daughter).",
+          text: "El Día de la Madre no cae el mismo día en todos los países: en el Reino Unido es tres semanas antes del Domingo de Resurrección, el 7 de marzo en 2027, y en Estados Unidos el segundo domingo de mayo, el 9 de mayo en 2027. Mira cuándo es el suyo antes de organizarte, y si la carta va a ir dentro de una tarjeta hecha por ti, aquí tienes [cómo hacer una tarjeta para el Día de la Madre](/blog/make-a-mothers-day-card). Para diciembre, nuestra guía de [carta de Navidad para tu madre](/blog/christmas-letter-to-mom) tiene frases para eso, y la misma estructura sirve para tu padre en nuestra [carta a mi padre de una hija](/blog/letter-to-dad-from-daughter).",
         },
         { type: "h2", text: "Una carta para tu madre después de un año difícil, o cuando todo es complicado" },
         {

@@ -1,4 +1,4 @@
-# Draft: /gifts/birthday-ecards (not published: held twice, 9/10/9 on 2026-12-02 and 9/9/8 on 2026-12-04)
+# Draft: /gifts/birthday-ecards (published 2026-12-11; the page file is now the source)
 
 Panel-reviewed over ten rounds (docs/ecards/reviews/birthday-ecards.json). The block below has every fix the last round asked for and passes every ecard test except "is marked done in the queue", which passes once the queue entry is marked done. Copy the block into `src/content/ecards/pages/birthday-ecards.ts`, set `added` to the day it goes out, add it to `src/content/ecards/index.ts`, run the checks and a fresh panel.
 

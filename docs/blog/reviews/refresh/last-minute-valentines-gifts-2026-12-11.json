@@ -1,0 +1,70 @@
+{
+  "slug": "last-minute-valentines-gifts",
+  "keyword": "last minute valentines gifts",
+  "change": "Refresh (seo-backlog, Valentine item part 3, the links): the paragraph after the opening table now links \"virtual valentine\" (/occasions/valentines) and \"valentine ecard\" (/gifts/valentines-ecards) at about a fifth of the post (\"regalo de San Valentín digital\", \"tarjeta de San Valentín virtual\"), with the last-minute gifts page beside them; the occasion link at 62% removed. From the panel: a same-day delivery sentence and a first FAQ answering the top People-also-ask, \"What is a good last-minute Valentine's gift?\". Both languages; updated 2026-12-11.",
+  "sources": [],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 9, "usable": 10, "trust": 10 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "A searcher with hours left wants to know whether same-day delivery is worth trying; add a sentence after the 'arrives by Friday' line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 9, "voice": 10, "spanish": 10 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'eight more' wrongly promises eight ideas beyond those just linked (The Letter and Scratch Card already appear); say 'eight you can send today' / 'ocho para enviar hoy', matching the page's h1. All product claims, links and dates checked against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 9, "search": 9 },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The top People-also-ask, 'What is a good last minute Valentine's gift?', has no FAQ of its own; add it first, with a Spanish twin. The new links sit at 10 to 15% with the searched words."
+        }
+      ],
+      "applied": [
+        "After the 'arrives by Friday' sentence: 'Same-day delivery can still save you, but check the shop's order cut-off and whether it delivers at the weekend before you pay.' (and the Spanish)",
+        "'eight more' -> 'eight you can send today' / 'ocho más' -> 'ocho para enviar hoy'",
+        "New first FAQ 'What is a good last-minute Valentine's gift?' / '¿Qué es un buen regalo de San Valentín de última hora?'"
+      ],
+      "rejected": [
+        "The reader's wording 'the order cut-off is often late morning and Sunday slots are scarce': a claim about typical cut-offs with no source; the sentence keeps the advice (check the cut-off and weekend delivery) without it."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 10, "usable": 10, "trust": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page that works out this year's calendar (the 14th is a Sunday, so aim for Friday), gives a table by hours left and the line to write on the tag, where the top results are generic gift lists. Polish: mixed US/UK spellings (color, favourite)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 10, "voice": 10, "spanish": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three fixes made correctly in both languages; every product claim, link and date re-checked against the code. Polish: 'at the weekend' -> 'on Saturday and Sunday' with 'before you pay' first; Spanish FAQ 'que se note que va de esa persona'."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top ten hand you a product list and send you to Amazon, this page works out what is still possible on your day, with a table, a Sunday-delivery warning and a line for the tag; the two links in the first fifth meet the 'virtual valentine' and 'valentine ecard' searches. Polish: one spelling set; 'small' in an FAQ question."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

@@ -3783,3 +3783,626 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-09T18:28Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
 | 2026-12-09T18:28Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
 | 2026-12-09T18:38Z | on_page/content_parsing/live | 0.0015 | blog: lovepaper-alternatives review |
+| 2026-12-10T04:42Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:42Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:43Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:44Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:45Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:46Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:47Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:48Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:49Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:50Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:51Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:52Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: valentines-letter-to-boyfriend |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/advanced | 0.002 | seo: valentines-letter-to-boyfriend |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:53Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:53Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:53Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.002 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | ai_optimization/chat_gpt/llm_scraper/live/advanced | 0.004 | seo: AI answers |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:54Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.002 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:55Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:56Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:57Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:57Z | serp/google/organic/live/regular | 0.006 | seo: rank check |
+| 2026-12-10T04:58Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | seo: rank check volumes |
+| 2026-12-10T04:58Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | seo: rank check volumes |
+| 2026-12-10T04:58Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | seo: rank check volumes |
+| 2026-12-10T04:58Z | dataforseo_labs/google/ranked_keywords/live | 0.01824 | seo: rank check |
+| 2026-12-10T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: joygram-alternatives |
+| 2026-12-10T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.012 | blog: joygram-alternatives |
+| 2026-12-10T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: joygram-alternatives |
+| 2026-12-10T06:21Z | on_page/content_parsing/live | 0.00015 | blog: joygram-alternatives |
+| 2026-12-10T06:21Z | on_page/content_parsing/live | 0.00015 | blog: myheartcraft-alternatives |
+| 2026-12-10T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: birthday-card-ideas |
+| 2026-12-10T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-card-ideas |
+| 2026-12-10T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T06:34Z | on_page/content_parsing/live | 0.00015 | blog: birthday-card-ideas |
+| 2026-12-10T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-in-french |
+| 2026-12-10T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:19Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-in-french |
+| 2026-12-10T14:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: i-love-you-in-french |
+| 2026-12-10T14:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: i-love-you-in-french |
+| 2026-12-10T14:18Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:19Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T14:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-french |
+| 2026-12-10T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: long-distance-valentines-day-ideas |
+| 2026-12-10T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: long-distance-valentines-day-ideas |
+| 2026-12-10T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: i-love-you-in-german |
+| 2026-12-10T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: i-love-you-in-german |
+| 2026-12-10T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-german |
+| 2026-12-10T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-german |
+| 2026-12-10T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-10T18:20Z | on_page/content_parsing/live | 0.00015 | blog: i-love-you-in-german |
+| 2026-12-11T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: last-minute-valentines-gifts |
+| 2026-12-11T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: last-minute-valentines-gifts |
+| 2026-12-11T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: good-morning-beautiful |
+| 2026-12-11T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: good-morning-beautiful |
+| 2026-12-11T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: good-morning-beautiful |
+| 2026-12-11T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: good-morning-beautiful |
+| 2026-12-11T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: good-morning-beautiful |
+| 2026-12-11T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: happy-birthday-quotes |
+| 2026-12-11T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-quotes |
+| 2026-12-11T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-quotes |
+| 2026-12-11T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-quotes |
+| 2026-12-11T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-quotes |
+| 2026-12-11T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes |
+| 2026-12-11T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes |
+| 2026-12-11T06:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes |
+| 2026-12-11T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-quotes (sources) |
+| 2026-12-11T08:21Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | ecards: valentines-for-* measure |
+| 2026-12-11T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: valentines-for-* top10 |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T08:24Z | serp/google/organic/live/advanced | 0.002 | ecards: birthday-ecards |
+| 2026-12-11T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-message |
+| 2026-12-11T10:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message (sources) |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-message |
+| 2026-12-11T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: make-a-mothers-day-card |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T14:20Z | on_page/content_parsing/live | 0.00015 | blog: make-a-mothers-day-card (sources) |
+| 2026-12-11T16:42Z | serp/google/organic/live/advanced | 0.00615 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:42Z | serp/google/organic/live/advanced | 0.00615 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01284 | seo: christmas-proposal-ideas |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.0015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:43Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T16:45Z | on_page/content_parsing/live | 0.00015 | seo: christmas-proposal-ideas source |
+| 2026-12-11T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-sister |
+| 2026-12-11T18:19Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-sister |
+| 2026-12-11T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-sister |
+| 2026-12-11T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-sister |
+| 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
+| 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
+| 2026-12-11T18:20Z | on_page/content_parsing/live | 0.0015 | blog: happy-birthday-sister |
+| 2026-12-12T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | seo: merry-christmas-wishes |
+| 2026-12-12T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: merry-christmas-wishes |
+| 2026-12-12T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: merry-christmas-wishes |
+| 2026-12-12T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:20Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T06:21Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-a-friend |
+| 2026-12-12T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-mom |
+| 2026-12-12T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-mom |
+| 2026-12-12T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-mom |
+| 2026-12-12T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-mom |
+| 2026-12-12T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-mom |
+| 2026-12-12T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T10:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-mom |
+| 2026-12-12T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: happy-birthday-brother |
+| 2026-12-12T14:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-brother |
+| 2026-12-12T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-brother |
+| 2026-12-12T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-brother |
+| 2026-12-12T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-brother |
+| 2026-12-12T14:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-brother |
+| 2026-12-12T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-brother |
+| 2026-12-12T14:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-brother |
+| 2026-12-12T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: christmas-message-for-boyfriend |
+| 2026-12-12T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-boyfriend |
+| 2026-12-12T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: christmas-message-for-boyfriend |
+| 2026-12-12T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-belated-birthday |
+| 2026-12-12T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-belated-birthday |
+| 2026-12-12T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-belated-birthday |
+| 2026-12-12T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-belated-birthday |
+| 2026-12-12T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-belated-birthday |
+| 2026-12-12T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:20Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
+| 2026-12-12T18:27Z | on_page/content_parsing/live | 0.00015 | blog: happy-belated-birthday |
