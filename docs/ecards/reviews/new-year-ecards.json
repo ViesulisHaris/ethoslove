@@ -1,0 +1,71 @@
+{
+  "slug": "new-year-ecards",
+  "date": "2026-12-14",
+  "rounds": [
+    {
+      "fact": 6,
+      "searcher": 7,
+      "reader": 7,
+      "fixes": [
+        "Unwrapped shows one present at a time, not a row (Template.tsx single Present; the manifest's row is out of date); a tap tears two of four pieces, so 'tears away more of the paper'",
+        "The Letter types letter by letter (Typewriter), not word by word",
+        "Midnight Countdown's timer runs before the tap; the tap starts it (music, fireworks at zero); countdown set in the time zone they will be in",
+        "Fortune Cookie: a lacquer tray, and the 'last one is the real one' line shows under the tray when one cookie is left",
+        "The Toast spills when the glass is too full, not when tipped too far; settings named as the editor names them",
+        "Prices are in dollars, euros or pounds, not any currency",
+        "FAQ added: how to get the free one (as many free notes as you like), sending to everyone, how to write Happy New Year, signing up, wishes to copy",
+        "Lead says what is free through {free:names}",
+        "Lines: contractions, a lake swim to the buoy, a zero line that is theirs, a specific toast, a clearer horoscope away from the birthday page's pancakes; the weather box's birthday default turned into advice",
+        "Spanish: calques out (escenas que se abren, cuenta atrás que acaba en fuegos, pancarta), 'juntos' and 'sepáis vosotros' ungendered, the wish written 'feliz año nuevo' in lowercase"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 8,
+      "reader": 8,
+      "fixes": [
+        "The Toast heading no longer says the clink comes at midnight (the knock does it; Midnight is only the lighting)",
+        "English title carries Happy, the second half of the search",
+        "The 2027 wish question answered with a text-length example",
+        "Section 3 is now sending late or early (the Letter dates itself on opening, the Unwrapped receipt keeps the old year), the formula stays in the FAQ",
+        "Repeats cut: the lead's midnight sentence, the build-before-paying line in two answers, the midnight answer shortened",
+        "Lines: a fortune the sender controls (52 Sunday dinners) instead of a window seat used on the valentine page; horoscope tense; Spanish towels, toast and airport time",
+        "Spanish: las campanadas for midnight, 'hasta que den las doce donde esté', a cuenta atrás en marcha, the recipient in the singular, h1 desenvolver, brindar y rascar"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "With the free note off, the free answer names only The Letter (Constellations is free too but not on this page)",
+        "The 2027 wish People-also-ask question has its own FAQ entry in the searcher's words",
+        "The midnight answer says the free note can't be scheduled and how it still reads January 1",
+        "The third section is now what to send when midnight has passed, instead of repeating the idea cards",
+        "Lines de-duplicated: a fortune about never being kept waiting (not a second 52 Sundays), a scratch line not built on 'the year we', an FAQ example that doesn't copy the Unwrapped receipt",
+        "Spanish: the towels line, 'no llega tarde'; English: 'could write a few plain sentences to'"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "The 'can't be scheduled' sentence and the Letter's 31st example go through {note:…|…}, true in both states",
+        "The 2027 wish answer is now short texts fitted to a partner, a parent, someone abroad and a coworker, instead of repeating the card-message formula",
+        "The late-card sample line leads into the look back instead of claiming to be the first card of the year",
+        "Spanish: the toast line in the subjunctive (pintemos), 'todavía cuenta', the bottle 'se inclina con él y sirve', 'Llegaré antes que tú', fortune advice word order"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Held: not 10/10/10 within five rounds. Applied to the draft after the round: the cost answer's note-off branch names only The Letter (with the note off {free:names} adds Constellations, which is not on the page, and 'the other six' would imply eight)",
+        "Reader: partner sample without 'I want every night of it' (thicker socks); Dad's sample no longer a third 'thanks'; Spanish 'Aquí aún faltan tres horas', 'brindar por el año', 'Una de las galletas guarda tu mensaje', 'en nuestra casa'"
+      ]
+    }
+  ],
+  "held": "2026-12-14: 9/10/9 after five rounds; draft in docs/ecards/drafts/new-year-ecards.md"
+}
