@@ -4953,3 +4953,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-14T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: last-minute-christmas-gift-for-girlfriend |
 | 2026-12-14T16:43Z | on_page/content_parsing/live | 0.00015 | seo: last-minute-christmas-gift-for-girlfriend sources |
 | 2026-12-14T16:43Z | on_page/content_parsing/live | 0.00015 | seo: last-minute-christmas-gift-for-girlfriend sources |
+| 2026-12-14T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:19Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend |
+| 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |
+| 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |
+| 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |

@@ -1,0 +1,113 @@
+{
+  "slug": "valentines-day-ideas-for-girlfriend",
+  "keyword": "valentines day ideas for girlfriend",
+  "search_data": {
+    "volume": 480,
+    "difficulty": 3,
+    "volume_for_her": 3600,
+    "difficulty_for_her": 8,
+    "volume_gift_ideas": 720,
+    "difficulty_gift_ideas": 0,
+    "volume_es": null,
+    "difficulty_es": 49
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Concert tickets 'a week before' contradicted the mid-January plan; the h3 'The friend or the rest she misses' was unclear. Polish: UK-only 'washing up' and 'the papers'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The Givi and Galak line overstated the finding ('their partners wanted the photo'); the five gift rule origin was unsourced; UK-only 'washing up' and 'lie-in'; 'from home' was ambiguous; twelve Spanish fixes for calques, grammar ('la mayoría se intercambia') and meaning ('si te las van a enviar')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The 'rest she misses' heading read like a typo; the cheap list needed an at-home idea, which ranking pages group on their own."
+        }
+      ],
+      "applied": [
+        "Song row: tickets as soon as they go on sale, playlist a week before",
+        "h3 renamed 'The friend she misses, or a day off' (es: 'La amiga que echa de menos, o un día libre')",
+        "Added a restaurant-style date night at home to the cheap list, both languages",
+        "Givi and Galak line now says givers played it safe more often than partners wanted, both languages",
+        "Five gift rule: 'best known as', not 'began as', both languages",
+        "'the dish she told you her family makes'; 'the dishes'; 'One Sunday morning in bed'; 'a newspaper'; 'it has all been handled'",
+        "All twelve Spanish fixes applied",
+        "Editor polish taken: 'llega', 'una noche de monólogos', cut 'Doing something new...', 'above the card', 'demuestre ... es un buen comienzo'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It starts from the hints she has already dropped, with a table that gives each hint a gift, a start date and a line to write, then a dated plan for 13 and 14 Feb 2027 and plain sample lines, where top results are generic numbered gift lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round-one fix made exactly; research reported as the sources say, template notes match their code, scheduling line true, and the Spanish reads as native and matches the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Top results are undated product and idea roundups; this post starts from what she has told you and adds a dated 2027 plan, a card line for each idea and a sourced reason that personal beats safe, answering every main-keyword People also ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: say the Saturday brunch can be any weekend before, or before dinner",
+        "reader: a one-line fallback in the 'Nothing at all' row",
+        "editor: es 'la que encaja con su día' to avoid repeating 'llega'",
+        "editor: es 'les pide perdón a los muebles'",
+        "editor: es 'Tengo esta reserva guardada'",
+        "editor: es 'Busca la que te suene a ella'",
+        "editor: vary the length of the four three-item lists",
+        "search: a home spa idea; variant PAA 'What gifts symbolize love?'"
+      ]
+    }
+  ]
+}

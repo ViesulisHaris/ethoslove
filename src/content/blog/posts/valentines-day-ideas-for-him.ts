@@ -191,7 +191,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Our [Valentine's Day page](/occasions/valentines) gathers the rest, and if you'd like to send something he opens on his phone, browse our [digital gifts](/gifts) or the [digital gifts for your boyfriend](/gifts/for-boyfriend).",
+          text: "Our [Valentine's Day page](/occasions/valentines) gathers the rest, and if you'd like to send something he opens on his phone, browse our [digital gifts](/gifts) or the [digital gifts for your boyfriend](/gifts/for-boyfriend). Planning for a girlfriend instead? Try our [Valentine's Day ideas for your girlfriend](/blog/valentines-day-ideas-for-girlfriend).",
         },
       ],
       faq: [
@@ -402,7 +402,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Nuestra [página de San Valentín](/occasions/valentines) reúne el resto, y si quieres enviarle algo que abra en el móvil, echa un vistazo a nuestros [regalos digitales](/gifts) o a los [regalos digitales para tu novio](/gifts/for-boyfriend).",
+          text: "Nuestra [página de San Valentín](/occasions/valentines) reúne el resto, y si quieres enviarle algo que abra en el móvil, echa un vistazo a nuestros [regalos digitales](/gifts) o a los [regalos digitales para tu novio](/gifts/for-boyfriend). ¿Lo planeas para una novia? Prueba nuestras [ideas para San Valentín para tu novia](/blog/valentines-day-ideas-for-girlfriend).",
         },
       ],
       faq: [
