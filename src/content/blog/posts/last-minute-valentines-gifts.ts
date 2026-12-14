@@ -97,7 +97,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Nothing ready on Valentine's morning: make it at home" },
         {
           type: "p",
-          text: "If it's the 14th and you have nothing, don't drive around looking for an open shop. Make something before they wake, or before you meet: breakfast, a letter, a stack of promises. A homemade gift shows effort, which is what a late gift lacks most, as long as it says something only you could.",
+          text: "If it's the 14th and you have nothing, don't drive around looking for an open shop. Make something before they wake, or before you meet: breakfast, a letter, a stack of promises. A homemade gift shows effort, which is what a late gift lacks most, as long as it says something only you could. For five-minute ideas that need nothing from a shop, see [romantic gestures for Valentine's Day](/blog/romantic-gestures-for-valentines-day).",
         },
         {
           type: "list",
@@ -291,7 +291,7 @@ export const post: BlogPost = {
         { type: "h2", text: "La mañana de San Valentín sin nada preparado: hazlo en casa" },
         {
           type: "p",
-          text: "Si ya es 14 y no tienes nada, no te pongas a dar vueltas buscando una tienda abierta. Haz algo antes de que se despierte, o antes de veros: el desayuno, una carta, un montón de promesas. Un regalo hecho en casa demuestra esfuerzo, justo lo que le falta a uno tardío, siempre que diga algo que solo podrías decir tú.",
+          text: "Si ya es 14 y no tienes nada, no te pongas a dar vueltas buscando una tienda abierta. Haz algo antes de que se despierte, o antes de veros: el desayuno, una carta, un montón de promesas. Un regalo hecho en casa demuestra esfuerzo, justo lo que le falta a uno tardío, siempre que diga algo que solo podrías decir tú. Si buscas ideas de cinco minutos que no necesitan ninguna tienda, mira estos [detalles románticos para San Valentín](/blog/romantic-gestures-for-valentines-day).",
         },
         {
           type: "list",

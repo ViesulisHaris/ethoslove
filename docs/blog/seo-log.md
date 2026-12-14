@@ -4927,3 +4927,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-14T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: new-year-ecards top 10 |
 | 2026-12-14T08:23Z | serp/google/organic/live/advanced | 0.002 | ecards: new-year-ecards top 10 |
 | 2026-12-14T08:25Z | dataforseo_labs/google/keyword_overview/live | 0.01296 | ecards: new-year-ecards Spanish words |
+| 2026-12-14T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:20Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |
+| 2026-12-14T10:21Z | on_page/content_parsing/live | 0.00015 | blog: romantic-gestures-for-valentines-day |

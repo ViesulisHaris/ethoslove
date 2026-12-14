@@ -1,0 +1,141 @@
+{
+  "slug": "romantic-gestures-for-valentines-day",
+  "keyword": "romantic gestures for valentine's day",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 8,
+            "trust": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a plain 'for him' heading, no generalisation about men, a line to write for the week of notes, and US/UK-neutral words (takeaway, bins, holiday, corner shop)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The Letter card implied photos on the free note (wrap in {note:}); Paper Hearts holds five reasons, not a week, and the reason shows as the heart falls; the lead and intro overclaimed a line for every idea; the 'what men say they want' heading; 'on the side'; several Spanish calques and a tú/vosotros slip."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Heading 'Romantic gestures for him' to match searches and drop the unsupported promise; make the 'men book' line conditional; swap UK-only words (bins, corner shop, takeaway)."
+        }
+      ],
+      "applied": [
+        "Lead and intro now promise lines where they help, not for every idea",
+        "H2 'Romantic gestures for him' / 'Detalles románticos para él'; the booking line made conditional",
+        "The Letter card's photos and full letter moved into {note:} for both free settings",
+        "Paper Hearts card: five reasons, appears as it falls; Spanish says who taps",
+        "US/UK-neutral words: dishes, food ordered in, week away, nearest bakery, counter; 'cold night' without February",
+        "Envelope sample line added to the week section; booking Saturday the 13th early added to the night away",
+        "Spanish: rose-dome note, 'todo lleno', 'las parejas... juntas', 'Repite', 'Leed vuestros primeros mensajes'"
+      ],
+      "rejected": [
+        "Editor's heading 'and what men prefer': took the shorter 'Romantic gestures for him' that two reviewers asked for, which also removes the unsupported promise"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorted by the time you actually have, with a table, a dated 2027 calendar (busy Saturday the 13th, easy Monday the 15th, first note on the 8th) and lines you could send tonight; no top result gives a planner that much."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made correctly; the Spanish evening list still mixed tú and vosotros in three places (dejad, Leed/Buscad, Pasad/Terminad)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People-also-ask questions and the big-gesture and at-home ones, with a time-sorted table, sourced numbers and lines to borrow that none of the top results combine."
+        }
+      ],
+      "applied": [
+        "Spanish evening list now tú throughout: 'deja los dos móviles', 'Léele el principio... léeselos', 'Pasa con esa persona... Termina'",
+        "Polish heading off fixes: descriptions no longer promise words for every idea; Spanish keeps 'el grupo' and 'Hacerle hueco a todo eso'; 'Primer sobre de siete'; 'el táper'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers in its first sentence, the time-sorted table and sections fit what a planner has, and the lines to send, the 2027 dates and the honest product cards beat any list on page one."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every gesture is sorted by time and pinned to the 2027 calendar, with lines to borrow and three accurately cited sources, where rival lists give generic ideas with no dates; the Spanish now reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People-also-ask question with a time-sorted table, lines to borrow, sourced figures and 2027 booking advice that the ranking plain lists (Sandals, SheKnows, AARP, YourTango) don't have."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: cut the child-snuggling clause; drop 'phones in a drawer'; 'something you do, more than something you buy'; optional 'for her' H2",
+        "Editor: 'Parejas que llevan unos años', 'Gente de música', 'Acertar con eso es el detalle', 'toca la rosa', 'reservar... reserva', vary 'is the gesture'",
+        "Search: 'movie night' for US readers; optional 'for her' H2; optional spa or stargazing item"
+      ]
+    }
+  ]
+}
