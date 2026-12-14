@@ -3,12 +3,13 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "what-to-write-in-a-christmas-card",
   published: "2026-12-04",
+  updated: "2026-12-14",
   occasion: "christmas",
   templates: ["frosted-window", "fireside", "snow-globe"],
   content: {
     en: {
-      title: "What to write in a Christmas card, for everyone on your list",
-      description: "What to write in a Christmas card: the four-part shape, lines for family, friends, coworkers and a hard year, how to sign it, and when to post it.",
+      title: "What to write in a Christmas card: messages for everyone",
+      description: "What to write in a Christmas card: the four-part shape, short and funny messages for family, friends, coworkers and a hard year, and how to sign it.",
       keyword: "what to write in a christmas card",
       lead: "In a Christmas card, write their name, a Christmas wish, one line about something from their year, and your sign-off. That's it: three or four lines fill a card, and the personal line is the one they'll remember. \"Dear Ana, merry Christmas. Thank you for the plums from your tree in August. Love, Tom.\" Below are lines for each person on your list, how to sign as a couple or a family, and the last days to post.",
       takeaways: [
@@ -21,7 +22,7 @@ export const post: BlogPost = {
         { type: "h2", text: "How to write a Christmas card: the four parts" },
         {
           type: "p",
-          text: "A card has less room than a letter and more weight than a text. Almost every good one has the same four parts, in this order:",
+          text: "Write a Christmas card in four parts: their name, one Christmas wish, one personal line about their year, and a sign-off with your name. A card has less room than a letter and more weight than a text, so three or four lines make a full card. The personal line matters most:",
         },
         {
           type: "list",
@@ -37,7 +38,15 @@ export const post: BlogPost = {
           type: "p",
           text: "A trick for a long list: write the personal line first, on a sticky note or in your phone, for every name before you open a single card. It's the slow part. Once you have it, each card takes a minute, and you don't end up writing \"hope you're well\" to forty people because you ran out of steam at card twelve.",
         },
+        {
+          type: "p",
+          text: "The same idea works in February, when the specific line matters even more: our guide to [what to write in a Valentine's card](/blog/what-to-write-in-a-valentines-card) has lines for every stage, from just dating to married, plus short and funny ones.",
+        },
         { type: "h2", text: "How much to write in a Christmas card" },
+        {
+          type: "p",
+          text: "Write as much as the relationship holds. Your partner gets the whole inside of the card, your parents four to six lines, close friends two to four, and coworkers or neighbours one or two. The personal line changes with the person too: a plan for next year for a partner, one named piece of work for a colleague.",
+        },
         {
           type: "table",
           head: ["Who it's for", "How much", "The personal line could be"],
@@ -58,7 +67,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to write in a Christmas card to family" },
         {
           type: "p",
-          text: "Family cards are read at the kitchen table and kept on the mantelpiece, so they're the ones worth one more line. To your parents, name the thing you noticed, not \"thanks for everything\":",
+          text: "To family, write one more line than you would to anyone else: these cards are read at the kitchen table and kept on the mantelpiece for weeks. Thank your parents for one thing you noticed this year rather than for everything, and give grandparents, in-laws and siblings a detail only your family would understand:",
         },
         {
           type: "quote",
@@ -80,7 +89,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to write in a Christmas card to friends" },
         {
           type: "p",
-          text: "With friends, name what you did together this year. The more it went wrong, the better it reads:",
+          text: "To a friend, write what you did together this year, named plainly: the trip, the concert, the phone call that got you through an interview. Two to four lines is plenty. The stories that went slightly wrong read best, because they're the ones you both still tell, and a plan for next year finishes the card:",
         },
         {
           type: "quote",
@@ -110,7 +119,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Christmas card messages for coworkers, neighbours and teachers" },
         {
           type: "p",
-          text: "For the people you see often but don't know well, keep it to one warm line and one specific thanks. Leave out jokes that need context and anything you wouldn't want read aloud in the office:",
+          text: "For coworkers, neighbours and teachers, write one warm line and one specific thanks, then your name. Name the thing they did, such as the late fix, the parcels or the class plant, rather than thanking them for everything. Leave out jokes that need context and anything you wouldn't want read aloud in the office:",
         },
         {
           type: "list",
@@ -127,10 +136,10 @@ export const post: BlogPost = {
           type: "p",
           text: "If you don't know whether someone celebrates Christmas, \"Happy holidays\" or \"Season's greetings\" is kind and true for everyone, and nobody minds getting it.",
         },
-        { type: "h2", text: "What to write in a Christmas card when the year was hard" },
+        { type: "h2", text: "What to write in a Christmas card when the year was hard or someone is ill" },
         {
           type: "p",
-          text: "For someone grieving, ill, divorced or alone this year, don't ask them to be merry, and don't fill the card with silver linings. Name that you know, and offer one real thing:",
+          text: "For someone who is grieving, ill, newly divorced or alone this year, write that you're thinking of them and offer one real thing: a visit, a meal, a walk in January. Don't ask them to be merry, don't fill the card with silver linings, and make it clear they don't need to reply:",
         },
         {
           type: "list",
@@ -138,6 +147,7 @@ export const post: BlogPost = {
             "\"This will be a different Christmas without your mother. I'm thinking of you, and I'll be over on the 28th with cake. With love, Claire.\"",
             "\"We know this year has been hard on all of you. You're in our thoughts this Christmas, and there's no need to write back. Love, Rob and Sue.\"",
             "\"I know this year has been a lot. When the new year comes, the first walk and coffee are on me. Love, Nadia.\"",
+            "**To someone who is ill:** \"Thinking of you this Christmas, Joe. I hope the new year is gentler on you. Soup arrives on Saturday whether you want it or not. Love, Alice.\"",
           ],
         },
         {
@@ -148,7 +158,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Short Christmas card messages for a long list" },
         {
           type: "p",
-          text: "For the cards where a personal line won't come, these are short enough to write forty times and still mean it. Add the person's name above and yours below:",
+          text: "A short Christmas card message is one warm wish in a single sentence, with a plain detail if you have one. These are for the cards where a personal line won't come: short enough to write forty times and still mean it. Add the person's name above, yours below, and the card is complete:",
         },
         {
           type: "list",
@@ -158,17 +168,45 @@ export const post: BlogPost = {
             "\"Thinking of you at Christmas. Hope to see you in the new year.\"",
             "\"Warm wishes for Christmas and for the year ahead.\"",
             "\"Merry Christmas. It was good to see you this year.\"",
-            "**Religious:** \"Wishing you the peace and joy of Christ this Christmas.\"",
+          ],
+        },
+        {
+          type: "p",
+          text: "For a religious card, keep the wish plain and match it to how the person believes: a friend from church may love a verse, a cousin who goes only at Christmas will prefer a shorter line.",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Wishing you the peace and joy of Christ this Christmas.\"",
+            "\"May the love of Christmas fill your home and stay with you all year.\"",
+            "\"Praying that this Christmas brings you rest and hope. With love, Anna.\"",
+            "\"Glory to God in the highest, and on earth peace. Merry Christmas.\" (Luke 2:14)",
           ],
         },
         {
           type: "p",
           text: "For texts rather than cards, and wishes sorted by person, see our [merry Christmas wishes](/blog/merry-christmas-wishes).",
         },
+        { type: "h2", text: "Funny Christmas card messages" },
+        {
+          type: "p",
+          text: "A funny Christmas card works when the joke is small, kind and true of the person or of December: the lights that won't work, the dish that never came back, the password nobody remembers in January. Keep it to one joke a card, add a warm line underneath for anyone close, and keep teasing out of work cards:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"Merry Christmas. I've hidden the last cookie. You'll never find it.\"",
+            "\"Merry Christmas from the person who still has your casserole dish. It's coming back. Probably in January.\"",
+            "\"Wishing you a Christmas with more naps than emails.\"",
+            "\"May every string of lights work on the first try this year.\"",
+            "\"Merry Christmas. We've reached the part of the year when cheese counts as dinner.\"",
+            "**To a coworker:** \"Merry Christmas. See you in January, when we both pretend to remember our passwords.\"",
+          ],
+        },
         { type: "h2", text: "How to sign a Christmas card" },
         {
           type: "p",
-          text: "Pick the sign-off by how close you are, not by how festive it sounds:",
+          text: "End a Christmas card with a sign-off that matches how close you are, then your name: \"Love\" for family and a partner, \"Warm wishes\" for friends, \"All the best\" for work. Above it you can add a short closing line, such as \"See you in the new year\" or \"Can't wait for the 26th\":",
         },
         {
           type: "list",
@@ -176,16 +214,25 @@ export const post: BlogPost = {
             "**Family, partner, close friends:** \"Love\", \"Lots of love\", \"All my love\", \"With love from\".",
             "**Friends and people you like:** \"Warmly\", \"Warm wishes\", \"Best wishes\".",
             "**Work and people you don't know well:** \"All the best\", \"Kind regards\", \"Best wishes\".",
+            "**Instead of \"Love\":** \"Hugs\", \"Thinking of you\", \"With warm wishes from\", \"Merry Christmas from\".",
           ],
         },
         {
           type: "p",
           text: "**As a couple**, either name can go first. Some old etiquette guides put the woman's first, but few people notice the order now. The usual habit is that whoever is closer to the person goes first, or whoever writes the card puts their own name second. **As a family**, list the adults, then the children (\"Love, Priya, Dan, Ava and Theo\"), or sign as \"the Garcias\". The surname plural takes no apostrophe: the Garcias, the Joneses, the Smiths. Let children sign their own names if they can, however wobbly. Adding the dog is optional and always welcome.",
         },
+        {
+          type: "p",
+          text: "**On the back:** most folded cards carry the maker's details there, so the message goes inside, on the left if a printed verse fills the right. On a flat photo card, the back is the place for your short note and your names.",
+        },
         { type: "h2", text: "When to post your Christmas cards" },
         {
           type: "p",
-          text: "Write the card early. Post it by your country's last recommended date, and a few days before is safer. For 2026, the US Postal Service recommends sending [First-Class Mail by 17 December](https://www.usps.com/holiday/holiday-shipping-dates.htm) for delivery inside the lower 48 states by the 25th, and international mail much earlier. In the UK, the [Post Office lists](https://www.postoffice.co.uk/last-posting-dates) Royal Mail 2nd Class by Friday 18 December and 1st Class by Monday 21 December. Anywhere else, check your postal service's page.",
+          text: "Post your Christmas cards by your country's last recommended date, and a few days earlier is safer. For 2026 that is 17 December for First-Class Mail inside the US, and 18 December for Royal Mail 2nd Class or 21 December for 1st Class in the UK. Cards going abroad need to leave weeks earlier.",
+        },
+        {
+          type: "p",
+          text: "The US dates are from the [US Postal Service](https://www.usps.com/holiday/holiday-shipping-dates.htm) and cover delivery inside the lower 48 states by the 25th. The UK dates are from the [Post Office](https://www.postoffice.co.uk/last-posting-dates). Anywhere else, check your postal service's page.",
         },
         {
           type: "p",
@@ -194,7 +241,11 @@ export const post: BlogPost = {
         { type: "h2", text: "A Christmas card that opens on their phone" },
         {
           type: "p",
-          text: "For the one person far away, or the one card that has more to say than the inside of a card holds, you can send it as a [digital gift](/gifts) instead: your words, your photos and a song, opening on their phone from a link, with nothing to post. With a [premium](/pricing) template you can set it to unlock at a time you choose in their time zone, such as 8:00 on the 25th. More ideas for the season are on the [Christmas](/occasions/christmas) page.",
+          text: "For the one person far away, or the one card that has more to say than the inside of a card holds, you can send it as a [digital gift](/gifts) instead: your words, your photos and a song, opening on their phone from a link, with nothing to post and no posting date to miss.",
+        },
+        {
+          type: "p",
+          text: "With a [premium](/pricing) template you can set it to unlock at a time you choose in their time zone, such as 8:00 on the 25th. More ideas for the season are on the [Christmas](/occasions/christmas) page.",
         },
         {
           type: "template",
@@ -218,7 +269,7 @@ export const post: BlogPost = {
           a: "Their name, a Christmas wish, one line about something from their year, and your name. \"Dear Ana, merry Christmas. Thank you for the plums from your tree in August. Love, Tom.\" The personal line is what makes a card feel written for them, and one is enough.",
         },
         {
-          q: "What to write in a thoughtful card?",
+          q: "How do you write a thoughtful message in a card?",
           a: "Name one specific thing: something they did that you noticed, a day you spent together, or something you're looking forward to with them. Specific beats long. \"Thank you for walking the dog every day I was away in June\" says more than a paragraph of good wishes.",
         },
         {
@@ -226,8 +277,8 @@ export const post: BlogPost = {
           a: "Keep the wish plain and put the beauty in one detail only you could write: a moment from this year, the name you call them, or the date you'll next see them. \"Merry Christmas, Ana. Save me the seat by the fire on the 25th\" is unique because it's yours, not because the wording is clever.",
         },
         {
-          q: "What is a good Christmas line?",
-          a: "A short one with a real detail in it. \"Merry Christmas. It was good to see you this year\" works for almost anyone, and \"Thank you for the lifts to the station every Monday this spring. Merry Christmas\" works for one person, which is better.",
+          q: "What's a good closing for a Christmas card?",
+          a: "Match it to how close you are: \"Love\" or \"All my love\" for family and a partner, \"Warm wishes\" for friends, \"All the best\" or \"Kind regards\" for work. If \"Love\" feels too much, \"Thinking of you\" or \"Merry Christmas from\" with your name is warm without it.",
         },
         {
           q: "How do you sign a Christmas card from a couple or a family?",
@@ -237,7 +288,7 @@ export const post: BlogPost = {
     },
     es: {
       title: "Dedicatorias de Navidad: qué escribir en cada tarjeta",
-      description: "Dedicatorias de Navidad para familia, amigos, pareja y trabajo: cómo escribir una tarjeta en cuatro partes, cómo firmarla y cuándo enviarla por correo.",
+      description: "Dedicatorias de Navidad cortas y graciosas para familia, amigos, trabajo y un año difícil: cómo escribir una tarjeta en cuatro partes y cómo firmarla.",
       keyword: "dedicatorias de navidad",
       lead: "Una buena dedicatoria de Navidad tiene cuatro partes: su nombre, la felicitación, una frase sobre algo de su año y tu firma. Con tres o cuatro líneas se llena una tarjeta, y la frase personal es la que van a recordar. «Querida Ana, feliz Navidad. Gracias por las ciruelas de tu árbol en agosto. Un beso, Tomás.» Aquí tienes dedicatorias para cada persona de tu lista, cómo firmar en pareja o en familia y los últimos días para enviarla.",
       takeaways: [
@@ -250,7 +301,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo escribir una dedicatoria de Navidad: las cuatro partes" },
         {
           type: "p",
-          text: "Una tarjeta tiene menos espacio que una carta y más peso que un mensaje. Casi todas las buenas tienen las mismas cuatro partes, en este orden:",
+          text: "Escribe una dedicatoria de Navidad en cuatro partes: su nombre, una felicitación, una frase personal sobre su año y una despedida con tu nombre. Una tarjeta tiene menos espacio que una carta y más peso que un mensaje, así que tres o cuatro líneas la llenan. Lo que más importa es la frase personal:",
         },
         {
           type: "list",
@@ -266,7 +317,15 @@ export const post: BlogPost = {
           type: "p",
           text: "Un truco para una lista larga: escribe primero la frase personal de cada nombre, en un pósit o en el móvil, antes de abrir una sola tarjeta. Es la parte lenta. Cuando la tienes, cada tarjeta te lleva un minuto, y no acabas escribiendo «espero que estés bien» a cuarenta personas porque te quedaste sin ideas en la tarjeta doce.",
         },
+        {
+          type: "p",
+          text: "La misma idea sirve en febrero, cuando la frase concreta importa todavía más: nuestra guía sobre [qué escribir en una tarjeta de San Valentín](/blog/what-to-write-in-a-valentines-card) tiene frases para cada etapa, desde que empezáis a salir hasta el matrimonio, y también cortas y graciosas.",
+        },
         { type: "h2", text: "Cuánto escribir en una tarjeta de Navidad" },
+        {
+          type: "p",
+          text: "Escribe tanto como dé de sí la relación. A tu pareja, la tarjeta entera; a tus padres, de cuatro a seis líneas; a los amigos cercanos, de dos a cuatro, y a compañeros o vecinos, una o dos. La frase personal también cambia: un plan para el año que viene con tu pareja, un trabajo concreto con un compañero.",
+        },
         {
           type: "table",
           head: ["Para quién", "Cuánto", "La frase personal puede ser"],
@@ -287,7 +346,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Dedicatorias de Navidad para la familia" },
         {
           type: "p",
-          text: "Las tarjetas de la familia se leen en la mesa de la cocina y se quedan en la estantería semanas, así que merecen una línea más. A tus padres, diles qué has notado en concreto, no un «gracias por todo»:",
+          text: "A la familia, escríbele una línea más que a nadie: sus tarjetas se leen en la mesa de la cocina y se quedan semanas en la estantería. Da las gracias a tus padres por algo concreto de este año, no por todo, y a tus abuelos, tus suegros y tus hermanos dales un detalle que solo entendería tu familia:",
         },
         {
           type: "quote",
@@ -309,7 +368,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Dedicatorias de Navidad para amigos" },
         {
           type: "p",
-          text: "Con los amigos, nombra lo que hicisteis juntos este año. Cuanto peor salió, mejor queda:",
+          text: "A un amigo, escríbele lo que hicisteis juntos este año: el viaje, el concierto, la llamada que te salvó antes de una entrevista. De dos a cuatro líneas es suficiente. Las historias que salieron un poco mal son las que mejor quedan, porque son las que seguís contando, y un plan para el año que viene cierra la tarjeta:",
         },
         {
           type: "quote",
@@ -339,7 +398,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Dedicatorias de Navidad para compañeros, vecinos y profesores" },
         {
           type: "p",
-          text: "Para la gente a la que ves a menudo pero no conoces mucho, basta con una línea cálida y unas gracias concretas. Deja fuera las bromas que necesitan contexto y cualquier cosa que no querrías que se leyera en voz alta en la oficina:",
+          text: "Para compañeros, vecinos y profesores, basta con una línea cálida, unas gracias concretas y tu nombre. Nombra lo que hicieron, como el arreglo de última hora, los paquetes o la planta de la clase, y no las gracias por todo. Deja fuera las bromas que necesitan contexto y lo que no querrías que se leyera en voz alta en la oficina:",
         },
         {
           type: "list",
@@ -356,10 +415,10 @@ export const post: BlogPost = {
           type: "p",
           text: "Si no sabes si alguien celebra la Navidad, «Felices fiestas» es amable y sirve para todo el mundo, y a nadie le molesta recibirlo.",
         },
-        { type: "h2", text: "Qué escribir en una tarjeta de Navidad cuando el año ha sido duro" },
+        { type: "h2", text: "Qué escribir en una tarjeta de Navidad cuando el año ha sido duro o alguien está enfermo" },
         {
           type: "p",
-          text: "A alguien que está de duelo, enfermo, recién separado o solo este año, no le pidas que esté alegre, y no llenes la tarjeta de «todo pasa por algo». Dile que lo sabes y ofrécele algo real:",
+          text: "A alguien que está de duelo, enfermo, recién separado o solo este año, escríbele que piensas en esa persona y ofrécele algo real: una visita, una comida, un paseo en enero. No le pidas que esté alegre, no llenes la tarjeta de «todo pasa por algo» y déjale claro que no hace falta que conteste:",
         },
         {
           type: "list",
@@ -367,6 +426,7 @@ export const post: BlogPost = {
             "«Estas Navidades van a ser distintas sin tu madre. Pienso mucho en ti, y el 28 me paso por tu casa con un bizcocho. Con cariño, Clara.»",
             "«Sabemos que este año ha sido duro para todos vosotros. Os tenemos muy presentes esta Navidad, y no hace falta que contestéis. Un abrazo, Roberto y Susana.»",
             "«Sé que este año ha sido muy duro. Cuando empiece el año, el primer paseo y el primer café los pago yo. Un beso, Nadia.»",
+            "**A alguien que está enfermo:** «Pienso mucho en ti estas Navidades, José. Ojalá el año nuevo te trate con más cariño. El sábado te llevo caldo, lo quieras o no. Un beso, Alicia.»",
           ],
         },
         {
@@ -377,7 +437,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Dedicatorias de Navidad cortas para una lista larga" },
         {
           type: "p",
-          text: "Para las tarjetas en las que no sale una frase personal, estas son lo bastante cortas para escribirlas cuarenta veces sin que dejen de ser sinceras. Añade su nombre arriba y el tuyo abajo:",
+          text: "Una dedicatoria de Navidad corta es una felicitación cariñosa en una sola frase, con un detalle sencillo si lo tienes. Estas son para las tarjetas en las que no sale una frase personal: lo bastante cortas para escribirlas cuarenta veces sin que dejen de ser sinceras. Añade su nombre arriba y el tuyo abajo, y está completa:",
         },
         {
           type: "list",
@@ -387,17 +447,45 @@ export const post: BlogPost = {
             "«Me acuerdo mucho de ti en estas fechas. A ver si nos vemos el año que viene.»",
             "«Un abrazo muy fuerte en Navidad y para el año que empieza.»",
             "«Feliz Navidad. Me alegró mucho verte este año.»",
-            "**Religiosa:** «Que la paz del Niño Jesús llene tu casa esta Navidad.»",
+          ],
+        },
+        {
+          type: "p",
+          text: "Para una tarjeta religiosa, deja la felicitación sencilla y ajústala a cómo vive la fe esa persona: a una amiga de la parroquia le gustará un versículo, y a un primo que solo va a misa en Navidad, una frase más corta.",
+        },
+        {
+          type: "list",
+          items: [
+            "«Que la paz del Niño Jesús llene tu casa esta Navidad.»",
+            "«Que el amor de la Navidad llene tu casa y se quede todo el año.»",
+            "«Rezo para que esta Navidad te traiga descanso y esperanza. Un beso, Ana.»",
+            "«Gloria a Dios en las alturas, y en la tierra paz. Feliz Navidad.» (Lucas 2, 14)",
           ],
         },
         {
           type: "p",
           text: "Para mensajes al móvil en lugar de tarjetas, y felicitaciones ordenadas por persona, mira nuestras [frases de Navidad](/blog/merry-christmas-wishes).",
         },
+        { type: "h2", text: "Dedicatorias de Navidad graciosas" },
+        {
+          type: "p",
+          text: "Una dedicatoria de Navidad graciosa funciona cuando la broma es pequeña, amable y cierta sobre esa persona o sobre diciembre: las luces que no se encienden, el táper que nunca volvió, la contraseña que nadie recuerda en enero. Una broma por tarjeta, una línea cariñosa debajo si sois cercanos, y nada de pullas en las del trabajo:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Feliz Navidad. He escondido el último polvorón. No lo vas a encontrar.»",
+            "«Feliz Navidad de parte de quien todavía tiene tu táper. Te lo devuelvo. Seguramente en enero.»",
+            "«Te deseo unas Navidades con más siestas que correos.»",
+            "«Que este año todas las luces se enciendan a la primera.»",
+            "«Feliz Navidad. Ya estamos en esa época del año en la que el turrón cuenta como desayuno.»",
+            "**A un compañero:** «Feliz Navidad. Nos vemos en enero, cuando los dos finjamos que recordamos la contraseña.»",
+          ],
+        },
         { type: "h2", text: "Cómo firmar una tarjeta de Navidad" },
         {
           type: "p",
-          text: "Elige la despedida según la confianza, no según lo navideña que suene:",
+          text: "Termina la tarjeta de Navidad con una despedida que vaya con la confianza que tenéis y después tu nombre: «Un beso» para la familia y la pareja, «Un abrazo» para los amigos, «Un saludo» para el trabajo. Encima puedes añadir una frase corta de cierre, como «Nos vemos el año que viene» o «Qué ganas de veros en Nochebuena»:",
         },
         {
           type: "list",
@@ -405,16 +493,25 @@ export const post: BlogPost = {
             "**Familia, pareja, amigos íntimos:** «Un beso», «Muchos besos», «Te quiero», «Con todo mi cariño».",
             "**Amigos y gente a la que aprecias:** «Un abrazo», «Con cariño», «Un abrazo fuerte».",
             "**Trabajo y gente a la que conoces poco:** «Un saludo», «Un cordial saludo», «Mis mejores deseos».",
+            "**En lugar de «Un beso»:** «Pienso en ti», «Con mis mejores deseos», «Feliz Navidad de parte de» o «Con todo el cariño».",
           ],
         },
         {
           type: "p",
           text: "**En pareja**, da igual quién vaya primero. Algunos manuales de protocolo antiguos ponían primero a la mujer, pero hoy casi nadie se fija en el orden. Lo habitual es que vaya primero quien tiene más relación con la persona, o que quien escribe la tarjeta ponga su nombre en segundo lugar. **En familia**, pon los adultos y después los niños («Un beso, Priya, Dani, Ava y Teo») o firma como «la familia García» o «los García»: en español el apellido no cambia en plural. Deja que los niños firmen con su propia letra si saben, aunque salga torcida. Añadir al perro es opcional y siempre se agradece.",
         },
+        {
+          type: "p",
+          text: "**Por detrás:** casi todas las tarjetas dobladas llevan ahí los datos del fabricante, así que el mensaje va dentro, a la izquierda si un texto impreso ocupa la derecha. En una tarjeta de foto plana, la parte de atrás es el sitio para tu nota corta y vuestros nombres.",
+        },
         { type: "h2", text: "Cuándo enviar las tarjetas de Navidad por correo" },
         {
           type: "p",
-          text: "Escribe la tarjeta pronto. Envíala antes del último día que recomiende tu servicio postal, y mejor unos días antes. Para 2026, el servicio postal de Estados Unidos recomienda enviar el [correo de primera clase antes del 17 de diciembre](https://www.usps.com/holiday/holiday-shipping-dates.htm) para que llegue dentro de los 48 estados contiguos antes del 25, y el internacional mucho antes. En el Reino Unido, [Post Office indica](https://www.postoffice.co.uk/last-posting-dates) el viernes 18 de diciembre para la segunda clase de Royal Mail y el lunes 21 para la primera. En cualquier otro país, consulta la página de tu servicio postal.",
+          text: "Envía las tarjetas de Navidad como tarde el último día que recomiende tu servicio postal, y mejor unos días antes. Para 2026: el 17 de diciembre para la primera clase dentro de Estados Unidos y, en el Reino Unido, el 18 para la segunda clase de Royal Mail o el 21 para la primera. Las que van al extranjero, semanas antes.",
+        },
+        {
+          type: "p",
+          text: "Las fechas de Estados Unidos son del [servicio postal estadounidense](https://www.usps.com/holiday/holiday-shipping-dates.htm), para que llegue dentro de los 48 estados contiguos antes del 25. Las del Reino Unido son de [Post Office](https://www.postoffice.co.uk/last-posting-dates). En cualquier otro país, consulta la página de tu servicio postal.",
         },
         {
           type: "p",
@@ -423,7 +520,11 @@ export const post: BlogPost = {
         { type: "h2", text: "Una tarjeta de Navidad que se abre en su móvil" },
         {
           type: "p",
-          text: "Para la persona que está lejos, o para la tarjeta que tiene más que decir de lo que cabe dentro, puedes mandarla como [regalo digital](/gifts): tus palabras, tus fotos y una canción, que se abren en su móvil desde un enlace, sin nada que enviar por correo. Con una plantilla [premium](/pricing) puedes programarla para que se abra a la hora que elijas en su zona horaria, por ejemplo a las 8:00 del 25. Tienes más ideas para estas fechas en la página de [Navidad](/occasions/christmas).",
+          text: "Para la persona que está lejos, o para la tarjeta que tiene más que decir de lo que cabe dentro, puedes mandarla como [regalo digital](/gifts): tus palabras, tus fotos y una canción, que se abren en su móvil desde un enlace, sin nada que enviar por correo y sin fecha límite que se te pase.",
+        },
+        {
+          type: "p",
+          text: "Con una plantilla [premium](/pricing) puedes programarla para que se abra a la hora que elijas en su zona horaria, por ejemplo a las 8:00 del 25. Tienes más ideas para estas fechas en la página de [Navidad](/occasions/christmas).",
         },
         {
           type: "template",
@@ -447,7 +548,7 @@ export const post: BlogPost = {
           a: "Su nombre, la felicitación, una frase sobre algo de su año y tu firma. «Querida Ana, feliz Navidad. Gracias por las ciruelas de tu árbol en agosto. Un beso, Tomás.» La frase personal es la que hace que la tarjeta parezca escrita para esa persona, y con una basta.",
         },
         {
-          q: "¿Qué escribir en una tarjeta para que se note que la has pensado?",
+          q: "¿Cómo escribir un mensaje sincero en una tarjeta?",
           a: "Nombra una cosa concreta: algo que hizo y en lo que te fijaste, un día que pasasteis juntos o algo que estás deseando hacer con esa persona. Lo concreto gana a lo largo. «Gracias por sacar al perro todos los días que estuve fuera en junio» dice más que un párrafo de buenos deseos.",
         },
         {
@@ -455,8 +556,8 @@ export const post: BlogPost = {
           a: "Deja la felicitación sencilla y pon lo bonito en un detalle que solo tú podrías escribir: un momento de este año, el nombre con el que le llamas o la fecha en la que os volveréis a ver. «Feliz Navidad, Ana. Guárdame el sitio junto a la chimenea el 25» es original porque es vuestro, no porque la frase sea ingeniosa.",
         },
         {
-          q: "¿Qué es una buena frase de Navidad para una tarjeta?",
-          a: "Una corta y con un detalle real. «Feliz Navidad. Me alegró mucho verte este año» sirve para casi cualquiera, y «Gracias por llevarme a la estación todos los lunes de esta primavera. Feliz Navidad» sirve para una sola persona, que es mejor.",
+          q: "¿Cómo se termina una tarjeta de Navidad?",
+          a: "Con una despedida que vaya con la confianza que tenéis: «Un beso» o «Te quiero» para la familia y la pareja, «Un abrazo» para los amigos, «Un saludo» o «Un cordial saludo» para el trabajo. Si «Un beso» te parece demasiado, «Pienso en ti» o «Feliz Navidad de parte de» con tu nombre es cariñoso sin serlo tanto.",
         },
         {
           q: "¿Cómo se firma una tarjeta de Navidad en pareja o en familia?",

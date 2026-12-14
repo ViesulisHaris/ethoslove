@@ -105,6 +105,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     Still to do for (3), one a run: what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card,
     last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
     long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
+  - 2026-12-14: what-to-write-in-a-christmas-card now links what-to-write-in-a-valentines-card in its four-parts
+    section (both languages, about a tenth of the post), with 40 to 60 word openings, funny and religious lines, the
+    back of the card and two People also ask FAQs. Still to do for (3), one a run:
+    last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

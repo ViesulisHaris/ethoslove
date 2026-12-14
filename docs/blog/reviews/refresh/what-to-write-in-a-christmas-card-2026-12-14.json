@@ -1,0 +1,43 @@
+{
+  "slug": "what-to-write-in-a-christmas-card",
+  "keyword": "what to write in a christmas card",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): the four-parts section now links /blog/what-to-write-in-a-valentines-card (\"The same idea works in February\" / \"La misma idea sirve en febrero\") at about a tenth of the post. Every h2 now opens with a 40 to 60 word answer. New: a 'Funny Christmas card messages' section, a religious-card paragraph with four lines, a line for someone who is ill (heading adds 'or someone is ill'), an 'Instead of Love' sign-off line, an 'On the back' paragraph, a posting-dates opening answer, and FAQs in the People-also-ask wording ('How do you write a thoughtful message in a card?', 'What's a good closing for a Christmas card?'). Title 'What to write in a Christmas card: messages for everyone'; descriptions say short and funny. Both languages; updated 2026-12-14.",
+  "sources": [
+    { "maker": "USPS (posting date)", "url": "https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends-2026-holiday-mailing-shipping-dates.htm", "checked": "2026-12-14" },
+    { "maker": "Royal Mail (posting dates)", "url": "https://www.royalmail.com/christmas/last-posting-dates", "checked": "2026-12-14" }
+  ],
+  "sources_note": "Posting dates rechecked by web search on 14 Dec 2026: USPS First-Class by Thu 17 Dec; Royal Mail 2nd Class Fri 18 Dec, 1st Class Mon 21 Dec. The post's links to usps.com and postoffice.co.uk are unchanged.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead gives the four parts and a worked card, every h2 opens with a usable answer, and the lines are specific (Dad's hallway, the soup on Saturday) where the top results give interchangeable lists. Polish: name 'someone is ill' in the hard-year heading." },
+        { "reviewer": "editor", "scores": { "accuracy": 8, "voice": 9, "spanish": 9 }, "overall": 8, "dealbreakers": ["The new link sentence said the Valentine post uses 'the same four parts'; it uses a different shape."], "summary": "Reword the Valentine link sentence (both languages); stop the posting section repeating its dates; Spanish 'como tarde' for 'by'; the ill line shouldn't open with 'Merry Christmas' under 'don't ask them to be merry'; drop a repeated 'nobody else could have written it'; 'dé de sí'; 'Nochebuena' for 'el 26' in a closing line. Template notes, links and scheduling verified against the code." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "One religious line is thinner than every page ranking for 'religious christmas card messages' (1,300): give a paragraph and a set of lines. 'What to say on the back of a Christmas card?' (People also ask) is unanswered." }
+      ],
+      "applied": ["Valentine link sentence reworded in both languages", "Posting section's second paragraph cites sources instead of repeating dates", "Spanish 'como tarde el último día... y mejor unos días antes'", "Ill line opens 'Thinking of you this Christmas' / 'Pienso mucho en ti estas Navidades'", "Repeated 'nobody else could have written it' removed (both languages)", "'Escribe tanto como dé de sí la relación'", "'Qué ganas de veros en Nochebuena'", "Religious paragraph and four lines (Luke 2:14) in both languages", "'On the back' paragraph in both languages", "Polish: hard-year heading adds 'or someone is ill'; 'Yours'/'Tuyo' dropped; Spanish description names a hard year"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every People-also-ask question has a findable answer, including the ill, religious and back-of-the-card ones; the page you'd send a friend over the top results." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round-1 fixes made, but the UK sentence in the posting section still repeated the two dates given just above (both languages)." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "A length guide for every recipient and specific sample lines, with signing, the back of the card and dated posting deadlines on the same page; the top results offer 60 to 100 interchangeable lines." }
+      ],
+      "applied": ["'The UK dates are from the Post Office' / 'Las del Reino Unido son de Post Office'"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The one page that gives a usable line for every person on the list, plus signing, closing, the back of the card and the last posting dates, so you could finish the whole stack from it tonight." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round-2 fix in; dates, links, template notes and scheduling verified; the Spanish is the same post, localised for Spain (polvorón, turrón, táper, 'los García')." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Headings in the searched wording, a by-recipient length table and the ill, religious, sign-off and posting answers that the Hallmark, Shutterfly and AOL list pages skip." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": ["Spanish 'carta de Navidad para tu mamá' could read 'para tu madre' (it is the linked post's title)", "'Best wishes' appears in both the friends and work sign-off lists", "Short-messages heading could add 'sayings'"]
+    }
+  ]
+}

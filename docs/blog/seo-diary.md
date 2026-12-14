@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-14: what-to-write-in-a-christmas-card links its Valentine twin and answers the card, funny, religious and sign-off searches
+- **Page:** /blog/what-to-write-in-a-christmas-card (for /blog/what-to-write-in-a-valentines-card)
+- **Why:** First run of a Monday: rank check (431 phrases; top 10 7, top 30 14, from 6 and 13 on 10 Dec; see
+  seo-ranks.md) and link prospects (3 new, all advent-calendar or love-letter comparisons). No comparison post is
+  60 days old yet. The first open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins
+  was what-to-write-in-a-christmas-card → what-to-write-in-a-valentines-card, never touched by this routine.
+  "what to write in a christmas card" 12,100 a month (US, KD 9; 135,000 in December 2025), "christmas card
+  messages" 18,100 (KD 11), "short christmas card messages" 4,400, "how to sign a christmas card" 1,300,
+  "religious christmas card messages" 1,300, "funny christmas card messages" 880 (8,100 in December); "what to
+  write in a valentines card" 3,600 (KD 0). Not in the US mobile top 30. Page one is lists of 20 to 200 lines;
+  the AI overview gives greeting, wish, one personal detail, sign-off. People also ask: a good closing, a unique
+  merry Christmas, a short sentence, a teacher's card, someone who is ill, signing instead of "Love", the back of
+  the card. Search Console (28 days to 12 Dec, brand left out): the Spanish page about 50 impressions at 7 to 9
+  for "qué escribir/poner en una carta de navidad"; the English 11 at 15.5 for "how to write a christmas cards".
+  Most h2s opened with 10 to 40 words, two with a table or list.
+- **What changed:** The four-parts section links "what to write in a Valentine's card" at about a tenth of the
+  post (both languages). Every h2 opens with a 40 to 60 word answer. New: funny card messages, a religious
+  paragraph with four lines, a line for someone ill, "instead of Love" sign-offs, what goes on the back, and FAQs
+  for a good closing and a thoughtful message. Title "What to write in a Christmas card: messages for everyone";
+  descriptions say short and funny. `updated` 2026-12-14.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/what-to-write-in-a-christmas-card-2026-12-14.json`);
+  round 1 caught the link sentence saying the Valentine post used "the same four parts" (it doesn't) and asked for
+  religious lines and the back of the card; round 2 for a repeated pair of UK dates. Posting dates rechecked today
+  (USPS 17 Dec; Royal Mail 18 and 21 Dec). Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $2.96 (rank check $2.58 with volumes and ranked keywords, link prospects $0.34, this post's data
+  $0.04); balance $15.57
+- **Check on:** 2026-12-28 whether the post shows for "what to write in a christmas card" or "christmas card
+  messages" (the peak is now to 24 Dec), and the Spanish for "dedicatorias de navidad"; in February whether
+  what-to-write-in-a-valentines-card gains.
+
 ## 2026-12-13 (second run): christmas-letter-to-boyfriend links its Valentine twin and answers the People also ask questions
 - **Page:** /blog/christmas-letter-to-boyfriend (for /blog/valentines-letter-to-boyfriend)
 - **Why:** Second run of a Sunday (no weekly jobs; ranks checked 10 Dec). No comparison post is 60 days old yet. The first
