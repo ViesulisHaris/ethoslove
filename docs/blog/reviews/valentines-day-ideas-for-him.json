@@ -1,0 +1,147 @@
+{
+  "slug": "valentines-day-ideas-for-him",
+  "keyword": "valentines day ideas for him",
+  "search_data": {
+    "volume": 4400,
+    "difficulty": 17,
+    "volume_boyfriend": 1000,
+    "difficulty_boyfriend": 6,
+    "volume_es": 20,
+    "difficulty_es": 49
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The table said the far-away box was timed for the 14th while the section said it arrives on the 13th; make them match. Polish: soften 'Most men don't want a grand production'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Takeaway said an experience 'together' brings you closer, which the Chan and Mogilner source doesn't say. Spanish: a takeaway that reversed its meaning, 'Con qué escribirle', 'el musical' (a stage musical, use 'melómano'), 'Haz de ella'. British 'post' and 'lie-in' for US readers."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The People-also-ask question 'What do men like as gifts?' had no answer. Polish: a snack-swap idea the AI overview cites."
+        }
+      ],
+      "applied": [
+        "Far-away table row now says the box lands on the 13th",
+        "Takeaway no longer says 'together' (both languages)",
+        "Spanish takeaway, description, 'El melómano', 'Que sea una noche normal' fixed",
+        "'send' for 'post', 'One morning to sleep in' for 'lie-in'",
+        "FAQ 'What do men like as gifts?' replaces the narrower cheap-gifts question (covers both)",
+        "Polish taken: 'Few men want a grand production', snack-swap item in the homebody list, game/shop for match/queue, softer five gift rule origin, Spanish table header and wording"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Music item said check tour dates in early February while the timeline says mid-January; make it January."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "After 'queue' became 'shop', the sample line's 'best wait of my life' referred to nothing, in both languages. Polish: Spanish wording, the uniform list shape, the five gift rule origin."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorting ideas by the kind of man he is, with time, lines to write, a long-distance schedule and a dated 2027 plan, beats the flat product lists on page one, and every People-also-ask question is answered."
+        }
+      ],
+      "applied": [
+        "Tour dates: January",
+        "Sample line ends 'Still the best time I've ever had in a shop' / 'el mejor rato que he pasado en una tienda'",
+        "Polish taken: Spanish 'despliegue', 'Dos estudios', 'recoge/concluyó', '83 %', 'el día de hoy', no repeated 'llegue'/'pida'; one planner item rewritten as a plain sentence; five gift rule 'best known as'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts the ideas by the kind of man he is, with time-to-do and what-to-write for each, and gives lines worth screenshotting; the top results give a flat list of gifts."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code and the three sources, the note token is true both ways, and the Spanish reads as written in Spain, section for section the same post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Page one is mostly affiliate product lists; this sorts ideas by the kind of man he is with time estimates, lines to borrow, a time-zone schedule, cheap ideas and a dated 2027 plan, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: add 'Leaving it late? Pick the hates-fuss row and do it tonight.'",
+        "Editor: 'Una tarde' -> 'Una noche' in the homebody row; 'A lot of people spend a lot' -> 'Plenty of people spend big'; 'ya han dado de sí' -> 'ya están para tirar'",
+        "Search: link last-minute-valentines-gifts from the cheap section; a practical-gear idea"
+      ]
+    }
+  ]
+}
