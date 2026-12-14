@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-14 (second run): last-minute-christmas-gift-for-girlfriend links its Valentine twin and answers the 5 gift rule
+- **Page:** /blog/last-minute-christmas-gift-for-girlfriend (for /blog/last-minute-valentines-gifts)
+- **Why:** Second run of a Monday (the rank check and link prospects ran this morning). No comparison post is 60 days old
+  yet. The first open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was
+  last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, last touched by this routine on 25 Nov. "last
+  minute christmas gift for girlfriend" 70 a month (US, KD 3; 880 in December 2025), "...gifts for girlfriend" 70 (880),
+  "last minute christmas gifts for her" 210 (KD 0; 2,400 in December), "last minute gifts for girlfriend" 140; "last
+  minute valentines gifts for her" 1,300, "last minute valentines gifts" 590. Not in the US mobile top 30 for either
+  Christmas phrase: page one is fast-shipping product lists titled "thoughtful" or "won't feel rushed", Reddit and Quora;
+  no AI overview. People also ask: what girlfriends like for gifts, the 5 gift rule for couples and for Christmas, a good
+  last minute gift. Search Console (28 days to 12 Dec, brand left out): no impressions for this post; the Valentine twin 3
+  at 21 to 60. Four h2s had no 40-word opening.
+- **What changed:** A paragraph after the time-left table links "last-minute Valentine's gifts" at about a tenth of the
+  post (both languages). Every h2 opens with a 40 to 60 word answer. New: USPS's 2026 send-by dates (17 to 19 Dec,
+  contiguous US), Chan and Mogilner's finding on experience gifts under the Christmas Eve plan (both sources read today),
+  a "5 gift rule for couples" section and FAQs for the 5 gift rule and what girlfriends like. Title "Thoughtful last
+  minute Christmas gifts for your girlfriend". `updated` 2026-12-14.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/last-minute-christmas-gift-for-girlfriend-2026-12-14.json`);
+  round 1 asked for four openers trimmed to 60 words, the research line kept to the recipient's side, "contiguous US"
+  on the USPS dates, The Letter note's photos "come with" (not "need") Make it special, and the "what do girlfriends
+  like" FAQ. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.03 (one keyword overview, two top 30s with People also ask, two page reads); balance $15.18
+- **Check on:** 2026-12-28 whether the post shows for "last minute christmas gifts for her" or "last minute christmas
+  gift for girlfriend" (the peak is 20 to 24 Dec); in February whether last-minute-valentines-gifts gains.
+
 ## 2026-12-14: what-to-write-in-a-christmas-card links its Valentine twin and answers the card, funny, religious and sign-off searches
 - **Page:** /blog/what-to-write-in-a-christmas-card (for /blog/what-to-write-in-a-valentines-card)
 - **Why:** First run of a Monday: rank check (431 phrases; top 10 7, top 30 14, from 6 and 13 on 10 Dec; see

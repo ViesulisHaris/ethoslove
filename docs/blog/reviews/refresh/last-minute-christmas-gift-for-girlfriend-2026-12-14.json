@@ -1,0 +1,32 @@
+{
+  "slug": "last-minute-christmas-gift-for-girlfriend",
+  "keyword": "last minute christmas gift for girlfriend",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): a paragraph after the time-left table links /blog/last-minute-valentines-gifts (\"last-minute Valentine's gifts\" / \"regalos de San Valentín de última hora\") at about a tenth of the post. Every h2 now opens with a 40 to 60 word answer. New: USPS's 2026 send-by dates (contiguous US), a research paragraph (Chan and Mogilner) under the Christmas Eve plan, a section 'The 5 gift rule for couples, done at the last minute', FAQs 'What is the 5 gift rule for couples?' and 'What do girlfriends like for gifts?' (People also ask). The Letter note says photos 'come with' Make it special. Title 'Thoughtful last minute Christmas gifts for your girlfriend'; descriptions say thoughtful, the 5 gift rule and card lines. Both languages; updated 2026-12-14.",
+  "sources": [
+    { "maker": "USPS (2026 holiday send-by dates)", "url": "https://www.usps.com/holiday/holiday-shipping-dates.htm", "checked": "2026-12-14" },
+    { "maker": "University of Toronto News (Chan and Mogilner, experiential gifts)", "url": "https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive", "checked": "2026-12-14" }
+  ],
+  "sources_note": "Both pages read on 14 Dec 2026 through DataForSEO's page reader (on_page/content_parsing), as the cloud can't open either host directly.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Sorted by the hours left, with real send-by dates, card lines and the family-audience problem, which the shopping-list results don't touch. Polish: a smoother Valentine sentence, a concrete booking example." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Four openers over 60 words (EN 5-gift; ES first, second and 5-gift); the research line overclaimed (givers' side, 'not when opened'); USPS dates are contiguous-US only; The Letter note's 'photos need Make it special' is untrue (photos also come with 'A note with your photos'); Spanish 'costumbre' to 'pauta' and 'la caja que todos la ven abrir' reworded." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Answer the first People-also-ask question, 'What do girlfriends like for gifts?', in the FAQ (both languages). Polish: description wording, links to the card and has-everything posts, a non-US posting note." }
+      ],
+      "applied": ["All nine editor fixes, both languages", "FAQ 'What do girlfriends like for gifts?' / '¿Qué les gusta recibir a las novias?'", "Polish: ES FAQ 'pauta navideña' to match the body"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The page you'd send a friend on 14 December: the answer by hours left, real send-by dates, lines for the card and the family audience, which page one's shopping lists don't cover." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every round-1 fix made; every claim checks against the code or a source read today, openers EN 52 to 58 and ES 50 to 60 words, and the Spanish reads as written in Spain. Polish (record only): 'menú' for 'carta' in the 5-gift opener." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both People-also-ask questions now answered; it gives dated cut-offs, a sourced plan-with-a-date idea, the 5 gift rule, card lines and the family audience, none of which the fast-shipping product lists on page one have. Polish (record only): links to the card and has-everything posts, an e-gift card line, a non-US posting note." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

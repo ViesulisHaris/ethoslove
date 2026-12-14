@@ -110,6 +110,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     back of the card and two People also ask FAQs. Still to do for (3), one a run:
     last-minute-christmas-gift-for-girlfriend → last-minute-valentines-gifts, long-distance-christmas-gift-ideas →
     long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
+  - 2026-12-14 (second run): last-minute-christmas-gift-for-girlfriend now links last-minute-valentines-gifts after its
+    time-left table (both languages, about a tenth of the post), with 40 to 60 word openings, USPS's send-by dates, a 5
+    gift rule section and two People also ask FAQs. Still to do for (3), one a run: long-distance-christmas-gift-ideas →
+    long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

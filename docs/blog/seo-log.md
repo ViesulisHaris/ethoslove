@@ -4948,3 +4948,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-14T14:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-him |
 | 2026-12-14T14:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-him |
 | 2026-12-14T14:20Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-him |
+| 2026-12-14T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01356 | seo: last-minute-christmas-gift-for-girlfriend |
+| 2026-12-14T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: last-minute-christmas-gift-for-girlfriend |
+| 2026-12-14T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: last-minute-christmas-gift-for-girlfriend |
+| 2026-12-14T16:43Z | on_page/content_parsing/live | 0.00015 | seo: last-minute-christmas-gift-for-girlfriend sources |
+| 2026-12-14T16:43Z | on_page/content_parsing/live | 0.00015 | seo: last-minute-christmas-gift-for-girlfriend sources |
