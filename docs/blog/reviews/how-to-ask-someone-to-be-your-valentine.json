@@ -1,0 +1,97 @@
+{
+  "slug": "how-to-ask-someone-to-be-your-valentine",
+  "keyword": "how to ask someone to be your valentine",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives dated timing (14 Feb 2027 is a Sunday), a who-to-ask table, ready-to-send lines for each relationship, an easy out for a crush and replies to either answer, where the top results are lists of cute gimmicks. Polish: clearer takeaway wording, US-friendly 'send a card or package'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Spanish 'antes de la primera semana de febrero' meant end of January (three places); the scratch card hides the question, not the answer (both languages); the barista sleeve line was confusing; 'takeaway' is UK-only; 'sincero' and 'tranquilo' gendered the person asked. Polish on Spanish phrasing, the heart-popup note and the Spanish title."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The AI overview and Reddit answers cover gauging a crush's interest before asking; the post jumped straight to the ask. Asked for a paragraph on testing with a smaller ask first. Polish: a FAQ on saying happy Valentine's cutely, a line on the saint."
+        }
+      ],
+      "applied": [
+        "Added a paragraph (EN and ES) on testing a crush's interest with a smaller ask first",
+        "Spanish timing fixed to 'como muy tarde la primera semana de febrero' in the takeaway, the section and the FAQ",
+        "Scratch card line now says the question is under the last foil (EN and ES)",
+        "Cut the barista sleeve sentence; 'takeaway' became 'Chinese food'",
+        "Spanish replies made gender-neutral ('gracias por decírmelo', 'No pasa nada')",
+        "Polish taken: Spanish sample lines ('ir al ramen ese el sábado 13', 'Aquí me la juego', full question), 'la semana anterior', heart-popup note wording in both languages, Spanish title '(y qué decir)', clearer takeaway, 'send a card or small package', 'anything you mail'"
+      ],
+      "rejected": [
+        "Polish not taken: an FAQ on 'how to say happy Valentine's in a cute way' (the valentines-day-wishes and messages posts own it, and the FAQ is at five) and a sentence on the saint (the history paragraph already answers the asking angle)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-one polish is in. The only page that gives the timing, a three-part line for each relationship, a test-the-water ask for an unsure crush and replies for a no, so the reader can send something tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round-one fix checked in both languages. Template, scheduling and link claims verified against the code. Polish only: 'to send or plan' in the EN table, one word for parcel/package, 'dicen las dos que sí', 'una bolsa de eso'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gauging-interest fix is in. Every on-topic People also ask is answered, and the post beats listicles and threads with a who/when/how table, the 2027 date check, lines per relationship, text and long-distance sections and replies to a no."
+        }
+      ],
+      "applied": [
+        "Nothing: the version the panel passed is published as is"
+      ],
+      "rejected": [
+        "Final-round polish kept in the record, not the post (RUBRIC step 4): 'to send or plan', parcel/package consistency, 'dicen las dos que sí', 'una bolsa de eso', an optional sixth FAQ and a line on the saint"
+      ]
+    }
+  ]
+}

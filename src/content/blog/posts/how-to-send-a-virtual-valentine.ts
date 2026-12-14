@@ -129,7 +129,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Writing a letter for someone far away? Our [long-distance Valentine's ideas](/blog/long-distance-valentines-day-ideas) plan the whole day around one, and the [virtual flowers](/blog/virtual-flowers-for-girlfriend) guide covers a bouquet that never wilts.",
+          text: "Writing a letter for someone far away? Our [long-distance Valentine's ideas](/blog/long-distance-valentines-day-ideas) plan the whole day around one, and the [virtual flowers](/blog/virtual-flowers-for-girlfriend) guide covers a bouquet that never wilts. If your valentine is still a question rather than a yes, start with [how to ask someone to be your valentine](/blog/how-to-ask-someone-to-be-your-valentine).",
         },
       ],
       faq: [
@@ -274,7 +274,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Le escribes a alguien que está lejos? Nuestras [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) organizan el día entero alrededor de una carta, y la guía de [flores virtuales](/blog/virtual-flowers-for-girlfriend) explica cómo regalar un ramo que no se marchita.",
+          text: "¿Le escribes a alguien que está lejos? Nuestras [ideas de San Valentín a distancia](/blog/long-distance-valentines-day-ideas) organizan el día entero alrededor de una carta, y la guía de [flores virtuales](/blog/virtual-flowers-for-girlfriend) explica cómo regalar un ramo que no se marchita. Si tu San Valentín todavía es una pregunta y no un sí, empieza por [cómo pedirle a alguien que sea tu San Valentín](/blog/how-to-ask-someone-to-be-your-valentine).",
         },
       ],
       faq: [

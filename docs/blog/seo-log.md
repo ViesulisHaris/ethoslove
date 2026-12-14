@@ -4907,3 +4907,18 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-14T04:54Z | serp/google/organic/live/advanced | 0.002 | seo: what-to-write-in-a-christmas-card |
 | 2026-12-14T04:55Z | serp/google/organic/live/advanced | 0.002 | seo: what-to-write-in-a-christmas-card |
 | 2026-12-14T04:55Z | serp/google/organic/live/advanced | 0.002 | seo: what-to-write-in-a-christmas-card |
+| 2026-12-14T06:19Z | dataforseo_labs/google/ranked_keywords/live | 0.036 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:19Z | dataforseo_labs/google/ranked_keywords/live | 0.036 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:19Z | dataforseo_labs/google/ranked_keywords/live | 0.03456 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:19Z | dataforseo_labs/google/keyword_ideas/live | 0.048 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:19Z | dataforseo_labs/google/keyword_ideas/live | 0.048 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.018 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01572 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:22Z | serp/google/organic/live/advanced | 0.002 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:22Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | blog: queue refill 2026-12-14 |
+| 2026-12-14T06:24Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-someone-to-be-your-valentine |
+| 2026-12-14T06:24Z | serp/google/organic/live/advanced | 0.002 | blog: how-to-ask-someone-to-be-your-valentine |
+| 2026-12-14T06:24Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-someone-to-be-your-valentine |
+| 2026-12-14T06:24Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-someone-to-be-your-valentine |

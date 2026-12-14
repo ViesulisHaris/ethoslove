@@ -1,5 +1,50 @@
 [
  {
+  "slug": "romantic-gestures-for-valentines-day",
+  "keyword": "romantic gestures for valentine's day",
+  "keyword_es": "detalles románticos para san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "rose-dome",
+   "paper-hearts",
+   "the-letter"
+  ],
+  "angle": "Romantic gestures sorted by what they cost in time rather than money (five minutes, an evening, a week of planning), each with exactly what to do and say, instead of the current results' generic lists that mix gestures with gifts to buy.",
+  "volume": 8100,
+  "volume_es": 0,
+  "difficulty": 0
+ },
+ {
+  "slug": "valentines-day-ideas-for-him",
+  "keyword": "valentines day ideas for him",
+  "keyword_es": "ideas para san valentín para mi novio",
+  "occasion": "valentines",
+  "templates": [
+   "xoxo",
+   "vinyl",
+   "the-letter"
+  ],
+  "angle": "Valentine's Day ideas for him by kind of man and by time you have (the one who hates fuss, the one far away, the one who plans everything), with the message to go with each, and 'valentines day ideas for boyfriend' (1,000) answered in the same post.",
+  "volume": 4400,
+  "volume_es": 20,
+  "difficulty": 17
+ },
+ {
+  "slug": "valentines-day-ideas-for-girlfriend",
+  "keyword": "valentines day ideas for girlfriend",
+  "keyword_es": "ideas para san valentín para mi novia",
+  "occasion": "valentines",
+  "templates": [
+   "bouquet",
+   "rose-dome",
+   "heart-popup"
+  ],
+  "angle": "Valentine's Day ideas for a girlfriend built on what she has actually told you (the place she mentioned, the song, the thing she'd never buy herself), with a plan for the day and what to write, instead of a shopping list.",
+  "volume": 480,
+  "volume_es": null,
+  "difficulty": 3
+ },
+ {
   "slug": "thank-you-message-for-boyfriend",
   "keyword": "thank you message for boyfriend",
   "keyword_es": "mensaje de agradecimiento para mi novio",
@@ -148,5 +193,245 @@
   "difficulty": 0,
   "rd": 2,
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11)."
+ },
+ {
+  "slug": "love-poems-for-him",
+  "keyword": "love poems for him",
+  "keyword_es": "poemas de amor para mi novio",
+  "occasion": "valentines",
+  "templates": [
+   "the-letter",
+   "paper-hearts",
+   "heart-popup"
+  ],
+  "angle": "Short original love poems for him, sorted by moment (the card, the text, the anniversary), with how to write a four-line one of your own from a real memory, and the public-domain classics worth borrowing with their poets named. Picked for the Spanish search: 590 a month, KD 0.",
+  "volume": 9900,
+  "volume_es": 590,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-birthday-cousin",
+  "keyword": "happy birthday cousin",
+  "keyword_es": "feliz cumpleaños prima",
+  "occasion": "birthday",
+  "templates": [
+   "party-animals",
+   "front-page",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a cousin by what kind of cousin they are (the one you grew up with, the one you see at weddings, the one who's basically a sibling), with family-memory prompts. Picked for the Spanish search ('feliz cumpleaños prima' 3,600, KD 0).",
+  "volume": 22200,
+  "volume_es": 3600,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-birthday-aunt",
+  "keyword": "happy birthday aunt",
+  "keyword_es": "feliz cumpleaños tía",
+  "occasion": "birthday",
+  "templates": [
+   "popup-card",
+   "the-letter",
+   "bouquet"
+  ],
+  "angle": "Birthday wishes for an aunt from a niece or nephew, by age and closeness, with lines that name what she actually did for you. Picked for the Spanish search ('feliz cumpleaños tía' 1,600, KD 0).",
+  "volume": 14800,
+  "volume_es": 1600,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-birthday-grandma",
+  "keyword": "happy birthday grandma",
+  "keyword_es": "feliz cumpleaños abuela",
+  "occasion": "birthday",
+  "templates": [
+   "music-box",
+   "the-letter",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a grandmother that she can read on the phone someone hands her, with voice-message ideas and lines built on her stories. Picked for the Spanish search ('feliz cumpleaños abuela' 1,000, KD 0).",
+  "volume": 5400,
+  "volume_es": 1000,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-birthday-uncle",
+  "keyword": "happy birthday uncle",
+  "keyword_es": "feliz cumpleaños tío",
+  "occasion": "birthday",
+  "templates": [
+   "front-page",
+   "the-award",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for an uncle, funny and sincere, by the kind of uncle he is, with the inside-joke prompts that make a wish his. Picked for the Spanish search ('feliz cumpleaños tío' 720, KD 0).",
+  "volume": 4400,
+  "volume_es": 720,
+  "difficulty": 1
+ },
+ {
+  "slug": "happy-birthday-grandpa",
+  "keyword": "happy birthday grandpa",
+  "keyword_es": "feliz cumpleaños abuelo",
+  "occasion": "birthday",
+  "templates": [
+   "front-page",
+   "the-letter",
+   "popup-card"
+  ],
+  "angle": "Birthday wishes for a grandfather built on his stories and his sayings, with how to get a message to a grandparent who doesn't text. Picked for the Spanish search ('feliz cumpleaños abuelo' 1,000, KD 0).",
+  "volume": 1900,
+  "volume_es": 1000,
+  "difficulty": 0
+ },
+ {
+  "slug": "birthday-wishes-for-wife",
+  "keyword": "birthday wishes for wife",
+  "keyword_es": "felicitaciones de cumpleaños para mi esposa",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "music-box"
+  ],
+  "angle": "Birthday wishes for a wife at three lengths, by year of marriage and by mood, with the midnight message and the card line, and 'happy birthday wife' (2,900) answered in the same post.",
+  "volume": 4400,
+  "volume_es": 30,
+  "difficulty": 0
+ },
+ {
+  "slug": "how-to-ask-a-guy-to-be-your-boyfriend",
+  "keyword": "how to ask a guy to be your boyfriend",
+  "keyword_es": "cómo pedirle a un chico que sea tu novio",
+  "occasion": "just-because",
+  "templates": [
+   "doodle-note",
+   "heart-popup",
+   "text-thread"
+  ],
+  "angle": "How to ask him to be your boyfriend, the twin of how-to-ask-her-to-be-your-girlfriend: reading the signs, the exact words, ways in person and by phone, and the folded 'check yes or yes' note Doodle Note does. Also answers 'will you be my boyfriend' (1,600).",
+  "volume": 720,
+  "volume_es": null,
+  "difficulty": 4
+ },
+ {
+  "slug": "qr-code-gift-ideas",
+  "keyword": "qr code gift",
+  "keyword_es": "regalo con código qr",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "vinyl",
+   "scratch-card"
+  ],
+  "angle": "QR code gift ideas that open something worth scanning (a letter, a song, a reveal), with where to hide the code and how to print it, showing what a printed Ethos QR code actually opens.",
+  "volume": 480,
+  "volume_es": 30,
+  "difficulty": 5
+ },
+ {
+  "slug": "games-to-play-over-text",
+  "keyword": "games to play over text",
+  "keyword_es": "juegos para jugar por chat con tu pareja",
+  "occasion": "long-distance",
+  "templates": [
+   "text-thread",
+   "fortune-cookie"
+  ],
+  "angle": "Games to play over text with a partner, each with the opening message to send and how long it lasts, plus the two-phone games on the site for when a text game runs out. trycandle.app ranks 2 to 3 for it.",
+  "volume": 4400,
+  "volume_es": 40,
+  "difficulty": 0
+ },
+ {
+  "slug": "what-to-write-in-a-graduation-card",
+  "keyword": "what to write in a graduation card",
+  "keyword_es": "qué escribir en una tarjeta de graduación",
+  "occasion": "graduation",
+  "templates": [
+   "cap-toss",
+   "front-page",
+   "the-letter"
+  ],
+  "angle": "What to write in a graduation card by who it's for (child, grandchild, partner, friend, student) and by degree, with the first line, the middle and the sign-off, instead of 100 interchangeable quotes.",
+  "volume": 12100,
+  "volume_es": null,
+  "difficulty": 0
+ },
+ {
+  "slug": "graduation-wishes-for-best-friend",
+  "keyword": "graduation wishes for best friend",
+  "keyword_es": "mensaje de graduación para mi mejor amiga",
+  "occasion": "graduation",
+  "templates": [
+   "cap-toss",
+   "the-award",
+   "fortune-cookie"
+  ],
+  "angle": "Graduation wishes for a best friend that name what you watched them get through, funny and sincere, for the card, the text on the day and the toast.",
+  "volume": 880,
+  "volume_es": null,
+  "difficulty": 0
+ },
+ {
+  "slug": "miss-you-messages-for-her",
+  "keyword": "miss you messages for her",
+  "keyword_es": "mensajes de te echo de menos para mi novia",
+  "occasion": "long-distance",
+  "templates": [
+   "text-thread",
+   "the-letter",
+   "halfway"
+  ],
+  "angle": "Miss-you messages for her sorted by the moment (the first night apart, the long week, the morning she wakes up without you, the day before you see her), short enough to send, without sliding into guilt-trip territory; the her-twin of thinking-of-you-messages-for-him.",
+  "volume": 170,
+  "volume_es": null,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-mothers-day-messages",
+  "keyword": "happy mothers day messages",
+  "keyword_es": "mensajes para el día de la madre",
+  "occasion": "mothers-day",
+  "templates": [
+   "bouquet",
+   "recipe-box",
+   "the-letter"
+  ],
+  "angle": "Mother's Day messages by who's writing (son, daughter, partner on behalf of the kids, from far away) and by length, with what to write when it's complicated. not_before is ten weeks before Mothering Sunday in the UK (7 Mar 2027).",
+  "volume": 27100,
+  "volume_es": 720,
+  "difficulty": 5,
+  "not_before": "2026-12-27"
+ },
+ {
+  "slug": "mother-daughter-quotes",
+  "keyword": "mother daughter quotes",
+  "keyword_es": "frases de madre e hija",
+  "occasion": "mothers-day",
+  "templates": [
+   "the-letter",
+   "recipe-box",
+   "favorite-person"
+  ],
+  "angle": "Mother-daughter quotes checked to their real authors (no misattributed lines), each with how to use it in a card or a letter, plus original lines to send.",
+  "volume": 14800,
+  "volume_es": 70,
+  "difficulty": 0
+ },
+ {
+  "slug": "proposal-letter",
+  "keyword": "proposal letter",
+  "keyword_es": "carta de pedida de matrimonio",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "heart-popup",
+   "rose-dome"
+  ],
+  "angle": "How to write a proposal letter (the one read before or after the question), with a structure, three sample letters and when to hand it over; distinct from what-to-say-when-you-propose, which covers the spoken words.",
+  "volume": 590,
+  "volume_es": 10,
+  "difficulty": 4
  }
 ]
