@@ -1,0 +1,46 @@
+{
+  "slug": "happy-birthday-sister",
+  "keyword": "happy birthday sister",
+  "change": "One paragraph after the Brigham Young paragraph in the first section linking /blog/happy-birthday-niece with the searched words (\"happy birthday niece\" / \"feliz cumpleaños, sobrina\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Memory, this year, the plain thing: three steps that answer the search at once; the new niece line is short and honest about who it is for. Polish: \"by her age\"."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Claims checked against happy-birthday-niece.ts (sorted by age, written from an aunt or an uncle); \"ese cumpleaños también te toca a ti\" is idiomatic. A sibling-memory method, older/younger/twin/from-a-brother sections and a sourced study beat list sites. Polish: \"If your sister has a daughter\"; \"de parte de una tía o un tío\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Top results (Adobe Express, AOL, MomJunction, StyleCraze) are long undifferentiated lists; the post sections and research angle still win, and sister-to-niece is a link a reader would follow. Polish: softer wording than \"yours to remember\"."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

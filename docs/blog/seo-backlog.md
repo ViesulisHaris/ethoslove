@@ -179,6 +179,12 @@ only then moves the "Updated" date: the date changes when the words are better, 
     letter like the AI overview's, a card-length letter for a friend who isn't your closest, a "what to write" FAQ).
     Not in the US mobile top 30 on 7 Dec. Next on this item: how-to-make-a-digital-scrapbook, then `/digital-cards`
     once the test knows it.
+  - 2026-12-15 (second run): happy-birthday-niece ("happy birthday niece" 22,200 a month, US 11 on 14 Dec; 8.6 in
+    Search Console), linked before only from golden-birthday. Now linked in the first third of happy-birthday-message
+    (family section), happy-birthday-sister and happy-birthday-daughter ("happy birthday niece" / "feliz cumpleaños,
+    sobrina"). Its title, H1 and lead already say the phrase. Re-read at the 18 Dec rank check. Next on this item:
+    deep-questions-to-ask-your-boyfriend (its keyword 287 impressions at 13.2 in Search Console, 28 days to 13 Dec),
+    then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

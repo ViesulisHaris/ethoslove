@@ -36,6 +36,10 @@ export const post: BlogPost = {
           type: "p",
           text: "If you're stuck on the wording, take this as permission to stop rewriting. In four experiments from the University of Chicago, people who wrote letters of appreciation underestimated how surprised and happy the person reading them would be, and overestimated how awkward that person would feel. The writers worried about finding the right words; the readers were pleased by the warmth, as the [University of Chicago's report on the study](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) explains. A birthday card is shorter than a letter, but the same gap applies: she'll like it more than you think.",
         },
+        {
+          type: "p",
+          text: "Writing as her aunt or uncle instead? Our [happy birthday niece](/blog/happy-birthday-niece) wishes are sorted by her age, from a little girl to a grown woman, and come with their own three steps.",
+        },
         { type: "h2", text: "Heart-touching birthday wishes for your daughter" },
         {
           type: "p",
@@ -231,6 +235,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "Si no te salen las palabras, tómate esto como permiso para dejar de reescribir. En cuatro experimentos de la Universidad de Chicago, quienes escribieron cartas de agradecimiento subestimaron lo sorprendida y contenta que se sentiría la persona que las leía, y sobrestimaron lo incómoda que estaría. A quien escribía le preocupaba encontrar las palabras justas; a quien leía le alegraba el cariño, como explica el [artículo de la Universidad de Chicago sobre el estudio](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation). Una tarjeta de cumpleaños es más corta que una carta, pero pasa lo mismo: le gustará más de lo que crees.",
+        },
+        {
+          type: "p",
+          text: "¿Le escribes como tía o tío? Nuestras felicitaciones de [feliz cumpleaños, sobrina](/blog/happy-birthday-niece) van por edades, de una niña pequeña a una mujer adulta, y traen sus propios tres pasos.",
         },
         { type: "h2", text: "Felicitaciones de cumpleaños para una hija que emocionan" },
         {

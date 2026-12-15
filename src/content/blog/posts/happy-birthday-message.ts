@@ -81,6 +81,10 @@ export const post: BlogPost = {
           text: "Family birthday messages work best when they thank someone for something small and real. Parents rarely hear what you noticed growing up. Siblings respond to teasing followed by one honest line. For a child, name what they did this year, because to a seven-year-old a year is a very long time.",
         },
         {
+          type: "p",
+          text: "The lines below are for parents, siblings, grandparents and children. For a niece, our [happy birthday niece](/blog/happy-birthday-niece) wishes are sorted by her age and by who's sending, an aunt or an uncle.",
+        },
+        {
           type: "list",
           items: [
             "**Your mother:** \"Happy birthday. I still fold towels the way you showed me, and I still think your way is wrong. Love you.\"",
@@ -324,6 +328,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "Los mensajes de cumpleaños para la familia funcionan mejor cuando agradecen algo pequeño y real. Tus padres casi nunca oyen lo que notabas de pequeño. A un hermano le llega una pulla seguida de una frase sincera. A un niño, dile lo que ha hecho este año, porque con siete años un año es muchísimo tiempo.",
+        },
+        {
+          type: "p",
+          text: "Las frases de abajo son para padres, hermanos, abuelos y niños. Para una sobrina, nuestras felicitaciones de [feliz cumpleaños, sobrina](/blog/happy-birthday-niece) van ordenadas por su edad y por quién las manda, su tía o su tío.",
         },
         {
           type: "list",

@@ -36,6 +36,10 @@ export const post: BlogPost = {
           type: "p",
           text: "If that last line feels awkward to write, it's still worth it. In a [Brigham Young University study](https://www.sciencedaily.com/releases/2010/08/100802125821.htm) of 395 families, children aged 10 to 14 who had a sister were less likely to feel lonely, unloved, guilty, self-conscious or fearful, whether she was older or younger. Researcher Laura Padilla-Walker's summary: \"An absence of affection seems to be a bigger problem than high levels of conflict.\" You can fight about the thermostat for thirty years. Just say the warm part too.",
         },
+        {
+          type: "p",
+          text: "If she has a daughter, that birthday is yours to remember too: our [happy birthday niece](/blog/happy-birthday-niece) wishes are sorted by age and written from an aunt or an uncle.",
+        },
         { type: "h2", text: "Heart-touching birthday wishes for your sister" },
         {
           type: "p",
@@ -247,6 +251,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "Si esa última frase te da apuro, escríbela igual. En un [estudio de la Universidad Brigham Young](https://www.sciencedaily.com/releases/2010/08/100802125821.htm) con 395 familias, los chicos de 10 a 14 años que tenían una hermana eran menos propensos a sentirse solos, poco queridos, culpables, cohibidos o con miedo, daba igual que fuera mayor o pequeña. La investigadora Laura Padilla-Walker lo resumió así: «La falta de cariño parece ser un problema mayor que tener muchos conflictos». Podéis discutir por la calefacción treinta años. Pero di también la parte bonita.",
+        },
+        {
+          type: "p",
+          text: "Si tiene una hija, ese cumpleaños también te toca a ti: nuestras felicitaciones de [feliz cumpleaños, sobrina](/blog/happy-birthday-niece) van por edades y están escritas para una tía o un tío.",
         },
         { type: "h2", text: "Frases de cumpleaños para una hermana que emocionan" },
         {

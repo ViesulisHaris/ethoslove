@@ -5009,3 +5009,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-15T14:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-messages-for-him |
 | 2026-12-15T14:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-messages-for-him |
 | 2026-12-15T14:21Z | on_page/content_parsing/live | 0.00015 | blog: long-distance-messages-for-him |
+| 2026-12-15T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: happy-birthday-niece links |

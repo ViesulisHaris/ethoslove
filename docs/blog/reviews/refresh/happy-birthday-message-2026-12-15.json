@@ -1,0 +1,46 @@
+{
+  "slug": "happy-birthday-message",
+  "keyword": "happy birthday message",
+  "change": "One paragraph after the opening of \"Birthday messages for family\" linking /blog/happy-birthday-niece with the searched words (\"happy birthday niece\" / \"feliz cumpleaños, sobrina\"), both languages, at about a third of the post.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The three-line pattern answers the search at once, the family list gives a line you could send tonight, and the new niece sentence is short, true and placed right before the list, so it reads as a signpost, not an ad."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Checked against happy-birthday-niece.ts: sorted by age and by aunt or uncle, as the sentence says; the list it introduces covers parents, siblings, grandparents and children. One method plus lines for each person, every branch linked to a full post, beats lists of 100 generic wishes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Top results (Adobe Express, Grammarly, AOL, CapCut, QuillBot) are generic lists by relationship; the three-line pattern and one-person guides still beat them, and the niece link fills the one gap in the family list. Polish: the sentence could follow the list instead."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

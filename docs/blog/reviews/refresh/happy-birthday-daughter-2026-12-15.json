@@ -1,0 +1,88 @@
+{
+  "slug": "happy-birthday-daughter",
+  "keyword": "happy birthday daughter",
+  "change": "One paragraph after the University of Chicago paragraph in the first section linking /blog/happy-birthday-niece with the searched words (\"happy birthday niece\" / \"feliz cumpleaños, sobrina\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: the paragraph said \"the same three steps work for a niece\", but the niece post has its own, different three steps; say they come with their own (Spanish to match). Polish: move it below the University of Chicago paragraph."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: the aside cut between step 3 and the University of Chicago paragraph that continues it and ends \"she'll like it\" (the daughter); move it after that paragraph, both languages. Polish: \"like the ones here\" overstates the parallel; \"from a little girl to a grown woman\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Top results (Greenvelope, AOL, CapCut, LoveToKnow) are lists by tone; the by-age sections, mother and father voices and the letter research beat them, and an aunt or uncle who landed here gets a clear exit to the niece post."
+        }
+      ],
+      "applied": [
+        "Reworded: \"Writing as her aunt or uncle instead? Our happy birthday niece wishes are sorted by her age, from a little girl to a grown woman, and come with their own three steps.\" / \"¿Le escribes como tía o tío? Nuestras felicitaciones de feliz cumpleaños, sobrina van por edades, de una niña pequeña a una mujer adulta, y traen sus propios tres pasos.\"",
+        "Moved after the University of Chicago paragraph in both languages."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round 1 fixes made correctly. The lead answers at once with a usable line, and the three steps, age table and mother, father, funny, short and letter sections answer what comes next; the aside is a one-line exit for an aunt or uncle."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Placement, \"their own three steps\" and the age range checked against happy-birthday-niece.ts; the Spanish is its own sentence. Polish: \"tienen\" for \"traen\" (left as passed)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes confirmed. Against generic lists sorted by tone, the from-Mom and from-Dad sections, the age section, a letter and the research still win; the new link adds a path to the niece post at 11 without overlap."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-15 (second run): happy-birthday-niece linked from three birthday posts with the searched words
+- **Page:** /blog/happy-birthday-niece (links from /blog/happy-birthday-message, /blog/happy-birthday-sister,
+  /blog/happy-birthday-daughter)
+- **Why:** Second run of a Tuesday (no weekly jobs). No comparison post is 60 days old. The first open backlog item, the
+  Valentine plan, has one step left, love-letter-for-girlfriend → valentines-letter-to-girlfriend, but that post was
+  touched on 7 Dec, so it waits until 21 Dec. The next item is "push the pages that sit just off page one". The page
+  nearest page one with the most searches is happy-birthday-niece: "happy birthday niece" gets 22,200 a month (US) and the
+  post was 11 on US mobile on 14 Dec (12 on 10 Dec). Search Console (28 days to 13 Dec, brand left out) has the keyword
+  at 8.6 and about 60 long niece searches (birthday wishes from an aunt or uncle, Spanish "frases de cumpleaños para mi
+  sobrina" 11 at 9.1, "frases cortas de cumpleaños para una sobrina" 17 at 8.6). The post was linked only from
+  golden-birthday. In today's top 30, page one is lists of 40 to 460 wishes (Pinterest, card and quote sites). People
+  also ask: what to say to a niece on her birthday, a sweet message for a niece, a nice short birthday message.
+- **What changed:** One sentence in the first third of each host post, both languages, with "happy birthday niece" /
+  "feliz cumpleaños, sobrina" as the link text: the family section of happy-birthday-message, the end of
+  happy-birthday-sister's first section ("If she has a daughter…") and happy-birthday-daughter's first section ("Writing
+  as her aunt or uncle instead?"). The niece post's title, H1 and lead already say the phrase. No `updated` change
+  (link sentences only).
+- **Panel:** 10/10/10 (`docs/blog/reviews/refresh/<slug>-2026-12-15.json` for each host). happy-birthday-message and
+  happy-birthday-sister passed in round 1. happy-birthday-daughter passed after 2 rounds: round 1 asked to say the niece
+  wishes come with their own three steps (not "the same") and to move the sentence after the University of Chicago
+  paragraph. Blog tests, lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.006 (one top 30 with People also ask); balance $15.01
+- **Check on:** 2026-12-18 (the Thursday rank check) and 2026-12-29 whether "happy birthday niece" reaches the US top
+  10. Search Console for /blog/happy-birthday-niece: the 14 days before against the latest 14.
+
 ## 2026-12-15: long-distance-christmas-gift-ideas links its Valentine twin and answers "too late to post"
 - **Page:** /blog/long-distance-christmas-gift-ideas (for /blog/long-distance-valentines-day-ideas)
 - **Why:** First run of a Tuesday (no weekly jobs; ranks checked 14 Dec). No comparison post is 60 days old yet. The first
