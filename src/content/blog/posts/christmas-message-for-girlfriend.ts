@@ -64,7 +64,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Her Valentine's card is next, in February, and the rule doesn't change: our [Valentine's Day messages for her](/blog/valentines-day-messages-for-her) have lines for a new girlfriend, a girlfriend of years and a Valentine's apart.",
+          text: "New Year's Eve comes first, a week later: our [New Year messages for your girlfriend](/blog/new-year-message-for-girlfriend) have the midnight text and the one for when you're apart. Her Valentine's card is next, in February, and the rule doesn't change: our [Valentine's Day messages for her](/blog/valentines-day-messages-for-her) have lines for a new girlfriend, a girlfriend of years and a Valentine's apart.",
         },
         { type: "h2", text: "Sweet and romantic Christmas wishes for your girlfriend" },
         {
@@ -264,7 +264,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Su tarjeta de San Valentín llega en febrero, y la regla no cambia: en nuestros [mensajes de San Valentín para ella](/blog/valentines-day-messages-for-her) tienes frases para una novia reciente, una novia de años y un San Valentín a distancia.",
+          text: "Antes llega Nochevieja, una semana después: nuestros [mensajes de Año Nuevo para tu novia](/blog/new-year-message-for-girlfriend) tienen el de medianoche y el de cuando estáis lejos. Su tarjeta de San Valentín llega en febrero, y la regla no cambia: en nuestros [mensajes de San Valentín para ella](/blog/valentines-day-messages-for-her) tienes frases para una novia reciente, una novia de años y un San Valentín a distancia.",
         },
         { type: "h2", text: "Frases de Navidad bonitas y románticas para tu novia" },
         {

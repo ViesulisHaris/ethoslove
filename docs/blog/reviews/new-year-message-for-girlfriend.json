@@ -1,0 +1,139 @@
+{
+  "slug": "new-year-message-for-girlfriend",
+  "keyword": "new year message for girlfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace UK-only words in borrowable lines (crisps, hard shoulder, queue, car park, chips) so US readers can send them as they are."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error, and advice that misleads if followed: the iPhone scheduling instruction. Holding the send arrow in Messages opens Send with Effect, not Send Later. Send Later (iOS 18 and later) is under the + button to the left of the text field, inside More if it isn't on the first screen. It also only works for iMessage (blue bubbles), not for SMS or RCS to an Android phone. The same error is in the Spanish."
+          ],
+          "summary": "Fix the iPhone Send Later steps (the + menu, iMessage only) in both languages; keep TIME's hedge (probably helped); replace UK- and US-only words (crisps, hard shoulder, car park, drive stick); five Spanish fixes (Bastan entre tres y cinco, dirigir a todo el equipo, me contestó contigo, Vale más que..., carné)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Same UK-only wording fixes (crisps, hard shoulder, car park, chips, queue); polish: use 'wishes' in a heading to match the variant searches."
+        }
+      ],
+      "applied": [
+        "iPhone scheduling: tap + in Messages, choose Send Later (under More), iMessage only; Google Messages named correctly in Spanish",
+        "TIME claim hedged with 'probably' in both languages",
+        "Neutral wording: glovebox by the side of the road, line for the ferry, cry in the car, melted ice cream, pass your driving test (carné), blanket",
+        "Spanish: Bastan entre tres y cinco frases; llorar en el coche ... dirigir a todo el equipo; me contestó contigo; Vale más que un mensaje largo que le serviría a cualquiera",
+        "Polish taken: times as 'ten to midnight' and 'a quarter to twelve'; O2 'busiest period' attributed to O2; lucky numbers you choose; “Make it special” / «Hazlo especial» in quotes; 'make the next one even better'; table head Extensión; dejamos atrás la distancia; 'y no para'; heading uses 'wishes and texts'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the search in the first paragraph, then gives the midnight text, the romantic one, the apart-at-her-midnight one, the funny one, the first New Year and a send-time table, each with borrowable lines and steps: the page to send a friend over a generic list of wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes confirmed. Four Spanish fixes: the broken glovebox sentence, 'algo que contar' (should be a countdown), 'y que viste' (te has fijado, present perfect), and 'las doce del 1 de enero' (could read as noon; use 00:00). Polish on present perfect tense with 'este año'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, which are interchangeable 100+ line lists, this post gives a formula, timing by situation, scheduling steps and real sample messages, and answers every People also ask question."
+        }
+      ],
+      "applied": [
+        "Spanish: acabasteis cenando en el arcén lo que quedaba en la guantera; una cuenta atrás para después de los fuegos; ha hecho este año y en la que te has fijado; a las 00:00 del 1 de enero",
+        "Polish heading off a likely fix: present perfect with 'este año' (me has dado, ha hecho, no has notado, has estado); refrescar la memoria; sincero"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the page you'd send a friend because it gives a formula, ready-to-send lines for each situation (midnight, apart, first New Year, funny, long look back) and exact send times and scheduling steps you can act on tonight, which generic wish lists don't."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 2 Spanish fixes made and natural; every product claim checks against the manifests, schemas, extras.tsx and pricing copy; sources worded within what they say; the Spanish is adapted (campanadas, carné, dar la lata), not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are 40 to 180 interchangeable lines with no timing advice, while this post gives a formula, lines for each situation, a when-to-send table, phone scheduling steps and answers every People also ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: 'favorite' spelling, 11:45 for 'a quarter to twelve'",
+        "editor: 'tres husos horarios de distancia', 'Quedan diecinueve días para que aterrice'",
+        "search: an extra 'happy new year my love' line, FAQ 'How can I wish my girlfriend?'"
+      ]
+    }
+  ]
+}

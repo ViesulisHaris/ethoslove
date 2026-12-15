@@ -88,7 +88,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you're apart for New Year, our [long-distance relationship quotes](/blog/long-distance-relationship-quotes) have lines for the distance, and our [reasons why I love you](/blog/reasons-why-i-love-you) can turn a midnight text into a longer list.",
+          text: "For more lines written only for her, with when to send each, see our [New Year messages for your girlfriend](/blog/new-year-message-for-girlfriend). If you're apart for New Year, our [long-distance relationship quotes](/blog/long-distance-relationship-quotes) have lines for the distance, and our [reasons why I love you](/blog/reasons-why-i-love-you) can turn a midnight text into a longer list.",
         },
         { type: "h2", text: "New Year wishes for family" },
         {
@@ -336,7 +336,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si este Año Nuevo estáis lejos, nuestras [frases de amor a distancia](/blog/long-distance-relationship-quotes) tienen frases para la distancia, y nuestras [razones por las que te quiero](/blog/reasons-why-i-love-you) pueden convertir un mensaje de medianoche en una lista más larga.",
+          text: "Para más mensajes pensados solo para ella, y cuándo mandar cada uno, mira nuestros [mensajes de Año Nuevo para tu novia](/blog/new-year-message-for-girlfriend). Si este Año Nuevo estáis lejos, nuestras [frases de amor a distancia](/blog/long-distance-relationship-quotes) tienen frases para la distancia, y nuestras [razones por las que te quiero](/blog/reasons-why-i-love-you) pueden convertir un mensaje de medianoche en una lista más larga.",
         },
         { type: "h2", text: "Felicitaciones de Año Nuevo para la familia" },
         {
