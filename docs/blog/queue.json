@@ -1,20 +1,5 @@
 [
  {
-  "slug": "long-distance-messages-for-him",
-  "keyword": "long distance messages for him",
-  "keyword_es": "mensajes para mi novio a distancia",
-  "occasion": "long-distance",
-  "templates": [
-   "text-thread",
-   "halfway"
-  ],
-  "angle": "Messages for the hard hours of a long-distance week (his morning, your night, the day before a visit, the airport after), short enough to send, and how to schedule one to arrive as he wakes.",
-  "volume": 90,
-  "volume_es": 10,
-  "difficulty": 24,
-  "group": "long-distance"
- },
- {
   "slug": "new-year-message-for-girlfriend",
   "keyword": "new year message for girlfriend",
   "keyword_es": "mensaje de año nuevo para mi novia",

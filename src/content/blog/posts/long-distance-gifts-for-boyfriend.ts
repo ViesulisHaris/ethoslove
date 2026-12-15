@@ -106,7 +106,7 @@ export const post: BlogPost = {
         { type: "quote", text: "41 days. Then I'm stealing this hoodie back." },
         {
           type: "p",
-          text: "For longer notes, our [love letter for your boyfriend](/blog/love-letter-for-boyfriend) walks through what to say, and [open when letters](/blog/open-when-letter-ideas) give him something for each hard moment you can't be there for.",
+          text: "For longer notes, our [love letter for your boyfriend](/blog/love-letter-for-boyfriend) walks through what to say, and [open when letters](/blog/open-when-letter-ideas) give him something for each hard moment you can't be there for. For the texts in between, our [long distance messages for him](/blog/long-distance-messages-for-him) say what to send for each hour of the week and when it lands best.",
         },
         { type: "h2", text: "Gifts that arrive on the minute" },
         {
@@ -252,7 +252,7 @@ export const post: BlogPost = {
         { type: "quote", text: "41 días. Y luego te vuelvo a robar esta sudadera." },
         {
           type: "p",
-          text: "Para notas más largas, nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend) explica qué decir, y las [cartas para abrir cuando](/blog/open-when-letter-ideas) le dan algo para cada momento difícil en el que no puedes estar.",
+          text: "Para notas más largas, nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend) explica qué decir, y las [cartas para abrir cuando](/blog/open-when-letter-ideas) le dan algo para cada momento difícil en el que no puedes estar. Para los mensajes de entre medias, nuestros [mensajes para tu novio a distancia](/blog/long-distance-messages-for-him) dicen qué mandarle en cada momento de la semana y a qué hora le llega mejor.",
         },
         { type: "h2", text: "Regalos que llegan al minuto" },
         {

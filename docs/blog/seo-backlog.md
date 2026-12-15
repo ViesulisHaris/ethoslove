@@ -448,6 +448,11 @@ Proposals from KEYWORDS.md, most urgent first; the season sets each deadline.
   7 Dec): a line beside the date ideas, before February ("Valentine's Day apart, hour by hour"), in
   both languages ("Ideas de San Valentín a distancia"). The blog hub,
   virtual-date-ideas-long-distance, links it already.
+- [ ] **Long distance group: link /blog/long-distance-messages-for-him from /long-distance**
+  (the hub, TOPIC-GROUPS.md rule 3; "long distance messages for him" 70, KD 18, "long distance love
+  messages for him" 110, published 15 Dec): a line beside the "hours you're both awake" tool ("what
+  to text him, and when it lands"), in both languages ("Mensajes para tu novio a distancia"). The
+  blog hub, virtual-date-ideas-long-distance, links it already.
 - [ ] **Love letters group: link /blog/paragraphs-for-him from /templates/the-letter**
   (the hub, TOPIC-GROUPS.md rule 3; "paragraphs for him" 1,900, KD 0, published 18 Nov): a line
   beside the template's ideas, in both languages ("Textos para tu novio"). The blog hub,
