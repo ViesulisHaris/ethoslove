@@ -1,0 +1,139 @@
+{
+  "slug": "love-poems-for-him",
+  "keyword": "love poems for him",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Rhyme advice (lines two and four only) contradicted by the worked example; fix the ungrammatical tow-truck lines; drop the unsupported claim about what men hear; replace UK-only 'jumper' and 'fixtures'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Letter's text doesn't appear 'line by line' (it types or fades in); drop the unsourced claim about men and compliments in both languages; 'fixtures' and 'jumper' are UK usage; 'Yo ya también lo hago' is unnatural word order."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Eight poems is the thinnest set on page one: add good-night and birthday poems; answer the PAA 'most romantic short poem' and 'short poem for my husband' directly; make the rhyme advice match the samples."
+        }
+      ],
+      "applied": [
+        "Rhyme advice now says start with lines two and four, and the text after the table explains the example also rhymes one with three (EN and ES)",
+        "Tow-truck lines made grammatical",
+        "Claim about men and compliments replaced in both languages",
+        "'fixtures' -> 'when his team plays', 'jumper' -> 'hoodie'; Spanish word order fixed",
+        "The Letter card: 'writes itself out in handwriting' / 'se va escribiendo a mano'",
+        "Added good-night and birthday poems in both languages",
+        "Added FAQ 'What is the most romantic short poem?' and a pointer to the duvet poem in the husband answer",
+        "Polish taken: a sentence on Sonnet 116, 'Whichever you borrow', 'ya está el té', paper-hearts note says the last line falls last"
+      ],
+      "rejected": [
+        "Search reviewer's sample good-night and birthday poems replaced with our own, which keep the two-and-four rhyme the post teaches"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four fixes made; the only post that sorts original poems by where they'll be sent and then shows, with a worked table, how to turn one evening into your own poem."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "The Paper Hearts card says the hearts fall in the order you wrote them. They don't. In src/templates/paper-hearts/Template.tsx, take(i) lets him tap any heart that is still hanging, and heart i always shows reasons[i]. He chooses the order, so 'so the last line falls last' is false (EN and ES). The five-line sample's last line ('and you, all of you. That's why.' / 'y tú, entero. Por eso.') only makes sense if it comes last."
+          ],
+          "summary": "Round-one fixes all correct. The Paper Hearts note claimed the last line falls last, but he taps hearts in any order: say so and make each sample line stand alone (EN and ES)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "No fixes; round-one fixes made. Polish only: the PAA 'most romantic note for him' is handled by a link alone."
+        }
+      ],
+      "applied": [
+        "Paper Hearts note: he chooses the order, so each heart gets a line that stands on its own (EN and ES); the last sample line now stands alone",
+        "Polish taken: Spanish 'maneras' for Browning, 'el segundo año', 'Hoy brindo por ti'; the love-notes link sentence now answers 'most romantic note for him' in one line"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Original poems sorted by where he'll read them, plus a worked plain-versus-rhymed table that turns one evening into your own poem: something no list of 50 card verses gives."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every template and product claim checks out against the code, the Paper Hearts fix is correct, and the Spanish poems are rewritten to rhyme in Spanish rather than translated. Polish (not applied, final round): Paper Hearts letter opens from a 'read the letter' button, so 'Then he taps to open your letter'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result teaches writing your own poem or sorts poems by where they'll be sent; the classics come with poets named and sources, and every People-also-ask question is answered."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

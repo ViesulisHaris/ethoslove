@@ -4969,3 +4969,15 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-15T04:42Z | serp/google/organic/live/advanced | 0.00615 | seo: long-distance-christmas-gift-ideas |
 | 2026-12-15T04:42Z | serp/google/organic/live/regular | 0.006 | seo: long-distance-christmas-gift-ideas |
 | 2026-12-15T04:43Z | serp/google/organic/live/regular | 0.006 | seo: long-distance-christmas-gift-ideas |
+| 2026-12-15T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: love-poems-for-him |
+| 2026-12-15T06:19Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: love-poems-for-him |
+| 2026-12-15T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: love-poems-for-him |
+| 2026-12-15T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: love-poems-for-him |
+| 2026-12-15T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him sources |
+| 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him sources |

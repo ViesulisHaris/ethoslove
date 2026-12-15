@@ -150,21 +150,6 @@
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11)."
  },
  {
-  "slug": "love-poems-for-him",
-  "keyword": "love poems for him",
-  "keyword_es": "poemas de amor para mi novio",
-  "occasion": "valentines",
-  "templates": [
-   "the-letter",
-   "paper-hearts",
-   "heart-popup"
-  ],
-  "angle": "Short original love poems for him, sorted by moment (the card, the text, the anniversary), with how to write a four-line one of your own from a real memory, and the public-domain classics worth borrowing with their poets named. Picked for the Spanish search: 590 a month, KD 0.",
-  "volume": 9900,
-  "volume_es": 590,
-  "difficulty": 0
- },
- {
   "slug": "happy-birthday-cousin",
   "keyword": "happy birthday cousin",
   "keyword_es": "feliz cumpleaños prima",
