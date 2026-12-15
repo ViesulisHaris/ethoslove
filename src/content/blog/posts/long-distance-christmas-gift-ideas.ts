@@ -3,18 +3,18 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "long-distance-christmas-gift-ideas",
   published: "2026-11-06",
-  updated: "2026-11-24",
+  updated: "2026-12-15",
   occasion: "christmas",
   templates: ["snow-globe", "fireside", "passport"],
   content: {
     en: {
-      title: "Long distance Christmas gift ideas that arrive on time",
-      description: "Long distance Christmas gift ideas that reach them by the 25th: what to order near them, what to send and by when, and how to time it to their morning.",
+      title: "Long distance Christmas gifts: ideas that arrive on time",
+      description: "Long distance Christmas gift ideas that still reach them by the 25th: what to order near them, what to post and when, and what works once it's too late to post.",
       keyword: "long distance christmas gift ideas",
-      lead: "The best long distance Christmas gifts are the ones that don't depend on a parcel crossing a border in the busiest week of the year. Order from a shop in their city, send only what travels well and send it early, and plan one thing to open together on their Christmas morning. Below are ideas for each, the send-by rule that keeps you clear of the deadlines, and how to work out their morning from your side of the time difference.",
+      lead: "The best long distance Christmas gifts don't depend on a parcel crossing a border in the busiest week of the year. Order from a shop in their city, post only what travels well and post it early, and plan one thing to open together on their Christmas morning. Already mid-December? Skip the post office: order near them this week and set something digital to open on their morning. Below: ideas for each, and how to work out their morning across the time difference.",
       takeaways: [
         "Order from a shop near them first. Local delivery skips customs and the international backlog.",
-        "If you send a box, ship it by the end of November. International cut-offs come weeks before domestic ones.",
+        "If you post a box abroad, send it by the end of November. Later than that, order near them or send something that needs no van.",
         "Check what time it will be for them on the 25th before you plan the call.",
         "Keep one thing to open together, on a call, at the same moment.",
       ],
@@ -34,10 +34,18 @@ export const post: BlogPost = {
             "**A box of their groceries from home.** If they've moved abroad, many cities have a shop that sells food from their country and delivers.",
           ],
         },
+        {
+          type: "p",
+          text: "Ordering near them works for every date you spend apart, not only this one. Our [long distance Valentine's Day ideas](/blog/long-distance-valentines-day-ideas) use the same rule for 14 February, with what to send two weeks ahead, a message that opens at their midnight and a timetable for two time zones.",
+        },
         { type: "h2", text: "What to send, and by when" },
         {
           type: "p",
-          text: "International parcels slow down sharply in December, and the postal services' last dates for sending abroad come well before the ones for sending at home, often in the first half of December. The simple rule: look up your carrier's international Christmas dates in mid-November, then send by the end of November anyway. Tracked is worth paying for, and so is a few days of slack for customs. If you're in the same country, the last dates come later, usually in the second half of December, but sending in the first week of December still leaves room for the rush.",
+          text: "Post a parcel abroad by the end of November, and one within your own country by the first week of December. International parcels slow down sharply in December, and postal services set their last dates for sending abroad well before the ones for sending at home, often in the first half of the month.",
+        },
+        {
+          type: "p",
+          text: "Look up your carrier's international Christmas dates in mid-November and send before them anyway, with a few days of slack for customs. Tracked postage is worth paying for. Within one country the last dates come later, usually in the second half of December, but the first week still leaves room for the rush.",
         },
         {
           type: "p",
@@ -58,10 +66,25 @@ export const post: BlogPost = {
           title: "Before it goes",
           text: "Mark it as a gift, list what's inside and give its real value on the customs form. A parcel from abroad can still arrive with a charge for them to pay, so look up the rules for their country, and if in doubt send less in one box. Leave out liquids, perfume, alcohol and anything with a battery: most postal services restrict or ban them in international mail.",
         },
+        { type: "h2", text: "Too late to post? What still arrives by the 25th" },
+        {
+          type: "p",
+          text: "Once the posting dates have passed, change what you send, not how fast you send it. Anything ordered from a shop in their city, a booking, a ticket or a digital gift still reaches them on the 25th, because none of it crosses a border or waits in a depot. The box you meant to post can follow in January.",
+        },
+        {
+          type: "list",
+          items: [
+            "**A delivery from a shop near them, booked for the 24th.** Flowers, breakfast or a small tree, from the list above. Choose a shop that names a delivery date, not just \"Christmas delivery\".",
+            "**The booking itself.** A table, a concert or the flight for your next visit travels as a confirmation email. They print it at their end, or you read it out on the call.",
+            "**A friend who lives near them.** Ask them to pick up the thing you chose and leave it at the door on Christmas Eve, with a card you wrote and they printed.",
+            "**A digital gift set to open on their morning.** It needs no parcel at all: the last section shows how.",
+            "**The box, labelled \"Christmas, part two\".** Post it anyway. Something from you in the first week of January is a second Christmas.",
+          ],
+        },
         { type: "h2", text: "Work out their Christmas morning" },
         {
           type: "p",
-          text: "The 25th doesn't start at the same moment for both of you, and with a big gap your Christmas morning can be their Christmas evening. Work it out before you plan anything. A few common pairs in late December:",
+          text: "Find their 8:00 on the 25th in your own time before you plan anything, because Christmas doesn't start at the same moment for both of you. With a big gap, your Christmas morning can be their Christmas evening. Here are a few common pairs in late December, already worked out:",
         },
         {
           type: "table",
@@ -80,7 +103,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Gifts that are about the next visit" },
         {
           type: "p",
-          text: "For a lot of couples apart at Christmas, the gift that matters most is the date you'll see each other next. If you can, make that the present:",
+          text: "For many couples apart at Christmas, the gift that matters most is the date you'll next see each other. If you can, make that the present: a ticket, a plan or a countdown says the distance has an end, which no parcel can. Four ways to give it:",
         },
         {
           type: "list",
@@ -93,18 +116,26 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "What to skip" },
         {
+          type: "p",
+          text: "Skip anything that breaks, needs a plug or weighs a lot, and anything you'd have to post abroad in the last week. Those are the gifts most likely to arrive late, broken or at a cost that outweighs the gift, and on Christmas Day that's worse than a smaller present that turns up on time.",
+        },
+        {
           type: "list",
           items: [
             "**Anything fragile.** Glass ornaments, ceramics and framed prints with glass rarely survive a week of December transit.",
             "**Electronics from your country.** Plugs and voltages differ, and an adapter is a poor surprise.",
             "**Big, heavy boxes.** Postage climbs with weight and size. Send the light half of the idea and order the heavy half from a shop near them.",
-            "**Leaving it to the last week.** By then the only thing that reliably arrives on the day is something that doesn't need a van.",
+            "**Posting a box abroad in the last week.** By then the only things that reliably arrive on the day don't need a van: see \"Too late to post?\" above.",
           ],
         },
         { type: "h2", text: "A digital gift timed to their morning" },
         {
           type: "p",
-          text: "Something that arrives without a parcel can still be the thing they open first. A [digital gift](/gifts) is a link with your photos, a song and your words, and with a premium template you can use \"Schedule the reveal\" to set it to open at a time you choose in their time zone, such as 8:00 on the 25th. These three suit a Christmas apart. For more, see the [Christmas gifts](/occasions/christmas) and the [long-distance relationship gifts](/occasions/long-distance), or the ones [for your boyfriend](/gifts/for-boyfriend) and [for your girlfriend](/gifts/for-girlfriend).",
+          text: "A digital gift needs no parcel, so it can still be the first thing they open. A [digital gift](/gifts) is a link with your photos, a song and your words, and with a premium template you can use \"Schedule the reveal\" to set it to open at a time you choose in their time zone, like 8:00 on the 25th.",
+        },
+        {
+          type: "p",
+          text: "Every template has a free live demo and the editor works on a phone, so you can start tonight. These three suit a Christmas apart. If you'd like a physical present to go with it, see our guides to [long distance relationship gifts](/blog/long-distance-relationship-gifts) and long distance gifts [for a boyfriend](/blog/long-distance-gifts-for-boyfriend) or [for a girlfriend](/blog/long-distance-gifts-for-girlfriend). For more digital ones, see the [Christmas gifts](/occasions/christmas) and the [long-distance relationship gifts](/occasions/long-distance), or the ones [for your boyfriend](/gifts/for-boyfriend) and [for your girlfriend](/gifts/for-girlfriend).",
         },
         {
           type: "template",
@@ -125,7 +156,7 @@ export const post: BlogPost = {
       faq: [
         {
           q: "What do you get your partner for Christmas in a long distance relationship?",
-          a: "Something delivered from a shop in their city, a small box of things that travel well sent by the end of November, and one thing to open together on a call on Christmas Day. If you can, add the date or the ticket for your next visit.",
+          a: "Something delivered from a shop in their city, a small box of things that travel well sent by the end of November, and one thing to open together on a call on Christmas Day. If it's too late to post, add a booking or a digital gift that opens on their morning, and if you can, the date of your next visit.",
         },
         {
           q: "When should I send a Christmas gift abroad?",
@@ -139,16 +170,20 @@ export const post: BlogPost = {
           q: "What can I send that won't get stuck in customs?",
           a: "Soft, light things with no liquids, restricted food or batteries: a card, printed photos, a scarf, a wooden ornament. Mark the parcel as a gift and give its real value, or skip customs entirely by ordering from a shop where they live.",
         },
+        {
+          q: "What is a good Christmas gift for a long-distance friend?",
+          a: "The same rules work for a friend: something delivered from a shop in their town, a card posted early, and a call at an hour that suits you both. A plan for next year, such as a trip or a concert you'll go to together, gives you both something to look forward to.",
+        },
       ],
     },
     es: {
       title: "Regalos de Navidad para relaciones a distancia",
-      description: "Regalos de Navidad para relaciones a distancia que llegan antes del 25: qué pedir cerca de su casa, qué enviar y cuándo, y cómo cuadrarlo con su mañana.",
+      description: "Regalos de Navidad a distancia que aún llegan antes del 25: qué pedir cerca de su casa, qué enviar y cuándo, y qué hacer si ya es tarde para el correo.",
       keyword: "regalos de navidad para relaciones a distancia",
-      lead: "Los mejores regalos de Navidad a distancia son los que no dependen de que un paquete cruce una frontera en la semana con más envíos del año. Pide en una tienda de su ciudad, manda por correo solo lo que viaja bien y hazlo pronto, y prepara algo para abrir juntos en su mañana de Navidad. Aquí tienes ideas para cada cosa, la regla de envío que te libra de apurar los plazos y cómo calcular su mañana desde tu lado de la diferencia horaria.",
+      lead: "Los mejores regalos de Navidad a distancia no dependen de que un paquete cruce una frontera en la semana con más envíos del año. Pide en una tienda de su ciudad, manda por correo solo lo que viaja bien y hazlo pronto, y prepara algo para abrir juntos en su mañana de Navidad. ¿Ya es mediados de diciembre? Olvídate del correo: pide cerca de su casa esta semana y programa algo digital para su mañana. Aquí tienes ideas para cada cosa y cómo calcular su mañana con la diferencia horaria.",
       takeaways: [
         "Pide primero en una tienda cerca de su casa. La entrega local se salta la aduana y el atasco internacional.",
-        "Si mandas una caja, envíala antes de que acabe noviembre. Los plazos internacionales cierran semanas antes que los nacionales.",
+        "Si mandas una caja al extranjero, envíala antes de que acabe noviembre. Más tarde, pide cerca de su casa o manda algo que no necesite furgoneta.",
         "Mira qué hora será para él o para ella el día 25 antes de planear la llamada.",
         "Guarda algo para abrir juntos, en una llamada, en el mismo momento.",
       ],
@@ -168,10 +203,18 @@ export const post: BlogPost = {
             "**Una caja con la comida de su tierra.** Si se ha ido a vivir fuera, en muchas ciudades hay una tienda con productos de su país que reparte a domicilio.",
           ],
         },
+        {
+          type: "p",
+          text: "Pedir cerca de su casa sirve para cada fecha que pasáis separados, no solo para esta. Nuestras [ideas para San Valentín a distancia](/blog/long-distance-valentines-day-ideas) siguen la misma regla el 14 de febrero, con qué enviar dos semanas antes, un mensaje que se abre a su medianoche y un horario para dos zonas horarias.",
+        },
         { type: "h2", text: "Qué mandar por correo y cuándo" },
         {
           type: "p",
-          text: "Los paquetes internacionales van mucho más lentos en diciembre, y las últimas fechas de envío al extranjero de los servicios de correos llegan bastante antes que las de los envíos nacionales, a menudo en la primera mitad de diciembre. La regla sencilla: mira las fechas internacionales de Navidad de tu empresa de envíos a mediados de noviembre y, aun así, envíalo antes de que acabe el mes. Merece la pena pagar el seguimiento y dejar unos días de margen para la aduana. Si vivís en el mismo país, las fechas límite llegan más tarde, normalmente en la segunda mitad de diciembre, pero enviarlo la primera semana de diciembre te sigue dejando margen para el atasco.",
+          text: "Manda un paquete al extranjero antes de que acabe noviembre, y uno dentro de tu propio país la primera semana de diciembre. Los paquetes internacionales van mucho más lentos en diciembre, y los servicios de correos fijan las últimas fechas de envío al extranjero bastante antes que las nacionales, a menudo en la primera mitad del mes.",
+        },
+        {
+          type: "p",
+          text: "Mira las fechas internacionales de Navidad de tu empresa de envíos a mediados de noviembre y envíalo antes, con unos días de margen para la aduana. Merece la pena pagar el seguimiento. Dentro de un mismo país las fechas límite llegan más tarde, normalmente en la segunda mitad de diciembre, pero la primera semana te sigue dejando margen para el atasco.",
         },
         {
           type: "p",
@@ -192,10 +235,25 @@ export const post: BlogPost = {
           title: "Antes de enviarlo",
           text: "Márcalo como regalo, apunta lo que lleva y pon su valor real en el formulario de aduana. Un paquete del extranjero puede llegar con un cargo que le toque pagar, así que mira las normas de su país y, si dudas, manda menos en cada caja. Deja fuera líquidos, perfumes, alcohol y cualquier cosa con batería: la mayoría de los servicios de correos los restringen o prohíben en los envíos internacionales.",
         },
+        { type: "h2", text: "¿Ya es tarde para el correo? Lo que sigue llegando antes del 25" },
+        {
+          type: "p",
+          text: "Cuando ya han pasado las fechas de envío, cambia lo que mandas, no la velocidad. Lo que pidas en una tienda de su ciudad, una reserva, unas entradas o un regalo digital le siguen llegando el día 25, porque nada de eso cruza una frontera ni espera en un almacén. La caja que ibas a mandar puede llegar en enero.",
+        },
+        {
+          type: "list",
+          items: [
+            "**Una entrega de una tienda cerca de su casa, para el 24.** Flores, el desayuno o un arbolito, de la lista de arriba. Elige una tienda que dé una fecha de entrega concreta, no un simple «entrega en Navidad».",
+            "**La reserva en sí.** Una mesa, un concierto o el vuelo de la próxima visita viajan como un correo de confirmación. Lo imprime allí, o se lo lees en la llamada.",
+            "**Alguien de confianza que viva cerca.** Pídele que recoja lo que has elegido y lo deje en su puerta en Nochebuena, con una tarjeta que escribas tú y que imprima esa persona.",
+            "**Un regalo digital que se abra en su mañana.** No necesita paquete: el último apartado explica cómo.",
+            "**La caja, con la etiqueta «Navidad, segunda parte».** Mándala igualmente. Algo tuyo en la primera semana de enero es una segunda Navidad.",
+          ],
+        },
         { type: "h2", text: "Calcula su mañana de Navidad" },
         {
           type: "p",
-          text: "El día 25 no empieza a la vez para los dos, y con mucha diferencia tu mañana de Navidad puede ser su noche. Calcúlalo antes de planear nada. Unas cuantas parejas de ciudades habituales a finales de diciembre:",
+          text: "Antes de planear nada, mira a qué hora tuya son sus 8:00 del día 25, porque la Navidad no empieza a la vez para los dos. Con mucha diferencia, tu mañana de Navidad puede ser su noche. Aquí tienes unas cuantas parejas de ciudades habituales a finales de diciembre, ya calculadas:",
         },
         {
           type: "table",
@@ -214,7 +272,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Regalos que van de la próxima visita" },
         {
           type: "p",
-          text: "Para muchas parejas que pasan la Navidad separadas, el regalo que más importa es la fecha en que os vais a volver a ver. Si puedes, haz que ese sea el regalo:",
+          text: "Para muchas parejas que pasan la Navidad separadas, el regalo que más importa es la fecha en que os vais a volver a ver. Si puedes, haz que ese sea el regalo: un billete, un plan o una cuenta atrás dicen que la distancia tiene final, y eso no lo dice ningún paquete. Cuatro formas de darlo:",
         },
         {
           type: "list",
@@ -227,18 +285,26 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Qué evitar" },
         {
+          type: "p",
+          text: "Evita lo que se rompe, lo que necesita enchufe o pesa mucho, y lo que tendrías que mandar al extranjero la última semana. Son los regalos con más papeletas de llegar tarde, rotos o con un envío que cuesta más que el regalo, y el día de Navidad eso es peor que un detalle más pequeño que llega a tiempo.",
+        },
+        {
           type: "list",
           items: [
             "**Cualquier cosa frágil.** Las bolas de cristal, la cerámica y los cuadros con cristal rara vez sobreviven a un centro de clasificación en diciembre.",
             "**Aparatos de tu país.** Los enchufes y los voltajes cambian, y un adaptador es una sorpresa floja.",
             "**Cajas grandes y pesadas.** El envío sube con el peso y el tamaño. Manda la mitad ligera de la idea y pide la pesada en una tienda cerca de su casa.",
-            "**Dejarlo para la última semana.** Para entonces, lo único que llega seguro ese día es algo que no necesita una furgoneta.",
+            "**Mandar una caja al extranjero la última semana.** Para entonces, lo único que llega seguro ese día es lo que no necesita furgoneta: mira «¿Ya es tarde para el correo?» más arriba.",
           ],
         },
         { type: "h2", text: "Un regalo digital a la hora de su mañana" },
         {
           type: "p",
-          text: "Algo que llega sin paquete puede ser igualmente lo primero que abra. Un [regalo digital](/gifts) es un enlace con tus fotos, una canción y tus palabras, y con una plantilla premium puedes usar «Programar la apertura» para que se abra a la hora que elijas en su zona horaria, por ejemplo a las 8:00 del 25. Estas tres van bien con una Navidad a distancia. Para más, mira los [regalos de Navidad](/occasions/christmas) y los [regalos para relaciones a distancia](/occasions/long-distance), o los regalos [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend).",
+          text: "Un regalo digital no necesita paquete, así que puede seguir siendo lo primero que abra. Un [regalo digital](/gifts) es un enlace con tus fotos, una canción y tus palabras, y con una plantilla premium puedes usar «Programar la apertura» para que se abra a la hora que elijas en su zona horaria, por ejemplo a las 8:00 del 25.",
+        },
+        {
+          type: "p",
+          text: "Cada plantilla tiene una demo gratis y el editor funciona en el móvil, así que puedes empezar esta noche. Estas tres van bien con una Navidad a distancia. Si quieres acompañarlo de un regalo físico, mira nuestras guías de [regalos para relaciones a distancia](/blog/long-distance-relationship-gifts) y de regalos a distancia [para tu novio](/blog/long-distance-gifts-for-boyfriend) o [para tu novia](/blog/long-distance-gifts-for-girlfriend). Para más regalos digitales, mira los [regalos de Navidad](/occasions/christmas) y los [regalos para relaciones a distancia](/occasions/long-distance), o los regalos [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend).",
         },
         {
           type: "template",
@@ -259,11 +325,11 @@ export const post: BlogPost = {
       faq: [
         {
           q: "¿Qué le regalo a mi pareja por Navidad si tenemos una relación a distancia?",
-          a: "Algo que le llegue de una tienda de su ciudad, una caja pequeña con cosas que viajen bien enviada antes de que acabe noviembre y algo para abrir juntos en una llamada el día de Navidad. Si puedes, añade la fecha o el billete de la próxima visita.",
+          a: "Algo que le llegue de una tienda de su ciudad, una caja pequeña con cosas que viajen bien enviada antes de que acabe noviembre y algo para abrir juntos en una llamada el día de Navidad. Si ya es tarde para el correo, añade una reserva o un regalo digital que se abra en su mañana y, si puedes, la fecha de la próxima visita.",
         },
         {
           q: "¿Cuándo tengo que enviar un regalo de Navidad al extranjero?",
-          a: "Antes de que acabe noviembre, para ir sobre seguro. Los servicios de correos fijan para los envíos internacionales fechas límite anteriores a las nacionales, a menudo en la primera mitad de diciembre, así que mira las de tu empresa a mediados de noviembre y envíalo con seguimiento.",
+          a: "Antes de que acabe noviembre, para ir sobre seguro. Los servicios de correos fijan para los envíos internacionales fechas límite anteriores a las nacionales, a menudo en la primera mitad de diciembre, así que mira las de tu empresa de envíos a mediados de noviembre y envíalo con seguimiento.",
         },
         {
           q: "¿Cómo se celebra la Navidad a distancia?",
@@ -272,6 +338,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué puedo enviar sin que se quede atascado en la aduana?",
           a: "Cosas blandas y ligeras, sin líquidos, sin comida restringida y sin baterías: una tarjeta, fotos impresas, una bufanda, un adorno de madera. Marca el paquete como regalo y pon su valor real, o sáltate la aduana pidiendo en una tienda de donde vive.",
+        },
+        {
+          q: "¿Qué le regalo por Navidad a una amiga o un amigo que vive lejos?",
+          a: "Sirven las mismas reglas: algo que le llegue de una tienda de su ciudad, una tarjeta enviada pronto y una llamada a una hora que os venga bien a los dos. Un plan para el año que viene, como un viaje o un concierto al que iréis juntos, os da a los dos algo que esperar.",
         },
       ],
     },

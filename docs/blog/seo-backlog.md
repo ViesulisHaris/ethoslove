@@ -114,6 +114,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     time-left table (both languages, about a tenth of the post), with 40 to 60 word openings, USPS's send-by dates, a 5
     gift rule section and two People also ask FAQs. Still to do for (3), one a run: long-distance-christmas-gift-ideas →
     long-distance-valentines-day-ideas; and love-letter-for-girlfriend → valentines-letter-to-girlfriend.
+  - 2026-12-15: long-distance-christmas-gift-ideas now links long-distance-valentines-day-ideas after its first section
+    (both languages, about a seventh of the post), with 40 to 60 word openings, a "Too late to post?" section and a
+    People also ask FAQ for a long-distance friend. Still to do for (3): love-letter-for-girlfriend →
+    valentines-letter-to-girlfriend (its Valentine section). (2) resumes with virtual-flowers-for-girlfriend from 19 Dec.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

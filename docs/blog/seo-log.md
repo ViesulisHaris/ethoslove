@@ -4964,3 +4964,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |
 | 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |
 | 2026-12-14T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-ideas-for-girlfriend sources |
+| 2026-12-15T04:42Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: long-distance-christmas-gift-ideas |
+| 2026-12-15T04:42Z | serp/google/organic/live/advanced | 0.00615 | seo: long-distance-christmas-gift-ideas |
+| 2026-12-15T04:42Z | serp/google/organic/live/advanced | 0.00615 | seo: long-distance-christmas-gift-ideas |
+| 2026-12-15T04:42Z | serp/google/organic/live/regular | 0.006 | seo: long-distance-christmas-gift-ideas |
+| 2026-12-15T04:43Z | serp/google/organic/live/regular | 0.006 | seo: long-distance-christmas-gift-ideas |

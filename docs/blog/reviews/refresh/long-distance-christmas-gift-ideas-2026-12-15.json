@@ -1,0 +1,46 @@
+{
+  "slug": "long-distance-christmas-gift-ideas",
+  "keyword": "long distance christmas gift ideas",
+  "change": "Refresh (seo-backlog, Valentine item part 3: the Christmas twins link their Valentine twins): a paragraph after the first section links /blog/long-distance-valentines-day-ideas (\"long distance Valentine's Day ideas\" / \"ideas para San Valentín a distancia\") at about a seventh of the post. The post told readers to post by the end of November, which no longer helps a December searcher: the lead now says what to do in mid-December, and a new section 'Too late to post? What still arrives by the 25th' gives five things that still arrive. Every h2 opens with a 40 to 60 word answer (new openings for 'What to skip' and the next-visit section; the posting paragraph split). FAQ 'What is a good Christmas gift for a long-distance friend?' (People also ask). The digital section links the three long-distance gift posts and says every template has a live demo. Title 'Long distance Christmas gifts: ideas that arrive on time' ('long distance christmas gifts', 590 searches in December). Both languages; updated 2026-12-15.",
+  "sources": [],
+  "sources_note": "No outside fact was added: posting advice stays general (no dated carrier deadlines). USPS's page couldn't be read from the cloud this run, so no dates were quoted.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "The lead should tell a reader on 15 December what to do now (skip the post, order near them, set something digital for their morning), not leave it to the fourth section; the digital section should say there's a free live demo and the editor works on a phone. Both languages." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Two openings at 61 words (EN digital section, ES 'Qué evitar'); Spanish 'que escribiste tú y que imprimió' should be subjunctive. Polish: 'first grey week of January' is summer in Sydney, one of the table's cities." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Page one is product lists for boyfriend and girlfriend; the post should send a reader who wants a physical present to long-distance-relationship-gifts and the boyfriend and girlfriend gift posts, in both languages." }
+      ],
+      "applied": [
+        "EN and ES leads: 'Already mid-December? Skip the post: order near them this week and set something digital to open on their morning' (ES kept at 90 words)",
+        "Digital section: 'Every template has a free live demo and the editor works on a phone, so you can start tonight', moved to the second paragraph so the opening stays at 60 words; 'such as' to 'like'",
+        "ES 'Qué evitar' opening 'cualquier cosa que' to 'lo que'; subjunctive 'que escribas tú y que imprima esa persona'",
+        "'first (grey) week of January' without 'grey', both languages",
+        "Links to /blog/long-distance-relationship-gifts, /blog/long-distance-gifts-for-boyfriend and /blog/long-distance-gifts-for-girlfriend in the digital section, both languages"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both fixes made. The only page that tells a reader ten days out what still arrives, with a worked time-zone table, where page one is product lists." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round-1 fixes made. 'Skip the post' in a blog lead can read as 'skip this article' (and US readers say mail): 'Skip the post office'. Spanish FAQ 'tu empresa' alone reads as 'your employer': 'tu empresa de envíos'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Sibling links in. Timing-first, with a too-late-to-post plan and a time-zone table, which the undated product lists on page one don't have; no overlap with the other long-distance posts." }
+      ],
+      "applied": ["'Skip the post office'", "Spanish FAQ 'tu empresa de envíos'"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead answers the ten-days-left case at once, and the bakery on the 24th, 'Open on the call' and 'Christmas, part two' are things to act on tonight; the product comes after the help." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both fixes made; every claim checked against the code and the tables. The only result that fixes the real long-distance problem, getting something there by the 25th, where page one lists state-shaped ornaments." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Posting deadline, too-late fallback and a worked table of their 8:00 on the 25th in one page, which none of the product lists or Reddit threads on page one give." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": ["ES 'demo gratis en directo' to match 'free live demo' (optional)", "a sentence naming the boyfriend and girlfriend variants (optional)"]
+    }
+  ]
+}

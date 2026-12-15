@@ -3,6 +3,34 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-15: long-distance-christmas-gift-ideas links its Valentine twin and answers "too late to post"
+- **Page:** /blog/long-distance-christmas-gift-ideas (for /blog/long-distance-valentines-day-ideas)
+- **Why:** First run of a Tuesday (no weekly jobs; ranks checked 14 Dec). No comparison post is 60 days old yet. The first
+  open backlog item is the owner's Valentine plan, part (3): next of the Christmas twins was
+  long-distance-christmas-gift-ideas → long-distance-valentines-day-ideas, last touched by this routine on 24 Nov.
+  "long distance christmas gifts" and "long distance christmas gift" 90 a month each (US, KD 0; 590 in December 2025),
+  "christmas gifts for long distance boyfriend" 70 (390), "...girlfriend" 30 (260), the keyword itself 10 (90). Not in
+  the US mobile top 30 for "long distance christmas gift ideas" or "long distance christmas gifts": page one is product
+  lists (state ornaments, distance lamps), Reddit and Pinterest. The AI overview says to pick what ships fast or goes
+  straight to their door, "since Christmas is less than two weeks away". People also ask: good Christmas gifts for a long
+  distance relationship, for a long-distance friend, the 5 gift rule, the best gift for a long-distance couple. Search
+  Console (28 days, brand left out): no impressions for this post; the Valentine twin 6 at 15.2 for "valentine's day
+  long-distance date ideas". The post told readers to post by the end of November and had no answer for December.
+- **What changed:** A paragraph after the first section links "long distance Valentine's Day ideas" at about a seventh of
+  the post (both languages). The lead tells a mid-December reader what to do now; new section "Too late to post? What
+  still arrives by the 25th"; every h2 opens with a 40 to 60 word answer; FAQ for a long-distance friend; the digital
+  section links the three long-distance gift posts. Title "Long distance Christmas gifts: ideas that arrive on time".
+  `updated` 2026-12-15.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/long-distance-christmas-gift-ideas-2026-12-15.json`);
+  round 1 asked for the mid-December answer in the lead, the live demo line, links to the gift posts for readers who want
+  something physical, two openings trimmed to 60 words and a Spanish subjunctive; round 2 for "Skip the post office" and
+  "tu empresa de envíos". Blog tests, lint, type check, `npm run test` and the build pass.
+- **Skipped:** reading USPS's international send-by dates through DataForSEO's page reader was refused this run, so
+  the post keeps its posting advice general and adds no outside source.
+- **Cost:** $0.04 (one keyword overview, two top 30s with People also ask, two top 30s); balance $15.12
+- **Check on:** 2026-12-29 whether the post shows for "long distance christmas gifts" or "christmas gifts for long
+  distance boyfriend" (the peak is now to 24 Dec); in February whether long-distance-valentines-day-ideas gains.
+
 ## 2026-12-14 (second run): last-minute-christmas-gift-for-girlfriend links its Valentine twin and answers the 5 gift rule
 - **Page:** /blog/last-minute-christmas-gift-for-girlfriend (for /blog/last-minute-valentines-gifts)
 - **Why:** Second run of a Monday (the rank check and link prospects ran this morning). No comparison post is 60 days old
