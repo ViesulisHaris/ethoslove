@@ -1,0 +1,94 @@
+{
+  "slug": "thank-you-message-for-boyfriend",
+  "keyword": "thank you message for boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace 'the lift home' and 'the bins' with wording US readers understand. Polish: neutral 'movies'/'gotten', a fill-in-the-blank line, cut one weaker everyday line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Same US/UK fix for 'lift home'/'bins'; Spanish 'te la tomo prestada' had no clear antecedent in the table and the FAQ. Polish: 'sin motivo' in the Spanish lead, 'y encima', 'a las ocho de la mañana', the Jar of Reasons label. Noted that no search snippet showed the 2010 study's indebtedness detail."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a section of one-line thank-you texts, the 'Short & Sweet' group the AI overview and every top result lead with. Polish: a link to words-of-affirmation, extra PAA from the letter variant."
+        }
+      ],
+      "applied": [
+        "'the lift home, the bins taken out' -> 'the drive home, the dishes done' (es: 'fregar los platos')",
+        "Spanish table and FAQ: 'te tomo prestada esa calma'",
+        "New section 'Short thank you messages for your boyfriend' with five one-line texts, in both languages",
+        "Polish taken: Spanish lead 'para cuando no hay ningún motivo', 'y encima hacerme reír al llegar arriba', 'a las ocho de la mañana', Jar of Reasons note mentions changing the jar's label (schema.ts label, Template.tsx line 146)",
+        "Accuracy: the 2010 Algoe study paragraph rewritten to what the ScienceDaily release supports (65+ committed couples, daily records, everyday gratitude as a 'booster shot'), dropping the indebtedness detail no source we read showed"
+      ],
+      "rejected": [
+        "Reader polish 'movies'/'gotten': 'films' and 'got through' are understood everywhere and the sample line reads naturally; not taken to avoid churn"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fix confirmed. Situation-sorted sections, the Instead of / Try table and lines specific enough to screenshot make it more usable than the generic 100-line lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes confirmed; the 2010 study now says only what ScienceDaily supports; every template and token claim checked against the code; native Spain Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Short-messages section confirmed. Beats the top list pages with reason-grouped lines plus the rule for writing them, a before/after table, a sample letter, send timing and linked research, and answers every PAA question."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish recorded, not applied (RUBRIC step 4): reader's 'movies'/'gotten', 'boring ones' rewrite and fill-in-the-blank line; editor's 'more understood and cared for' instead of 'closer', 'Me di cuenta' for 'Visto', 'estar conmigo' for 'mi persona', 'terrible TV'; search's words-of-affirmation link and an extra letter-variant FAQ"
+      ]
+    }
+  ]
+}

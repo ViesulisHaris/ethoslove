@@ -4981,3 +4981,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him |
 | 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him sources |
 | 2026-12-15T06:20Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-him sources |
+| 2026-12-15T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:19Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:19Z | serp/google/organic/live/advanced | 0.002 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:20Z | on_page/content_parsing/live | 0.00015 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:20Z | on_page/content_parsing/live | 0.00015 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:20Z | on_page/content_parsing/live | 0.00015 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:20Z | on_page/content_parsing/live | 0.00015 | blog: thank-you-message-for-boyfriend |
+| 2026-12-15T10:20Z | on_page/content_parsing/live | 0.00015 | blog: thank-you-message-for-boyfriend |

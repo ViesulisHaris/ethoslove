@@ -110,7 +110,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "More for the end of the day are in our [good night messages for him](/blog/good-night-messages-for-him).",
+          text: "More for the end of the day are in our [good night messages for him](/blog/good-night-messages-for-him), and if it's the thank-you you want to get right, our [thank you messages for your boyfriend](/blog/thank-you-message-for-boyfriend) are sorted by what you're thanking him for.",
         },
         { type: "h2", text: "Before you send it" },
         {
@@ -265,7 +265,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para el final del día tienes más en nuestros [mensajes de buenas noches para tu novio](/blog/good-night-messages-for-him).",
+          text: "Para el final del día tienes más en nuestros [mensajes de buenas noches para tu novio](/blog/good-night-messages-for-him), y si lo que quieres es acertar con el agradecimiento, nuestros [mensajes de agradecimiento para tu novio](/blog/thank-you-message-for-boyfriend) van ordenados según lo que le agradeces.",
         },
         { type: "h2", text: "Antes de mandarlo" },
         {
