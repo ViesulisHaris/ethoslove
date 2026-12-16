@@ -2710,7 +2710,7 @@
   "platform": {
     "meta": {
       "title": "Ethos: Regalos digitales que se abren como una historia",
-      "description": "Crea un regalo digital en diez minutos: una carta de amor, un ramo o un álbum con vuestras fotos y su canción, en un enlace. Gratis, con citas y juegos."
+      "description": "Regalos digitales interactivos y tarjetas con vuestras fotos y su canción: carta, ramo o álbum, por enlace. Sin app. Empieza gratis, un regalo {price}."
     },
     "hero": {
       "eyebrow": "Para vosotros dos",
@@ -2796,6 +2796,17 @@
       "blurb": "Diez minutos ahora, y esta noche lo tiene en sus manos.",
       "dates": "Buscar una cita",
       "gifts": "Crear un regalo"
+    },
+    "questions": {
+      "title": "Preguntas",
+      "freeNote": "{name} se puede enviar gratis como nota corta de hasta {chars} caracteres.",
+      "items": [
+        { "q": "¿Qué es Ethos?", "a": "Ethos hace regalos digitales interactivos y tarjetas: una carta de amor, un ramo, un álbum y más, con vuestras fotos, tus palabras y su canción. Lo creas en unos diez minutos y lo envías como un enlace." },
+        { "q": "¿Cuánto cuesta un regalo digital?", "a": "Puedes crear cualquier regalo y verlo antes de pagar, sin cuenta. Un regalo cuesta {price}, un solo pago al enviarlo.{free} No hace falta una suscripción para hacer un regalo." },
+        { "q": "¿Hace falta una app para abrirlo?", "a": "No. Tu enlace abre el regalo en su navegador, en cualquier móvil u ordenador. No necesita app ni cuenta." },
+        { "q": "¿Cuánto tarda en llegar?", "a": "Llega en cuanto envías el enlace. La mayoría de los regalos se hacen en unos diez minutos. Un regalo de pago también puede esperar hasta el día y la hora que elijas, en su zona horaria." },
+        { "q": "¿Puedo enviarlo a otro país?", "a": "Sí. Es un enlace: no hay envío ni aduanas. Mándalo por mensaje, WhatsApp, correo o la app que ya uses." }
+      ]
     }
   },
   "ldr": {

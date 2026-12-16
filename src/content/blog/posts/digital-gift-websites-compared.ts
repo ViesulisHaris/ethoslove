@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "digital-gift-websites-compared",
   published: "2026-11-20",
-  updated: "2026-11-25",
+  updated: "2026-12-16",
   occasion: "just-because",
   templates: ["the-letter", "bouquet", "scrapbook"],
   content: {
@@ -11,7 +11,7 @@ export const post: BlogPost = {
       title: "Best digital gift websites, compared (2026)",
       description: "Nine digital gift websites checked on 20 Nov 2026: what each one makes, price, what's free, how long the link lasts, set opening times and who it suits.",
       keyword: "best digital gift websites",
-      lead: "The best digital gift websites depend on the gift: Sendly for an interactive card at $3.99, LovePage.io for a love page you can try free, Forevermore for an animated world that never expires, GiftsQR for a QR code in a card, Canva to design it yourself, and SendVirtualGift for free. Below are nine sites side by side, checked on each maker's own pages on 20 Nov 2026. We make Ethos, one of the nine, and its weak points are in the tables too.",
+      lead: "The best digital gift websites depend on the gift: Ethos for an animated gift that opens at midnight in their time zone, Sendly for an interactive card at $3.99, LovePage.io for a love page you can try free, Forevermore for an animated world that never expires, GiftsQR for a QR code in a card, Canva to design it yourself, and SendVirtualGift for free. All nine are compared below, checked on each maker's own pages on 20 Nov 2026. We make Ethos, and its weak points are in the tables too.",
       takeaways: [
         "Free: gifft.me, Canva, {note:Ethos's short note|Ethos's free templates}, and SendVirtualGift, which needs no sign-up. LovePage.io is free too, but a free page lasts 48 hours.",
         "Lowest US price we could see for a paid gift: Sendly, $3.99 once per card.",
@@ -197,7 +197,7 @@ export const post: BlogPost = {
       title: "Mejores páginas para hacer regalos digitales (2026)",
       description: "Nueve páginas para hacer regalos digitales revisadas el 20 nov 2026: qué hace cada una, precio, qué es gratis, cuánto dura el enlace y si se puede programar.",
       keyword: "mejores páginas para hacer regalos digitales",
-      lead: "Las mejores páginas para hacer regalos digitales dependen del regalo: Sendly para una tarjeta interactiva por 3,99 $, LovePage.io para una página de amor que puedes probar gratis, Forevermore para un mundo animado que no caduca, GiftsQR para un código QR dentro de una tarjeta, Canva para diseñarlo tú y SendVirtualGift si tiene que ser gratis. Aquí tienes nueve, revisadas en sus propias páginas el 20 de noviembre de 2026. Nosotros hacemos Ethos, una de las nueve, y sus puntos débiles también están en las tablas.",
+      lead: "Las mejores páginas para hacer regalos digitales dependen del regalo: Ethos para un regalo animado que se abre a medianoche en su zona horaria, Sendly para una tarjeta interactiva por 3,99 $, LovePage.io para una página de amor que pruebas gratis, Forevermore para un mundo animado que no caduca, GiftsQR para un QR en una tarjeta, Canva para diseñarlo tú y SendVirtualGift para uno gratis. Abajo, las nueve, revisadas en sus páginas el 20 de noviembre de 2026. Ethos es nuestra, y sus puntos débiles también están en las tablas.",
       takeaways: [
         "Gratis: gifft.me, Canva, {note:la nota corta de Ethos|las plantillas gratis de Ethos} y SendVirtualGift, que no pide registro. LovePage.io también es gratis, pero la página gratis dura 48 horas.",
         "El precio más bajo que vimos en EE. UU. para un regalo de pago: Sendly, 3,99 $ una vez por tarjeta.",

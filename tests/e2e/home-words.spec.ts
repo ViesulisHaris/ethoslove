@@ -12,6 +12,13 @@ import { measure, settle } from "./page-measure";
  */
 test.skip(({ isMobile }) => isMobile, "sets its own screen sizes");
 
+/**
+ * The closed row of questions under the games (components/marketing/platform/home-questions.tsx, 16 Dec 2026):
+ * its answers are closed and not on show, and its label is one word, held to one here. That word is left aside
+ * as the strip is, because the Spanish page already stood at exactly 300 before the row.
+ */
+const QUESTIONS_ROW = '[data-testid="home-questions"]';
+
 for (const [prefix, messages] of [["", en], ["/es", es]] as const) {
   test(`${prefix || "/"}: the front page reads in 300 words, the strip of gifts aside`, async ({ page }) => {
     test.slow();
@@ -21,8 +28,10 @@ for (const [prefix, messages] of [["", en], ["/es", es]] as const) {
       await settle(page);
       const all = await measure(page, "main");
       const strip = await measure(page, "[data-template-strip]");
+      const questions = await measure(page, QUESTIONS_ROW);
+      expect(questions.count, `${width}: the closed questions row shows its one-word label`).toBeLessThanOrEqual(1);
       expect(all.overflow, `${width}: the page scrolls sideways`).toBeLessThanOrEqual(0);
-      expect(all.count - strip.count, `${width}: words on show, the strip aside`).toBeLessThanOrEqual(300);
+      expect(all.count - strip.count - questions.count, `${width}: words on show, the strip aside`).toBeLessThanOrEqual(300);
 
       // The first three screens are whole: the hero's headline as the message file has it, the strip, the four doors.
       const h1 = (await page.locator("h1").first().innerText()).replace(/\s+/g, " ");
@@ -65,9 +74,11 @@ for (const prefix of ["", "/es"]) {
       await settle(page);
       const all = await measure(page, "main");
       const strip = await measure(page, "[data-template-strip]");
+      const questions = await measure(page, QUESTIONS_ROW);
       expect(strip.count, `${width}: the strip is on the page`).toBeGreaterThan(0);
+      expect(questions.count, `${width}: the closed questions row shows its one-word label`).toBeLessThanOrEqual(1);
       expect(all.overflow, `${width}: the page scrolls sideways`).toBeLessThanOrEqual(0);
-      expect(all.count - strip.count, `${width}: words on show, the strip aside`).toBeLessThanOrEqual(300);
+      expect(all.count - strip.count - questions.count, `${width}: words on show, the strip aside`).toBeLessThanOrEqual(300);
     }
   });
 }

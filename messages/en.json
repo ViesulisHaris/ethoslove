@@ -2710,7 +2710,7 @@
   "platform": {
     "meta": {
       "title": "Ethos: Digital gifts that open like a story",
-      "description": "Make a digital gift in ten minutes: a love letter, bouquet or scrapbook with your photos and song, sent as a link. Free to start, with date ideas and games."
+      "description": "Interactive digital gifts and e-cards with your photos and song: a love letter, bouquet or scrapbook, sent as a link. No app. Free to start, one gift {price}."
     },
     "hero": {
       "eyebrow": "For the two of you",
@@ -2796,6 +2796,17 @@
       "blurb": "Ten minutes now, and it is in their hands tonight.",
       "dates": "Find a date",
       "gifts": "Make a gift"
+    },
+    "questions": {
+      "title": "Questions",
+      "freeNote": "{name} is free to send as a short note of up to {chars} characters.",
+      "items": [
+        { "q": "What is Ethos?", "a": "Ethos makes interactive digital gifts and e-cards: a love letter, a bouquet, a scrapbook and more, made from your photos, your words and your song. You build one in about ten minutes and send it as a link." },
+        { "q": "How much does a digital gift cost?", "a": "You can build any gift and watch it before you pay, with no account. One gift is {price}, paid once when you send it.{free} You don’t need a subscription to make a gift." },
+        { "q": "Do they need an app to open it?", "a": "No. Your link opens the gift in their browser, on any phone or computer. They don’t need an app or an account." },
+        { "q": "How fast does it arrive?", "a": "As soon as you send the link. Most gifts take about ten minutes to make. A paid gift can also wait until the day and time you choose, in their time zone." },
+        { "q": "Can I send it to another country?", "a": "Yes. It is a link, so there is no shipping and no customs. Send it by text, WhatsApp, email or any app you already use." }
+      ]
     }
   },
   "ldr": {
