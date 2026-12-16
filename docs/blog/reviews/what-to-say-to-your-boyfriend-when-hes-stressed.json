@@ -1,0 +1,137 @@
+{
+  "slug": "what-to-say-to-your-boyfriend-when-hes-stressed",
+  "keyword": "what to say to your boyfriend when he's stressed",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because it splits the answer by what he wants (talk, space, distraction) with lines for each, a send-time text table and an instead-of table, backed by named research. Polish only: a line for when he snaps, 'takeout' is US wording, a pointer to which text to send tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Every claim checked against the code and the three sources. Fixes: the Spanish key line 'Suena a mucho' is a calque (three places); 'frases hechas' means clichés; 'como lo que es, cariño' reads as a pet name; the Spanish dropped the 988 and Samaritans numbers the English gives; 'takeout' is US-only. Polish: Penn State 'one of six' messages, paper crane leaves the closing line, a few Spanish wordings, 'suggest he talk'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page to send a friend instead of anything on page one: lines for each answer he might give, a send-time table and the what-not-to-say swaps in one place, backed by named research, where the top results are long unsorted lists or generic tips. Answers every People-also-ask question of the keyword and its variants. Polish: borrow the 'one thing off your plate' line, a softer opener option, an occasion link."
+        }
+      ],
+      "applied": [
+        "Spanish: 'Suena a mucho' → 'Uf, es mucho' in the lead, takeaway and openers list; 'o te olvidas de ello' → 'o prefieres olvidarte de ello'",
+        "Spanish: 'frases hechas así' → 'frases de este tipo'",
+        "Spanish: 'Díselo como lo que es, cariño' → 'Díselo con cariño, una sola vez'",
+        "Spanish: crisis paragraph now gives 988 and Samaritans 116 123 like the English",
+        "English: 'takeout' → 'pizza'",
+        "Polish taken: Penn State study described as each of 478 adults seeing one of six messages (both languages); paper crane leaves the closing line (both); 'Cuádralos con su día' → 'Ajústalos a su horario'; 'Cuando las frases no llegan' → 'Si hablar no sirve'; FAQ 'suggest he talk'"
+      ],
+      "rejected": [
+        "Editor polish 'Cuando las palabras no bastan': the filler test rejects 'las palabras no bastan', so 'Si hablar no sirve' was used instead",
+        "Editor polish 'a song' → 'music' in The Letter note: the note is the site's standard wording used in every post's card, left as it is"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts the answer by what he wants and gives a ready line for each, plus a send-time text table and instead-of swaps, where page one gives long unsorted lists of generic phrases. Round-1 change ('pizza') checked; nothing regressed. Polish only: a line for when he snaps, a pointer to the one text to send tonight, one spelling convention."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes and polish verified as made correctly; every claim re-checked. Fixes: 'Ajústalos' should agree with 'frases' ('Ajústalas'); 'comida de consuelo' is a calque of comfort food ('comida favorita'). Polish: 'te ha vuelto a cambiar' instead of 'le', 'buena parte del apoyo'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The three-way split with a line for each answer he might give is the edge over the unsorted lists on page one; the FAQ maps to every People-also-ask question and the burnout section covers the AI overview's professional-help point. Polish only: the AI overview's 'one thing off your plate' line, asking before a hug, an occasion link."
+        }
+      ],
+      "applied": [
+        "Spanish: 'Ajústalos a su horario' → 'Ajústalas a su horario'",
+        "Spanish: 'comida de consuelo' → 'comida favorita'",
+        "Polish taken: '¿que le ha vuelto a cambiar la fecha?' → '¿que te ha vuelto…'; 'mucho del apoyo' → 'buena parte del apoyo'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead hands over the one line to say, then the talk/space/distraction split gives ready lines for whatever he answers, with a send-time table and instead-of swaps no top result has. Polish (not applied): a line for when he snaps, point to one opener to send tonight, one spelling convention."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes verified; every claim re-checked against the templates, pricing copy and the three sources, and the Spanish reads like messages/es.json, not a translation. Polish (not applied): 'penúltima pregunta' → 'última pregunta', 'Contacto sin darle nada más que contestar', 'y además duerme o come mal'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The split by what he wants with lines for each, the send-time table and the instead-of table beat the unsorted lists of 130–150 generic phrases on page one, and the FAQ covers every on-topic People-also-ask question of the keyword and both variants. Polish (not applied): a fifth opener with the 'off your plate' line, asking before a hug, an occasion link."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
