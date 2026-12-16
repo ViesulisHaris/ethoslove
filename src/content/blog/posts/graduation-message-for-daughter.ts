@@ -170,7 +170,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Swap every detail for one of yours. The letter works because it could only be about her. For more on the shape of a letter, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) works for a daughter as well as a partner.",
+          text: "Swap every detail for one of yours. The letter works because it could only be about her. For more on the shape of a letter, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) works for a daughter as well as a partner. If your partner is graduating this year too, our [graduation messages for your boyfriend](/blog/graduation-message-for-boyfriend) use the same shape.",
         },
         { type: "h2", text: "Captions for her graduation photos" },
         {
@@ -417,7 +417,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Cambia cada detalle por uno tuyo. La carta funciona porque solo puede hablar de ella. Para más sobre cómo se construye una carta, nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) sirve para una hija tanto como para una pareja.",
+          text: "Cambia cada detalle por uno tuyo. La carta funciona porque solo puede hablar de ella. Para más sobre cómo se construye una carta, nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) sirve para una hija tanto como para una pareja. Si este año también se gradúa tu pareja, nuestros [mensajes de graduación para tu novio](/blog/graduation-message-for-boyfriend) siguen la misma forma.",
         },
         { type: "h2", text: "Frases para las fotos de su graduación" },
         {
