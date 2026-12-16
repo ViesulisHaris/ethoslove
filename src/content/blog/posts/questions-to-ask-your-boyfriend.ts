@@ -176,7 +176,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For 48 more, sorted from easy to brave, with how to go first and what to do when he goes quiet, see our [deep questions to ask your boyfriend](/blog/deep-questions-to-ask-your-boyfriend).",
+          text: "For 56 more, sorted from easy to brave, with how to go first and what to do when he goes quiet, see our [deep questions to ask your boyfriend](/blog/deep-questions-to-ask-your-boyfriend).",
         },
         { type: "h2", text: "Romantic questions about the two of you" },
         {
@@ -505,7 +505,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para 48 más, de las fáciles a las valientes, con cómo contestar tú primero y qué hacer si se queda callado, mira nuestras [preguntas profundas para tu novio](/blog/deep-questions-to-ask-your-boyfriend).",
+          text: "Para 56 más, de las fáciles a las valientes, con cómo contestar tú primero y qué hacer si se queda callado, mira nuestras [preguntas profundas para tu novio](/blog/deep-questions-to-ask-your-boyfriend).",
         },
         { type: "h2", text: "Preguntas románticas sobre vosotros dos" },
         {

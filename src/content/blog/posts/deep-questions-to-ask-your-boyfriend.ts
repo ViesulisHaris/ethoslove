@@ -3,15 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "deep-questions-to-ask-your-boyfriend",
   published: "2026-11-17",
-  updated: "2026-11-25",
+  updated: "2026-12-16",
   occasion: "just-because",
   templates: ["fortune-cookie", "the-letter"],
   content: {
     en: {
-      title: "48 deep questions to ask your boyfriend, easy to brave",
-      description: "48 deep questions to ask your boyfriend, sorted from easy to brave, with when to ask each kind, how to go first, and what to do when he goes quiet.",
+      title: "56 deep questions to ask your boyfriend, easy to brave",
+      description: "56 deep questions to ask your boyfriend, from easy to brave and intimate, with when to ask each kind, how to go first and what to do when he goes quiet.",
       keyword: "deep questions to ask your boyfriend",
-      lead: "The best deep questions to ask your boyfriend start small and get braver: \"What's a meal that tastes like home to you?\" before \"What scares you about the future?\" Below are 48, in five levels from a car-ride warm-up to the ones you ask once, with where each level works, how to answer your own first so it never feels like an interview, and what to do when he goes quiet.",
+      lead: "The best deep questions to ask your boyfriend start small and get braver: \"What's a meal that tastes like home to you?\" before \"What scares you about the future?\" Below are 56: five levels from a car-ride warm-up to the ones you ask once, then eight intimate questions about love, with where each level works, how to answer your own first so it never feels like an interview, and what to do when he goes quiet.",
       takeaways: [
         "Go up in levels. Two warm-up questions make the third, harder one feel natural.",
         "Answer it yourself first. A question with your own story attached is an invitation, not a test.",
@@ -23,7 +23,7 @@ export const post: BlogPost = {
         { type: "h2", text: "How deep to go, and when" },
         {
           type: "p",
-          text: "Deep doesn't mean heavy. It means a question he can't answer without thinking about his own life. The trick is order: start where it's easy and climb. Our main list of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) has 160 across every mood, including thirty deep ones. This page goes further on depth alone, with 48 new questions in five levels:",
+          text: "Deep doesn't mean heavy. It means a question he can't answer without thinking about his own life. The trick is order: start where it's easy and climb. Our main list of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) has 160 across every mood, including thirty deep ones. This page goes further on depth alone, with 56 new questions: five levels, then eight intimate ones about how he feels loved.",
         },
         {
           type: "table",
@@ -124,7 +124,7 @@ export const post: BlogPost = {
             "What do you worry about with us, even a little?",
           ],
         },
-        { type: "h2", text: "Level 5: the questions you ask once" },
+        { type: "h2", text: "Level 5: the serious questions you ask once" },
         {
           type: "p",
           text: "These are the big ones. Ask them on a quiet night, out loud, and only if you want the true answer more than a comfortable one. Don't stack them: one is a whole evening.",
@@ -141,6 +141,25 @@ export const post: BlogPost = {
             "What's something from your past that you'd rather I heard from you than from anyone else?",
             "What would make you walk away from someone you love?",
             "If something happened to you, what would you want me to know?",
+          ],
+        },
+        { type: "h2", text: "Deep intimate questions about love and closeness" },
+        {
+          type: "p",
+          text: "Intimate here means close, not sexual: how he feels loved, what he needs, what he hasn't asked for. In depth they sit between levels 4 and 5, so ask them at home, side by side, once you're sure of each other. Answer each one yourself as well, because a question about need lands softer when you've just named one of yours:",
+        },
+        {
+          type: "list",
+          ordered: true,
+          items: [
+            "What does feeling loved look like on an ordinary Tuesday?",
+            "When do you feel closest to me?",
+            "What's something you need from me that you've never asked for?",
+            "Is there a part of you that you worry I'd love less if I saw it?",
+            "What did you think love would feel like, before you'd had it?",
+            "What's a small thing I do that makes you feel chosen?",
+            "What's one thing I could say more often?",
+            "How do you like to be looked after when you're unwell or worn out?",
           ],
         },
         { type: "h2", text: "How to ask so he actually answers" },
@@ -235,20 +254,24 @@ export const post: BlogPost = {
           a: "One from each level: \"What's the best ordinary hour of your week?\", \"When did you first feel like an adult?\", \"Can people really change?\", \"When did you first feel at home with me?\" and \"What does home look like to you in ten years?\" Ask them in that order, over a week or in one long evening.",
         },
         {
-          q: "What is the 7 7 7 rule in dating?",
-          a: "It's a rule of thumb from social media, not research: a date every seven days, a night away every seven weeks and a longer trip every seven months. It's about time together rather than questions, but a deep question suits each one: a level 1 or 2 question on the weekly date, a level 4 one on the night away.",
+          q: "What are some deep intimate questions to ask your boyfriend?",
+          a: "Questions about how he feels loved and what he needs, rather than about sex: \"What does feeling loved look like on an ordinary Tuesday?\", \"What's something you need from me that you've never asked for?\" or \"What's a small thing I do that makes you feel chosen?\" Ask them at home, side by side, and answer each one yourself too.",
         },
         {
-          q: "What questions make a man blush?",
-          a: "Questions that make him say something nice about you, or let him hear something nice about himself: \"When did you feel I was really on your side?\", \"When did you first feel at home with me?\" or \"What do I do without thinking that you've come to rely on?\" Ask with a smile and answer the same question back.",
+          q: "What are 21 juicy questions to ask a guy?",
+          a: "Juicy usually means flirty or revealing rather than deep. For those, our [flirty questions to ask your boyfriend](/blog/flirty-questions-to-ask-your-boyfriend) has the list, and [21 questions for couples](/blog/21-questions-for-couples) turns exactly twenty-one into a game. One that is juicy and deep at once: \"Is there a question you've wanted to ask me but haven't?\"",
+        },
+        {
+          q: "What are 5 flirty questions to ask your boyfriend?",
+          a: "Five that flirt without being crude, and tend to make him blush because he has to say something nice about you: \"What was the first thing you noticed about me?\", \"When do you like me most?\", \"What's the most attractive thing I do without meaning to?\", \"What did you think the first time we kissed?\" and \"What's something you'd like me to do more of?\" There are more in our [flirty questions to ask your boyfriend](/blog/flirty-questions-to-ask-your-boyfriend).",
         },
       ],
     },
     es: {
-      title: "48 preguntas profundas para mi novio, de fáciles a valientes",
-      description: "48 preguntas profundas para tu novio, de las fáciles a las valientes, con cuándo hacer cada tipo, cómo contestar tú primero y qué hacer si se queda callado.",
+      title: "56 preguntas profundas para mi novio, de fáciles a valientes",
+      description: "56 preguntas profundas para tu novio, de las fáciles a las íntimas, con cuándo hacer cada tipo, cómo contestar tú primero y qué hacer si se queda callado.",
       keyword: "preguntas profundas para mi novio",
-      lead: "Las mejores preguntas profundas para tu novio empiezan pequeñas y se van atreviendo: «¿Qué comida te sabe a casa?» antes que «¿Qué te da miedo del futuro?». Aquí tienes 48, en cinco niveles, desde las de calentamiento para el coche hasta las que se hacen una sola vez, con dónde funciona cada nivel, cómo contestar tú primero para que nunca parezca una entrevista y qué hacer si se queda callado.",
+      lead: "Las mejores preguntas profundas para tu novio empiezan pequeñas y se van atreviendo: «¿Qué comida te sabe a casa?» antes que «¿Qué te da miedo del futuro?». Aquí tienes 56: cinco niveles, desde las de calentamiento para el coche hasta las que se hacen una sola vez, y después ocho preguntas íntimas sobre el amor, con dónde funciona cada nivel, cómo contestar tú primero para que nunca parezca una entrevista y qué hacer si se queda callado.",
       takeaways: [
         "Sube por niveles. Dos preguntas de calentamiento hacen que la tercera, más difícil, salga sola.",
         "Contéstala tú primero. Una pregunta con tu propia historia es una invitación, no un examen.",
@@ -260,7 +283,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cuánto profundizar, y cuándo" },
         {
           type: "p",
-          text: "Profunda no quiere decir pesada. Quiere decir que no puede contestarla sin pensar en su propia vida. El truco está en el orden: empieza por lo fácil y ve subiendo. Nuestra lista principal de [preguntas para tu novio](/blog/questions-to-ask-your-boyfriend) tiene 160 para todos los momentos, treinta de ellas profundas. Esta página se queda solo con las profundas y va más lejos, con 48 preguntas nuevas en cinco niveles:",
+          text: "Profunda no quiere decir pesada. Quiere decir que no puede contestarla sin pensar en su propia vida. El truco está en el orden: empieza por lo fácil y ve subiendo. Nuestra lista principal de [preguntas para tu novio](/blog/questions-to-ask-your-boyfriend) tiene 160 para todos los momentos, treinta de ellas profundas. Esta página se queda solo con las profundas y va más lejos, con 56 preguntas nuevas: cinco niveles y, después, ocho íntimas sobre cómo se siente querido.",
         },
         {
           type: "table",
@@ -361,7 +384,7 @@ export const post: BlogPost = {
             "¿Qué te preocupa de nosotros, aunque sea un poco?",
           ],
         },
-        { type: "h2", text: "Nivel 5: las preguntas que se hacen una sola vez" },
+        { type: "h2", text: "Nivel 5: las preguntas serias que se hacen una sola vez" },
         {
           type: "p",
           text: "Estas son las grandes. Hazlas una noche tranquila, en voz alta, y solo si quieres la respuesta sincera más que una cómoda. No las encadenes: una sola ya es una noche entera.",
@@ -378,6 +401,25 @@ export const post: BlogPost = {
             "¿Qué hay de tu pasado que preferirías que supiera por ti antes que por otra persona?",
             "¿Qué te haría dejar a alguien a quien quieres?",
             "Si te pasara algo, ¿qué querrías que yo supiera?",
+          ],
+        },
+        { type: "h2", text: "Preguntas íntimas sobre el amor y la cercanía" },
+        {
+          type: "p",
+          text: "Íntimas aquí quiere decir cercanas, no sexuales: cómo se siente querido, qué necesita, qué no se ha atrevido a pedir. Por profundidad van entre los niveles 4 y 5, así que hazlas en casa, uno al lado del otro, cuando ya estéis seguros el uno del otro. Contéstalas tú también, porque una pregunta sobre lo que necesita entra mejor cuando acabas de decir algo que necesitas tú:",
+        },
+        {
+          type: "list",
+          ordered: true,
+          items: [
+            "Un martes cualquiera, sin nada especial, ¿en qué notas que te quieren?",
+            "¿Cuándo te sientes más cerca de mí?",
+            "¿Qué necesitas de mí que nunca me has pedido?",
+            "¿Hay alguna parte de ti que te dé miedo enseñarme, por si te quiero menos?",
+            "Antes de vivirlo, ¿cómo te imaginabas que sería el amor?",
+            "¿Qué cosa pequeña hago que te hace sentir elegido?",
+            "¿Qué podría decirte más a menudo?",
+            "¿Cómo te gusta que te cuiden cuando estás enfermo o agotado?",
           ],
         },
         { type: "h2", text: "Cómo preguntar para que conteste de verdad" },
@@ -472,12 +514,16 @@ export const post: BlogPost = {
           a: "Una de cada nivel: «¿Cuál es el mejor rato de una semana normal para ti?», «¿Cuándo te sentiste adulto por primera vez?», «¿La gente puede cambiar de verdad?», «¿Cuándo te sentiste en casa conmigo por primera vez?» y «¿Cómo te imaginas tu casa dentro de diez años?». Hazlas en ese orden, a lo largo de una semana o en una noche larga.",
         },
         {
-          q: "¿Qué es la regla 7 7 7 en pareja?",
-          a: "Es una regla que circula por redes sociales, no un estudio: una cita cada siete días, una noche fuera cada siete semanas y un viaje más largo cada siete meses. Va de pasar tiempo juntos más que de preguntas, pero a cada momento le va una pregunta profunda: una del nivel 1 o 2 en la cita semanal, una del nivel 4 en la noche fuera.",
+          q: "¿Qué preguntas íntimas le puedo hacer a mi novio?",
+          a: "Preguntas sobre cómo se siente querido y qué necesita, no sobre sexo: «Un martes cualquiera, sin nada especial, ¿en qué notas que te quieren?», «¿Qué necesitas de mí que nunca me has pedido?» o «¿Qué cosa pequeña hago que te hace sentir elegido?». Hazlas en casa, uno al lado del otro, y contéstalas tú también.",
         },
         {
-          q: "¿Qué preguntas hacen que un chico se sonroje?",
-          a: "Las que le hacen decir algo bonito de ti, o le dejan oír algo bonito de sí mismo: «¿Cuándo has sentido que estaba de tu lado de verdad?», «¿Cuándo te sentiste en casa conmigo por primera vez?» o «¿Qué hago yo sin pensarlo que para ti ya es imprescindible?». Pregúntalas con una sonrisa y contesta tú la misma después.",
+          q: "¿Qué 21 preguntas picantes le puedo hacer a un chico?",
+          a: "Picantes suele querer decir coquetas o reveladoras, más que profundas. Para esas tienes nuestras [preguntas picantes para tu novio](/blog/flirty-questions-to-ask-your-boyfriend), y las [21 preguntas para parejas](/blog/21-questions-for-couples) convierten justo veintiuna en un juego. Una que es picante y profunda a la vez: «¿Hay alguna pregunta que quieras hacerme y no te hayas atrevido?».",
+        },
+        {
+          q: "¿Qué 5 preguntas coquetas le puedo hacer a mi novio?",
+          a: "Cinco que coquetean sin pasarse, y que suelen hacer que se sonroje porque tiene que decir algo bonito de ti: «¿Qué fue lo primero que te llamó la atención de mí?», «¿Cuándo te gusto más?», «¿Qué hago sin querer que te parece lo más atractivo?», «¿Qué pensaste la primera vez que nos besamos?» y «¿Qué te gustaría que hiciera más a menudo?». Tienes más en nuestras [preguntas picantes para tu novio](/blog/flirty-questions-to-ask-your-boyfriend).",
         },
       ],
     },

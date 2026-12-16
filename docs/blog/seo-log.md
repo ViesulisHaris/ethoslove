@@ -5018,3 +5018,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-15T18:20Z | on_page/content_parsing/live | 0.00015 | blog: new-year-message-for-girlfriend |
 | 2026-12-15T18:20Z | on_page/content_parsing/live | 0.00015 | blog: new-year-message-for-girlfriend |
 | 2026-12-15T18:20Z | on_page/content_parsing/live | 0.00015 | blog: new-year-message-for-girlfriend |
+| 2026-12-16T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: deep-questions-to-ask-your-boyfriend |

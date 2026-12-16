@@ -185,6 +185,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     sobrina"). Its title, H1 and lead already say the phrase. Re-read at the 18 Dec rank check. Next on this item:
     deep-questions-to-ask-your-boyfriend (its keyword 287 impressions at 13.2 in Search Console, 28 days to 13 Dec),
     then how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-16: deep-questions-to-ask-your-boyfriend (299 impressions at 12.7 in Search Console, 19 on US mobile). Already
+    linked from six posts with the searched words, so the post itself got what page one has: eight intimate questions (56
+    in all) and answers to every People-also-ask question. Re-read at the 17 Dec rank check. Next on this item:
+    how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
