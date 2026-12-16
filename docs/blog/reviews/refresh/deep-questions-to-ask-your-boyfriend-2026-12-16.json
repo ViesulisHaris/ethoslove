@@ -1,0 +1,180 @@
+{
+  "slug": "deep-questions-to-ask-your-boyfriend",
+  "keyword": "deep questions to ask your boyfriend",
+  "change": "Striking distance (Search Console: 299 impressions at 12.7). A section of eight intimate questions (56 in all), 'serious' in the level 5 heading, FAQs answering the People-also-ask questions on intimate, 21 juicy and 5 flirty questions in place of the 7 7 7 rule and blush FAQs; the main list's link count 48 -> 56. Both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lead answers with an easy-to-brave pair, the level table says where and when, and the go-first and goes-quiet scripts are lines to screenshot. Polish: the intimate section says it sits between levels 4 and 5 but comes after level 5."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fixes: three new Spanish intimate questions read as translated ('temes que querría', 'se sentiría el amor', 'Cómo es sentirte querido'), with the FAQ quote to match. Polish: 'In depth they sit between levels 4 and 5'; the 'lonely' question near-repeats the main list."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: the People-also-ask 'What are 5 flirty questions?' has no answer; add a FAQ with five lines and a link to the flirty post, both languages."
+        }
+      ],
+      "applied": [
+        "Three Spanish lines rewritten and the ES FAQ quote updated",
+        "FAQ 'What are 5 flirty questions to ask your boyfriend?' (ES twin) in place of 'What questions make a man blush?', keeping the blush idea, FAQ held at 6",
+        "'In depth they sit between levels 4 and 5' (ES to match)",
+        "The 'lonely' question replaced with 'What's a small thing I do that makes you feel chosen?' (ES to match, FAQ quotes too)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 changes made correctly; all four People-also-ask questions answered; questions ordered by depth with scripts for how to ask, where the top results are bare lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: the reworded ES '¿Qué te hace sentir querido un martes cualquiera?' contains the main list's '¿Qué te hace sentir querido?', breaking '56 preguntas nuevas'; reword in the list and FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Flirty FAQ fix verified; graded levels with a where/when table, delivery scripts and the Aron study beat the 265 to 299 question lists on page one."
+        }
+      ],
+      "applied": [
+        "ES list and FAQ: 'Un martes cualquiera, sin nada especial, ¿en qué notas que te quieren?'"
+      ],
+      "rejected": [],
+      "polish": [
+        "A five-year future question (search, not taken)",
+        "Level 2 'year you'd not live again' (editor, cleared in round 1, left)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search that explains how to ask (answer first, side by side, what to do when he jokes or goes quiet) alongside questions ordered by stage."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: questions-to-ask-your-boyfriend still says 'For 48 more' / 'Para 48 más' when linking this post; change to 56."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fix verified; every People-also-ask question answered, headings carry the searched words, nothing overlaps the sibling posts."
+        }
+      ],
+      "applied": [
+        "questions-to-ask-your-boyfriend.ts lines 179 and 508: 48 -> 56"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Counts add up to 56, the go-first and quiet/joke scripts are lines to send, and the FAQs match what people search."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 3 fix in, no other post gives a stale count, every template and link claim checks against the code, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Orders the questions by depth with where and when to ask, go-first scripts and what to do when he jokes or goes quiet, which the long unsorted lists lack, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "'When do you feel closest to me?' is also a card in the Closer deck (editor, optional)",
+        "Test '…, from easy to intimate' in the title if clicks stay low (search, optional)"
+      ]
+    }
+  ]
+}

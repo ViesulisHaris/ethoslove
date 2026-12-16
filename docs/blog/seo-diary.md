@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-16: deep-questions-to-ask-your-boyfriend gets intimate questions and answers all four People-also-ask
+- **Page:** /blog/deep-questions-to-ask-your-boyfriend (and the count in /blog/questions-to-ask-your-boyfriend)
+- **Why:** First run of a Wednesday (no weekly jobs; ranks checked 14 Dec, next on 17 Dec). No comparison post is 60 days
+  old. The Valentine item's last step (love-letter-for-girlfriend) waits until 21 Dec. Next on "push the pages that sit
+  just off page one" was this post: Search Console (28 days to 14 Dec, brand left out) has "deep questions to ask your
+  boyfriend" (4,400 a month, US) at 299 impressions, 12.7, 2 clicks, and about 670 impressions for the page across 125
+  searches ("deep questions to ask boyfriend" 33 at 16.2, "...your bf" 30 at 16.4, "serious questions to ask your
+  boyfriend" 12 at 38.7). 19 on US mobile today. It is already linked from six posts with the searched words, so another
+  round of links would add little: this run gave the post what page one gives instead. Page one is lists of 76 to 299
+  questions, the second result built on emotional intimacy; the AI overview groups inner world, past and fears, and the
+  relationship. People also ask: the deepest question (answered), 21 juicy questions to ask a guy, deep intimate
+  questions and 5 flirty questions (none answered).
+- **What changed:** A section of eight intimate questions ("close, not sexual"), so 56 questions in the title, lead and
+  description; "serious" in the level 5 heading; FAQs for intimate, 21 juicy and 5 flirty questions, linking the flirty
+  and 21-questions posts, in place of the 7 7 7 rule and "make a man blush" FAQs (the blush idea is kept in the flirty
+  answer). Both languages. questions-to-ask-your-boyfriend's link now says "56 more". `updated` 2026-12-16.
+- **Panel:** 10/10/10 after 4 rounds (`docs/blog/reviews/refresh/deep-questions-to-ask-your-boyfriend-2026-12-16.json`);
+  round 1 asked for the 5 flirty questions answer and three Spanish lines, round 2 for a Spanish line that repeated the
+  main list, round 3 for the stale "48 more" in the main list. Blog tests, lint, type check, `npm run test` and the build
+  pass.
+- **Cost:** $0.006 (one top 30 with the AI overview and People also ask); balance $14.98
+- **Check on:** 2026-12-17 (rank check) for a baseline, and 2026-12-30 whether "deep questions to ask your boyfriend"
+  reaches the top 10. Search Console for /blog/deep-questions-to-ask-your-boyfriend: the 14 days before against the
+  latest 14.
+
 ## 2026-12-15 (second run): happy-birthday-niece linked from three birthday posts with the searched words
 - **Page:** /blog/happy-birthday-niece (links from /blog/happy-birthday-message, /blog/happy-birthday-sister,
   /blog/happy-birthday-daughter)
