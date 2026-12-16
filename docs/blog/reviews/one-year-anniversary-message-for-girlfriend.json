@@ -1,0 +1,188 @@
+{
+  "slug": "one-year-anniversary-message-for-girlfriend",
+  "keyword": "1 year anniversary message for girlfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to replace UK-only words in lines readers will copy: biscuit, adverts, trainers, flat-pack. Polish: a line telling readers to swap in their own names and details."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All product claims verified against the manifests, schemas, Template.tsx, free-tier and scheduling code. Asked for: the Spanish etymology line to say Merriam-Webster explains the English word; the love-letter link described as sample letters by stage, not step by step; adverts, trainers and biscuit replaced; Spanish fixes (se salta, a calque in the first short text, mueble de caja)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for an inline answer to the PAA question on what to do for her on a 1 year anniversary, with a link to the 1 year anniversary ideas post, and about five more plain short lines for searchers who want lines to paste, including a 'happy one year to my girlfriend' phrasing."
+        }
+      ],
+      "applied": [
+        "Replaced biscuit, adverts, trainers and flat-pack with wording that works in the US and the UK.",
+        "Spanish etymology line now says Merriam-Webster explains the English 'anniversary', cousin of 'aniversario'.",
+        "Love-letter link described as sample letters for each stage, in both languages.",
+        "Spanish: 'se salta', 'Decirte que sí sigue siendo lo mejor que he hecho', 'un mueble de los que vienen en caja'; polish 'lloraba' and 'tiene más papeletas de acabar guardado en un cajón'.",
+        "Added an inline answer on what to do for her, and a link to /blog/first-anniversary-ideas-for-boyfriend, in both languages.",
+        "Added five short texts, including 'Happy one year to my girlfriend...', in both languages.",
+        "Polish taken: 'or paragraph' in the long-message answer, and a line to swap in your own names and details.",
+        "Writer's own fix: trimmed the letter section's and the Spanish gift section's first paragraphs to 60 words or fewer (PLAYBOOK answer-first rule).",
+        "Search polish: first-anniversary-ideas-for-boyfriend now links to this post, in both languages."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes confirmed. Better than the top results because it gives a three-part formula with a ready line, a prompt table that finds the year's moments before writing, and plain specific lines with when to send each."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes confirmed and every claim verified. Asked to replace the second flooded-tent line in the short-texts list, and for 'con la carta en el bolsillo' / 'vuestro primer paseo' in the Spanish. Polish: 'retrace your first walk', 'onza de chocolate' to match the English, 'tú primero', and not repeating 'le va al pelo'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes confirmed. It teaches how to build a one-year message from your own year, gives 11 short texts, three full paragraphs and a letter structure, and says when to send each, where the first page is interchangeable lists of 65 to 180 lines."
+        }
+      ],
+      "applied": [
+        "Replaced 'one flooded tent' with 'one argument about the thermostat' (es: 'una discusión por la calefacción').",
+        "Spanish: 'repetid vuestro primer paseo con la carta en el bolsillo'.",
+        "Polish taken to head off fixes: 'retrace your first walk'; 'la última onza de chocolate' to match the English; 'tú primero'; 'El papel encaja con el primer año' so 'le va al pelo' isn't repeated."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only page here that gets you from your own camera roll to a finished text, a long message or a letter, and tells you when to send each, with lines that sound like a real person wrote them."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error, fixed with one line (see fixes): 'Paper suits the first year for a reason older than greeting cards' / 'por una razón más antigua que las tarjetas'. The custom it cites dates from 1859. Greeting cards are older: printed valentines were sold by the 1840s, and Henry Cole's first commercial Christmas card was 1843. So the 1859 almanac line is not older than greeting cards."
+          ],
+          "summary": "Round-2 fixes confirmed. Asked to replace the claim that the paper custom is older than greeting cards (cards date from the 1840s) with 'Paper suits the first year, and the idea isn't new' in both languages. Polish: two small Spanish rewordings."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only page that finds the moments in your own year first, then gives lines, a letter structure and a send plan, where the first page of results is generic one-line lists."
+        }
+      ],
+      "applied": [
+        "Replaced 'Paper suits the first year for a reason older than greeting cards.' with 'Paper suits the first year, and the idea isn't new.' (es: 'El papel encaja con el primer año, y la idea no es nueva.')."
+      ],
+      "rejected": [
+        "Spanish polish ('vuestras cuatro estaciones', 'de otra manera') left out: polish, and from round two on only requested changes go in."
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives a complete three-part message before the first heading and a prompt table worth screenshotting, with sincere specific lines and a send plan a reader can act on tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix confirmed in both languages. Every product claim and both history facts check out against the code and the cited sources, and every line in both languages is specific and plain, where the first page is interchangeable lists."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The find-your-moments table, the letter structure and the send plan are things none of the generic top-10 lists have, and the headings and FAQ cover every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Title naming short, long and a letter (search).",
+        "A line opening 'Happy 1 year anniversary to my girlfriend' (search).",
+        "'sofa mid-film' and UK spellings in sample lines (reader).",
+        "'vuestras cuatro estaciones', 'de otra manera', 'a similar trick' (editor)."
+      ]
+    }
+  ]
+}

@@ -102,7 +102,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For a whole letter, our [anniversary letter to your boyfriend](/blog/anniversary-letter-to-boyfriend) has three examples to adapt, and our [1 year anniversary ideas for your boyfriend](/blog/first-anniversary-ideas-for-boyfriend) cover the day itself.",
+          text: "For a whole letter, our [anniversary letter to your boyfriend](/blog/anniversary-letter-to-boyfriend) has three examples to adapt, and our [1 year anniversary ideas for your boyfriend](/blog/first-anniversary-ideas-for-boyfriend) cover the day itself. Writing to her for your first year? Our [1 year anniversary messages for your girlfriend](/blog/one-year-anniversary-message-for-girlfriend) start from the moments of your own year.",
         },
         { type: "h2", text: "Anniversary wishes by year: 1st to 60th" },
         {
@@ -326,7 +326,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para una carta entera, nuestra [carta de aniversario para tu novio](/blog/anniversary-letter-to-boyfriend) tiene tres ejemplos que adaptar, y nuestras [ideas para el primer aniversario con tu novio](/blog/first-anniversary-ideas-for-boyfriend) se ocupan del día en sí.",
+          text: "Para una carta entera, nuestra [carta de aniversario para tu novio](/blog/anniversary-letter-to-boyfriend) tiene tres ejemplos que adaptar, y nuestras [ideas para el primer aniversario con tu novio](/blog/first-anniversary-ideas-for-boyfriend) se ocupan del día en sí. ¿Le escribes a ella por vuestro primer año? Nuestros [mensajes de un año de novios para tu novia](/blog/one-year-anniversary-message-for-girlfriend) parten de los momentos de vuestro propio año.",
         },
         { type: "h2", text: "Felicitaciones de aniversario por años: del 1 al 60" },
         {

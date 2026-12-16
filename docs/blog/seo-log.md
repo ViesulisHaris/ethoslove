@@ -5019,3 +5019,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-15T18:20Z | on_page/content_parsing/live | 0.00015 | blog: new-year-message-for-girlfriend |
 | 2026-12-15T18:20Z | on_page/content_parsing/live | 0.00015 | blog: new-year-message-for-girlfriend |
 | 2026-12-16T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: deep-questions-to-ask-your-boyfriend |
+| 2026-12-16T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:18Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:18Z | serp/google/organic/live/advanced | 0.002 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | serp/google/organic/live/advanced | 0.002 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:19Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
+| 2026-12-16T06:20Z | on_page/content_parsing/live | 0.00015 | blog: one-year-anniversary-message-for-girlfriend |
