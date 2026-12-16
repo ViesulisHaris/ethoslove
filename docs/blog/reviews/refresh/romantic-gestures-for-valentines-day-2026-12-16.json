@@ -1,0 +1,92 @@
+{
+  "slug": "romantic-gestures-for-valentines-day",
+  "keyword": "romantic gestures for valentine's day",
+  "change": "One paragraph after the at-a-glance table in the first section linking /blog/valentines-proposal-ideas with the searched words (\"Valentine's Day proposal ideas\" / \"ideas para pedir matrimonio en San Valentín\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "The biggest gesture of all is a question.",
+              "change": "Optionally move it into the 'A big gesture' paragraph further down",
+              "why": "It would answer 'what is a big gesture?' directly."
+            }
+          ],
+          "keep": [
+            "'The biggest gesture of all is a question.'",
+            "'the breakfast you always make, the walk you always take' matches the proposal post"
+          ],
+          "summary": "Gestures sorted by the time they take, with exact things to do and lines to write, which no generic top result gives; the new paragraph is honest and short."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "verified": [
+            {
+              "claim": "Link resolves",
+              "file": "src/content/blog/index.ts"
+            },
+            {
+              "claim": "The proposal ideas build the question from the breakfast you always make and the walk you always take",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts (lead; 'Breakfast in bed', 'A walk with a view')"
+            },
+            {
+              "claim": "ES 'el desayuno de siempre, el paseo de siempre' matches the linked post's ES lead",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts"
+            }
+          ],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "estas [ideas...] la construyen con cosas pequeñas como estas",
+              "change": "las [ideas...]",
+              "why": "Avoids 'estas ... estas'."
+            }
+          ],
+          "summary": "Accurate word for word against the linked post in both languages, and it ties the proposal to this post's own argument that small, specific gestures beat grand ones."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "the breakfast you always make, the walk you always take",
+              "change": "Optionally name the first-date-at-home idea",
+              "why": "More specific; not needed."
+            }
+          ],
+          "keep": [
+            "Best-placed of the three: 'the biggest gesture is a question' after the intro table",
+            "Time-sorted table beats Sandals, AARP, SheKnows and Bustle's flat lists"
+          ],
+          "summary": "Beats the flat lists that rank by sorting gestures by time needed with lines to borrow; nothing needs to change."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

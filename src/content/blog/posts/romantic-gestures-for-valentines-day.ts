@@ -44,6 +44,10 @@ export const post: BlogPost = {
             ["Tickets to the thing they mentioned", "A week or more", "Booking ahead", "Partners who drop hints"],
           ],
         },
+        {
+          type: "p",
+          text: "The biggest gesture of all is a question. If you're asking it this year, the [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) build it from small things like these: the breakfast you always make, the walk you always take.",
+        },
         { type: "h2", text: "Romantic gestures that take five minutes" },
         {
           type: "p",
@@ -252,6 +256,10 @@ export const post: BlogPost = {
             ["Una semana de notas, una al día", "Una semana", "Siete sobres", "Quien disfruta de la espera"],
             ["Entradas para eso que mencionó", "Una semana o más", "Reservar con tiempo", "Parejas que lanzan indirectas"],
           ],
+        },
+        {
+          type: "p",
+          text: "El detalle más grande de todos es una pregunta. Si vas a hacerla este año, estas [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) la construyen con cosas pequeñas como estas: el desayuno de siempre, el paseo de siempre.",
         },
         { type: "h2", text: "Detalles románticos de cinco minutos" },
         {

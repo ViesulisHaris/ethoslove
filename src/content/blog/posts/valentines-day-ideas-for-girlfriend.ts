@@ -43,6 +43,10 @@ export const post: BlogPost = {
             ["Nothing at all", "Ask her best friend, then use the list below", "Now", "One real moment from your year"],
           ],
         },
+        {
+          type: "p",
+          text: "If this is the year you ask her to marry you, the [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) start from something you two already do, and end with the words to say when you ask.",
+        },
         { type: "h2", text: "Valentine's Day ideas for her, from what she has told you" },
         {
           type: "p",
@@ -252,6 +256,10 @@ export const post: BlogPost = {
             ["\"Estoy agotada\"", "Un día en el que no decide nada", "La semana anterior", "El plan, por escrito"],
             ["Nada de nada", "Pregunta a su mejor amiga y usa la lista de abajo", "Ya", "Un momento real de vuestro año"],
           ],
+        },
+        {
+          type: "p",
+          text: "Si este es el año en que vas a pedirle matrimonio, las [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) parten de algo que ya hacéis juntos y acaban con las palabras para pedírselo.",
         },
         { type: "h2", text: "Ideas para San Valentín para ella, a partir de lo que te ha contado" },
         {

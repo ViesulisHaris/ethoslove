@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-16 (second run): valentines-proposal-ideas linked from three new Valentine posts with the searched words
+- **Page:** /blog/valentines-proposal-ideas (links from /blog/valentines-day-ideas-for-girlfriend,
+  /blog/valentines-day-ideas-for-him, /blog/romantic-gestures-for-valentines-day)
+- **Why:** Second run of a Wednesday (no weekly jobs; ranks checked 14 Dec, next on 17 Dec). No comparison post is 60
+  days old. The Valentine item waits (love-letter-for-girlfriend until 21 Dec, virtual-flowers-for-girlfriend until 19
+  Dec). On "push the pages that sit just off page one", how-to-make-a-digital-scrapbook is far off (Search Console, 28
+  days to 14 Dec, brand left out: 66 impressions, its keyword at 53), so this run took the page from the 14 Dec check at
+  11 to 20 with the most searches not yet pushed: "valentines day proposal ideas" (390 a month, US), 16 on 14 Dec and
+  out of the top 30 on US mobile today, linked only from christmas-proposal-ideas and what-to-say-when-you-propose.
+  Search Console has a handful of impressions so far (8 to 22 for proposal phrasings); its season is February. Today's
+  page one is jewellers, event planners, Pinterest and Etsy; People also ask: top 5 proposal ideas, how many get engaged
+  on Valentine's Day, do's and don'ts, a unique way to propose. Hosts are the three Valentine idea posts published 14
+  Dec, none touched by this routine.
+- **What changed:** One sentence after each post's first-section table (about a fifth of the post), both languages,
+  with "Valentine's Day proposal ideas" / "ideas para pedir matrimonio en San Valentín" as the link text. The target's
+  title, H1 and lead already say the phrase. No `updated` change (link sentences only).
+- **Panel:** 10/10/10 (`docs/blog/reviews/refresh/<slug>-2026-12-16.json` for each host).
+  romantic-gestures-for-valentines-day passed in round 1. valentines-day-ideas-for-girlfriend after 2 rounds (round 1:
+  "with the words to say for each" promised more than the target's one what-to-say section). valentines-day-ideas-for-him
+  after 3 rounds (round 1: "that weekend" pointed at nothing; round 2: a clumsy Spanish "con qué decir"). Blog tests,
+  lint, type check, `npm run test` and the build pass.
+- **Cost:** $0.006 (one top 30 with People also ask); balance $14.87
+- **Check on:** 2026-12-17 (rank check) for a baseline, and 2027-01-05 whether "valentines day proposal ideas" is back in
+  the top 30 and climbing. Search Console for /blog/valentines-proposal-ideas: the 14 days before against the latest 14.
+
 ## 2026-12-16: deep-questions-to-ask-your-boyfriend gets intimate questions and answers all four People-also-ask
 - **Page:** /blog/deep-questions-to-ask-your-boyfriend (and the count in /blog/questions-to-ask-your-boyfriend)
 - **Why:** First run of a Wednesday (no weekly jobs; ranks checked 14 Dec, next on 17 Dec). No comparison post is 60 days

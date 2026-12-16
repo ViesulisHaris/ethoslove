@@ -43,6 +43,10 @@ export const post: BlogPost = {
             ["Far away", "A box that lands on the 13th, and a call", "Two weeks", "A letter to open first"],
           ],
         },
+        {
+          type: "p",
+          text: "Planning to ask him to marry you this Valentine's Day? The [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) work for any partner, whether you ask at home, out or long distance, with the words to say and whether to ask on the 14th at all.",
+        },
         { type: "h2", text: "Valentine's Day ideas for him, by the kind of man he is" },
         {
           type: "p",
@@ -253,6 +257,10 @@ export const post: BlogPost = {
             ["El melómano", "Entradas, o el disco de vuestro primer viaje", "Una semana", "Las notas del libreto"],
             ["El que está lejos", "Una caja que llegue el 13, y una llamada", "Dos semanas", "Una carta para abrir primero"],
           ],
+        },
+        {
+          type: "p",
+          text: "¿Vas a pedirle matrimonio este San Valentín? Las [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) sirven para cualquier pareja, tanto si se lo pides en casa como fuera o a distancia, con las palabras para pedírselo y si conviene hacerlo justo el día 14.",
         },
         { type: "h2", text: "Ideas para San Valentín para tu novio según cómo es" },
         {

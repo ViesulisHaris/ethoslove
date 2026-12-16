@@ -189,6 +189,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     linked from six posts with the searched words, so the post itself got what page one has: eight intimate questions (56
     in all) and answers to every People-also-ask question. Re-read at the 17 Dec rank check. Next on this item:
     how-to-make-a-digital-scrapbook, then `/digital-cards` once the test knows it.
+  - 2026-12-16 (second run): how-to-make-a-digital-scrapbook is far from page one (its keyword at 53, 66 impressions in 28
+    days), so valentines-proposal-ideas instead ("valentines day proposal ideas" 390 a month, 16 on 14 Dec, out of the top
+    30 on 16 Dec), linked before only from christmas-proposal-ideas and what-to-say-when-you-propose. Now also from the
+    first section of valentines-day-ideas-for-girlfriend, valentines-day-ideas-for-him and
+    romantic-gestures-for-valentines-day ("Valentine's Day proposal ideas" / "ideas para pedir matrimonio en San
+    Valentín"). Re-read at the 17 Dec rank check. Next on this item: the next page at 11 to 20 in the newest seo-ranks
+    section (happy-heavenly-birthday's Spanish "feliz cumpleaños hasta el cielo", 260 in Spain, 17; birthday-card-ideas'
+    "ideas para tarjetas de cumpleaños", 140, 12), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

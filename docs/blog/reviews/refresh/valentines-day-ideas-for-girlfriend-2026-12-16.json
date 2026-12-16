@@ -1,0 +1,163 @@
+{
+  "slug": "valentines-day-ideas-for-girlfriend",
+  "keyword": "valentines day ideas for girlfriend",
+  "change": "One paragraph after the hints table in the first section linking /blog/valentines-proposal-ideas with the searched words (\"Valentine's Day proposal ideas\" / \"ideas para pedir matrimonio en San Valentín\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "fixes": [
+            {
+              "where": "with the words to say for each.",
+              "change": "and end with three short speeches to borrow.",
+              "why": "The linked post has one 'What to say' section with three sample speeches, not words for each idea; the Spanish 'con qué decir en cada una' has the same problem."
+            }
+          ],
+          "polish": [
+            {
+              "where": "The paragraph after the NRF paragraph",
+              "change": "Move it lower, after the new-girlfriend section or near the closing links",
+              "why": "It comes before the ideas themselves."
+            }
+          ],
+          "keep": [
+            "The conditional 'If this is the year...' framing",
+            "'something you two already do' matches the proposal post's lead"
+          ],
+          "summary": "The link reads naturally and helps a proposing reader, but 'with the words to say for each' overpromises."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "fixes": [
+            {
+              "where": "start the same way, from something you two already do, with the words to say for each.",
+              "change": "start from something you two already do, and give you the words to say.",
+              "why": "The linked post has one formula and three general speeches, not words for each idea; 'the same way' misleads, since this post starts from her hints."
+            },
+            {
+              "where": "estas [...] parten de lo mismo, de algo que ya hacéis juntos, con qué decir en cada una.",
+              "change": "las [...] parten de algo que ya hacéis juntos e incluyen qué decirle.",
+              "why": "Same overclaim and false parallel; stiff; 'las' points outward better than 'estas'."
+            }
+          ],
+          "summary": "Good link, well placed, but 'with the words to say for each' overclaims and 'start the same way' doesn't match this post's hints-first premise."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "fixes": [
+            {
+              "where": "start the same way, from something you two already do, with the words to say for each.",
+              "change": "start the same way, from something you two already do, and end with the words to say when you ask.",
+              "why": "The target gives words to say in one section, not for each idea."
+            },
+            {
+              "where": "parten de lo mismo, de algo que ya hacéis juntos, con qué decir en cada una.",
+              "change": "parten de lo mismo, de algo que ya hacéis juntos, y acaban con las palabras para pedirlo.",
+              "why": "Same overclaim; reads like a calque."
+            }
+          ],
+          "polish": [
+            {
+              "where": "The new paragraph after the quick-answer table",
+              "change": "Move it lower",
+              "why": "Most searchers are not proposing."
+            }
+          ],
+          "keep": [
+            "Anchor matches the target keyword; Spanish anchor equals the target's Spanish title",
+            "Hint-to-gift table and cited research beat the generic gift roundups (Knot, Proflowers, Tinggly, marriage.com)"
+          ],
+          "summary": "Still beats the top results; reword 'with the words to say for each'."
+        }
+      ],
+      "applied": [
+        "EN: 'start the same way, from something you two already do, with the words to say for each' became 'start from something you two already do, and end with the words to say when you ask' (all three reviewers: 'for each' overclaimed; editor: 'the same way' misled)",
+        "ES: 'estas … parten de lo mismo, de algo que ya hacéis juntos, con qué decir en cada una' became 'las … parten de algo que ya hacéis juntos y acaban con las palabras para pedírselo'"
+      ],
+      "rejected": [
+        "Polish to move the paragraph lower: reviewers called it polish, and the item asks for links in the first third"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [],
+          "summary": "Round-1 fix made correctly; the sentence promises only what the proposal post delivers. Unlike the top results' generic gift lists, the post pairs each hint with a gift, a start date and what to write, with a dated 13–14 February 2027 plan."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "verified": [
+            {
+              "claim": "Link resolves, published 2026-12-09",
+              "file": "src/content/blog/index.ts"
+            },
+            {
+              "claim": "'start from something you two already do' / 'parten de algo que ya hacéis juntos'",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts (leads)"
+            },
+            {
+              "claim": "'end with the words to say when you ask' / 'acaban con las palabras para pedírselo'",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts (h2 'What to say…' / 'Qué decir…')"
+            }
+          ],
+          "fixes": [],
+          "polish": [],
+          "summary": "All round-1 fixes made; the line is fully accurate, gets a proposing reader to the right page in one sentence without overselling, and nobody else has to read past it."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [],
+          "summary": "Fix made, no calque left. The Knot, ProFlowers, marriage.com, Time Out, AOL and Tinggly are gift lists; this post sorts ideas by what she has told you with a dated plan and card lines. The link is an intent branch with the right anchor."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

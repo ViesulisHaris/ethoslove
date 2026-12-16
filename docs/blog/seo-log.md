@@ -5061,3 +5061,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-16T14:22Z | on_page/content_parsing/live | 0.00015 | blog: what-to-say-to-your-boyfriend-when-hes-stressed |
 | 2026-12-16T14:22Z | on_page/content_parsing/live | 0.00015 | blog: what-to-say-to-your-boyfriend-when-hes-stressed |
 | 2026-12-16T14:22Z | on_page/content_parsing/live | 0.00015 | blog: what-to-say-to-your-boyfriend-when-hes-stressed |
+| 2026-12-16T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: valentines-proposal-ideas links |

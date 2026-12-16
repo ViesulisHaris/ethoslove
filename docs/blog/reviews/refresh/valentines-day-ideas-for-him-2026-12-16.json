@@ -1,0 +1,243 @@
+{
+  "slug": "valentines-day-ideas-for-him",
+  "keyword": "valentines day ideas for him",
+  "change": "One paragraph after the by-type table in the first section linking /blog/valentines-proposal-ideas with the searched words (\"Valentine's Day proposal ideas\" / \"ideas para pedir matrimonio en San Valentín\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "Planning to ask him to marry you that weekend?",
+              "change": "Optionally move it lower",
+              "why": "It delays the first idea section by one aside."
+            }
+          ],
+          "keep": [
+            "Every promise in the link checks against the proposal post: any partner, home, out or long distance, the words to say, whether to ask on the 14th"
+          ],
+          "summary": "Sorted by the kind of man he is, with a timetable, borrowable lines and research behind each choice: the page to send a friend over the product lists that rank."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "verified": [
+            {
+              "claim": "Link resolves",
+              "file": "src/content/blog/index.ts"
+            },
+            {
+              "claim": "Any partner; at home, out and long distance; the words to say; whether to ask on the 14th",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts (h2s)"
+            }
+          ],
+          "fixes": [
+            {
+              "where": "Planning to ask him to marry you that weekend?",
+              "change": "Planning to ask him to marry you this Valentine's Day?",
+              "why": "'That weekend' has no antecedent in the body."
+            },
+            {
+              "where": "¿Vas a pedirle matrimonio ese fin de semana? … con qué decir en cada una y si …",
+              "change": "¿Vas a pedirle matrimonio este San Valentín? Las … con qué decir y si …",
+              "why": "Same missing antecedent; 'en cada una' adds an overclaim."
+            }
+          ],
+          "polish": [
+            {
+              "where": "work for any partner, at home, out or long distance",
+              "change": "work for any partner, whether you ask at home, out or long distance",
+              "why": "Otherwise the list can read as describing the partner."
+            }
+          ],
+          "summary": "Every claim checks out; fix 'that weekend' and the Spanish 'en cada una'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "work for any partner",
+              "change": "work whatever he is like",
+              "why": "Slightly off in a post about him; accurate to the target."
+            }
+          ],
+          "keep": [
+            "Link claims match the target's headings and description",
+            "Persona table with time needed"
+          ],
+          "summary": "Beats Time Out, Time, Yahoo and Rolling Stone's product lists by sorting ideas by the kind of man he is, with time needed and a line to write."
+        }
+      ],
+      "applied": [
+        "EN: 'that weekend' became 'this Valentine's Day'; polish taken: 'whether you ask at home, out or long distance'",
+        "ES: 'ese fin de semana' became 'este San Valentín', 'Estas' became 'Las', 'en cada una' removed, 'ya sea' before the settings"
+      ],
+      "rejected": [
+        "Polish to move the paragraph lower: the item asks for links in the first third"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "with the words to say and whether to ask on the 14th at all.",
+              "change": "Optional comma before 'and whether'",
+              "why": "Smoother; not a fix."
+            }
+          ],
+          "summary": "Sorts ideas by the kind of man he is with a time cost and what to write, backed by research and a 2027 countdown; the proposal link is accurate and unobtrusive."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "fixes": [
+            {
+              "where": "sirven para cualquier pareja, ya sea en casa, fuera o a distancia, con qué decir y si conviene hacerlo justo el día 14.",
+              "change": "sirven para cualquier pareja, tanto si se lo pides en casa como fuera o a distancia, con las palabras para pedírselo y si conviene hacerlo justo el día 14.",
+              "why": "The English polish wasn't carried into the Spanish; 'con qué decir' is clumsy."
+            }
+          ],
+          "summary": "English fixes all made and true; one Spanish sentence to change."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "fixes": [
+            {
+              "where": "con qué decir y si conviene hacerlo justo el día 14.",
+              "change": "e incluyen qué decir y si conviene hacerlo justo el día 14.",
+              "why": "'con qué decir' is calque-like and was fixed in the girlfriend post but not here."
+            }
+          ],
+          "summary": "Still beats Time Out, Time, Yahoo, AOL, Rolling Stone, PureWow and FTD's product lists; Spanish line inconsistent with the girlfriend fix."
+        }
+      ],
+      "applied": [
+        "ES: the editor's sentence, which also removes 'con qué decir' as the search reviewer asked: 'tanto si se lo pides en casa como fuera o a distancia, con las palabras para pedírselo y si conviene hacerlo justo el día 14.'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "with the words to say and whether to ask on the 14th at all.",
+              "change": "Optional comma before 'and whether'",
+              "why": "Not needed to pass."
+            }
+          ],
+          "summary": "Sorted by the man's temperament, with time-to-do and the words to write, a dated 2027 plan and a far-away countdown where the ranking pages give generic gift lists; the new sentence promises only what the proposal post delivers."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "verified": [
+            {
+              "claim": "Round 2 Spanish fix applied word for word",
+              "file": "src/content/blog/posts/valentines-day-ideas-for-him.ts"
+            },
+            {
+              "claim": "Link resolves",
+              "file": "src/content/blog/index.ts"
+            },
+            {
+              "claim": "Gender-neutral, home/out/long distance, what to say, whether to ask on the 14th, in both languages",
+              "file": "src/content/blog/posts/valentines-proposal-ideas.ts"
+            }
+          ],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "con las palabras para pedírselo",
+              "change": "con qué palabras usar",
+              "why": "'pedir' four times in two sentences; optional, for the record only."
+            }
+          ],
+          "summary": "One accurate sentence in plain Spain Spanish that matches the English, pointing a reader who wants to propose to a full guide no other page in these results offers."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "fixes": [],
+          "polish": [
+            {
+              "where": "tanto si se lo pides en casa como fuera o a distancia",
+              "change": "tanto si se lo pides en casa como si sales fuera o lo hacéis a distancia",
+              "why": "Slightly clipped; correct as is."
+            }
+          ],
+          "summary": "Organised around who he is and what to write him, with plans and sourced research, where Time Out, Time, Rolling Stone, The Knot, Today, FTD, Yahoo and PureWow offer product lists; the link serves a real adjacent intent with the right anchor."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
