@@ -109,7 +109,7 @@ export const post: BlogPost = {
         { type: "h3", text: "For a soul sister or best friend" },
         {
           type: "p",
-          text: "A soul sister is the friend who became family. Tell her when it happened: \"Somewhere between our terrible first rental and your wedding, you stopped being my friend and became my sister. Happy birthday.\" For more lines for the friend who's family, our [birthday letter to a best friend](/blog/birthday-letter-to-best-friend) has a full letter to borrow from.",
+          text: "A soul sister is the friend who became family. Tell her when it happened: \"Somewhere between our terrible first rental and your wedding, you stopped being my friend and became my sister. Happy birthday.\" For more lines for the friend who's family, our [birthday letter to a best friend](/blog/birthday-letter-to-best-friend) has a full letter to borrow from. If the sister you mean is really a cousin, our [happy birthday cousin](/blog/happy-birthday-cousin) wishes include lines for the cousin who's like a sister.",
         },
         { type: "h3", text: "How to wish a sister who's also a mother" },
         {
@@ -325,7 +325,7 @@ export const post: BlogPost = {
         { type: "h3", text: "Para tu hermana del alma o tu mejor amiga" },
         {
           type: "p",
-          text: "Una hermana del alma es la amiga que se volvió familia. Dile cuándo pasó: «En algún momento entre aquel piso horrible y tu boda, dejaste de ser mi amiga y te convertiste en mi hermana. Feliz cumpleaños». Para más frases para la amiga que es familia, nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend) tiene una carta entera de la que tirar.",
+          text: "Una hermana del alma es la amiga que se volvió familia. Dile cuándo pasó: «En algún momento entre aquel piso horrible y tu boda, dejaste de ser mi amiga y te convertiste en mi hermana. Feliz cumpleaños». Para más frases para la amiga que es familia, nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend) tiene una carta entera de la que tirar. Y si la hermana de la que hablas es en realidad tu prima, nuestras frases de [feliz cumpleaños, prima](/blog/happy-birthday-cousin) incluyen algunas para la prima que es como una hermana.",
         },
         { type: "h3", text: "Cómo felicitar a una hermana que también es madre" },
         {

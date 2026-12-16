@@ -5062,3 +5062,20 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-16T14:22Z | on_page/content_parsing/live | 0.00015 | blog: what-to-say-to-your-boyfriend-when-hes-stressed |
 | 2026-12-16T14:22Z | on_page/content_parsing/live | 0.00015 | blog: what-to-say-to-your-boyfriend-when-hes-stressed |
 | 2026-12-16T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: valentines-proposal-ideas links |
+| 2026-12-16T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: countdown-until-we-meet-ideas |
+| 2026-12-16T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.012 | blog: countdown-until-we-meet-ideas |
+| 2026-12-16T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: countdown-until-we-meet-ideas |
+| 2026-12-16T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: countdown-until-we-meet-ideas |
+| 2026-12-16T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: countdown-until-we-meet-ideas |
+| 2026-12-16T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-cousin |
+| 2026-12-16T18:22Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-cousin |

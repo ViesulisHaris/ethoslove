@@ -1,0 +1,132 @@
+{
+  "slug": "happy-birthday-cousin",
+  "keyword": "happy birthday cousin",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top lists of undifferentiated wishes, this page tells you how to pick the line for your kind of cousin (close, sibling-like, distant, far away) and gives ready-to-send lines for each. Polish only: two sample lines, favourite spelling."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every claim checked against the manifests, schemas, scheduling code and the Etymonline, Merriam-Webster and UChicago extracts. Fixes: replace the greeting-card line 'Cousins by blood, friends by choice' (both languages), drop the repeated 'it'll land' closer, and fix 'la persona más vergonzosa', which reads as 'shyest' in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All People-also-ask questions answered and the headings use the searched words. One fix: the post tells readers to time a message for a far-away cousin but gives no sample line for one, which the top-ranking page covers. Add one in both languages."
+        }
+      ],
+      "applied": [
+        "Replaced 'Cousins by blood, friends by choice' with the swing line (EN and ES)",
+        "Cut 'and it'll land'",
+        "'la persona más vergonzosa' -> 'quien más vergüenza nos hace pasar'",
+        "Added a far-away cousin quote to the heart-touching section (EN and ES)",
+        "Polish taken to head off fixes: cut the vague word-history closing sentence (EN and ES); 'igual de amplia' -> 'elástica'; 'pícale' -> 'chínchala'; 'ya pasó' -> 'ya ha pasado'; 've directa' -> 've al grano'; table cell 'A private message, not a public post'; Party Animals card notes reworded for clarity (EN and ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a cousin-specific recipe sorted by how close you actually are, with real family-detail lines and a send-it-at-their-breakfast tip, where the top results are flat lists of generic wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made correctly. One fix: in the Spanish Party Animals note the subject of 'grita' reads as the cousin, not the animal. Polish: drop 'y acertarás' to match the English, 'Happy yours' is awkward, and the candles can also be put out by tapping the cake."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page to send a friend instead of the 100+ lists: about 30 specific lines sorted by how close you are to the cousin, with how long each should be and how to send it, and every People-also-ask question answered."
+        }
+      ],
+      "applied": [
+        "ES Party Animals note: 'el animal le grita una frase que escribiste tú'",
+        "Polish taken to head off fixes: candles put out by tapping the cake or blowing (EN and ES note); cut 'y acertarás' to match the English; 'Happy yours' -> 'Today it's yours', 'Feliz el tuyo' -> 'Hoy te toca a ti'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sample lines sorted by how close you are to the cousin, plus a send-it table and real family-specific material, where the top results are undifferentiated lists of generic one-liners."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fix and polish applied correctly; every claim matches the manifests, schemas, scheduling code and the Etymonline, Merriam-Webster and UChicago extracts, and the Spanish reads natively. Polish only (a 'you' that switches referent), left for the record."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the 100-to-300-line listicles that rank, it sorts wishes by how close you are to the cousin, answers every People-also-ask question with a usable line, and adds a send-time table and family collage and voice-note ideas none of them offer. Polish only: a milestone line, 'cousin sister/brother' wording, a shorter description."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
