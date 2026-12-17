@@ -131,7 +131,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Happy 70th, Aunt Bea. You taught me to swim in the lake behind your house, you came to every school play, and when I moved away you wrote me real letters. I kept every one. I hope this year brings you more time in the garden. I'm coming in June. Love, Sam." },
         {
           type: "p",
-          text: "If you're the aunt reading this the other way round, our [happy birthday niece](/blog/happy-birthday-niece) wishes are written for you.",
+          text: "If you're the aunt reading this the other way round, our [happy birthday niece](/blog/happy-birthday-niece) wishes are written for you. Writing for your uncle too? Our [happy birthday uncle](/blog/happy-birthday-uncle) wishes are sorted the same way, by the kind of uncle he is.",
         },
         { type: "h2", text: "How to make your aunt feel special on her birthday" },
         {
@@ -316,7 +316,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Feliz 70 cumpleaños, tía Bea. Me enseñaste a nadar en el lago de detrás de tu casa, viniste a todas las funciones del colegio y, cuando me fui a vivir fuera, me escribiste cartas de verdad. Las guardo todas. Ojalá este año te traiga más tiempo en el jardín. Voy en junio. Te quiere, Álex." },
         {
           type: "p",
-          text: "Si la tía eres tú, nuestras frases de [feliz cumpleaños, sobrina](/blog/happy-birthday-niece) están escritas para ti.",
+          text: "Si la tía eres tú, nuestras frases de [feliz cumpleaños, sobrina](/blog/happy-birthday-niece) están escritas para ti. ¿Escribes también a tu tío? Nuestras frases de [feliz cumpleaños, tío](/blog/happy-birthday-uncle) están ordenadas igual, según cómo sea él.",
         },
         { type: "h2", text: "Cómo hacer que tu tía se sienta especial en su cumpleaños" },
         {
