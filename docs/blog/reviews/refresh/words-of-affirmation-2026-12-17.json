@@ -1,0 +1,46 @@
+{
+  "slug": "words-of-affirmation",
+  "keyword": "words of affirmation",
+  "change": "One sentence at the end of the first section's quiz paragraph linking /blog/quality-time-love-language with the searched words (\"quality time love language\" / \"tiempo de calidad en pareja\"), both languages.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers the search in its first lines, then gives lines sorted by the moment you'd say them, a table showing why generic praise fails and an honest research section; the quality-time sentence is a natural third route where the reader is working out which language is theirs."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new sentence is accurate (the target's lead says 'measured in attention, not hours' in both languages), the link resolves, the Spanish is natural; real lines sorted by moment, a lands-flat/lands table and an honest research note beat the top results. Polish only: 'attention' twice in the sentence."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the ranking lists ('50 Positive Affirmations', '120 Words of Affirmation') with sincere lines sorted by moment, a three-part line, a hurts-more section and a cited research caveat, and answers People also ask in its FAQ; the link sits where the reader decides between neighbouring languages, with the exact keyword in both languages."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

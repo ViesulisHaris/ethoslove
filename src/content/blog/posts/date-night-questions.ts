@@ -71,7 +71,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Date night questions for a night in" },
         {
           type: "p",
-          text: "At home you have the time a restaurant doesn't give you, and nobody at the next table. These go further into the two of you. Put the phones in another room, not face down on the table: a buzzing screen ends a story halfway. If you're planning the whole evening, our [anniversary ideas at home](/blog/anniversary-ideas-at-home) work for any night in, not only anniversaries.",
+          text: "At home you have the time a restaurant doesn't give you, and nobody at the next table. These go further into the two of you. Put the phones in another room, not face down on the table: a buzzing screen ends a story halfway. For a partner whose love language is quality time, that one rule is half the date: the [quality time love language](/blog/quality-time-love-language) is about attention, not hours. If you're planning the whole evening, our [anniversary ideas at home](/blog/anniversary-ideas-at-home) work for any night in, not only anniversaries.",
         },
         {
           type: "list",
@@ -230,8 +230,8 @@ export const post: BlogPost = {
           a: "This page has 60 sorted by the kind of date, and the playful ones are in the dinner-out set: \"What's the most embarrassing thing you've done in a restaurant?\", \"If we could teleport somewhere for dessert, where would you take us?\", \"Which of your friends would be the worst person to bring here?\". For a whole evening of laughing, our [funny questions to ask your boyfriend](/blog/funny-questions-to-ask-your-boyfriend) and [would you rather questions for couples](/blog/would-you-rather-questions-for-couples) have plenty more.",
         },
         {
-          q: "What's a good idea for date night?",
-          a: "Pick the setting first, then the questions: dinner out suits light questions with a story in the answer, a night in at home suits memories, and a walk or a drive suits the harder questions. Bring three, both answer every one, and if it feels like homework, play our free question cards on one phone.",
+          q: "What are the 36 dating questions?",
+          a: "They're the 36 questions from the psychologist Arthur Aron's 1997 study, where pairs of strangers took turns answering three sets that grew more personal, and the pairs who did felt closer afterwards than pairs who made small talk. They suit a night in more than a restaurant. Our [questions for couples](/blog/questions-for-couples) links to the full list and has three rounds in the same order, written for two people who already know each other.",
         },
       ],
     },
@@ -300,7 +300,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Preguntas para una noche en casa" },
         {
           type: "p",
-          text: "En casa tenéis el tiempo que no da un restaurante, y nadie en la mesa de al lado. Estas van más a fondo con vosotros dos. Dejad los móviles en otra habitación, no bocabajo en la mesa: una pantalla que vibra corta una historia a la mitad. Si estás preparando toda la noche, nuestras [ideas de aniversario en casa](/blog/anniversary-ideas-at-home) sirven para cualquier noche en casa, no solo para los aniversarios.",
+          text: "En casa tenéis el tiempo que no da un restaurante, y nadie en la mesa de al lado. Estas van más a fondo con vosotros dos. Dejad los móviles en otra habitación, no bocabajo en la mesa: una pantalla que vibra corta una historia a la mitad. Si su lenguaje del amor es el tiempo de calidad, esa norma ya es media cita: el [tiempo de calidad en pareja](/blog/quality-time-love-language) se mide en atención, no en horas. Si estás preparando toda la noche, nuestras [ideas de aniversario en casa](/blog/anniversary-ideas-at-home) sirven para cualquier noche en casa, no solo para los aniversarios.",
         },
         {
           type: "list",
@@ -459,8 +459,8 @@ export const post: BlogPost = {
           a: "Aquí tienes 60 ordenadas según el plan, y las más divertidas están en la tanda de la cena fuera: \"¿Qué es lo más vergonzoso que has hecho en un restaurante?\", \"Si pudiéramos teletransportarnos para el postre, ¿adónde me llevarías?\", \"¿Cuál de tus amigos sería el peor para traer aquí?\". Para una noche entera de risas, nuestras [preguntas graciosas para mi novio](/blog/funny-questions-to-ask-your-boyfriend) y [preguntas de qué prefieres para parejas](/blog/would-you-rather-questions-for-couples) tienen muchas más.",
         },
         {
-          q: "¿Qué plan es bueno para una cita?",
-          a: "Elige primero el plan y luego las preguntas: una cena fuera va bien con preguntas ligeras de anécdotas, una noche en casa con recuerdos y un paseo o el coche con las difíciles. Lleva tres, contestad los dos a todas y, si parecen deberes, jugad a nuestras cartas de preguntas gratis en un solo móvil.",
+          q: "¿Cuáles son las 36 preguntas para enamorarse?",
+          a: "Son las 36 preguntas del estudio de 1997 del psicólogo Arthur Aron, en el que parejas de desconocidos respondían por turnos tres bloques cada vez más personales, y quienes lo hicieron se sintieron más cercanos después que quienes solo tuvieron una charla trivial. Van mejor en una noche en casa que en un restaurante. Nuestras [preguntas para parejas](/blog/questions-for-couples) enlazan a la lista completa, en inglés, y tienen tres rondas en el mismo orden, escritas para dos personas que ya se conocen.",
         },
       ],
     },

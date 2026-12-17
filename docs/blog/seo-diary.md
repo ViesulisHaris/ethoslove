@@ -3,6 +3,40 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-17: quality-time-love-language linked from three posts with the searched words
+- **Page:** /blog/quality-time-love-language (links from /blog/words-of-affirmation, /blog/date-night-questions,
+  /blog/anniversary-ideas-at-home)
+- **Why:** First run of a Thursday: rank check (429 phrases; top 10 10, top 30 16, from 7 and 14 on 14 Dec; see
+  seo-ranks.md) and AI answers (Ethos named in 1 of 10, now 7th for gifft.me alternatives; our gift-websites
+  comparison no longer cited for "best sites to make a digital gift"; no new link prospects). No comparison post is
+  60 days old. The Valentine item waits (virtual-flowers-for-girlfriend until 19 Dec, love-letter-for-girlfriend until
+  21 Dec). On "push the pages that sit just off page one", happy-heavenly-birthday (17 in Spain) is already linked
+  from six posts with the Spanish phrase and its page one is Pinterest and images, so this run took the next page at 11
+  to 20 that few posts link: "tiempo de calidad en pareja" (70 a month, Spain, KD 0) at 19 today, linked before only
+  from the-5-love-languages, acts-of-service and physical-touch. The English side has more to gain: "quality time love
+  language" 3,600 a month (US, KD 9), 93 impressions at 28.9 in Search Console (28 days to 15 Dec, brand left out);
+  "quality time love language examples" 390 at 22 in DataForSEO's database. The target's title, H1 and lead already
+  say both phrases. Hosts are three posts on time together, none touched by this routine in the last 14 days.
+- **What changed:** One or two sentences in the first third of each host, both languages, with "quality time love
+  language" / "tiempo de calidad en pareja" as the link text: the quiz paragraph of words-of-affirmation, the
+  phones-away rule in date-night-questions' night-in section, the phones-in-a-drawer step at the top of
+  anniversary-ideas-at-home. At the panel's request date-night-questions also answers the People-also-ask "What are
+  the 36 dating questions?" (in place of an FAQ that repeated its table), and anniversary-ideas-at-home answers "with
+  family" and has two more swap-in ideas. `updated` left as it was: the h2 sections don't all have their 40 to 60 word
+  openings yet (backlog rule), so those refreshes are for another day.
+- **Panel:** 10/10/10 (`docs/blog/reviews/refresh/<slug>-2026-12-17.json` for each host). words-of-affirmation in round
+  1. date-night-questions after 3 rounds (round 1: the 36-questions FAQ; round 2: the answer said questions-for-couples
+  prints the 36, it links to them). anniversary-ideas-at-home after 4 rounds (round 1: a translated-sounding Spanish line and a link sentence split in two; round 2: the family People-also-ask and more swap-ins; round 3: the new swaps said what they replace). Blog tests, lint, type check, `npm run
+  test` and the build pass.
+- **Cost:** $2.67 (rank check $2.57 with two keyword overviews and ranked keywords; AI answers $0.06; two keyword
+  overviews and three top 10s for the change $0.03); balance $12.14
+- **Check on:** 2026-12-21 (rank check) for a baseline, and 2027-01-07 whether "tiempo de calidad en pareja" reaches the
+  top 10 and "quality time love language" climbs from 28.9. Search Console for /blog/quality-time-love-language: the 14
+  days before against the latest 14.
+- **Earlier checks due:** deep-questions-to-ask-your-boyfriend and valentines-proposal-ideas (baselines for today) are
+  both out of the mobile top 30 this morning, as is happy-birthday-niece (11 on 14 Dec); past tenth place the results
+  are noisy today (see seo-ranks.md), so their dated checks (29 Dec to 5 Jan) will use Search Console.
+
 ## 2026-12-16 (second run): valentines-proposal-ideas linked from three new Valentine posts with the searched words
 - **Page:** /blog/valentines-proposal-ideas (links from /blog/valentines-day-ideas-for-girlfriend,
   /blog/valentines-day-ideas-for-him, /blog/romantic-gestures-for-valentines-day)

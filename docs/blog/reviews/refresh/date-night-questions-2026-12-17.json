@@ -1,0 +1,133 @@
+{
+  "slug": "date-night-questions",
+  "keyword": "date night questions",
+  "change": "One sentence in the night-in section linking /blog/quality-time-love-language with the searched words (\"quality time love language\" / \"tiempo de calidad en pareja\"), both languages; at the panel's request, an FAQ on the 36 questions (People also ask) in place of \"What's a good idea for date night?\".",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorts 60 questions by the kind of date and says when to ask each kind; the quality-time sentence reads naturally and links somewhere a night-in reader would go. Polish only: the anchor repeats 'quality time'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both new sentences are accurate (the target's lead says 'attention, not hours'), the link resolves and the Spanish is natural. Polish: 'most of the date' to match the Spanish 'media cita'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an FAQ on 'What are the 36 dating questions?', the one People-also-ask question today that the FAQ doesn't answer, linking questions-for-couples; polish: the walk-or-drive heading."
+        }
+      ],
+      "applied": [
+        "'most of the date' -> 'half the date' (editor's polish, matches the Spanish)",
+        "FAQ 'What are the 36 dating questions?' / '¿Cuáles son las 36 preguntas para enamorarse?' linking /blog/questions-for-couples",
+        "removed the FAQ 'What's a good idea for date night?' / '¿Qué plan es bueno para una cita?' (it repeated the body's when-to-ask table), since a post holds at most six FAQs"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-one changes confirmed; removing the date-night-idea FAQ loses nothing; polish only on 'who did'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "EN FAQ said questions-for-couples has the 36 questions ('you'll find them'); it links to the NYT list and writes its own three rounds"
+          ],
+          "summary": "Asked for the 36-questions answer to say what questions-for-couples actually holds, in both languages, which also restores EN/ES parity."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The 36-questions FAQ answers today's People also ask; against flat lists of 50 to 175 questions, this is the page that sorts them by the date and gives a rule for using them."
+        }
+      ],
+      "applied": [
+        "EN: 'Our questions for couples links to the full list and has three rounds in the same order, written for two people who already know each other.'",
+        "ES: 'Nuestras preguntas para parejas enlazan a la lista completa, en inglés, y tienen tres rondas en el mismo orden, escritas para dos personas que ya se conocen.'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorts questions by where the date happens, with a when-to-ask table and a three-question rule, instead of a flat list; the corrected FAQ is accurate."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made word for word and now true against questions-for-couples; the 60-question count, links, question decks, premium templates and Gottman figures check out. Polish: credit 'Aron and his colleagues'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against today's top 10 (flat lists of 50 to 175 questions), the one page that sorts questions by the kind of date and gives a rule for using them; only keyword-heading polish remains."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}
