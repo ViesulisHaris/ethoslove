@@ -576,7 +576,7 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
           a: "One for each year up to twelve. From thirteen on, the age stands on top as a cake topper, with six candles on the tier below. Leave the age empty and the cake gets five.",
         },
         {
-          q: "What happens if they open it before their birthday?",
+          q: "What if they open it early?",
           a: "Without a schedule it opens whenever the link is tapped. With one, the link shows your name, the day and hour it opens and a countdown until then, so it is safe to send the night before.",
         },
         {

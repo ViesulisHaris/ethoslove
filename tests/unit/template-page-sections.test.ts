@@ -10,6 +10,7 @@ import { TEMPLATE_GUIDES } from "@/content/template-guides";
 import { TEMPLATE_STEPS } from "@/content/template-steps";
 import { FREE_NOTE_MAX_CHARS } from "@/lib/gift/free-tier";
 import { TEMPLATE_MANIFESTS, getManifest, listManifests } from "@/templates/manifests";
+import type { TemplateManifest } from "@/templates/types";
 
 /**
  * What a gift's page reads off the gift below its hero (components/templates/page/sections.tsx):
@@ -205,10 +206,31 @@ describe("the checklist under the hero", () => {
   const letter = getManifest("the-letter")!;
 
   it("lists what the template has, under “What's included”", () => {
-    expect(includedRows(letter, false).map((r) => r.key)).toEqual(["featurePhotos", "featureMusic", "featureCaptions", "featureCountdown", "featureSurprise", "featureVideo"]);
+    expect(includedRows(letter, false).map((r) => r.key)).toEqual(["featurePhotos", "featureCaptions", "featureMusic", "featureCountdown", "featureSurprise", "featureVideo"]);
     expect(includedRows(letter, false)[0].values).toEqual({ max: letter.features.photos.max });
     // Only what a gift has: Arcade has no music and takes no video.
     expect(includedRows(getManifest("arcade")!, false).map((r) => r.key)).toEqual(["featurePhotos", "featureCaptions", "featureCountdown", "featureSurprise"]);
+  });
+
+  it("puts the music row in the first column, clear of the stem at the page's edge", () => {
+    // Two columns filled row by row: the first column is every other row from the first. In the
+    // second, "Música de fondo personalizada" ran to the edge, under the stem's flower from 1280 px.
+    const music = (features: Partial<TemplateManifest["features"]>) => {
+      const keys = includedRows({ features: { ...letter.features, ...features } }, false).map((r) => r.key);
+      return { keys, at: keys.indexOf("featureMusic") };
+    };
+    for (const m of TEMPLATE_MANIFESTS) {
+      const keys = includedRows(m, false).map((r) => r.key);
+      if (keys.includes("featureMusic")) expect(keys.indexOf("featureMusic") % 2, `${m.slug}: ${keys.join(", ")}`).toBe(0);
+    }
+    // Whatever the gift lacks, and with a group card's notes in front.
+    for (const features of [{ captions: false }, { captions: false, countdown: false, surprise: false, video: false }, { group: { min: 2, max: 30, noteMax: 280, photos: true } }, { group: { min: 2, max: 30, noteMax: 280, photos: true }, captions: false }] as Partial<TemplateManifest["features"]>[]) {
+      const { keys, at } = music(features);
+      expect(at % 2, keys.join(", ")).toBe(0);
+      expect(new Set(keys).size).toBe(keys.length);
+    }
+    // The photos still lead.
+    expect(music({}).keys[0]).toBe("featurePhotos");
   });
 
   it("under “With Make it special” lists only what the unlock adds to the free note", () => {

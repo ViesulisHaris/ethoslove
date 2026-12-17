@@ -23,5 +23,16 @@ export function includedRows(manifest: Pick<TemplateManifest, "features">, note:
   const row = (key: IncludedKey, has: boolean = true, values?: Record<string, number>): IncludedRow[] => (has ? [{ key, values }] : []);
   // Two columns on the page, filled row by row: the long row (the letter) is third, so it lands in the first column, clear of the stem at the page's edge.
   if (note) return [...row("featurePhotos", true, { max: photos.max }), ...row("featureCaptions", captions), ...row("featureFullLetter"), ...row("featureVideo", video), ...row("featureVoice")];
-  return [...row("group.featureNotes", (group?.min ?? 0) > 0, { max: group?.max ?? 0 }), ...row("featurePhotos", true, { max: photos.max }), ...row("featureMusic", music), ...row("featureCaptions", captions), ...row("featureCountdown", countdown), ...row("featureSurprise", surprise), ...row("featureVideo", video)];
+  const rows = [...row("group.featureNotes", (group?.min ?? 0) > 0, { max: group?.max ?? 0 }), ...row("featurePhotos", true, { max: photos.max }), ...row("featureMusic", music), ...row("featureCaptions", captions), ...row("featureCountdown", countdown), ...row("featureSurprise", surprise), ...row("featureVideo", video)];
+  // The music row is a long one too: "Música de fondo personalizada" filled the second column to the
+  // page's edge, and from 1280 px the stem's flower lay under its last letter on 52 Spanish gift pages
+  // (tests/e2e/template-page-design.spec.ts, 17 Dec 2026). So it stands in the first column: where it
+  // would be second in its row, it changes places with the row after it (captions, which then sit by
+  // the photos), or, last in the list, with the one before it.
+  const at = rows.findIndex((r) => r.key === "featureMusic");
+  if (at % 2 === 1) {
+    const other = at + 1 < rows.length ? at + 1 : at - 1;
+    [rows[at], rows[other]] = [rows[other], rows[at]];
+  }
+  return rows;
 }

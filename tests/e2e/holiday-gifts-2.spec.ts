@@ -290,9 +290,28 @@ test.describe("the note, each gift its own way", () => {
     await expect(page.getByText(/dear mia/i)).toBeVisible({ timeout: 20000 });
     await expect(page.getByText("1 / 9")).toBeVisible();
     // A tap on the right of the card goes on, on its left goes back. (Measured on the card itself: at 70% of a 1280 px
-    // screen the tap was right of a card 300 px wide, on the letter's backdrop, and turned nothing.)
+    // screen the tap was right of a card 300 px wide, on the letter's backdrop, and turned nothing.) And measured once it
+    // has come to rest, as a finger taps the card it sees: the card just turned to slides in from past the screen's right
+    // edge, and read mid-slide on a 412 px phone, its left lay at x 409 to 436, at the edge or off the screen, so the tap
+    // turned nothing; on a desk the same tap sometimes caught the card's right side as it slid by and went on.
+    const turners = page.locator('button[aria-hidden="true"][tabindex="-1"]');
     const at = async (share: number) => {
-      const card = page.locator('button[aria-hidden="true"][tabindex="-1"]').last().locator("xpath=..");
+      const card = turners.last().locator("xpath=..");
+      // the card put aside has gone (a card has two of these buttons) and the one in hand has stopped moving
+      await expect(turners).toHaveCount(2, { timeout: 5000 });
+      let was = "";
+      await expect
+        .poll(
+          async () => {
+            const b = await card.boundingBox();
+            const now = b ? [b.x, b.y, b.width, b.height].map(Math.round).join() : "";
+            const still = now !== "" && now === was;
+            was = now;
+            return still;
+          },
+          { intervals: [120], timeout: 5000 },
+        )
+        .toBe(true);
       const box = (await card.boundingBox())!;
       await page.mouse.click(box.x + box.width * share, box.y + box.height * 0.5);
     };
