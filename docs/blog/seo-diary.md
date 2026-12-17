@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-17 (second run): a Christmas post for a daughter, measured and put first in the queue
+- **Page:** the queue (`christmas-wishes-for-daughter`, top of `docs/blog/queue.json`)
+- **Why:** No comparison post is 60 days old. The Valentine item waits (virtual-flowers-for-girlfriend 19 Dec,
+  love-letter-for-girlfriend 21 Dec), and "push the pages that sit just off page one" has no free page at 11 to 20
+  today (its next, "carta de san valentín para mi novia", waits for the 21 Dec link; "digital wedding gift" at 13 is a
+  site page). The backlog's "A Christmas letter to a daughter, before 20 Dec" is the open item with a deadline: today
+  is the last run that can hand it to the blog routine with a few days before the peak. Measured today: US "christmas
+  wishes for daughter" 590 a month (5,400 in December, KD 0), "christmas message for daughter" 390 (4,400), "merry
+  christmas daughter" 1,000 (12,100), while "christmas letter to (my) daughter" is 10 to 20 (140 to 210); Spanish
+  "carta de navidad para mi hija" 260 in Mexico (2,900 in December) and 140 in Colombia (1,600), KD 0, "feliz navidad
+  hija" 590 in Mexico (6,600). US page one is message and quote lists (People also ask: what to write in her card, the
+  sweetest message, short ones for a child or granddaughter); Mexico's is card shops, Etsy and images, with "¿Qué
+  palabras puedo dedicarle a mi hija en Navidad?". No post answers either; Search Console shows no such searches yet.
+  Its twin, christmas-letter-to-mom, went from 12 to 3 in Spain for its phrase in a week, so a Spanish Christmas
+  letter can still reach page one in time.
+- **What changed:** A queue entry at the top: English keyword "christmas wishes for daughter" (the biggest of the
+  three, with the other two answered in the post), Spanish "carta de navidad para mi hija", templates The Letter, The
+  Nice List and Snow Globe, the angle and the numbers, and a link to and from christmas-letter-to-mom. The blog
+  routine's 18:17 run takes it.
+- **Panel:** no post's words changed, so no panel; the queue test, blog tests, lint, type check, `npm run test` and
+  the build pass.
+- **Cost:** $0.05 (four keyword overviews, two top 10s); balance $11.99
+- **Check on:** 2026-12-23 whether the post is out and in the Spanish top 30 for "carta de navidad para mi hija"
+  (Mexico); 2027-01-07 Search Console for /blog/christmas-wishes-for-daughter and /es. Next run: monthiversary-ideas,
+  seen but not clicked (1,614 impressions at 10.5, 2 clicks; "monthiversary" 704 at 9.0, 28 days to 15 Dec).
+
 ## 2026-12-17: quality-time-love-language linked from three posts with the searched words
 - **Page:** /blog/quality-time-love-language (links from /blog/words-of-affirmation, /blog/date-night-questions,
   /blog/anniversary-ideas-at-home)

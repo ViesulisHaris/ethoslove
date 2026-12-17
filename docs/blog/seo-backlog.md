@@ -368,9 +368,12 @@ only then moves the "Updated" date: the date changes when the words are better, 
     the Spanish post with the most Search Console impressions not yet done (anniversary-letter-to-boyfriend: "carta de
     aniversario" 19 at 9.5; digital-gift-websites-compared: "regalos digitales" 16 at 7.9), measured in the countries Search
     Console names.
-- [ ] **A Christmas letter to a daughter, before 20 Dec** (for the queue): "carta de navidad para mi hija" gets 260 a month in
+- [x] (2026-12-17) **A Christmas letter to a daughter, before 20 Dec** (for the queue): "carta de navidad para mi hija" gets 260 a month in
   Mexico and 2,900 in December (Colombia 170 / 1,600), KD 0, informational (measured 4 Dec). No post answers it. Measure the
   English side ("christmas letter to my daughter") and add it to the top of `docs/blog/queue.json` while there's time.
+  - 2026-12-17 (second run): done. The English letter phrase is tiny (10 to 20 a month), so the entry is
+    `christmas-wishes-for-daughter` ("christmas wishes for daughter" 590, 5,400 in December, KD 0; "christmas message for
+    daughter" and "merry christmas daughter" answered in it), Spanish "carta de navidad para mi hija", first in the queue.
 - [ ] **monthiversary-ideas: seen but not clicked** (not before 11 Dec: its Spanish changed 27 Nov). Search Console, 28
   days to 1 Dec, brand left out: 1,129 impressions at 9.7 with 2 clicks; "monthiversary" 618 at 8.3 with none, "month
   anniversary" 117 at 9.7, "monthaversary" 66 at 6.3, "monthiversary meaning" 40 at 8.3. Rewrite the English title and
