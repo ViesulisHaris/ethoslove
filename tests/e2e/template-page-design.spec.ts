@@ -73,7 +73,9 @@ for (const [width, height] of SIZES) {
 
 /**
  * The layout is every template's. A long name, a long description, a page without a guide, a
- * premium one, each colourway of the art, and both languages: each on a desk, a laptop and a phone.
+ * premium one, each colourway of the art, and both languages: each on a wide desk, a desk, a laptop and a
+ * phone. The wide desk since 17 Dec 2026: from 1536 the lily by the questions lay on the line under their
+ * heading on 50 gift pages, and nothing measured past 1440.
  */
 const SOME = ["/templates/birthday-cinema", "/templates/scratch-card", "/templates/snow-globe", "/templates/vinyl", "/templates/coquette", "/templates/constellations", "/templates/gingerbread-house", "/templates/xoxo", "/es/templates/the-letter", "/es/templates/string-the-lights", "/es/templates/midnight-countdown"];
 /**
@@ -81,13 +83,13 @@ const SOME = ["/templates/birthday-cinema", "/templates/scratch-card", "/templat
  *
  *   ALL_GIFT_PAGES=1 PORT=3413 npx playwright test tests/e2e/template-page-design.spec.ts -g "holds the same layout" --project=desktop-chrome --workers=1
  *
- * (122 pages at four sizes, about a quarter of an hour.)
+ * (138 pages at five sizes, about a quarter of an hour.)
  */
 const OTHERS = process.env.ALL_GIFT_PAGES === "1" ? [...TEMPLATE_SLUGS.map((slug) => `/templates/${slug}`), ...TEMPLATE_SLUGS.map((slug) => `/es/templates/${slug}`)] : SOME;
 
 for (const path of OTHERS) {
   test(`${path} holds the same layout, on a desk and on a phone`, async ({ page }) => {
-    for (const [width, height] of [[1440, 900], [1280, 800], [1024, 768], [375, 812]] as const) {
+    for (const [width, height] of [[1920, 1080], [1440, 900], [1280, 800], [1024, 768], [375, 812]] as const) {
       await page.setViewportSize({ width, height });
       await page.goto(path);
       await settle(page);

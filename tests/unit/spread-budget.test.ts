@@ -478,7 +478,7 @@ describe("the loose art of these pages", () => {
       expect(piece.size, piece.art).toBeGreaterThan(0);
       expect(["lily-footer", "hero-flatlay", "experience-flatlay", "step-photo", "step-note", "step-send", "step-phone"]).not.toContain(piece.art);
       // A placement has no way to flip a piece.
-      expect(Object.keys(piece).filter((k) => !["art", "x", "y", "size", "rot", "blur", "opacity", "phone", "eager", "from", "until", "top"].includes(k))).toEqual([]);
+      expect(Object.keys(piece).filter((k) => !["art", "x", "y", "size", "rot", "blur", "opacity", "phone", "eager", "from", "until", "top", "left"].includes(k))).toEqual([]);
     }
     // A few pieces, composed: one stem (drawn at two sizes), the gift page's lily by the questions (and its phone's), and petals and a leaf in the gaps.
     expect(SPREAD_PLACEMENTS.filter((p) => p.art.startsWith("lily-") && p.until === undefined && p.phone !== "only").length).toBeLessThanOrEqual(2);

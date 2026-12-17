@@ -13,13 +13,15 @@ import type { ArtId } from "@/content/page-art";
  * phone unless `phone` says otherwise; `from` keeps a piece for screens at least that wide, where
  * the page has a margin for it to lie in, and `until` for the screens narrower than that. `top`
  * holds a piece at a fixed height from its section's top in place of `y`: a section grows with its
- * words, and a share of its height would carry the piece down into them.
+ * words, and a share of its height would carry the piece down into them. `left` holds it across the
+ * screen in place of `x`, by the page's column of words: that column stands in the middle of a wide
+ * screen, and a share of the screen's width slides a piece along under it.
  *
  * The art's own rules, held by tests/unit/page-art.test.ts: no piece is mirrored, none is turned
  * more than 25 degrees either way (they are all lit from the top left), and none of these goes on
  * a dark ground. And no piece may lie under words at any width: the e2e design spec looks.
  */
-export type PlacedArt = Placement & { art: ArtId; from?: 1280 | 1440; until?: 1280 | 1440; top?: string };
+export type PlacedArt = Placement & { art: ArtId; from?: 1280 | 1440; until?: 1280 | 1440; top?: string; left?: string };
 
 /** Over the hero, beside the words: one petal let fall in the top corner. The phone has its own flowers. */
 // From 1280, where the words' column leaves its top corner empty. Held level with the tags, between
@@ -42,7 +44,12 @@ export const WRITE_ART: PlacedArt[] = [{ art: "leaf-2", x: 79, y: 101, size: 9.5
 
 /** The lily at the left edge by the questions, lying across the edge into "More like this". */
 export const MORE_ART: PlacedArt[] = [
-  { art: "lily-three-quarter", x: 16.5, y: -25, size: 31, rot: -8, phone: false },
+  { art: "lily-three-quarter", x: 16.5, y: -25, size: 31, rot: -8, phone: false, until: 1440 },
+  // From 1440 the column of words (76rem) stands in the middle of the screen, and the lily keeps its
+  // place by that column. At 16.5% of the screen it slid along under the column as the screen widened,
+  // and from 1536 its stem lay on the line under "Questions people ask" on 50 gift pages in both
+  // languages (17 Dec 2026). Here the stem's tip stands between that line's end and the questions.
+  { art: "lily-three-quarter", x: 0, y: -25, left: "calc(50% - 450px)", size: 31, rot: -8, phone: false, from: 1440 },
   { art: "petal-2", x: 96, y: 80, size: 5, rot: 20, phone: false },
   { art: "lily-three-quarter", x: 88, y: -1, size: 36, rot: -6, phone: "only" },
 ];

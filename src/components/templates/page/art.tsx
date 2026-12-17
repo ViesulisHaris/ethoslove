@@ -57,7 +57,7 @@ export function ArtLayer({ items, flowers, className }: { items: readonly Placed
       {items.map((b, i) => {
         // The homepage's rule for where a piece lies and how wide. Its drop shadow is for cut-outs that have none of their own, so it is left out.
         const place = placementStyle(b, "transparent");
-        const style: CSSProperties = { left: place.left, top: b.top ?? place.top, width: place.width, transform: place.transform, opacity: place.opacity, ...(b.blur ? { filter: `blur(${b.blur}px)` } : null) };
+        const style: CSSProperties = { left: b.left ?? place.left, top: b.top ?? place.top, width: place.width, transform: place.transform, opacity: place.opacity, ...(b.blur ? { filter: `blur(${b.blur}px)` } : null) };
         // Whole class names, so Tailwind finds them: a piece kept for wide desks (90rem is 1440 px), or for everything narrower.
         // In rem like `lg`, or Tailwind cannot order the two and the narrower rule wins on a wide desk.
         const when =
