@@ -14,7 +14,8 @@ export async function film({ page, live, spec, inGift, now }) {
   const total = spec.fields.reasons.length;
   const noteUp = () => !!document.querySelector('[data-mode="live"] .z-30');
   const noteGone = () => !document.querySelector('[data-mode="live"] .z-30');
-  const noteText = () => live.locator(".z-30 p").nth(1).innerText().catch(() => "");
+  // The note's number, then its reason. A photo's caption is written between them, on the polaroid: not the note's words.
+  const noteText = () => live.locator(".z-30 p:not([data-caption])").nth(1).innerText().catch(() => "");
   const pullButton = () => live.getByRole("button", { name: /pull another/i });
   const fold = () => live.locator("div.z-30").first().evaluate((el) => el.click());
 

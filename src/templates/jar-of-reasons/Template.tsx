@@ -115,6 +115,14 @@ const S = {
   es: { label: "{n} razones por las que te quiero", for: "para", shakeJar: "agita o toca el frasco", tapJar: "toca el frasco", shake: "Agita el teléfono", tap: "o toca el frasco", pull: "Sacar otra", enable: "Activar movimiento", left: "Quedan {n}", empty: "El frasco está vacío.", read: "Leer la carta", fold: "Toca para volver a doblarla" },
 };
 
+/**
+ * How big a caption is written on the polaroid's lip, as a share of its full size: the more there is to
+ * say, the smaller the hand, as on a real one. The lip is as tall as its lines, so a caption is never
+ * cut: there is no way to open a photo large here, and what is not on the lip would not be anywhere.
+ * All 140 letters of the longest come to four lines or five.
+ */
+const penSize = (caption: string) => (caption.length <= 26 ? 1 : caption.length <= 64 ? 0.86 : 0.74);
+
 type Stage = "jar" | "letter";
 
 export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplateProps<JarFields>) {
@@ -173,6 +181,8 @@ export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplatePr
 
   const noteColor = (i: number) => papers[i % papers.length];
   const photo = open !== null && open < data.photos.length ? data.photos[open] : null;
+  // What the sender wrote under this photo. Blank is none: the polaroid then keeps its plain white lip.
+  const caption = photo?.caption?.trim();
   const shakeable = shake.supported && !shake.needsPermission;
   const callToAction = shakeable ? s.shakeJar : s.tapJar;
 
@@ -292,23 +302,30 @@ export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplatePr
         </div>
       </div>
 
-      {/* Open note */}
+      {/* Open note. A caption makes its polaroid a line or more taller: on a short screen (a phone held
+          sideways) a note with one scrolls, top first, so the caption never puts the reason out of reach.
+          A note without a caption is laid out as it always was. */}
       <AnimatePresence>
         {open !== null ? (
-          <motion.div key={`note-${open}`} className="absolute inset-0 z-30 flex items-center justify-center bg-black/25 px-6" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={fold}>
+          <motion.div key={`note-${open}`} className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto py-4" : "items-center"} justify-center bg-black/25 px-6`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={fold}>
             <motion.div
               initial={{ y: 120, scaleY: 0.25, rotate: -14, opacity: 0 }}
               animate={{ y: 0, scaleY: 1, rotate: -1.5, opacity: 1 }}
               exit={{ y: 90, scaleY: 0.3, rotate: 8, opacity: 0, transition: { duration: 0.35 } }}
               transition={{ type: "spring", stiffness: 150, damping: 15 }}
-              className="relative w-[min(86cqw,420px)] rounded-[4px] p-6 pt-8 text-center shadow-[0_30px_60px_-20px_rgba(0,0,0,0.5)]"
+              className={caption ? "relative my-auto w-[min(86cqw,420px)] rounded-[4px] p-6 pt-8 text-center shadow-[0_30px_60px_-20px_rgba(0,0,0,0.5)]" : "relative w-[min(86cqw,420px)] rounded-[4px] p-6 pt-8 text-center shadow-[0_30px_60px_-20px_rgba(0,0,0,0.5)]"}
               style={{ background: noteColor(open), backgroundImage: "repeating-linear-gradient(180deg, transparent 0 27px, rgba(0,0,0,0.06) 27px 28px)" }}
             >
               <span className="absolute -top-2 left-1/2 h-4 w-14 -translate-x-1/2 rotate-[-3deg] bg-[rgba(234,216,172,0.85)]" />
               <p className="text-[11px] tracking-[0.25em] text-ink/45 uppercase">#{pulled.indexOf(open) + 1}</p>
               {photo ? (
-                <div className="mx-auto mt-3 w-[70%] rotate-2 bg-white p-2 pb-5 shadow-md">
+                <div className={`mx-auto mt-3 w-[70%] rotate-2 bg-white p-2 ${caption ? "pb-0" : "pb-5"} shadow-md`}>
                   <img src={photo.url} alt={photo.alt ?? ""} className="aspect-square w-full object-cover" />
+                  {caption ? (
+                    <p data-caption="" className="px-0.5 pt-2 pb-2.5 text-center leading-[1.2] text-balance text-[#2B2320] [overflow-wrap:anywhere]" style={{ fontFamily: "var(--gift-font-hand)", fontSize: `calc(${penSize(caption)} * clamp(1rem, 4.8cqw, 1.25rem))` }}>
+                      {caption}
+                    </p>
+                  ) : null}
                 </div>
               ) : null}
               <p className="mt-4 text-[clamp(1.35rem,6cqw,1.7rem)] leading-snug text-[#2B2320]" style={{ fontFamily: "var(--gift-font-hand)" }}>

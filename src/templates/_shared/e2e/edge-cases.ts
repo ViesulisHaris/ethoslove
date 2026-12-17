@@ -15,6 +15,19 @@ import { DEMO_PHOTOS } from "../demo-photos";
  * - `later`: a countdown a month away.
  * - `min`: the fewest photos the template takes, no extras, one-letter names, no message.
  * - `max`: the most photos, every text at its limit, a surprise and a countdown, the message faded in.
+ * - `bare`: the demo with the captions taken off its photos. A caption is optional, and a photo without
+ *   one is drawn as it always was: no empty label, no room kept for words that are not there
+ *   (tests/e2e/photo-captions.spec.ts; the sweep does not play it).
+ * - `some`: the demo with a caption on every other photo only: the second has none, the fourth only
+ *   spaces (a box typed in and emptied). Captioned and bare photos sit side by side in one gift.
+ * - `wordy`: the demo with every caption a sentence of all 140 letters, written as a sender writes one,
+ *   in the gift's own language. (`max` fills its captions with one phrase said over and over: right for
+ *   a limit, and it reads as a fault in any picture a person has to look at.)
+ * - `tall`: the demo with the captions that stand tallest: 140 capitals that begin with a tag of 55
+ *   letters and no space, 140 Chinese characters, the 70 emoji a caption holds. A Chinese character
+ *   and an emoji are as wide as they are tall, so these set in two or three times the lines of any
+ *   sentence in English or Spanish, and a word longer than a line has to be broken to stay on its
+ *   lip: the most a caption can ask of a print, a polaroid or a slip (the sweep does not play it).
  * - `odd`: settings a live edit or an older schema can leave: numbers past their limits, empty
  *   lists, blank texts, an option that no longer exists.
  * - `options-<k>`: every choice field on its k-th option, so each option is seen once.
@@ -45,6 +58,46 @@ function photosOf(demo: GiftData, count: number, captions: boolean): GiftPhoto[]
     const base = source[i % source.length];
     return { ...base, id: `${base.id}-${i}`, caption: captions ? fill(140, `Photo ${i + 1}: the day we said yes to everything. `) : undefined };
   });
+}
+
+/** A caption for each demo photo, about what it shows, each of all 140 letters a caption can hold. */
+const WORDY: Record<"en" | "es", Record<string, string>> = {
+  en: {
+    p1: "Our first coffee, at the café near the station. You took my sugar, said nothing, and I decided right there that I would let you, every time.",
+    p2: "Lisbon, the night we missed the last tram and walked home, past a bakery that was already baking. You said it smelled like a very good year.",
+    p3: "Thirty candles, one wish, and a cake we carried across the whole city on the bus. You blew them out in one go and never told me what it was.",
+    p4: "Nube on her first picnic, deeply offended by the grass, guarding the basket as if it owed her money. She slept the whole drive home, on you.",
+    p5: "No signal, no plans, just the tent and more stars than either of us could ever name. You fell asleep mid-sentence and I finished it for you.",
+    p6: "The 23:40 to you, four hours and two changes, with a sandwich I was far too nervous to eat and a whole speech I forgot the moment I saw you.",
+    p7: "The summer of the bikes. One more hill, you said, eleven times, until the sea was right there and you pretended that was the plan all along.",
+    p8: "You leave notes in my books and think I do not notice. I have kept every single one, in order, in the blue tin on the shelf you never check.",
+  },
+  es: {
+    p1: "Nuestro primer café, en el bar de la estación. Me quitaste el azúcar sin decirme nada y decidí ahí mismo que te iba a dejar hacerlo siempre.",
+    p2: "Lisboa, la noche que perdimos el último tranvía y volvimos andando por delante de la panadería que ya horneaba. Dijiste que olía a buen año.",
+    p3: "Treinta velas, un deseo y una tarta que cruzó toda la ciudad en autobús. Las apagaste de un solo soplido y no quisiste contarme qué pediste.",
+    p4: "Nube en su primer pícnic, muy ofendida con la hierba, vigilando la cesta como si le debiera dinero. Luego se durmió todo el viaje de vuelta.",
+    p5: "Sin cobertura, sin planes, solo esa tienda y más estrellas de las que sabíamos nombrar. Te dormiste a mitad de frase y la terminé yo por ti.",
+    p6: "El tren de las 23:40 hacia ti, cuatro horas y dos transbordos, con un bocadillo que no pude comerme y un discurso que olvidé nada más verte.",
+    p7: "El verano de las bicis: una cuesta más, me dijiste, once veces, y de pronto estaba el mar y fingiste que ese era el plan desde el principio.",
+    p8: "Dejas notas en mis libros y crees que no me doy cuenta. Las he guardado todas, una por una, en esa lata azul del estante que tú nunca miras.",
+  },
+};
+
+/**
+ * The captions that stand tallest, each of all 140 a caption can hold (an emoji counts as two). The first
+ * is the one a gift with a single photo shows: capitals, the widest letters, behind a tag too long for any line.
+ */
+export const TALL = [
+  "#BESTWEEKENDEVERWITHMYFAVOURITEHUMANINTHEWHOLEWIDEWORLD WE WALKED, WE SWAM, WE MISSED THE LAST TRAM TWICE, AND I WOULD DO IT AGAIN TOMORROW.",
+  "我们的第一杯咖啡，就在车站旁边那家小店。你拿走了我的糖，什么也没说，我当场决定以后每一次都让给你。后来我们错过了最后一班电车，一路走回家，路过一家已经开始烤面包的店，你说那味道像一个很好的早晨。我到现在还记得那条街的灯光，也记得你走在我左边的样子，那天晚上的风很轻，谁也不想回家。",
+  ["🐶", "🧺", "🌳", "🌸", "🚲", "🌊", "🎂", "🎉", "💛", "🍰"].join("").repeat(7),
+];
+
+function wordy(demo: GiftData, locale: GiftLocale): GiftPhoto[] {
+  const own = WORDY[locale === "es" ? "es" : "en"];
+  const any = Object.values(own);
+  return demo.photos.map((photo, i) => ({ ...photo, caption: own[photo.id] ?? any[i % any.length] }));
 }
 
 type NoteKind = "demo" | "long" | "plain";
@@ -123,6 +176,10 @@ export function edgeCase(mod: TemplateModule, locale: GiftLocale, name: string):
   // The demo as a free gift is sent: with the floating "Made with Ethos" badge, which a demo never draws.
   if (name === "watermarked") return { ...demo, watermark: true };
   if (name === "empty") return { ...demo, fields: {} };
+  if (name === "bare") return { ...demo, photos: demo.photos.map((p) => ({ ...p, caption: undefined })) };
+  if (name === "wordy") return { ...demo, photos: wordy(demo, locale) };
+  if (name === "tall") return { ...demo, photos: demo.photos.map((p, i) => ({ ...p, caption: TALL[i % TALL.length] })) };
+  if (name === "some") return { ...demo, photos: demo.photos.map((p, i) => (i % 2 === 0 ? p : { ...p, caption: i % 4 === 1 ? undefined : "   " })) };
   // No message at all, faded in rather than typed: nothing to finish, and the gift still ends.
   // (No countdown either: a gift that waits for its moment waits, and this case is about the message.)
   if (name === "quiet") return { ...demo, message: "", messageStyle: "fade", countdown: undefined };
