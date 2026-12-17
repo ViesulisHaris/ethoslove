@@ -5525,3 +5525,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-17T04:49Z | serp/google/organic/live/advanced | 0.002 | seo: quality-time-love-language |
 | 2026-12-17T04:50Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | seo: rank check |
 | 2026-12-17T04:50Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | seo: rank check |
+| 2026-12-17T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-aunt |
+| 2026-12-17T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-aunt |
+| 2026-12-17T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-aunt |
+| 2026-12-17T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-aunt |
+| 2026-12-17T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-aunt |
+| 2026-12-17T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-aunt |
+| 2026-12-17T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-aunt |
+| 2026-12-17T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-aunt |
+| 2026-12-17T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-aunt |
+| 2026-12-17T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-aunt |

@@ -73,7 +73,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Happy birthday niece wishes from an aunt or an uncle" },
         {
           type: "p",
-          text: "Aunts and uncles have a role nobody else in the family has: close, but not in charge. You're the adult who can be on her side without having to say no to anything. The word itself started out even closer: [Merriam-Webster](https://www.merriam-webster.com/dictionary/niece) traces \"niece\" through Middle English *nece*, which meant granddaughter as well as niece, back to the Latin *neptis*, granddaughter.",
+          text: "Aunts and uncles have a role nobody else in the family has: close, but not in charge. You're the adult who can be on her side without having to say no to anything. The word itself started out even closer: [Merriam-Webster](https://www.merriam-webster.com/dictionary/niece) traces \"niece\" through Middle English *nece*, which meant granddaughter as well as niece, back to the Latin *neptis*, granddaughter. When it's your aunt's turn, our [happy birthday aunt](/blog/happy-birthday-aunt) wishes go the other way.",
         },
         { type: "h3", text: "From an aunt" },
         { type: "quote", text: "Being your aunt is the best job I didn't apply for. Happy birthday. Call me if you need anything, or nothing." },
@@ -260,7 +260,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Feliz cumpleaños, sobrina: frases de una tía o un tío" },
         {
           type: "p",
-          text: "Los tíos tienen un papel que nadie más tiene en la familia: cerca, pero sin mandar. Eres el adulto que puede estar de su parte sin tener que decirle que no a nada. La palabra misma empezó siendo aún más cercana: el diccionario [Merriam-Webster](https://www.merriam-webster.com/dictionary/niece) remonta el inglés *niece* al inglés medio *nece*, que significaba tanto nieta como sobrina, y de ahí al latín *neptis*, nieta.",
+          text: "Los tíos tienen un papel que nadie más tiene en la familia: cerca, pero sin mandar. Eres el adulto que puede estar de su parte sin tener que decirle que no a nada. La palabra misma empezó siendo aún más cercana: el diccionario [Merriam-Webster](https://www.merriam-webster.com/dictionary/niece) remonta el inglés *niece* al inglés medio *nece*, que significaba tanto nieta como sobrina, y de ahí al latín *neptis*, nieta. Cuando le toque a tu tía, nuestras frases de [feliz cumpleaños, tía](/blog/happy-birthday-aunt) van en la otra dirección.",
         },
         { type: "h3", text: "De parte de una tía" },
         { type: "quote", text: "Ser tu tía es el mejor trabajo al que nunca me presenté. Feliz cumpleaños. Llámame si necesitas algo, o nada." },

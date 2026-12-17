@@ -1,20 +1,5 @@
 [
  {
-  "slug": "happy-birthday-aunt",
-  "keyword": "happy birthday aunt",
-  "keyword_es": "feliz cumpleaños tía",
-  "occasion": "birthday",
-  "templates": [
-   "popup-card",
-   "the-letter",
-   "bouquet"
-  ],
-  "angle": "Birthday wishes for an aunt from a niece or nephew, by age and closeness, with lines that name what she actually did for you. Picked for the Spanish search ('feliz cumpleaños tía' 1,600, KD 0).",
-  "volume": 14800,
-  "volume_es": 1600,
-  "difficulty": 0
- },
- {
   "slug": "happy-birthday-grandma",
   "keyword": "happy birthday grandma",
   "keyword_es": "feliz cumpleaños abuela",
