@@ -307,7 +307,7 @@ export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplatePr
           A note without a caption is laid out as it always was. */}
       <AnimatePresence>
         {open !== null ? (
-          <motion.div key={`note-${open}`} className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto py-4" : "items-center"} justify-center bg-black/25 px-6`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={fold}>
+          <motion.div key={`note-${open}`} className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto overscroll-contain py-4" : "items-center"} justify-center bg-black/25 px-6`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={fold}>
             <motion.div
               initial={{ y: 120, scaleY: 0.25, rotate: -14, opacity: 0 }}
               animate={{ y: 0, scaleY: 1, rotate: -1.5, opacity: 1 }}

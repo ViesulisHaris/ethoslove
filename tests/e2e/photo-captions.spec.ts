@@ -27,7 +27,7 @@ const E2E = process.env.NEXT_PUBLIC_E2E === "1";
 type Locale = "en" | "es";
 const demo = (slug: string, locale: Locale, name?: string) => `${locale === "es" ? "/es" : ""}/demo/${slug}${name ? `?e2e=${name}` : ""}`;
 
-/** The gift itself, once the loading screen has gone. */
+/** The gift itself, once the loading screen has gone and the cover, where it opens from one, is open. */
 async function openGift(page: Page, slug: string, locale: Locale, name?: string): Promise<Locator> {
   await page.goto(demo(slug, locale, name));
   // A test gift is played as a sent one ("live"); the plain demo is not. A server built without the test
@@ -36,6 +36,14 @@ async function openGift(page: Page, slug: string, locale: Locale, name?: string)
   const root = page.locator(`[data-template="${slug}"]${name ? '[data-mode="live"]' : ""}`).last();
   await expect(root).toBeVisible({ timeout: 60_000 });
   await expect(page.getByText(/someone made this for you|alguien hizo esto para ti/i)).toBeHidden({ timeout: 60_000 });
+  // With the song button switched on (NEXT_PUBLIC_SONG_STRIP, as the site itself runs) a demo opens
+  // from the cover a new gift of its template starts with: "For Ana · Tap to open". The cover takes
+  // the loading screen's place, so it is here by now or it never comes.
+  const cover = root.locator("[data-cover]");
+  if (await cover.count()) {
+    await cover.getByRole("button", { name: /tap to open|toca para abrir/i }).click();
+    await expect(cover).toBeHidden({ timeout: 30_000 });
+  }
   return root;
 }
 
@@ -87,6 +95,19 @@ async function firstSlip(root: Locator): Promise<Locator> {
   return close.locator("xpath=..");
 }
 
+/**
+ * With the song button switched on (NEXT_PUBLIC_SONG_STRIP, as the site itself runs) the first tap on
+ * a demo sends the button from low on the page to its top corner, half a second across the page. The
+ * taps here come 40 ms apart, and one that lands on the button on its way plays the song and slaps
+ * nothing: after the first, wait until it is there.
+ */
+async function songButtonAway(page: Page, root: Locator) {
+  const song = root.locator("[data-song-strip]");
+  if (!(await song.count())) return;
+  await expect(song).toHaveAttribute("data-place", "corner");
+  await page.waitForTimeout(700);
+}
+
 /** Slaps all twelve stickers, spread over the page. */
 async function bombThePage(page: Page, root: Locator) {
   const surface = root.locator("[data-surface]");
@@ -95,6 +116,7 @@ async function bombThePage(page: Page, root: Locator) {
   for (let i = 0; i < 12; i++) {
     await page.mouse.click(box.x + box.width * (0.2 + ((i * 0.37) % 0.6)), box.y + box.height * (0.15 + ((i * 0.23) % 0.65)));
     await expect(root.locator("[data-slapped]")).toHaveCount(i + 1);
+    if (i === 0) await songButtonAway(page, root);
   }
   // The last sticker lands with a spring.
   await page.waitForTimeout(1200);
@@ -710,6 +732,7 @@ test.describe("Sticker Bomb: a captioned photo slapped at the edge of the page",
           const [fx, fy] = i % 2 === 1 ? spots[(i - 1) / 2] : [0.5, 0.2 + i * 0.05];
           await page.mouse.click(box.x + box.width * fx, box.y + box.height * fy);
           await expect(root.locator("[data-slapped]")).toHaveCount(i + 1);
+          if (i === 0) await songButtonAway(page, root);
         }
         // The last one lands with a spring.
         await page.waitForTimeout(1200);

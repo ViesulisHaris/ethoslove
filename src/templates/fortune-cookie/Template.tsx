@@ -310,7 +310,7 @@ export function Template({
         {active !== null ? (
           <motion.div
             key={`slip-${active}`}
-            className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto py-4" : "items-center"} justify-center bg-black/35 px-6`}
+            className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto overscroll-contain py-4" : "items-center"} justify-center bg-black/35 px-6`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

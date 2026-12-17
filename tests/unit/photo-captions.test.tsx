@@ -139,7 +139,7 @@ describe("Jar of Reasons", () => {
     }
     const captioned = html(gift("en", () => "the night we missed the last tram"));
     expect(captioned).not.toContain(HELD);
-    expect(captioned).toContain('<div class="absolute inset-0 z-30 flex scrollbar-none overflow-x-hidden overflow-y-auto py-4 justify-center bg-black/25 px-6"');
+    expect(captioned).toContain('<div class="absolute inset-0 z-30 flex scrollbar-none overflow-x-hidden overflow-y-auto overscroll-contain py-4 justify-center bg-black/25 px-6"');
     expect(captioned).not.toContain(NOTE);
     expect(captioned).toContain(NOTE.replace('class="relative ', 'class="relative my-auto '));
   });
@@ -203,7 +203,7 @@ describe("Fortune Cookie", () => {
     }
     const captioned = html({ ...demoData.en, photos: photos(["the night we missed the last tram", undefined, undefined]) });
     expect(captioned).not.toContain(HELD);
-    expect(captioned).toContain('<div class="absolute inset-0 z-30 flex scrollbar-none overflow-x-hidden overflow-y-auto py-4 justify-center bg-black/35 px-6"');
+    expect(captioned).toContain('<div class="absolute inset-0 z-30 flex scrollbar-none overflow-x-hidden overflow-y-auto overscroll-contain py-4 justify-center bg-black/35 px-6"');
     expect(captioned).not.toContain(SLIP);
     expect(captioned).toContain(SLIP.replace('class="relative ', 'class="relative my-auto '));
   });
@@ -549,7 +549,9 @@ describe("what is written about these gifts says what they do", () => {
 
   it("the Jar's filming script reads a note's reason, not the caption that now stands before it", () => {
     const script = readFileSync("scripts/lib/choreo/jar-of-reasons.mjs", "utf8");
-    expect(script).toContain('live.locator(".z-30 p:not([data-caption])").nth(1)');
+    // Held to what it means, not to the line: CI skips pushes that only change the filming scripts
+    // (paths-ignore in .github/workflows/ci.yml), so a reworded line would fail the next push instead.
+    expect(script).toMatch(/\.z-30 p:not\(\[data-caption\]\)/);
     // The order it counts on: the note's number, the polaroid with its caption, then the reason.
     const data = { ...jar.demoData.en, photos: photos(jar.demoData.en.fields.reasons.map(() => "On the pier")) };
     const markup = renderToStaticMarkup(<jar.Template data={data} mode="preview" />);
