@@ -1,0 +1,139 @@
+{
+  "slug": "happy-birthday-uncle",
+  "keyword": "happy birthday uncle",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the midnight-post link to promise what that post covers (a gift set to open at midnight in his time zone), for 'favour' out of a line readers copy, for two unsupported generalisations to go ('what nieces and nephews remember most', 'that's the card they keep'), and for the two-finger whistle not to repeat in four sample lines."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for the Merriam-Webster 'akin to avus' to attach to avunculus, not to 'uncle', in both languages; 'Uncle Sam' renamed; Spanish calques fixed ('¿Qué tiene que quiere...', 'que que', 'el único', 'Feliz 50/60' to 'Felices'); the Spanish description to promise the milestone lines; and the last Spanish FAQ to match the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the People-also-ask questions 'What is a special quote for an uncle?' (US) and '¿Qué canción de cumpleaños puedo dedicarle a mi tío?' (Spain) to be answered."
+        }
+      ],
+      "applied": [
+        "Midnight link now says it shows how to set a gift to open at midnight in his time zone (both languages).",
+        "'Uncle Sam' line renamed Uncle Rob and reworded to 'never once made me feel I owed you'; Spanish to 'que te debía algo'.",
+        "NPR paragraph opens 'Showing up regularly is what builds the relationship'; 'that's the card they keep' cut (both languages).",
+        "Whistle kept in step 2 and the 60th card; the 50th row is now the fishing-trip knot and the FAQ line a bike ridden with no hands.",
+        "Special-quote answer added as a paragraph after the three steps, and 'Dedicate a song' added to the ideas list, in both languages.",
+        "All ten editor fixes applied as written.",
+        "Polish taken where it heads off a likely fix: Uncle Ben renamed Uncle Frank; 'quiz night' (UK) replaced with 'the card table'; Spanish 'noche de trivial', 'Más abajo', 'venir a mi graduación', and 'felicitación de cumpleaños para tu tío' in the lead; 'recognise' avoided in the new paragraph."
+      ],
+      "rejected": [
+        "Search: adding the quote and song questions as FAQ items would take the FAQ to seven, past the playbook's three to five, so both are answered in the body instead, in both languages."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All five round-1 fixes made correctly. Beats the generic wish lists by opening with a sendable line, then a way to find one true detail, wishes by the kind of uncle he is and a milestone table with a starter line for each age."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All ten round-1 fixes made. Asked for the Spanish 'la noche de trivial en el bar' to match the English 'the card table'; polish: 'se te quedaron grabados' so it can't read as keeping the money, and a Spanish description saying 'cumpleaños redondos' rather than only 50 or 60."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 People-also-ask gaps answered in the body. No top result combines a method for finding his line, wishes by kind of uncle, a milestone table, a joined-up card and every PAA answered in both languages."
+        }
+      ],
+      "applied": [
+        "Spanish 'la noche de trivial en el bar' replaced with 'la partida de cartas', matching 'the card table'.",
+        "Polish taken to head off a likely fix: 'se te quedaron grabados'; the Spanish description now ends 'una bendición y años redondos' (shortened to fit 160 characters)."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the results for 'happy birthday uncle' are generic wish lists, this gives a paste-ready line first, then a method for making any wish his, wishes by the kind of uncle he is, a faith-neutral blessing and a milestone table with a full 60th card."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 fix made. Every product line traces to the code, the etymology and NPR lines stay inside their sources, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are template-style lists of generic wishes; this post teaches how to build a wish from one real detail, adds a milestone table and a card to borrow, and answers every People-also-ask question in English and Spanish."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: vary repeated uncle names; Editor: 'aquel día de pesca', 'que les pidan algo'; Search: shorter English description, a caption line, song types. Left for the record: an unreviewed edit could undo a 10."
+      ]
+    }
+  ]
+}

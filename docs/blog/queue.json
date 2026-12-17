@@ -1,20 +1,5 @@
 [
  {
-  "slug": "happy-birthday-uncle",
-  "keyword": "happy birthday uncle",
-  "keyword_es": "feliz cumpleaños tío",
-  "occasion": "birthday",
-  "templates": [
-   "front-page",
-   "the-award",
-   "popup-card"
-  ],
-  "angle": "Birthday wishes for an uncle, funny and sincere, by the kind of uncle he is, with the inside-joke prompts that make a wish his. Picked for the Spanish search ('feliz cumpleaños tío' 720, KD 0).",
-  "volume": 4400,
-  "volume_es": 720,
-  "difficulty": 1
- },
- {
   "slug": "happy-birthday-grandpa",
   "keyword": "happy birthday grandpa",
   "keyword_es": "feliz cumpleaños abuelo",

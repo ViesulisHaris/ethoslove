@@ -5540,3 +5540,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-17T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandma |
 | 2026-12-17T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandma |
 | 2026-12-17T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandma |
+| 2026-12-17T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: happy-birthday-uncle |
+| 2026-12-17T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-birthday-uncle |
+| 2026-12-17T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-uncle |
+| 2026-12-17T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-uncle |
+| 2026-12-17T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-uncle |
+| 2026-12-17T14:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-uncle |
+| 2026-12-17T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-uncle |
+| 2026-12-17T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-uncle |
+| 2026-12-17T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-uncle |
