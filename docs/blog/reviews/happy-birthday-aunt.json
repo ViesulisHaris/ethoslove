@@ -1,0 +1,142 @@
+{
+  "slug": "happy-birthday-aunt",
+  "keyword": "happy birthday aunt",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for 'lifts' and 'in the post' to become wording that works in the US too, for the recipe tip not to need a week's notice when the birthday is this week, and for the hospital line to come out of the long 70th-birthday card, since it assumes she is ill."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for the free Letter's 500-character limit to go in a {note:} on The Letter's card in both languages, for 'lift' and 'in the post' to be neutral, and for Spanish calques to go ('mejor que nada', 'el viaje', 'hiciste los viajes al colegio', 'lo lees al revés', 'horas de escucha'), with the Spanish made neutral for nephews where it assumed a niece (juntas, de las dos, unidas, vosotras dos)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a FAQ answering the People-also-ask question on the best short message, a link to the heavenly birthday post for a reader whose aunt has died, and 'auntie' (14,800 searches) in the description, 'tita' in the Spanish."
+        }
+      ],
+      "applied": [
+        "'lifts' to 'rides', 'the lift' to 'the ride home', 'A card in the post' to 'A paper card'",
+        "Recipe tip: ask for it, make it before the day if you can or the week after",
+        "Hospital line cut from the 70th card in both languages",
+        "The Letter's card: {note:} saying the free version is a short note of up to 500 characters, full letter and photos with Make it special, in both languages",
+        "All Spanish fixes the editor listed, including the gender-neutral wording",
+        "Fifth FAQ, best short message, in both languages",
+        "Link to /blog/happy-heavenly-birthday after the belated-wishes line, in both languages",
+        "'or auntie' in the English description, 'o tita' in the Spanish"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round one's fixes are in. It beats the top results because it gives ready-to-send lines for each kind of aunt, a milestone table and a full sample card, all built on one method (name what she did, add a memory, make a plan) rather than a list of generic greetings."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round one's fixes are in and the Letter's {note:} is true both ways. Asked for three Spanish lines to match the English: 'subida a una silla' made the sender a niece, the recipe tip still said 'una semana antes', and the 70th card was signed 'Sara' where the English 'Sam' fits either."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round one's fixes are in; every People-also-ask question for the keyword is answered in the FAQ in the searchers' words, and the three-step method, the 50th-to-80th table and the full 70th letter are things the 120-line lists that rank don't give."
+        }
+      ],
+      "applied": [
+        "ES lead: 'de pie en una silla, en tu cocina'",
+        "ES recipe tip matches the English",
+        "ES 70th card signed 'Álex'",
+        "Editor's polish taken to head off a fix: 'Una tarjeta de papel' to match the English, 'le soltaba tacos a la tele' for 'swore at'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It's the page you'd send a friend over the top results because it sorts wishes by the kind of aunt she is, gives ready-to-send lines plus a milestone table and a full sample card, and mentions Ethos only at the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round two's Spanish fixes are in; every product, template, scheduling and source claim checks out against the code and the two sources, the {note:} is true both ways, and the Spanish reads like Spain and stays neutral for a niece or nephew."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The method, the 50th-to-80th table and the full 70th card beat the long lists of generic wishes that rank, and the FAQ answers the keyword's People-also-ask questions almost word for word in both languages."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Pop-up Card note could add the tap to light the candles and the swipe fallback",
+        "FAQ for 'What should I write in my aunt's birthday card?' and, in Spanish, '¿Qué carta puedo escribirle a mi tía?'",
+        "'film' could read 'movie or film'; the etymology aside could be cut"
+      ]
+    }
+  ]
+}

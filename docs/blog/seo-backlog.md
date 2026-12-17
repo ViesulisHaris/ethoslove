@@ -197,6 +197,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     Valentín"). Re-read at the 17 Dec rank check. Next on this item: the next page at 11 to 20 in the newest seo-ranks
     section (happy-heavenly-birthday's Spanish "feliz cumpleaños hasta el cielo", 260 in Spain, 17; birthday-card-ideas'
     "ideas para tarjetas de cumpleaños", 140, 12), then `/digital-cards` once the test knows it.
+  - 2026-12-17: happy-heavenly-birthday is already linked from six posts with "feliz cumpleaños hasta el cielo" and its page
+    one is Pinterest and images, so quality-time-love-language instead ("tiempo de calidad en pareja", 70 in Spain, 19 on
+    17 Dec; "quality time love language" 3,600 US, 28.9 in Search Console), linked before from three love-language posts
+    only. Now also from words-of-affirmation, date-night-questions and anniversary-ideas-at-home ("quality time love
+    language" / "tiempo de calidad en pareja"). Re-read at the 21 Dec rank check. Next on this item: the next page at 11
+    to 20 in the newest seo-ranks section ("carta de san valentín para mi novia", 14, once love-letter-for-girlfriend
+    links it on 21 Dec under the Valentine item), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

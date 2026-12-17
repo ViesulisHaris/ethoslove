@@ -30,7 +30,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you're not sure it's their language (or yours), our free [love language quiz](/tools/love-language-quiz) takes about four minutes, asks for no email, and lets you send the link to your partner and compare results. If it comes out as gifts instead, our guide to the [gift giving love language](/blog/gift-giving-love-language) covers what to give and why the note matters most.",
+          text: "If you're not sure it's their language (or yours), our free [love language quiz](/tools/love-language-quiz) takes about four minutes, asks for no email, and lets you send the link to your partner and compare results. If it comes out as gifts instead, our guide to the [gift giving love language](/blog/gift-giving-love-language) covers what to give and why the note matters most. If what they miss is your attention rather than your words, read up on the [quality time love language](/blog/quality-time-love-language): it's measured in attention, not hours.",
         },
         { type: "h2", text: "Words of affirmation examples for every moment" },
         {
@@ -264,7 +264,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si no sabes seguro si es su lenguaje (o el tuyo), nuestro [test de los lenguajes del amor](/tools/love-language-quiz) es gratis, dura unos cuatro minutos, no pide email y te deja mandar el enlace a tu pareja para comparar resultados. Si sale que lo suyo son los regalos, nuestra guía del [lenguaje del amor de los regalos](/blog/gift-giving-love-language) explica qué regalar y por qué lo que más cuenta es la nota.",
+          text: "Si no sabes seguro si es su lenguaje (o el tuyo), nuestro [test de los lenguajes del amor](/tools/love-language-quiz) es gratis, dura unos cuatro minutos, no pide email y te deja mandar el enlace a tu pareja para comparar resultados. Si sale que lo suyo son los regalos, nuestra guía del [lenguaje del amor de los regalos](/blog/gift-giving-love-language) explica qué regalar y por qué lo que más cuenta es la nota. Si lo que echa de menos es tu atención más que tus palabras, mira qué significa el [tiempo de calidad en pareja](/blog/quality-time-love-language): se mide en atención, no en horas.",
         },
         { type: "h2", text: "Ejemplos de palabras de afirmación para cada momento" },
         {

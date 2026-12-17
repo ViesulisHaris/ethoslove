@@ -15,6 +15,44 @@ link prospect (`docs/blog/link-prospects.md`).
 - `what is tryethos` (United States 2840, `en`; added 6 Dec 2026: does ChatGPT know what Ethos is?)
 - `what is tryethos.io used for and who is it for` (United States 2840, `en`; added 6 Dec 2026)
 
+## 2026-12-17
+
+ChatGPT with web search, the ten questions as a US user and the five "Also ask" questions in their own country
+and language ($0.06). Brands read from the answers' text and links. **Of the ten: 1 cites a page of ours, 1
+names Ethos, 0 name it first** (10 Dec: 2, 1 and 0); "Also ask": Ethos named only in the two "what is" questions.
+
+| Question | Ethos named? | Brands named | Pages cited |
+|---|---|---|---|
+| best digital gift for a long distance boyfriend | no | none: generic ideas | ouvella.com, ourgiftverse.com, heartdrop.io, teleparty.com |
+| how to send a digital love letter | no | OpenYourLetter, Lettra, Hey Love Letters, LoveLetter.digital | the four makers' pages |
+| digital gift ideas for an anniversary | no | none: ideas and Etsy listings | seeingwords.love, etsy.com, starmapco.com, astarforyou.com, basedonus.com's last-minute anniversary post |
+| best sites to make a digital gift | no | Forevermore, Canva, GiftFeels, LovePage.io, SendVirtualGift, Sendly | the six makers' home pages (our gift-websites comparison, cited on 3 and 10 Dec, is gone) |
+| how to make a digital bouquet for my girlfriend | no | three bouquet makers, described not named | pocketgreeting.com, birthdaycountdown.me, digi-bouquet.org |
+| personalized digital gift for my girlfriend | no | none as makers | yourlovepage.com, heyloveletters.com, seeingwords.love and its guide, lovepanda.co, getforevermore.co |
+| what can I send my boyfriend online for his birthday | no | none as makers | canva.com, sendvirtualgift.com, countingloves.com/gifts/boyfriend, heyloveletters.com |
+| last minute digital christmas gift for my girlfriend | no | Counting Loves first, then Sephora, Airbnb, MasterClass, Ticketmaster, SpaFinder, Ulta | the brands' pages, countingloves.com/gifts/last-minute, seeingwords.love's last-minute Christmas guide |
+| website to make a love letter with photos and music | no | AIskyla, 2luv, OpenYourLetter, Canva | the four makers' pages |
+| best alternatives to gifft.me | **yes, 7th** | AIskyla, Surprises.Gift, GiftFeels, GiftsQR, 2luv, QLovy, Ethos | the makers' home pages, **tryethos.io**, **/blog/gifft-me-alternatives**, **/blog/digital-gift-websites-compared** |
+| what website do people on tiktok use ... (US) | no | Qartinha, Hey Love Letters, LoveMemo, 2luv | the makers' pages |
+| página para hacer una carta digital para mi novio (Mexico) | no | Monthsary, BouquetNote, Canva, Dedikame | the makers' Spanish pages |
+| site para fazer carta digital para namorado (Brazil) | no | Qartinha, Love Cards, LovePaper, Afetim | the makers' pages |
+| what is tryethos (US) | **yes** | Ethos | tryethos.io/about, /legal/privacy, scamadviser.com, the home page |
+| what is tryethos.io used for and who is it for (US) | **yes** | Ethos | tryethos.io, /legal/privacy |
+
+**What ChatGPT says Ethos is.** "What is tryethos": a site for personalised digital gifts that open like an
+interactive story on someone's phone (letters, bouquets, scrapbooks, music, games for two, date plans), sent as a
+link or printed QR code with no app; some gifts free, premium templates paid once, an optional Ethos for Two; SIA
+MIGLAI, Latvia. That matches the About page. "Used for and who for": a digital gifting platform, "not the
+cryptocurrency company also called Ethos", for couples, friends, families and long-distance couples, "72 templates"
+and "about 10 minutes", now read from our own home page rather than scamadviser and w3techs. Both right.
+
+**What changed:** our gift-websites comparison is no longer cited for "best sites to make a digital gift" (cited
+on 3 and 10 Dec), and Ethos slips from 6th to 7th for gifft.me alternatives, with QLovy now ahead of it. ChatGPT
+quotes the gifft.me post's Ethos lines ("72 digital gift templates", scheduled openings and passwords on paid
+plans). The Christmas answer now opens with a maker, Counting Loves, then gift cards. The cited pages that leave
+Ethos out this week are makers' own pages and guides (Counting Loves, Seeing Words), not comparisons: nothing new
+for `link-prospects.md`.
+
 ## 2026-12-10
 
 ChatGPT with web search, the ten questions as a US user and the five "Also ask" questions in their own

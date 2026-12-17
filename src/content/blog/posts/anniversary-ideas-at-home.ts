@@ -21,7 +21,7 @@ export const post: BlogPost = {
         { type: "h2", text: "An anniversary night at home, hour by hour" },
         {
           type: "p",
-          text: "A night out has a shape someone else built: arrive, order, eat, pay, go home. At home you have to build it yourself, or it drifts into the usual evening with nicer food. Here's a running order for about four hours. Move the times to suit you; keep the order.",
+          text: "A night out has a shape someone else built: arrive, order, eat, pay, go home. At home you have to build it yourself, or it drifts into the usual evening with nicer food. Here's a running order for about four hours. Move the times to suit you; keep the order. If your partner's love language is quality time, putting the phones in a drawer at 7:00 is the part they'll notice most. That's the [quality time love language](/blog/quality-time-love-language): attention, not hours.",
         },
         {
           type: "table",
@@ -118,6 +118,8 @@ export const post: BlogPost = {
             "**A picnic on the living-room floor instead of the table.** The same menu on a blanket, with cushions and the candles on a tray.",
             "**A first dance instead of dessert.** Push the furniture back and play your song. If you never had a first dance, this is it.",
             "**A letter to open in five years instead of a gift.** Each of you writes one, you seal them together and write the date on the envelope.",
+            "**A photo wall instead of the photo on the table.** One printed photo from each year you've been together, pegged along a string above the table, oldest first.",
+            "**Your first date again instead of the dinner.** Not only what you ate: the same drink, the same music if you can find it, and the question you asked that night.",
           ],
         },
         { type: "h2", text: "The one-hour version, for after the children are asleep" },
@@ -173,6 +175,10 @@ export const post: BlogPost = {
           q: "What can we do for our anniversary at home with kids?",
           a: "Feed the children early and start after bedtime. One hour is enough: set one corner with two chairs and a candle, give a toast, ask each other a few memory questions and end with a gift or a letter.",
         },
+        {
+          q: "How do we celebrate an anniversary at home with family?",
+          a: "Keep the toast, and make the memory game a round at the table: everyone, children included, picks a photo from a different year and says what's happening in it. Then the children go to bed, and dessert and the gift are for the two of you.",
+        },
       ],
     },
     es: {
@@ -190,7 +196,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Una noche de aniversario en casa, hora a hora" },
         {
           type: "p",
-          text: "Una noche fuera tiene una forma que ha construido otro: llegar, pedir, comer, pagar, volver a casa. En casa tienes que construirla tú, o se queda en la noche de siempre con mejor comida. Aquí tienes un orden para unas cuatro horas. Mueve las horas a tu gusto; mantén el orden.",
+          text: "Una noche fuera tiene una forma que ha construido otro: llegar, pedir, comer, pagar, volver a casa. En casa tienes que construirla tú, o se queda en la noche de siempre con mejor comida. Aquí tienes un orden para unas cuatro horas. Mueve las horas a tu gusto; mantén el orden. Si el lenguaje del amor de tu pareja es el tiempo de calidad, guardar los móviles en un cajón a las 19:00 es lo que más va a notar. Eso es el [tiempo de calidad en pareja](/blog/quality-time-love-language): atención, no horas.",
         },
         {
           type: "table",
@@ -287,6 +293,8 @@ export const post: BlogPost = {
             "**Un pícnic en el suelo del salón en vez de la mesa.** El mismo menú sobre una manta, con cojines y las velas en una bandeja.",
             "**Un primer baile en vez del postre.** Apartad los muebles y poned vuestra canción. Si nunca tuvisteis primer baile, este es.",
             "**Una carta para abrir dentro de cinco años en vez de un regalo.** Cada uno escribe la suya, las cerráis juntos y ponéis la fecha en el sobre.",
+            "**Un tendedero de fotos en lugar de la foto en la mesa.** Una foto impresa de cada año que lleváis juntos, colgada con pinzas de un cordel sobre la mesa, de la más antigua a la más reciente.",
+            "**Vuestra primera cita, otra vez, en lugar de la cena.** No solo lo que comisteis: la misma bebida, la misma música si la encontráis, y la pregunta que le hiciste aquella noche.",
           ],
         },
         { type: "h2", text: "La versión de una hora, cuando los niños ya duermen" },
@@ -341,6 +349,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué hacer en el aniversario en casa con niños?",
           a: "Dad de cenar pronto a los niños y empezad cuando estén dormidos. Una hora basta: preparad un rincón con dos sillas y una vela, haced un brindis, haceos unas cuantas preguntas de recuerdos y terminad con un regalo o una carta.",
+        },
+        {
+          q: "¿Cómo celebrar el aniversario en casa en familia?",
+          a: "Mantened el brindis y convertid el juego de recuerdos en una ronda en la mesa: cada uno, niños incluidos, elige una foto de un año distinto y cuenta qué pasa en ella. Luego los niños a la cama, y el postre y el regalo son para vosotros dos.",
         },
       ],
     },
