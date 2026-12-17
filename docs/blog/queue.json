@@ -1,20 +1,5 @@
 [
  {
-  "slug": "happy-birthday-grandma",
-  "keyword": "happy birthday grandma",
-  "keyword_es": "feliz cumpleaños abuela",
-  "occasion": "birthday",
-  "templates": [
-   "music-box",
-   "the-letter",
-   "popup-card"
-  ],
-  "angle": "Birthday wishes for a grandmother that she can read on the phone someone hands her, with voice-message ideas and lines built on her stories. Picked for the Spanish search ('feliz cumpleaños abuela' 1,000, KD 0).",
-  "volume": 5400,
-  "volume_es": 1000,
-  "difficulty": 0
- },
- {
   "slug": "happy-birthday-uncle",
   "keyword": "happy birthday uncle",
   "keyword_es": "feliz cumpleaños tío",

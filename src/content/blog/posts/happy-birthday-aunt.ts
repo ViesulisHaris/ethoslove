@@ -101,7 +101,7 @@ export const post: BlogPost = {
         { type: "h3", text: "A great-aunt" },
         {
           type: "p",
-          text: "A great-aunt often holds the family's oldest stories. Ask for one in the card: \"Happy birthday, Aunt Edie. Next time I visit, will you tell me again about the summer you worked on the ferry?\" She'll take that as the compliment it is.",
+          text: "A great-aunt often holds the family's oldest stories. Ask for one in the card: \"Happy birthday, Aunt Edie. Next time I visit, will you tell me again about the summer you worked on the ferry?\" She'll take that as the compliment it is. The same trick works for a grandmother; our [happy birthday grandma](/blog/happy-birthday-grandma) wishes are built on it.",
         },
         { type: "h3", text: "An aunt you rarely see" },
         { type: "quote", text: "Happy birthday, Aunt Jo. It was lovely to catch up at the wedding. I hope this year is a good one for you." },
@@ -286,7 +286,7 @@ export const post: BlogPost = {
         { type: "h3", text: "Una tía abuela" },
         {
           type: "p",
-          text: "Una tía abuela suele guardar las historias más antiguas de la familia. Pídele una en la tarjeta: «Feliz cumpleaños, tía Encarna. La próxima vez que vaya, ¿me vuelves a contar el verano que trabajaste en el ferri?». Se lo tomará como el halago que es.",
+          text: "Una tía abuela suele guardar las historias más antiguas de la familia. Pídele una en la tarjeta: «Feliz cumpleaños, tía Encarna. La próxima vez que vaya, ¿me vuelves a contar el verano que trabajaste en el ferri?». Se lo tomará como el halago que es. El mismo truco funciona con una abuela; nuestras frases de [feliz cumpleaños, abuela](/blog/happy-birthday-grandma) parten de él.",
         },
         { type: "h3", text: "Una tía que ves poco" },
         { type: "quote", text: "Feliz cumpleaños, tía Pili. Me encantó ponernos al día en la boda. Ojalá este año te vaya muy bien." },

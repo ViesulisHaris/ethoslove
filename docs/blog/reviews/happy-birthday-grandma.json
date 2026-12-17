@@ -1,0 +1,145 @@
+{
+  "slug": "happy-birthday-grandma",
+  "keyword": "happy birthday grandma",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of a long list of generic wishes, every section gives a borrowable formula, a time or a method (when to call, when to post, how to reach a grandma who doesn't text), and an 80th-birthday sample card she would keep."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to fix the 'her sister' link line (that is a great-aunt, not an aunt) in both languages, drop the unsupported 'least to most help' ordering, replace the US/UK-dependent 'mobile' joke, and correct the Spanish: 'se les pregunta nada', 'sigue vivo en ti', 'No tengo nada que abrigue más', 'se dicen de un tirón', 'Felices 80/90', and a less keyword-stuffed Spanish lead."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the page-one lists (RecoCards, Pensador, dreamsquote, wikiHow): about 25 specific lines instead of 70 to 150 interchangeable ones, a three-step method, a milestone table, ways to reach a grandma who doesn't text, and an answer to every People also ask question."
+        }
+      ],
+      "applied": [
+        "All eleven editor fixes, in both languages",
+        "Polish: 'diccionario estadounidense'; 'Con seis horas menos que tú'; Spanish school detail matched to the English school play; Pop-up Card notes now say she taps the candles to light them first, as Template.tsx does"
+      ],
+      "rejected": [],
+      "polish": [
+        "AARP 46% wording (not taken: the AARP page gives the frequency only for texting and video)",
+        "Interview line rewording",
+        "Optional poem, grandson/granddaughter lines, link to a bigger wish list (search)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, which are lists of interchangeable compliments, it gives a formula, lines for each tone and milestone age, and a sourced plan for a grandma who doesn't text, so someone who searched tonight can send a good wish within minutes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed all round-one fixes. Asked for two Spanish fixes: 'Bromea sobre lo que ya os hace reír a todos con ella' (reírse needs 'de') and 'felicítala antes de contarle tus novedades' ('las noticias' read as the TV news)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-one edits broke nothing; the method, specific lines, milestone table, sourced no-text section and full People-also-ask coverage beat today's list pages of generic wishes and poems."
+        }
+      ],
+      "applied": [
+        "Both Spanish fixes",
+        "Polish: both languages now name the same people in the far-away photo line (your children / tus hijos); 'es la frase que leerá dos veces'"
+      ],
+      "rejected": [],
+      "polish": [
+        "Spanish FAQ question rewording",
+        "'carer' to 'caregiver'",
+        "'Use her family name' could read as surname (reader)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a working method and lines to send tonight for every grandma the search covers (sweet, funny, short, far away, faith, milestone, the one who doesn't text); the top results are lists of generic quotes and none says how to get the wish to her."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-two fixes made correctly; every template, free-note, scheduling and link claim checks out against the code, the AARP and Merriam-Webster facts hold, and the Spanish reads as Spain Spanish, not a translation."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No People-also-ask question left unanswered; a formula in the first paragraph, specific sample lines, a milestone table, sourced advice for a grandma who doesn't text and a plan to make her feel special beat the generic 90-to-150-wish lists that rank."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "EN 'say your wish before your news' to mirror the Spanish",
+        "ES FAQ 'Una frase con su nombre'",
+        "'Use the name your family calls her' in the FAQ",
+        "Optional poem, grandson/granddaughter lines, link to a bigger wish list"
+      ]
+    }
+  ]
+}
