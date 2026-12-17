@@ -1,0 +1,172 @@
+{
+  "slug": "anniversary-ideas-at-home",
+  "keyword": "anniversary ideas at home",
+  "change": "Two sentences in the first section's opening paragraph linking /blog/quality-time-love-language with the searched words (\"quality time love language\" / \"tiempo de calidad en pareja\"), both languages; at the panel's request, an FAQ on celebrating with family (People also ask) and two more swap-in ideas.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One planned evening with times, a 'Have ready' column, toast lines, a memory game and a one-hour version beats lists of separate ideas; the quality-time sentence is conditional, short and matches the target's own line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the Spanish 'los móviles al cajón ... es' (reads translated; 'su' without antecedent): 'Si el lenguaje del amor de tu pareja es el tiempo de calidad, guardar los móviles en el cajón ...'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to split the colon-chain link sentence into two short sentences, both languages; polish: a family FAQ, more swap-ins, a date-night-questions link."
+        }
+      ],
+      "applied": [
+        "EN: 'putting the phones in a drawer at 7:00 is the part they'll notice most. That's the quality time love language: attention, not hours.'",
+        "ES: 'Si el lenguaje del amor de tu pareja es el tiempo de calidad, guardar los móviles en el cajón a las 19:00 es lo que más va a notar. Eso es el tiempo de calidad en pareja: atención, no horas.'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The reworded sentence reads cleanly; the post is still an evening plan you could follow tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made correctly and identical in meaning across languages; polish: 'en un cajón'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an answer to the People-also-ask 'How to celebrate an anniversary at home with family?' and a few more standalone swap-in ideas, both languages."
+        }
+      ],
+      "applied": [
+        "'en un cajón' (editor's polish)",
+        "two swap-in ideas: a photo wall; your first date again",
+        "FAQ 'How do we celebrate an anniversary at home with family?' / '¿Cómo celebrar el aniversario en casa en familia?'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The additions are concrete and fit the keep-the-order rule; polish only."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the additions to say what they replace without contradicting the room and menu sections ('instead of the photo on the table', 'instead of the dinner. Not only what you ate'), 'Keep the toast, and make the memory game a round', and 'tendedero de fotos' for 'muro de fotos'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question now has an answer, and the seven swaps keep the one-evening angle that no top result has."
+        }
+      ],
+      "applied": [
+        "the six exact rewordings from the editor, both languages"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The rewordings agree with the rest of the post; the page I'd send a friend over generic idea lists."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six fixes made word for word and right in context; every claim, link and template note checks out; one evening with times and a 'have ready' column beats loose lists of 30+ ideas."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only result with a timed running order and a one-hour version, answering all four People-also-ask questions; only Spanish 'en lugar de'/'en vez de' polish remains."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

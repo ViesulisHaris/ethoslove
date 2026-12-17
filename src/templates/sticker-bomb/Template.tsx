@@ -1,7 +1,7 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import { AnimatePresence, motion, useAnimate, useReducedMotion } from "motion/react";
 import type { GiftPhoto } from "@/lib/gift/schema";
 import { parseRichText } from "@/lib/gift/rich-text";
@@ -33,6 +33,13 @@ const S: Record<"en" | "es", Copy> = {
 };
 
 type Placed = { drop: Drop; x: number; y: number };
+
+/**
+ * How big a caption is written on a photo sticker's lip, in the page's unit: the more there is to say,
+ * the smaller the hand. The lip is as tall as its lines, so a caption is never cut: a sticker cannot be
+ * opened large, and what is not on the lip would not be anywhere.
+ */
+const penSize = (caption: string) => (caption.length <= 18 ? 3.8 : caption.length <= 44 ? 3.3 : 2.9);
 type Stage = "slap" | "read";
 
 export function Template({ data, mode, onEvent, onReact, onMakeOne }: TemplateProps<StickerBombFields>) {
@@ -177,18 +184,26 @@ function Slapped({ item, index, photos, still, jiggle }: { item: Placed; index: 
   const { drop } = item;
   const photo = drop.kind === "photo" ? photos[drop.photo] : undefined;
   if (drop.kind === "photo" && !photo) return null;
+  // What the sender wrote under this photo. Blank is none: the polaroid then keeps its plain white lip.
+  const caption = photo?.caption?.trim();
   const width = drop.kind === "meme" ? stickerWidth(drop.meme, drop.size) : drop.size;
   return (
-    <div className="pointer-events-none absolute" data-slapped={index} style={{ left: `${item.x}%`, top: `${item.y}%`, zIndex: 6 + index, translate: "-50% -50%" }}>
+    <Spot item={item} index={index} width={width} turn={drop.rotate} captioned={Boolean(caption)}>
       {!still ? <span aria-hidden="true" className="sb-ring absolute top-1/2 left-1/2 -z-[1] block h-[calc(30*var(--p))] w-[calc(30*var(--p))] -translate-x-1/2 -translate-y-1/2 rounded-full border-[calc(.8*var(--p))] border-white/80" /> : null}
       <motion.div className={cn("relative", jiggle && "sb-jiggle")} style={{ width: `calc(${width} * var(--p))`, animationDelay: `${(index % 5) * 0.06}s` }} initial={still ? false : { scale: 2.4, opacity: 0, rotate: drop.rotate - 28 }} animate={{ scale: 1, opacity: 1, rotate: drop.rotate }} transition={{ type: "spring", stiffness: 520, damping: 21, mass: 0.7 }}>
         {drop.kind === "meme" ? (
           <MemeSticker id={drop.meme} width="100%" />
         ) : photo ? (
-          <div className="bg-[#FFFDF8] p-[calc(1.4*var(--p))] pb-[calc(4.6*var(--p))] shadow-[0_calc(1*var(--p))_calc(2.2*var(--p))_rgba(20,10,15,.45)]">
+          <div className={`bg-[#FFFDF8] p-[calc(1.4*var(--p))] ${caption ? "pb-0" : "pb-[calc(4.6*var(--p))]"} shadow-[0_calc(1*var(--p))_calc(2.2*var(--p))_rgba(20,10,15,.45)]`}>
             <div className="aspect-square overflow-hidden bg-[#1A1716]">
               <img src={photo.url} alt="" draggable={false} className="h-full w-full object-cover" />
             </div>
+            {/* The caption, in pen on the lip: never smaller than a phone can show, and as many lines as it takes. */}
+            {caption ? (
+              <p data-caption="" className="px-[calc(.4*var(--p))] pt-[calc(1.1*var(--p))] pb-[calc(1.5*var(--p))] text-center leading-[1.2] text-balance text-[#2A2622] [overflow-wrap:anywhere]" style={{ fontFamily: "var(--gift-font-hand)", fontSize: `max(10px, calc(${penSize(caption)}*var(--p)))` }}>
+                {caption}
+              </p>
+            ) : null}
           </div>
         ) : null}
         {drop.kind === "meme" && drop.label ? (
@@ -197,6 +212,63 @@ function Slapped({ item, index, photos, still, jiggle }: { item: Placed; index: 
           </span>
         ) : null}
       </motion.div>
+    </Spot>
+  );
+}
+
+/** How far inside the page a captioned polaroid is kept, in `--p`: room for the turn it lands with. */
+const SIDE = 4;
+const FOOT = 2.5;
+/** How far every sticker rocks to either side once the page is full (`sb-jiggle` in art.tsx), in degrees. */
+const ROCK = 2.2;
+/**
+ * How much of the foot of the page the counter takes ("11 to go" and the link under it, then the
+ * button that opens the card): it lies on top of the stickers. This is the bar as it is laid out in
+ * the template above: how far off the bottom it stands, the pill (a line of 3 and 1.7 round it),
+ * the gap of 1.2 and the link (a line of 2.6 and 4px round it), lines being half as tall again as
+ * their letters. tests/e2e/photo-captions.spec.ts holds the two to each other.
+ */
+const COUNTER = "max(2.4cqh, env(safe-area-inset-bottom)) + 13 * var(--k) + 8px";
+
+/**
+ * Where a sticker stands on the page. Every sticker stands with its middle under the finger and may
+ * hang over the edge of the page or lie under the counter, as it always has. A polaroid with a
+ * caption is taller, and what is written on it must be in sight when it lands. Its picture stands
+ * where it would stand without the caption (`lead` is the top of that plain polaroid: 3.2 is its
+ * lip and its border) and the lip grows down from there. Near the foot of the page the spacer over
+ * it gives way, so the whole polaroid moves up and stops over the counter; near either side it
+ * stays half its width in, and as much further as its turn swings its ends out (`inward`, below).
+ * A sticker slapped later can still land on it: that is the gift.
+ */
+function Spot({ item, index, width, turn, captioned, children }: { item: Placed; index: number; width: number; turn: number; captioned: boolean; children: ReactNode }) {
+  if (!captioned) {
+    return (
+      <div className="pointer-events-none absolute" data-slapped={index} style={{ left: `${item.x}%`, top: `${item.y}%`, zIndex: 6 + index, translate: "-50% -50%" }}>
+        {children}
+      </div>
+    );
+  }
+  const reach = Math.round((width / 2 + SIDE) * 100) / 100;
+  const lead = `calc(${item.y}cqh - ${Math.round((width + 3.2) * 50) / 100} * var(--p))`;
+  // A turn swings the ends of a polaroid out to the side by half its height times the sine of the turn
+  // (its own, and the rock every sticker has once the page is full), and a long caption makes a tall
+  // polaroid: one of 140 Chinese characters reaches well past its own width. SIDE holds the first of
+  // the swing. What is over it (`over`: `sway` is a share of the polaroid's own height, which only the
+  // browser knows) moves the polaroid in from a side it stands that close to (`room` is what lies
+  // between its hold and that side). CSS moves a box sideways by a share of its width, never of its
+  // height, so the move is made lying down: a quarter turn, a move along the height, a quarter turn
+  // back. The three come to a plain move sideways, and to none at all anywhere but at the sides of
+  // the page.
+  const sway = Math.round(Math.sin(((Math.abs(turn) + ROCK) * Math.PI) / 180) * 5000) / 100;
+  const over = `${sway}% - ${SIDE} * var(--p)`;
+  const room = (x: number) => `max(0px, ${Math.round(x * 100) / 100}cqw - ${reach} * var(--p))`;
+  const inward = `rotate(-90deg) translateY(calc(max(0px, ${over} - ${room(item.x)}) - max(0px, ${over} - ${room(100 - item.x)}))) rotate(90deg)`;
+  return (
+    <div className="pointer-events-none absolute inset-y-0 flex flex-col" style={{ left: `clamp(calc(${reach} * var(--p)), ${item.x}%, calc(100% - ${reach} * var(--p)))`, paddingBottom: `calc(${COUNTER} + ${FOOT} * var(--p))`, zIndex: 6 + index, translate: "-50% 0" }}>
+      <span aria-hidden="true" className="min-h-0 shrink" style={{ flexBasis: `max(0px, ${lead})` }} />
+      <div className="relative flex-none" data-slapped={index} style={{ marginTop: `min(0px, ${lead})`, transform: inward }}>
+        {children}
+      </div>
     </div>
   );
 }

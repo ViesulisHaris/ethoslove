@@ -4,6 +4,65 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-17
+
+The Thursday check: Google's mobile top 30 for 429 phrases (233 US, 23 UK for the product phrases with UK
+searches in KEYWORDS.md, 173 Spain), built as before plus every post since 14 Dec. $2.60. Matched on the
+breadcrumb (tryethos.io) or a title ending "- Ethos"; the results page still hides addresses, so each page below
+is read from its title. Six phrases came back with no organic results ("digital gift statistics" and five Spanish
+ones, among them "ideas para san valentín para mi novia"). Past about tenth place the mobile results now fill
+with pages that only share a word (ocean research for "deep questions", Lego Ideas for "proposal ideas"), so a
+place below 10, or "out of the top 30", is a rough reading this time.
+
+**Top 10: 10 of 423. Top 30: 16 of 423** (14 Dec: 7 and 14 of 431).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| virtual flowers for girlfriend | US | 2 | /templates/bouquet (title "Bouquet - Ethos") | 30 |
+| carta de navidad para mi mamá | Spain | 3 | /es/blog/christmas-letter-to-mom | 10 |
+| mensaje de perdón para mi novia | Spain | 3 | /es/blog/sorry-message-for-girlfriend | 10 |
+| notas de amor para mi novio | Spain | 4 | /es/blog/love-notes-for-him | 40 |
+| carta de navidad para mi novio | Spain | 5 | /es/blog/christmas-letter-to-boyfriend | 10 |
+| mensajes de pienso en ti para él | Spain | 5 | /es/blog/thinking-of-you-messages-for-him | – |
+| ideas para tarjetas de cumpleaños | Spain | 8 | /es/blog/birthday-card-ideas | 140 |
+| scratch card ideas | US | 8 | /blog/scratch-card-ideas | 90 |
+| yourlovepage alternatives | US | 9 | /blog/yourlovepage-alternatives | – |
+| textos para mi novio | Spain | 10 | /es/blog/paragraphs-for-him | 110 |
+| digital wedding gift | US | 13 | /occasions/wedding | 20 |
+| carta de san valentín para mi novia | Spain | 14 | /es/blog/valentines-letter-to-girlfriend | 30 |
+| feliz cumpleaños hasta el cielo | Spain | 17 | /es/blog/happy-heavenly-birthday | 260 |
+| tiempo de calidad en pareja | Spain | 19 | /es/blog/quality-time-love-language | 70 |
+| mejores páginas para hacer regalos digitales | Spain | 24 | /es/blog/digital-gift-websites-compared | – |
+| mensajes de san valentín para mi novia | Spain | 24 | /es/blog/valentines-day-messages-for-her | 70 |
+
+**What moved since 14 Dec:** new on page one: "virtual flowers for girlfriend" at 2 in the US (the bouquet
+template; the UK reading at 10 dropped out), "carta de navidad para mi mamá" at 3 (12 on 10 Dec, out on 14 Dec),
+"mensaje de perdón para mi novia" at 3 (21 on 10 Dec), "carta de navidad para mi novio" and "mensajes de pienso
+en ti para él" at 5, "ideas para tarjetas de cumpleaños" at 8 (12), "textos para mi novio" at 10 (110 a month).
+"scratch card ideas" US 8 (10), "notas de amor para mi novio" 4 (5), "yourlovepage alternatives" 9 (7). New in
+the top 30: "digital wedding gift" 13, "tiempo de calidad en pareja" 19, "mejores páginas para hacer regalos
+digitales" 24. Down five or more: "mensajes de san valentín para mi novia" 24 (5). Out of the top 30: "cómo
+sorprender a tu novia" (9), "scratch card ideas" UK (10), "happy birthday niece" (11; page one today is
+Pinterest, image and wish sites), "ideas para celebrar 6 meses de novios" (16), "valentines day proposal ideas"
+(16), "mensajes de buenas noches para mi novia" (21). "deep questions to ask your boyfriend" (19 on 16 Dec) is
+out too. Search Console's averages below are the steadier measure for these three.
+
+`ranked_keywords` (US) sees 131 keywords, the same top-30 set as on 14 Dec: "examples of words of affirmation"
+(6,600) at 22, "happy monthiversary" (590) at 20, "quality time love language examples" (390) at 22, "virtual
+fortune cookie" and "fortune cookie virtual" (320 each) at 14 for /templates/fortune-cookie (now in the check's
+list, but not in the mobile top 30 today), "happy birthday paragraphs for girlfriend" (320) at 29, "happy
+birthday letter to your best friend" (260) at 30, /dates/dallas 23 and /dates/melbourne 29.
+
+**Search Console (28 days to 15 Dec, brand left out)**: 29,793 impressions, 339 clicks (23,336 and 285 to 12
+Dec). Blog pages: /es/blog/gifft-me-alternatives 7,924 at 4.0 (77 clicks); /blog/monthiversary-ideas 1,614 at
+10.5 (2 clicks; "monthiversary" 704 at 9.0); /blog/deep-questions-to-ask-your-boyfriend 700 at 23.3 (3; its
+keyword 312 at 12.5); /es/blog/graduation-message-for-daughter 545 at 9.8 (2); /es/blog/christmas-letter-to-mom
+514 at 7.7 (4); /blog/birthday-letter-to-best-friend 463 at 15.3, no clicks; /es/blog/fortune-cookie-messages 460
+at 7.5 (14); /blog/the-5-love-languages 382 at 70.5; /es/blog/happy-birthday-sister 317 at 13.5, no clicks
+("feliz cumpleaños hermana" 98 at 8.2); /blog/quality-time-love-language 273 at 45.6. Site pages: /es/gifts 1,155
+(84), /templates/scratch-card 1,121 at 23.9 (3), /es/templates/bouquet 485 at 18.0 (29), /dates/dublin 358 at 13.5
+("date ideas dublin" 113 at 10.2), /digital-cards 350 at 44.1, /templates/snow-globe 221 at 8.2.
+
 ## 2026-12-14
 
 The Monday check: Google's mobile top 30 for 431 phrases (224 US, 43 UK for the product phrases, 164

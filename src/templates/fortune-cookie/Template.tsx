@@ -180,6 +180,9 @@ export function Template({
   };
 
   const isReal = active === total - 1;
+  // The snapshot that goes with this fortune, and what the sender wrote under it (blank is nothing).
+  const snapshot = active !== null && !isReal && active < data.photos.length ? data.photos[active] : null;
+  const caption = snapshot?.caption?.trim();
 
   return (
     <div
@@ -300,12 +303,14 @@ export function Template({
         </div>
       </div>
 
-      {/* Slip */}
+      {/* Slip. A caption makes it a line or more taller: on a short screen (a phone held sideways) a slip
+          with one scrolls, top first, so the caption never puts the ends of the slip out of reach. A slip
+          without a caption is laid out as it always was. */}
       <AnimatePresence>
         {active !== null ? (
           <motion.div
             key={`slip-${active}`}
-            className="absolute inset-0 z-30 flex items-center justify-center bg-black/35 px-6"
+            className={`absolute inset-0 z-30 flex ${caption ? "scrollbar-none overflow-x-hidden overflow-y-auto overscroll-contain py-4" : "items-center"} justify-center bg-black/35 px-6`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -319,7 +324,11 @@ export function Template({
               animate={{ y: 0, scaleX: 1, opacity: 1, rotate: -1 }}
               exit={{ y: -30, opacity: 0, transition: { duration: 0.25 } }}
               transition={{ type: "spring", stiffness: 160, damping: 16, delay: 0.25 }}
-              className="relative w-[min(88cqw,420px)] bg-[#fbf6e9] px-6 py-5 text-center text-[#2a2420] shadow-[0_30px_60px_-20px_rgba(0,0,0,0.6)]"
+              className={
+                caption
+                  ? "relative my-auto w-[min(88cqw,420px)] bg-[#fbf6e9] px-6 py-5 text-center text-[#2a2420] shadow-[0_30px_60px_-20px_rgba(0,0,0,0.6)]"
+                  : "relative w-[min(88cqw,420px)] bg-[#fbf6e9] px-6 py-5 text-center text-[#2a2420] shadow-[0_30px_60px_-20px_rgba(0,0,0,0.6)]"
+              }
               style={{
                 backgroundImage:
                   "repeating-linear-gradient(90deg, transparent 0 22px, rgba(200,116,58,0.12) 22px 23px)",
@@ -335,12 +344,22 @@ export function Template({
               >
                 {isReal ? "♥" : `№ ${active + 1}`}
               </p>
-              {!isReal && active < data.photos.length ? (
+              {snapshot ? (
                 <img
-                  src={data.photos[active].url}
-                  alt={data.photos[active].alt ?? ""}
+                  src={snapshot.url}
+                  alt={snapshot.alt ?? ""}
                   className="mx-auto mt-3 h-24 w-24 rotate-2 rounded-sm object-cover shadow-md"
                 />
+              ) : null}
+              {/* Printed under the snapshot like the rest of the slip, small and in italics, and never cut: all 140 letters of the longest come to four lines. */}
+              {caption ? (
+                <p
+                  data-caption=""
+                  className="mx-auto mt-2.5 max-w-[92%] px-1 text-[clamp(0.8rem,3.6cqw,0.95rem)] leading-snug text-balance italic opacity-70 [overflow-wrap:anywhere]"
+                  style={{ fontFamily: "var(--gift-font-display)" }}
+                >
+                  {caption}
+                </p>
               ) : null}
               <p
                 className="mt-3 text-[clamp(1.05rem,4.8cqw,1.3rem)] leading-snug"

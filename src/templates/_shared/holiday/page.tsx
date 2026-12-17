@@ -13,7 +13,7 @@ import { Countdown } from "../Countdown";
 import { SurpriseReveal } from "../SurpriseReveal";
 import { EndScreen } from "../EndScreen";
 import { Lightbox, useReadProgress } from "../collage/kit";
-import { PAPER_GRAIN, SCRIPT_FONT } from "../cover-kit";
+import { PAPER_GRAIN } from "../cover-kit";
 import { SoftTable } from "./stage";
 
 /**
@@ -237,14 +237,27 @@ function Label({ color, children }: { color: string; children: ReactNode }) {
  * A photo as a print: thick white paper, the picture a little sunk into it, a glaze of light
  * across it, and its caption in handwriting underneath. `holder` is what keeps it there (a clip,
  * a strip of tape), laid over its top edge.
+ *
+ * The caption is never cut. The lip under the picture is a bare print's (24% of its width), the words
+ * standing on its foot as they always have: two lines fit in it, and it grows when they run to more.
+ * It was held to two lines and an ellipsis, the top of the third showing under them (16 Dec 2026).
+ *
+ * It is written in the gift's own handwriting, as the polaroids of the other gifts are. It was in the
+ * looped script the covers sign with, which at this size was hard to read, and all the harder the
+ * longer the caption ran (the owner, 17 Dec 2026).
  */
 export function Print({ slot, rot, holder, ink = "#3a2410" }: { slot: PhotoSlot; rot: number; holder?: ReactNode; ink?: string }) {
   const { photo, open } = slot;
+  // Blank is none: the print then keeps its bare lip.
+  const caption = photo.caption?.trim();
+  // Two lines fit in the bare lip, close under the picture. Past about fifty letters a caption runs to
+  // three or more, the lip grows with it, and it starts a little further down from the picture.
+  const roomy = (caption?.length ?? 0) > 52;
   return (
     <figure className="relative m-0" style={{ rotate: `${rot}deg` }}>
       <button type="button" onClick={open} aria-label={photo.alt || photo.caption || "photo"} className="relative block w-full cursor-pointer text-left outline-none focus-visible:ring-4 focus-visible:ring-white/60">
         <div
-          className="relative px-[5.5%] pt-[5.5%] pb-[24%]"
+          className={`relative px-[5.5%] pt-[5.5%] ${caption ? "pb-[3.555%]" : "pb-[24%]"}`}
           style={{
             background: "linear-gradient(135deg, #fffdf8 0%, #f8f2e6 100%)",
             backgroundImage: `${PAPER_GRAIN}, linear-gradient(135deg, #fffdf8 0%, #f6efe1 100%)`,
@@ -255,10 +268,14 @@ export function Print({ slot, rot, holder, ink = "#3a2410" }: { slot: PhotoSlot;
             <img src={photo.url} alt="" loading="lazy" draggable={false} className="block aspect-square w-full object-cover" />
             <span aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: "linear-gradient(118deg, rgba(255,255,255,.26) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 72%, rgba(255,255,255,.1) 100%)" }} />
           </div>
-          {photo.caption ? (
-            <figcaption className="absolute inset-x-[6%] bottom-[3%] line-clamp-2 text-center leading-[1.1]" style={{ fontFamily: SCRIPT_FONT, fontSize: "calc(2.9*var(--u))", color: ink }}>
-              {photo.caption}
-            </figcaption>
+          {caption ? (
+            // One cell holding two things: a strut as tall as the bare lip, and the caption on its foot. The taller of them sets the lip.
+            <div className="grid px-[0.562%]">
+              <span aria-hidden="true" className="col-start-1 row-start-1 pt-[23.233%]" />
+              <figcaption className={`col-start-1 row-start-1 self-end ${roomy ? "pt-[4%]" : "pt-[1.5%]"} text-center leading-[1.05] text-balance [overflow-wrap:anywhere]`} style={{ fontFamily: "var(--gift-font-hand)", fontSize: "calc(3.8*var(--u))", color: ink }}>
+                {caption}
+              </figcaption>
+            </div>
           ) : null}
         </div>
         {holder}

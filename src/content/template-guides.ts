@@ -1903,7 +1903,7 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
         },
         {
           q: "Which notes get a photo?",
-          a: "The first ones you wrote: photo one goes with reason one, photo two with reason two, up to 20 photos. The photo shows on its note without its caption.",
+          a: "The first ones you wrote: photo one goes with reason one, photo two with reason two, up to 20 photos. The photo shows on its note, with its caption written under it if you gave it one.",
         },
         {
           q: "Do they have to shake the phone?",
@@ -1958,7 +1958,7 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
         },
         {
           q: "¿Qué notas llevan foto?",
-          a: "Las primeras que escribiste: la foto uno va con la razón uno, la dos con la dos, hasta 20 fotos. La foto sale en su nota sin su pie.",
+          a: "Las primeras que escribiste: la foto uno va con la razón uno, la dos con la dos, hasta 20 fotos. La foto sale en su nota, con su pie escrito debajo si le pusiste uno.",
         },
         {
           q: "¿Hay que agitar el móvil?",
