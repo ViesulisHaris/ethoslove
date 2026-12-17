@@ -5555,3 +5555,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-17T16:42Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | seo: christmas letter to daughter (queue) |
 | 2026-12-17T16:43Z | serp/google/organic/live/advanced | 0.002 | seo: christmas letter to daughter (queue) |
 | 2026-12-17T16:43Z | serp/google/organic/live/advanced | 0.002 | seo: christmas letter to daughter (queue) |
+| 2026-12-17T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:20Z | serp/google/organic/live/advanced | 0.002 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |
+| 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |

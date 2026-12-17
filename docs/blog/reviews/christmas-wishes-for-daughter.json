@@ -1,0 +1,99 @@
+{
+  "slug": "christmas-wishes-for-daughter",
+  "keyword": "christmas wishes for daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the heading 'Christmas messages for your daughter from Mom or Dad' to say 'from her mother or father', per VOICE.md. Polish: a line for a daughter who is a mother herself; a blessing-style line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the UChicago sentence to say writers overestimated how awkward the recipients would feel (not 'they'd'), the same Mom-or-Dad heading fix, a gender-neutral 'ninguno de los dos' in the Spanish teen advice, and a verb in the Spanish letter line 'Yo sí, en voz baja, a todo el que conozco'. Polish on Spanish word order and a gender-neutral grown-daughter line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for an FAQ answering the last open People-also-ask question (short, inspirational Christmas messages) and a short block of faith-based lines, which Hallmark and the top lists cover, in both languages."
+        }
+      ],
+      "applied": [
+        "Heading changed to 'Christmas messages for your daughter from her mother or father'",
+        "UChicago sentence: 'overestimated how awkward the recipients would feel'",
+        "ES: 'sin que ninguno de los dos tenga que decirlo'; 'Yo sí, y se lo he contado bajito a todo el que conozco.'",
+        "Added two faith-based lines after the short-wishes list (EN and ES)",
+        "Added a sixth FAQ on short, inspirational Christmas messages for a daughter (EN and ES)",
+        "Polish taken: 'bedside table'; ES 'comprobar que te has fijado', 'Para febrero...', 'para la que le hizo falta valor', ES heading 'Mensajes de Navidad de una madre o un padre a su hija', gender-neutral Sam line, 'de menos de unos diez años'"
+      ],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: an extra line for a daughter who is a mother (the Sam line covers it)",
+        "Search: 'Merry Christmas' title, ES title on 'feliz navidad hija', a link to merry-christmas-wishes, a rhyming verse (outside the voice)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It hands a parent copy-ready lines for every age, sender and kind of year, with a full sample letter, a send-time tip and a time-zone check, which the generic one-list top results don't give."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, the scheduling code and the two saved sources, the round-one fixes are all in, and the Spanish reads as Spain's own, with specific lines no list on page one has."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives more than the 90-to-180-line lists that rank: lines by age and by sender, a complete letter, the hard-year and far-away cases, and every People-also-ask question answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Editor: letter range 100 to 250 words; ES 'A los que leían les importaba el cariño'; 'una broma que ella te deje pasar'; 'por encima del hombro'; brackets round the hard-year list",
+        "Search: 'Merry Christmas' title; ES title; merry-christmas-wishes link"
+      ]
+    }
+  ]
+}

@@ -166,7 +166,7 @@ export const post: BlogPost = {
         { type: "h2", text: "A letter she opens on her phone on Christmas morning" },
         {
           type: "p",
-          text: "Sent as a [digital gift](/gifts), the letter comes with your photos and her song, and opens on her phone. With a [premium](/pricing) template, \"Schedule the reveal\" keeps it locked until the hour you pick in her time zone, say 9:00 on the 25th, and until then she sees a countdown. In March, the same link still opens it. Other ideas for her are among the [digital gifts for your mother](/gifts/for-mom), and the season's are on the [Christmas](/occasions/christmas) page. Writing to your father as well? Our guide to a [letter to your dad](/blog/letter-to-dad-from-daughter) has a structure and samples for him.",
+          text: "Sent as a [digital gift](/gifts), the letter comes with your photos and her song, and opens on her phone. With a [premium](/pricing) template, \"Schedule the reveal\" keeps it locked until the hour you pick in her time zone, say 9:00 on the 25th, and until then she sees a countdown. In March, the same link still opens it. Other ideas for her are among the [digital gifts for your mother](/gifts/for-mom), and the season's are on the [Christmas](/occasions/christmas) page. Writing to your father as well? Our guide to a [letter to your dad](/blog/letter-to-dad-from-daughter) has a structure and samples for him. And if you're a mother writing to your own daughter, our [Christmas wishes for your daughter](/blog/christmas-wishes-for-daughter) go by her age.",
         },
         {
           type: "template",
@@ -370,7 +370,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Una carta que abre en su móvil la mañana de Navidad" },
         {
           type: "p",
-          text: "Como [regalo digital](/gifts), la carta llega con vuestras fotos y su canción, y se abre en su móvil. Con una plantilla [premium](/pricing), «Programar la apertura» la mantiene cerrada hasta la hora que elijas en su zona horaria, por ejemplo las 9:00 del día 25, y hasta entonces ve una cuenta atrás. En marzo, el mismo enlace la sigue abriendo. Hay más ideas para ella entre los [regalos digitales para tu madre](/gifts/for-mom), y las de la temporada, en la página de [Navidad](/occasions/christmas). ¿Le escribes también a tu padre? Nuestra guía para escribir una [carta a tu padre](/blog/letter-to-dad-from-daughter) tiene una estructura y ejemplos para él.",
+          text: "Como [regalo digital](/gifts), la carta llega con vuestras fotos y su canción, y se abre en su móvil. Con una plantilla [premium](/pricing), «Programar la apertura» la mantiene cerrada hasta la hora que elijas en su zona horaria, por ejemplo las 9:00 del día 25, y hasta entonces ve una cuenta atrás. En marzo, el mismo enlace la sigue abriendo. Hay más ideas para ella entre los [regalos digitales para tu madre](/gifts/for-mom), y las de la temporada, en la página de [Navidad](/occasions/christmas). ¿Le escribes también a tu padre? Nuestra guía para escribir una [carta a tu padre](/blog/letter-to-dad-from-daughter) tiene una estructura y ejemplos para él. Y si eres madre y le escribes a tu propia hija, nuestra [carta de Navidad para tu hija](/blog/christmas-wishes-for-daughter) va según su edad.",
         },
         {
           type: "template",

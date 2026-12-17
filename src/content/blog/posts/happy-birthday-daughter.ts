@@ -138,7 +138,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "To have yours land on the minute, our [midnight birthday surprise ideas](/blog/midnight-birthday-surprise-ideas) show how to time it, and if the day already slipped past, our [happy belated birthday](/blog/happy-belated-birthday) lines still land. Writing for her brother too? Our [happy birthday son](/blog/happy-birthday-son) wishes are the companion to this one.",
+          text: "To have yours land on the minute, our [midnight birthday surprise ideas](/blog/midnight-birthday-surprise-ideas) show how to time it, and if the day already slipped past, our [happy belated birthday](/blog/happy-belated-birthday) lines still land. Writing for her brother too? Our [happy birthday son](/blog/happy-birthday-son) wishes are the companion to this one, and for her card in December, our [Christmas wishes for your daughter](/blog/christmas-wishes-for-daughter) go by age in the same way.",
         },
         { type: "h2", text: "A short birthday letter to your daughter" },
         {
@@ -338,7 +338,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si quieres que el tuyo llegue en el minuto exacto, nuestras [ideas para una sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) explican cómo, y si el día ya se te pasó, nuestras frases de [feliz cumpleaños atrasado](/blog/happy-belated-birthday) siguen funcionando. ¿Escribes también a su hermano? Nuestras felicitaciones de [feliz cumpleaños, hijo](/blog/happy-birthday-son) van a juego con esta.",
+          text: "Si quieres que el tuyo llegue en el minuto exacto, nuestras [ideas para una sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) explican cómo, y si el día ya se te pasó, nuestras frases de [feliz cumpleaños atrasado](/blog/happy-belated-birthday) siguen funcionando. ¿Escribes también a su hermano? Nuestras felicitaciones de [feliz cumpleaños, hijo](/blog/happy-birthday-son) van a juego con esta, y para su tarjeta de diciembre, nuestra [carta de Navidad para tu hija](/blog/christmas-wishes-for-daughter) también va por edades.",
         },
         { type: "h2", text: "Una carta corta de cumpleaños para tu hija" },
         {
