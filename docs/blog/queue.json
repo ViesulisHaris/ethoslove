@@ -1,20 +1,5 @@
 [
  {
-  "slug": "qr-code-gift-ideas",
-  "keyword": "qr code gift",
-  "keyword_es": "regalo con código qr",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "vinyl",
-   "scratch-card"
-  ],
-  "angle": "QR code gift ideas that open something worth scanning (a letter, a song, a reveal), with where to hide the code and how to print it, showing what a printed Ethos QR code actually opens.",
-  "volume": 480,
-  "volume_es": 30,
-  "difficulty": 5
- },
- {
   "slug": "games-to-play-over-text",
   "keyword": "games to play over text",
   "keyword_es": "juegos para jugar por chat con tu pareja",

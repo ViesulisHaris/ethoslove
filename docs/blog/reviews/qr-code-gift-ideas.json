@@ -1,0 +1,140 @@
+{
+  "slug": "qr-code-gift-ideas",
+  "keyword": "qr code gift",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Ethos is named in more places in the prose than VOICE.md's two mentions allow; cut the product detail from the dark-on-light bullet (and consider the 46 mm and safety bullets). Polish: 'around' for 'round', name 'Fit to page'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Video clips don't come with Vinyl or Scratch Card (features.video false): say voice comes with any paid option and video on The Letter. The print card also prints their name, and only the two lines above the code are editable. Spanish: 'cinta grabada' for mixtape, 'De mi parte' for 'From me'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The one page for 'qr code gift' that says what to put behind the code, where to hide it, what to write beside it, how to print it so it scans and whether it's safe, with every People-also-ask question answered; the top results are generator vendors and shops."
+        }
+      ],
+      "applied": [
+        "Voice with any paid option, video on The Letter (EN and ES)",
+        "Print-card lines corrected (their name, your name and 'made you something.', two editable lines) and moved into the print step, so the 'what to write' section no longer names Ethos",
+        "Ethos removed from the dark-on-light, size and safety bullets in both languages, leaving the product to the scheduling tip, the how-to section, its template blocks and one FAQ answer",
+        "Spanish: 'cinta grabada', 'De mi parte', 'un amigo'",
+        "Polish taken: edit the friends' clips into one (an Ethos gift holds one video), cut a filler sentence before the table, 'around the house'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fixes made correctly, but the prose still named Ethos three times (tip, step 1, 'the Ethos mark' in step 3): make it 'a small mark' to get to two."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product claim and sourced fact checks out against the code and the extracted pages; the voice stays concrete with no filler, and the Spanish reads as the same post written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the vendor blogs on page one with nine specific ideas, a where-and-when hiding table, lines to write beside the code, a print checklist sourced to Denso Wave and an FBI-sourced safety answer."
+        }
+      ],
+      "applied": [
+        "'the Ethos mark' -> 'a small mark' (EN and ES)",
+        "Editor polish taken to match the cited pages exactly: first used on car production lines; a team of two developed it and Denso Wave released it in 1994; packages 'often' with no sender (body, FAQ, ES)",
+        "Editor polish: the size bullet no longer repeats the paragraph above it; Spanish 'van siempre en silencio' and a comma removed"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result for 'qr code gift' pairs concrete hiding places, a when-they-find-it table, lines to write beside the code, print-so-it-scans rules and an honest scam-safety section with a step-by-step you can finish tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product and source claim matches the code or the cited page, and the post gives the 1:1:3:1:1 finder ratio, the four-module quiet zone and the exact text on the printed card, which a generic list of ideas does not."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People-also-ask question and is the only page that goes from a gift idea to where to hide the code, the words beside it, print settings, scheduling and the safety rule, with none of the vendor-blog filler."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "'Actual size (not Fit to page)'",
+        "A6 '(about 4 by 6 inches)'",
+        "a line separating QR gift cards (vouchers) from personal gifts",
+        "ES: split the 'y… y…' sentence in the Denso Wave paragraph and use angle quotes",
+        "ES description slightly long"
+      ]
+    }
+  ]
+}

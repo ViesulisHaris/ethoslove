@@ -73,7 +73,7 @@ export const post: BlogPost = {
           items: [
             "**By text.** Paste the link into the chat you use every day, not a new one. On Ethos, the preview shows their name and \"someone made you something\", with \"Open it with your sound on\" under it. If you give the gift a title in the editor, the preview shows your title instead.",
             "**By email.** Use a subject line they'd only get from you: \"The thing I said I'd make you\" rather than \"Happy Valentine's Day\", which looks like every newsletter in their inbox that week.",
-            "**As a QR code in a paper card.** Download the QR card, print it, and put it in a real card or under their coffee cup. They scan it with the phone camera. This is the way to give a virtual valentine to someone who is in the room with you.",
+            "**As a QR code in a paper card.** Download the QR card, print it, and put it in a real card or under their coffee cup. They scan it with the phone camera. This is the way to give a virtual valentine to someone who is in the room with you. For where else to hide the code and how to print it so it scans, see our [QR code gift ideas](/blog/qr-code-gift-ideas).",
           ],
         },
         { type: "h2", text: "What to write in the text that carries the link" },
@@ -218,7 +218,7 @@ export const post: BlogPost = {
           items: [
             "**Por mensaje.** Pega el enlace en el chat que usáis a diario, no en uno nuevo. En Ethos, la vista previa muestra su nombre y «alguien te ha hecho algo» y, debajo, «Ábrelo con el sonido activado». Si le pones un título al regalo en el editor, la vista previa muestra tu título.",
             "**Por correo.** Usa un asunto que solo podría venir de ti: «Lo que te dije que te iba a hacer» en vez de «Feliz San Valentín», que parece cualquiera de los boletines que le llegan esa semana.",
-            "**Con un código QR en una tarjeta de papel.** Descarga la tarjeta QR, imprímela y métela en una tarjeta de verdad o debajo de su taza. Lo escanea con la cámara del móvil. Es la manera de dar una tarjeta virtual a alguien que está en la misma habitación que tú.",
+            "**Con un código QR en una tarjeta de papel.** Descarga la tarjeta QR, imprímela y métela en una tarjeta de verdad o debajo de su taza. Lo escanea con la cámara del móvil. Es la manera de dar una tarjeta virtual a alguien que está en la misma habitación que tú. Para más sitios donde esconder el código y cómo imprimirlo para que se escanee bien, mira nuestras [ideas de regalos con código QR](/blog/qr-code-gift-ideas).",
           ],
         },
         { type: "h2", text: "Qué escribir en el mensaje que lleva el enlace" },
