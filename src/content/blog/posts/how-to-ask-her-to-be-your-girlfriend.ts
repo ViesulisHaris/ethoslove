@@ -162,7 +162,7 @@ export const post: BlogPost = {
         { type: "h2", text: "After she says yes" },
         {
           type: "p",
-          text: "Enjoy it. Then sort the small practical things: delete the dating apps, agree on when you tell friends and whether it goes online, and plan your first date as a couple. Some couples keep the day they made it official as their anniversary, which is handy later: our [how long have we been together](/tools/how-long-have-we-been-together) counter works it out for you. When you're ready for the next big sentence, read [how to say I love you for the first time](/blog/how-to-say-i-love-you-for-the-first-time), and for small surprises after that, see our [gifts for your girlfriend](/gifts/for-girlfriend).",
+          text: "Enjoy it. Then sort the small practical things: delete the dating apps, agree on when you tell friends and whether it goes online, and plan your first date as a couple. Some couples keep the day they made it official as their anniversary, which is handy later: our [how long have we been together](/tools/how-long-have-we-been-together) counter works it out for you. When you're ready for the next big sentence, read [how to say I love you for the first time](/blog/how-to-say-i-love-you-for-the-first-time), and for small surprises after that, see our [gifts for your girlfriend](/gifts/for-girlfriend). And if it's a guy you want to ask, our twin guide covers [how to ask a guy to be your boyfriend](/blog/how-to-ask-a-guy-to-be-your-boyfriend).",
         },
       ],
       faq: [
@@ -344,7 +344,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cuando te diga que sí" },
         {
           type: "p",
-          text: "Disfrútalo. Luego, lo práctico: borrad las apps de citas, decidid cuándo se lo contáis a los amigos y si lo subís a redes, y planead vuestra primera cita como pareja. Hay parejas que cuentan su aniversario desde el día en que lo hicieron oficial, y eso viene bien más adelante: nuestra calculadora de [cuánto tiempo llevamos juntos](/tools/how-long-have-we-been-together) lo hace por ti. Cuando llegue la siguiente gran frase, lee [cómo decir te quiero por primera vez](/blog/how-to-say-i-love-you-for-the-first-time), y para las sorpresas pequeñas que vengan después, mira nuestros [regalos para tu novia](/gifts/for-girlfriend).",
+          text: "Disfrútalo. Luego, lo práctico: borrad las apps de citas, decidid cuándo se lo contáis a los amigos y si lo subís a redes, y planead vuestra primera cita como pareja. Hay parejas que cuentan su aniversario desde el día en que lo hicieron oficial, y eso viene bien más adelante: nuestra calculadora de [cuánto tiempo llevamos juntos](/tools/how-long-have-we-been-together) lo hace por ti. Cuando llegue la siguiente gran frase, lee [cómo decir te quiero por primera vez](/blog/how-to-say-i-love-you-for-the-first-time), y para las sorpresas pequeñas que vengan después, mira nuestros [regalos para tu novia](/gifts/for-girlfriend). Y si a quien quieres pedírselo es a un chico, nuestra guía gemela explica [cómo pedirle a un chico que sea tu novio](/blog/how-to-ask-a-guy-to-be-your-boyfriend).",
         },
       ],
       faq: [

@@ -37,7 +37,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If it turns into something, the questions change: our lists of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) and [questions to ask your girlfriend](/blog/questions-to-ask-your-girlfriend) pick up where this one stops, with 160 each for the months after.",
+          text: "If it turns into something, the questions change: our lists of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) and [questions to ask your girlfriend](/blog/questions-to-ask-your-girlfriend) pick up where this one stops, with 160 each for the months after. And when you're ready to ask the bigger question, here's [how to ask a guy to be your boyfriend](/blog/how-to-ask-a-guy-to-be-your-boyfriend) and [how to ask her to be your girlfriend](/blog/how-to-ask-her-to-be-your-girlfriend).",
         },
         { type: "h2", text: "How to ask without it feeling like an interview" },
         {
@@ -339,7 +339,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si acaba saliendo bien, las preguntas cambian: nuestras listas de [preguntas para tu novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para tu novia](/blog/questions-to-ask-your-girlfriend) siguen donde acaba esta, con 160 cada una para los meses de después.",
+          text: "Si acaba saliendo bien, las preguntas cambian: nuestras listas de [preguntas para tu novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para tu novia](/blog/questions-to-ask-your-girlfriend) siguen donde acaba esta, con 160 cada una para los meses de después. Y cuando estés listo para la pregunta grande, aquí tienes [cómo pedirle a un chico que sea tu novio](/blog/how-to-ask-a-guy-to-be-your-boyfriend) y [cómo pedirle a una chica que sea tu novia](/blog/how-to-ask-her-to-be-your-girlfriend).",
         },
         { type: "h2", text: "Cómo preguntar sin que parezca una entrevista" },
         {

@@ -1,0 +1,183 @@
+{
+  "slug": "how-to-ask-a-guy-to-be-your-boyfriend",
+  "keyword": "how to ask a guy to be your boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for wording that reads the same in the US and UK (college, tick, wardrobe, trousers, colours, favourite) and for the premium line on the text-thread card to use the {price:single} token rather than a typed tier."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All claims verified against the code and the two sources. Three Spanish fixes: an ungrammatical 'Has estado cansada, llegado tarde', 'Que te lo pidan' addressed to the wrong person, and the calque 'si es para la que estás lista'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for FAQ answers to three People-also-ask questions: the 2-2-2 rule, how to ask in person, and how to tell if a guy is interested."
+        }
+      ],
+      "applied": [
+        "US/UK-neutral wording: 'survey of undergraduates', 'Pick one', 'bookcase', snack item cut, doodle-note card reworded without trousers/tick/colours, 'best moments'",
+        "Text-thread card: 'Each of these three is a one-time {price:single}' (ES likewise)",
+        "Spanish: the three editor fixes, plus polish 'buena noche', 'Te hiciste cuarenta minutos en coche', 'acaban de salir de una relación'",
+        "Lead says the word 'boyfriend' / «novio»; the 'five dates in three weeks' line reworded so it no longer repeats the girlfriend twin post",
+        "FAQ now: how long; in person; over text; how to tell if he wants to be your boyfriend; the 3-3-3, 3-6-9 and 2-2-2 rules in one answer"
+      ],
+      "rejected": [
+        "Search fix to add three separate FAQ items: the playbook caps the FAQ at five, so the 3-3-3 and 3-6-9 items were merged with 2-2-2 into one answer and the 'is it okay for a girl to ask' item was dropped (its fact stays in the body and takeaways)",
+        "Reader polish 'film' -> 'movie' and 'favourite': the blog's house spelling is British-leaning and 'film' reads fine in the US"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly. Better than the top results because it gives the exact words, a plan-ahead test for whether he's interested, a good/avoid moments table and scripts for 'let me think' and a clear no, where page one is Pinterest, Facebook and forum threads."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes verified and every claim checked again against the code and sources. One Spanish fix: 'Evita el público, las prisas y la mitad de una comida' reads as a calque."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every relevant People-also-ask question is now answered (how long, in person, how to tell if he's interested, the 3-3-3, 3-6-9 and 2-2-2 rules), and the post covers every point of the AI overview plus signs, a moments table, sample lines and after-yes advice that the forum and Pinterest results lack."
+        }
+      ],
+      "applied": [
+        "ES: 'Evita tener público, ir con prisas o pedírselo en mitad de una comida'",
+        "ES polish to head off a fix: 'Te hiciste cuarenta minutos de coche para traerme sopa cuando tenía gripe'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No fixes. Beats page one (Pinterest, Facebook, forum threads) with the exact question to ask, a plan-ahead test of his interest, an honest table of the viral rules and lines for 'let me think' and a clear no."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fix verified. One Spanish fix: 'A casi todos les halaga' overstates the English 'usually flattering' and, next to the survey figure, reads like a survey result."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No fixes. Every on-intent People-also-ask question and every AI-overview point is covered, plus a moments table, sample lines with a real detail and a sourced survey figure the top results lack."
+        }
+      ],
+      "applied": [
+        "ES: 'Que se lo pidan suele halagarles; no les parece raro.'",
+        "Polish raised in two rounds, taken to head off a fix: ES 'Vuelve con él al sitio de vuestra primera cita' (no vosotros/tú switch); doodle-note card says he turns the note over after ticking (EN and ES), matching Template.tsx"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No fixes. Lines you can send as written, a plan-ahead test of his interest and a 'needs time' script, where page one offers Pinterest boards and forum threads."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix and polish verified. Every claim checks out against the templates' code, the pricing token and the two sources, and the Spanish reads as Spanish from Spain, section for section with the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No fixes. Complete People-also-ask and AI-overview coverage plus a cited survey figure, a moments table and sample lines that none of the ranking pages have."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Lead: cut the roadmap sentence (search)",
+        "An optional line for a guy asking a guy (search)",
+        "'Nobody introduces' -> 'Few people introduce'; film -> movie (reader)",
+        "ES takeaway: name what the survey asked instead of 'lo ven bien' (editor)"
+      ]
+    }
+  ]
+}
