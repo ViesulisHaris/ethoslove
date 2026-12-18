@@ -1,20 +1,5 @@
 [
  {
-  "slug": "happy-birthday-grandpa",
-  "keyword": "happy birthday grandpa",
-  "keyword_es": "feliz cumpleaños abuelo",
-  "occasion": "birthday",
-  "templates": [
-   "front-page",
-   "the-letter",
-   "popup-card"
-  ],
-  "angle": "Birthday wishes for a grandfather built on his stories and his sayings, with how to get a message to a grandparent who doesn't text. Picked for the Spanish search ('feliz cumpleaños abuelo' 1,000, KD 0).",
-  "volume": 1900,
-  "volume_es": 1000,
-  "difficulty": 0
- },
- {
   "slug": "birthday-wishes-for-wife",
   "keyword": "birthday wishes for wife",
   "keyword_es": "felicitaciones de cumpleaños para mi esposa",

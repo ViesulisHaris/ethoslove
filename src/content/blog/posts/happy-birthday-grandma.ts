@@ -140,7 +140,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Happy 80th, Nana. You taught me to swim at the lake, you came to every school play even the one where I was a tree, and you still send me newspaper clippings in the post. I keep them all. This year I want the recipe for your plum jam, written in your hand. Love you, Sam." },
         {
           type: "p",
-          text: "If your mother's or your aunt's birthday is next, there are more lines in our [happy birthday mom](/blog/happy-birthday-mom) wishes and our [happy birthday aunt](/blog/happy-birthday-aunt) post.",
+          text: "If your mother's or your aunt's birthday is next, there are more lines in our [happy birthday mom](/blog/happy-birthday-mom) wishes and our [happy birthday aunt](/blog/happy-birthday-aunt) post. For your grandfather, our [happy birthday grandpa](/blog/happy-birthday-grandpa) wishes start from his sayings instead.",
         },
         { type: "h2", text: "How to make your grandma feel special on her birthday" },
         {
@@ -334,7 +334,7 @@ export const post: BlogPost = {
         { type: "quote", text: "Felices 80, yaya. Me enseñaste a nadar en el río, viniste a todas las funciones del colegio, hasta a la que hice de árbol, y todavía me mandas recortes del periódico por correo. Los guardo todos. Este año quiero la receta de tu mermelada de ciruela, escrita con tu letra. Te quiero, Álex." },
         {
           type: "p",
-          text: "Si el próximo cumpleaños es el de tu madre o el de tu tía, hay más frases en nuestro [feliz cumpleaños, mamá](/blog/happy-birthday-mom) y en [feliz cumpleaños, tía](/blog/happy-birthday-aunt).",
+          text: "Si el próximo cumpleaños es el de tu madre o el de tu tía, hay más frases en nuestro [feliz cumpleaños, mamá](/blog/happy-birthday-mom) y en [feliz cumpleaños, tía](/blog/happy-birthday-aunt). Para tu abuelo, nuestras frases de [feliz cumpleaños, abuelo](/blog/happy-birthday-grandpa) parten de sus dichos.",
         },
         { type: "h2", text: "Cómo hacer que tu abuela se sienta especial en su cumpleaños" },
         {

@@ -1,0 +1,99 @@
+{
+  "slug": "happy-birthday-grandpa",
+  "keyword": "happy birthday grandpa",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results by giving lines he'd actually keep: wishes built from his own sayings and a story to ask for, a sourced guide for a grandpa who can't hear the phone, a milestone table and a three-part card to copy, where the top results are lists of generic greetings. Polish: hand-deliver a late card; 'the ground' is UK-only."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to keep NIDCD's 'about' in the Spanish figure, match the Spanish lead to 'doesn't text' (no usa WhatsApp), and replace the UK-only 'the ground' with 'the stadium'. Polish on Spanish phrasing: 'Devuélvele sus frases', 'lo guapo lo he sacado de ti', 'el experto sea él', the short-messages heading."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for the People also ask questions still missing from the FAQ: what to say to grandpa on his birthday (spoken), heart-touching quotes about grandfathers, and the 'grandfather' / 'grandad' card wording."
+        }
+      ],
+      "applied": [
+        "All three editor fixes",
+        "Search: FAQ now answers the spoken 'what should I say' question inside 'How do you say happy birthday to your grandpa?', adds 'What are some heart-touching quotes about grandfathers?', and the card question now reads 'grandpa or grandad', in both languages",
+        "Polish taken: the four Spanish phrasing notes from the editor; 'or drop it off yourself if the day is close' for a late card (reader)"
+      ],
+      "rejected": [
+        "Search: three separate new FAQ entries (would make eight; the blog test allows at most six), so the spoken question and the grandfather/grandad wording were folded into existing entries instead"
+      ],
+      "polish": [
+        "Description mentioning 'grandfather' (not taken: the description is already 158 of 160 characters)",
+        "Cut the Merriam-Webster 1785 clause (not taken: it is one of the post's two required outside sources)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every wish is built from the grandfather's own sayings, skills and stories, so it can't be a generic list, and it also covers the hard-of-hearing grandpa and the 90th or 100th birthday with real, sendable lines. Round-one polish confirmed in place."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes and the FAQ changes verified in both languages; every product claim checked against the manifests, schemas, extras.tsx and scheduled-screen.tsx, and the NIDCD and Merriam-Webster facts stated faithfully."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the lists of 60 to 120 generic wishes that rank now with a three-part method, a sourced hard-of-hearing section none of them has, a milestone table with starting lines, and an answer to every People also ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: mention a hand-delivered late card in the missed-the-day paragraph",
+        "Editor: 'mejor de lo que las encontraste'; 'Send' instead of 'Mail'",
+        "Search: '70th birthday' labels in the table; a separate 'What should I say' entry if the FAQ cap is lifted"
+      ]
+    }
+  ]
+}

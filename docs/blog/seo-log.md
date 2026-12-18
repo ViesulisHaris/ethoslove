@@ -5567,3 +5567,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
 | 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
 | 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
+| 2026-12-18T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-grandpa |
+| 2026-12-18T06:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-birthday-grandpa |
