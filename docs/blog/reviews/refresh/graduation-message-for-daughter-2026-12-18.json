@@ -1,0 +1,142 @@
+{
+  "slug": "graduation-message-for-daughter",
+  "keyword": "graduation message for daughter",
+  "sources": [
+    {
+      "url": "https://www.pewresearch.org/social-trends/2024/01/25/parents-relationship-with-their-young-adult-children/",
+      "checked": "2026-12-18"
+    },
+    {
+      "url": "https://www.nationalgeographic.com/history/article/why-graduates-wear-strange-square-hats",
+      "checked": "2026-12-18"
+    }
+  ],
+  "sources_note": "Read on 18 Dec 2026 through DataForSEO's page reader (on_page/content_parsing), since the cloud can't fetch these hosts directly. Added under the backlog item \"Posts with no outside source\".",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Split the 70-word Pew sentence in the degree section (VOICE.md: short sentences). Polish: one fewer colon in the cap-toss line; asked the editor to confirm the 73% figure."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Pew line backed 'heard' with a texting figure: lead with the 54% phone or video figure from the same line, say it is a survey of US parents, and split the sentence (both languages); in Spanish a midshipman is 'guardiamarina', not 'cadete'. Verified the 73% and 54% figures, the 1912 Naval Academy origin, every template note and every link."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The Spanish page has 546 impressions at 9.7 and 2 clicks for 'palabras para mi hija graduada', 'palabras de graduación para mi hija' and 'dedicatoria para mi hija en su graduación', and Mexico's top 10 leads with 'Palabras para tu hija': put 'palabras' in the Spanish title and description and 'dedicatoria' in the description and the first h2."
+        }
+      ],
+      "applied": [
+        "Degree section (both languages): two sentences; Pew survey of US parents with children 18 to 34, published 2024: 54% talk by phone or video, 73% text, at least a few times a week",
+        "Spanish 'gorras de guardiamarina'",
+        "Spanish title 'Palabras y mensajes de graduación para tu hija' (the reviewer's longer title is over the test's 60 characters), description with 'Palabras' and 'dedicatorias' (the reviewer's 183-character one shortened to 153), first h2 'Qué escribir en la tarjeta o dedicatoria de graduación de tu hija'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Pew split was only half done: the opener is still one 50-word sentence with a colon, a link and two clauses; split it into short sentences in both languages. Checked the figures against the source."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Same: split the 54-word Pew sentence, put the year first, 'their child' for 'that child'; in Spanish 'dijo que hablaba' rather than the translated-sounding infinitives. Verified 54% and 73%, US parents, 2024, the 1912 cap toss and 'guardiamarina'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Title, description and first h2 now carry 'palabras' and 'dedicatoria'; 'palabras' still in no other heading while the top query is 'palabras para mi hija graduada de bachiller': retitle the Spanish short-messages and bachillerato h2s 'Palabras y frases cortas…' and 'Palabras para tu hija cuando termina el bachillerato'."
+        }
+      ],
+      "applied": [
+        "Pew line split into three short sentences in each language, year first, 'their child'; Spanish 'dijo que hablaba' / 'dijo que se escribía mensajes'",
+        "Spanish h2s 'Palabras y frases cortas de graduación para tu hija' and 'Palabras para tu hija cuando termina el bachillerato'",
+        "Polish taken: 'palabras y frases' in the Spanish lead"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines sorted by tone, stage and parent, a card formula with a worked example, two full letters and when to give it, where the top results are 600-line lists; the split Pew line now leads straight into the phone-call samples."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 2 fixes made; both facts match the pages read today (Pew 54% and 73%, US parents, 2024; the Naval Academy's 1912 cap toss). Polish only: 'published in 2024', and 'se escribía con él' in Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the 600-message listicles with lines by tone, stage and parent, two complete letters, captions and timing, and the Spanish now says 'palabras' and 'dedicatoria' as people type them. Polish: 'universidad' in the degree h2, 'dedicatorias' in the lead, a primaria line."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

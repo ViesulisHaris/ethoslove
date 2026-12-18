@@ -3,6 +3,49 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-18 (second run): outside sources for graduation-message-for-daughter and christmas-letter-to-mom
+- **Page:** /blog/graduation-message-for-daughter and /blog/christmas-letter-to-mom (and /es)
+- **Why:** Second run of a Friday (no weekly jobs; ranks checked 17 Dec). No comparison post is 60 days old. The
+  Valentine item waits (virtual-flowers-for-girlfriend 19 Dec, love-letter-for-girlfriend 21 Dec), as does "push the
+  pages that sit just off page one" (21 Dec). The next open item is "Posts with no outside source", which may take
+  every second run, and this morning's run was data-led. The two most-seen posts with no outside link and no change in
+  14 days, Search Console 28 days to 16 Dec, brand left out: /es/blog/christmas-letter-to-mom 625 impressions at 7.5
+  (4 clicks) and /es/blog/graduation-message-for-daughter 546 at 9.7 (2 clicks; "palabras para mi hija graduada de
+  bachiller" 38 at 9.8, "palabras de graduación para mi hija" 34 at 7.6, "dedicatoria para mi hija en su graduación"
+  21 at 10.0, mostly Chile, Bolivia, Mexico and Panama). Measured today: "graduation message for daughter" 590 a month
+  (US, KD 1), "mensaje de graduación para mi hija" 210 (Mexico, KD 0); "christmas letter to mom" 140 (KD 0), "carta de
+  navidad para mi mamá" 90 (Mexico). Mexico's page one for the graduation phrase leads with "Palabras para tu hija".
+- **What changed:** Two sources a post, in both languages, read today through DataForSEO's page reader (the cloud
+  can't fetch these hosts). Graduation: Pew Research Center (2024: of US parents with children 18 to 34, 54% talk by
+  phone or video and 73% text at least a few times a week) in the degree section, and National Geographic (the cap
+  toss began with the US Naval Academy's class of 1912) in the captions. At the search reviewer's request the Spanish
+  title is now "Palabras y mensajes de graduación para tu hija", with "palabras" and "dedicatorias" in the description
+  and "palabras" or "dedicatoria" in three h2s. Christmas letter: University of Chicago research (letter writers
+  underestimate how surprised and happy the people they thank feel) in its own paragraph after the four specifics,
+  and the V&A on Henry Cole's first Christmas card (1843) in the card section. `updated` left as it was in both: not
+  every h2 has its 40 to 60 word opening yet (backlog rule).
+- **Panel:** 10/10/10 after 3 rounds each (`docs/blog/reviews/refresh/<slug>-2026-12-18.json`). Graduation: round 1
+  the Pew line said "heard" over a texting figure and didn't say US (now the phone figure first), "guardiamarina", and
+  the Spanish "palabras"; round 2 shorter sentences and two more Spanish h2s. Christmas: round 1 the research clause
+  made the opening 80 words (moved), "began as a shortcut" is what the V&A supports; round 2 asked to move `updated`,
+  rejected under the owner's 6 Dec rule, which round 3's editor confirmed. Blog tests, lint, type check and the build
+  pass; `npm run test` had the same ad-catalog.test.ts timeout under load as this morning, which passes alone.
+- **Cost:** $0.03 (seven page reads, four top 10s, two keyword overviews); balance $11.77
+- **Check on:** 2027-01-08 whether /es/blog/graduation-message-for-daughter gets clicks for the "palabras" searches
+  (2 clicks from 546 impressions at 9.7) with its new Spanish title. Search Console for both pages: the 14 days before
+  against the latest 14. Next run: virtual-flowers-for-girlfriend (Valentine item, from 19 Dec).
+- **Earlier checks due today** (Search Console, the 14 days before each change against 3 to 16 Dec, brand left out):
+  /templates/scratch-card 617 impressions at 23.0 → 576 at 22.6, clicks 1 → 3; "scratch card maker" now 8.9 (2
+  clicks), "digital scratch card" 16.2 → 18.8, "digital scratch cards" 14.6 → 16.0: one phrase onto page one, the
+  others flat. /es/blog/christmas-letter-to-mom 61 at 8.1 → 577 at 7.5, clicks 1 → 4: the season arrived and it holds
+  about 8 ("carta de feliz navidad para mi mamá" 47 at 6.0), not yet the top five. /es/blog/questions-to-ask-your-crush
+  46 at 11.8 → 50 at 18.8: down, "temas de conversación con mi crush" only at 38; the English page doubled (96 → 195)
+  but at 36.6. /es/blog/questions-for-couples 21 → 121 impressions, but at 65.6: "preguntas para parejas" shows, at 72,
+  not the top 30. /es/blog/truth-or-dare-questions-for-couples 51 at 28.4 → 90 at 26.7, first click; "verdad o reto en
+  pareja" still at 73. /es/blog/cute-things-to-say-to-your-girlfriend 18 at 24.8 → 107 at 28.1; "cosas bonitas para
+  decirle a tu novia" at 32. The Spanish retargets widened what the pages show for but moved none into the top 10;
+  they need links from other Spanish posts more than more words.
+
 ## 2026-12-18: monthiversary-ideas retitled for what people type, with the spelling question answered
 - **Page:** /blog/monthiversary-ideas (and /es)
 - **Why:** First run of a Friday (no weekly jobs; ranks checked 17 Dec). No comparison post is 60 days old (the oldest

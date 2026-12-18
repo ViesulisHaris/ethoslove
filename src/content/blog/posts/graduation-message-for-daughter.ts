@@ -89,7 +89,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Graduation messages when she finishes her degree" },
         {
           type: "p",
-          text: "A degree is usually earned further from home, so you saw less of it. Say what you did see, and write to her as the adult she has become:",
+          text: "A degree is usually earned further from home, so you saw less of it. You probably heard more of it than you think. In a 2024 [Pew Research Center survey](https://www.pewresearch.org/social-trends/2024/01/25/parents-relationship-with-their-young-adult-children/) of US parents with children aged 18 to 34, 54% said they talk to their child by phone or video at least a few times a week. And 73% said they text that often. Say what you did see and hear, and write to her as the adult she has become:",
         },
         {
           type: "list",
@@ -175,7 +175,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Captions for her graduation photos" },
         {
           type: "p",
-          text: "If you're posting the photo that evening, keep the caption short and let the picture do the work:",
+          text: "If you're posting the photo that evening, keep the caption short and let the picture do the work. If it's the cap toss, the custom is younger than it looks: [National Geographic](https://www.nationalgeographic.com/history/article/why-graduates-wear-strange-square-hats) traces it to the US Naval Academy's class of 1912, who threw their midshipmen's hats in the air once they had been handed officers' caps. Four captions to start from:",
         },
         {
           type: "list",
@@ -254,10 +254,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Mensajes de graduación para tu hija, cortos y largos",
-      description: "Qué escribirle a tu hija en su graduación: frases de orgullo, cortas, divertidas y con un consejo, dos cartas de ejemplo de sus padres y cuándo dárselas.",
+      title: "Palabras y mensajes de graduación para tu hija",
+      description: "Palabras para tu hija en su graduación: frases de orgullo, cortas y divertidas, dedicatorias para la tarjeta, dos cartas de ejemplo y cuándo dárselas.",
       keyword: "mensaje de graduación para mi hija",
-      lead: "Un buen mensaje de graduación para tu hija nombra una cosa que la viste hacer para llegar hasta aquí, dice en quién se ha convertido y termina con una frase sobre lo que viene. Con tres frases llenas una tarjeta. Aquí tienes frases para el fin del bachillerato y para el fin de la carrera, por tono y por quién escribe, dos cartas de ejemplo y cuándo dárselo para que lo lea con calma.",
+      lead: "Un buen mensaje de graduación para tu hija nombra una cosa que la viste hacer para llegar hasta aquí, dice en quién se ha convertido y termina con una frase sobre lo que viene. Con tres frases llenas una tarjeta. Aquí tienes palabras y frases para el fin del bachillerato y para el fin de la carrera, por tono y por quién escribe, dos cartas de ejemplo y cuándo dárselo para que lo lea con calma.",
       takeaways: [
         "Nombra una cosa que la viste hacer para llegar aquí. Vale más que un «estamos orgullosos» suelto.",
         "Escribe sobre quién es ahora, no solo sobre las notas.",
@@ -265,7 +265,7 @@ export const post: BlogPost = {
         "Dáselo cuando tenga un momento tranquilo: la mañana de la graduación o la noche después.",
       ],
       body: [
-        { type: "h2", text: "Qué escribir en la tarjeta de graduación de tu hija" },
+        { type: "h2", text: "Qué escribir en la tarjeta o dedicatoria de graduación de tu hija" },
         {
           type: "p",
           text: "Todas las tarjetas que abra le dirán enhorabuena y qué orgullo. La tuya también puede decirlo, pero llega cuando va unido a algo que solo viste tú. Tres partes, una o dos frases cada una:",
@@ -303,7 +303,7 @@ export const post: BlogPost = {
             "«No solo has terminado. Has terminado a tu manera: noches en vela, música a todo volumen y un sobresaliente que harás como que no te importaba».",
           ],
         },
-        { type: "h2", text: "Mensajes cortos de graduación para tu hija" },
+        { type: "h2", text: "Palabras y frases cortas de graduación para tu hija" },
         {
           type: "p",
           text: "Para una tarjeta que firma toda la familia, la etiqueta de un regalo o un mensaje en cuanto acabe el acto:",
@@ -318,7 +318,7 @@ export const post: BlogPost = {
             "«Cada madrugón ha merecido la pena. Te queremos, siempre».",
           ],
         },
-        { type: "h2", text: "Mensajes para tu hija cuando termina el bachillerato" },
+        { type: "h2", text: "Palabras para tu hija cuando termina el bachillerato" },
         {
           type: "p",
           text: "Terminar el instituto es despedirse de la casa tanto como del aula, tanto si se va a seguir estudiando como a trabajar o a pasar un año pensando qué hacer. Di algo sobre la casa:",
@@ -336,7 +336,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Mensajes para tu hija cuando termina la carrera" },
         {
           type: "p",
-          text: "Una carrera suele hacerse más lejos de casa, así que la viste menos. Di lo que sí viste, y escríbele como a la adulta en que se ha convertido:",
+          text: "Una carrera suele hacerse más lejos de casa, así que la viste menos. Seguramente la oíste más de lo que crees. En una [encuesta del Pew Research Center](https://www.pewresearch.org/social-trends/2024/01/25/parents-relationship-with-their-young-adult-children/) de 2024 a padres estadounidenses con hijos de 18 a 34 años, el 54 % dijo que hablaba con su hijo por teléfono o videollamada al menos varias veces por semana. Y el 73 % dijo que se escribía mensajes con esa frecuencia. Di lo que sí viste y oíste, y escríbele como a la adulta en que se ha convertido:",
         },
         {
           type: "list",
@@ -422,7 +422,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases para las fotos de su graduación" },
         {
           type: "p",
-          text: "Si vas a subir la foto esa misma noche, que el texto sea corto y deja que hable la imagen:",
+          text: "Si vas a subir la foto esa misma noche, que el texto sea corto y deja que hable la imagen. Si es la de los birretes al aire, la costumbre es más reciente de lo que parece: [National Geographic](https://www.nationalgeographic.com/history/article/why-graduates-wear-strange-square-hats) la sitúa en 1912, cuando la promoción de la Academia Naval de Estados Unidos lanzó al aire sus gorras de guardiamarina después de recibir las de oficial. Cuatro textos para empezar:",
         },
         {
           type: "list",

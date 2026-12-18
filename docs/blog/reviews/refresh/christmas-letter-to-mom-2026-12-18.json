@@ -1,0 +1,142 @@
+{
+  "slug": "christmas-letter-to-mom",
+  "keyword": "christmas letter to mom",
+  "sources": [
+    {
+      "url": "https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation",
+      "checked": "2026-12-18"
+    },
+    {
+      "url": "https://www.vam.ac.uk/articles/the-first-christmas-card",
+      "checked": "2026-12-18"
+    }
+  ],
+  "sources_note": "Read on 18 Dec 2026 through DataForSEO's page reader (on_page/content_parsing), since the cloud can't fetch these hosts directly. Added under the backlog item \"Posts with no outside source\".",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'How awkward they'd find it' can read as the writers; the V&A line 'to finish with a handwritten greeting each' is hard to parse and its detail needed confirming against the source. Polish: split the long University of Chicago sentence."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The research clause pushed the first paragraph under the h2 to 80 words (94 in Spanish): move it to its own paragraph after the list, framed for a writer worried it will be awkward; the V&A calls the card a timesaving solution, not short ('began as a shortcut', 'nació como un atajo'), 'post' to 'letters', and fix the dangling 'each'. Verified every new claim against the UChicago and V&A pages, the template notes and links."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search with a method, a table of what to thank her for by kind of mother, three full letters including one for when you can't be home, and 17 labelled messages, where the top results are one-line lists, a Pinterest board and a PDF."
+        }
+      ],
+      "applied": [
+        "University of Chicago finding moved out of the opening paragraph into its own paragraph after the four specifics, in both languages, with 'those people' / 'recibirlas' making clear whose awkwardness",
+        "Card line: 'The card began as a shortcut', 'unanswered letters', 'each to be finished with a handwritten greeting'; Spanish 'nació como un atajo'",
+        "Polish taken: 'V&A museum' / 'museo V&A de Londres', for readers who don't know the initials"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round 1 fixes made and faithful to the sources; the research paragraph lands as reassurance exactly where a nervous writer needs it, on a page with a method, a table by kind of mother and three full letters the list pages don't have."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every round 1 fix made and verified against the UChicago and V&A pages; asked for `updated` to move to today (SEO-AGENT.md step 3). Polish: 'The Christmas card began as a shortcut'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The moved research paragraph and the reworded card line cost nothing as a search result; still the only page with a four-part method, a table by kind of mother, three full letters and 17 labelled messages, against one-line lists, a Pinterest board and a PDF."
+        }
+      ],
+      "applied": [
+        "Polish taken: 'The Christmas card began as a shortcut' / 'La tarjeta de Navidad nació como un atajo', so 'the card' isn't read as the reader's own"
+      ],
+      "rejected": [
+        "`updated` to today: the owner's rule in docs/blog/seo-backlog.md (6 Dec 2026) moves the Updated date only once every h2 has its 40 to 60 word opening, and four sections here still open with a table, a quote or a list; the date moves when those openings are written, not with two source sentences"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Specifics (one job, one Christmas, one thing from this year, one habit kept), three full letters, 17 lines by situation, a table by kind of mother and a sourced reassurance, where generic pages offer a template and nothing on what to leave out or when to hand it over."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both facts match the UChicago and V&A pages; the round 2 date request was wrong under the owner's 6 Dec rule, so the date stays. Polish: 'Yours could read:' for 'For example:'; the post still owes 40 to 60 word openings under five h2s before its date moves."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page you'd send a friend instead of the 'Joyful Christmas Wishes' and '20 Samples' lists: how to write one true letter, three examples, 17 messages and openers by kind of mother. Polish: link what-to-write-in-a-christmas-card from the card section."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

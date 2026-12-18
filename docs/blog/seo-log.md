@@ -5602,3 +5602,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-18T14:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-a-guy-to-be-your-boyfriend |
 | 2026-12-18T14:21Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-a-guy-to-be-your-boyfriend |
 | 2026-12-18T14:22Z | on_page/content_parsing/live | 0.00015 | blog: how-to-ask-a-guy-to-be-your-boyfriend |
+| 2026-12-18T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources graduation-message-for-daughter |
+| 2026-12-18T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources graduation-message-for-daughter |
+| 2026-12-18T16:44Z | on_page/content_parsing/live | 0.00015 | seo: sources graduation-message-for-daughter |
+| 2026-12-18T16:44Z | on_page/content_parsing/live | 0.00015 | seo: sources graduation-message-for-daughter |
+| 2026-12-18T16:44Z | on_page/content_parsing/live | 0.00015 | seo: sources christmas-letter-to-mom |
+| 2026-12-18T16:44Z | on_page/content_parsing/live | 0.00015 | seo: sources christmas-letter-to-mom |
+| 2026-12-18T16:44Z | on_page/content_parsing/live | 0.00015 | seo: sources christmas-letter-to-mom |
+| 2026-12-18T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-18T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-18T16:45Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-18T16:46Z | serp/google/organic/live/advanced | 0.002 | seo: panel data |
+| 2026-12-18T16:46Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | seo: panel data |
+| 2026-12-18T16:46Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | seo: panel data |

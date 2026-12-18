@@ -216,6 +216,12 @@ only then moves the "Updated" date: the date changes when the words are better, 
   - 2026-12-06 (second run): love-letter-for-boyfriend was refreshed for Valentine's Day without one: the British
     Library's page on Margery Brews's 1477 valentine and Wikipedia can't be reached from the cloud. A good fact for its
     Valentine section once a source can be read.
+  - 2026-12-18 (second run): graduation-message-for-daughter (Pew Research Center, National Geographic) and
+    christmas-letter-to-mom (University of Chicago, V&A) done, both languages, read through DataForSEO's page reader
+    (WebFetch can't reach most hosts; on_page/content_parsing can). Next by impressions: birthday-letter-to-best-friend
+    (463 + 162 in Spanish), sentimental-gifts-for-girlfriend, birthday-message-for-girlfriend,
+    anniversary-message-for-parents, what-to-write-in-an-anniversary-card. christmas-letter-to-mom still owes 40 to 60
+    word openings under five h2s, graduation-message-for-daughter under most of its twelve, before their dates move.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

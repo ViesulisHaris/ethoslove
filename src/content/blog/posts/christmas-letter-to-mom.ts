@@ -36,6 +36,10 @@ export const post: BlogPost = {
         },
         {
           type: "p",
+          text: "If you're worried it will feel awkward for her, it probably won't. In [University of Chicago research](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) on thank-you letters, the writers underestimated how surprised and how happy the people they thanked would feel, and overestimated how awkward those people would find it.",
+        },
+        {
+          type: "p",
           text: "End with something about next year: a visit, a meal, a thing you'll do together. A date is better than a promise. If you're writing to a partner too, our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) uses a different shape for a different kind of love.",
         },
         { type: "h2", text: "What to thank her for, depending on your mother" },
@@ -73,7 +77,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to write in a Christmas card to your mother" },
         {
           type: "p",
-          text: "Two things are enough for a card: what you noticed this year and the date you'll next see her:",
+          text: "Two things are enough for a card: what you noticed this year and the date you'll next see her. The Christmas card began as a shortcut: the [V&A museum](https://www.vam.ac.uk/articles/the-first-christmas-card) tells how Henry Cole, with unanswered letters piling up at Christmas 1843, had a thousand cards printed, each to be finished with a handwritten greeting. For example:",
         },
         {
           type: "quote",
@@ -240,6 +244,10 @@ export const post: BlogPost = {
         },
         {
           type: "p",
+          text: "Si te preocupa que le dé apuro, lo más probable es que no. En un [estudio de la Universidad de Chicago](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation) sobre cartas de agradecimiento, quienes las escribían subestimaron lo sorprendidas y lo felices que se sentirían las personas a las que daban las gracias, y sobrestimaron lo incómodo que les resultaría recibirlas.",
+        },
+        {
+          type: "p",
           text: "Termina con algo del año que viene: una visita, una comida, algo que vayáis a hacer juntos. Una fecha vale más que una promesa. Si también le escribes a tu pareja, nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) tiene otra estructura, para otro tipo de cariño.",
         },
         { type: "h2", text: "Qué agradecerle, según cómo sea tu madre" },
@@ -277,7 +285,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué escribir en una tarjeta de Navidad para tu madre" },
         {
           type: "p",
-          text: "Para la tarjeta bastan dos cosas: lo que viste este año y la fecha en que la vas a volver a ver:",
+          text: "Para la tarjeta bastan dos cosas: lo que viste este año y la fecha en que la vas a volver a ver. La tarjeta de Navidad nació como un atajo: el [museo V&A de Londres](https://www.vam.ac.uk/articles/the-first-christmas-card) cuenta que Henry Cole, con el correo sin contestar amontonándose en la Navidad de 1843, encargó mil tarjetas impresas para terminar cada una con un saludo escrito a mano. Por ejemplo:",
         },
         {
           type: "quote",
