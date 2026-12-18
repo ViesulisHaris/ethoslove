@@ -1,0 +1,65 @@
+{
+  "slug": "anniversary-ecards",
+  "date": "2026-12-18",
+  "rounds": [
+    {
+      "fact": 7,
+      "searcher": 8,
+      "reader": 7,
+      "fixes": [
+        "'free note' sentences without a token put in {note:} (section 2, two FAQs), true with the note off",
+        "Vinyl: a real song does not play on the platter; lead and body say so, and the 'song for every year' claim became one song",
+        "FAQ 'are these free' with the note off no longer names Constellations, which the page does not list",
+        "Picnic heading and lead no longer say every tap is a note (photos come out too)",
+        "the award is read before the letter, not first",
+        "FAQs added or reworded in the searchers' words: how to create a digital anniversary card, can I send a virtual anniversary card, anniversary wishes, free printable card for my wife (no PDF), how to celebrate an anniversary virtually (section heading); 'happy anniversary ecards' in the description; Spanish title leads with Felicitaciones de aniversario, h1 with Tarjetas; a friend-couple example in the Spanish wishes",
+        "rose line no longer echoes the valentines page; free note reworded away from it; award line made natural; idea bodies for Paper Moon and The Award end on advice; 'Paper Moon is made for this' cut; 'apartments', 'separados' and 'cada uno' replaced; filler line cut; reason given for text over email; hero line rewritten"
+      ]
+    },
+    {
+      "fact": 8,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "The Letter body: a library song plays under the letter, a real song waits at the end for a tap (template-guides.ts, the-letter FAQ)",
+        "lead: the record spins when they drop the needle (a real song does not play on the platter); photos and a song 'where the card takes them' (Vinyl needs a photo); Spanish lead no longer says every tap brings a tagged thing",
+        "create-a-digital-card FAQ names each card's own short field instead of 'your line', and the note or letter by token",
+        "virtual section gives things to do together on the call; 'wedding anniversary' and a friends' sample in the wishes FAQ; Spanish lead says 'felicitar el aniversario'",
+        "section 1 no longer repeats the ideas' advice; section headings and two FAQ phrases worded away from sibling pages; parents' sample plainer; Spanish award advice unambiguous, 'baja la aguja', filler mail line cut"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "create-card FAQ: the rose's line is over the window, so 'a line for the rose or the moon'",
+        "The Award: the first tap starts the drum roll",
+        "Spanish description: 'un disco en un tocadiscos' (a real song does not play on the platter)",
+        "wishes question in the PAA's words: 'What are some good ecards for anniversary wishes?'",
+        "Spanish printable FAQ: the partner in the question, a plain opening",
+        "The Letter's advice no longer repeats section 1; rose line and picnic tag moved away from the funny-valentines fries and the new-year couch; 'takeout' made neutral; Spanish FAQ order matches the English; three small wording fixes"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 8,
+      "fixes": [
+        "The Letter's music worded as one or the other (a gift has one song); its advice matches its sample (the plan, down to the day)",
+        "wishes answer: 'the card’s short words', not 'the line' (only the rose and the moon have one); rose brief adds touching the rose",
+        "three questions in the PAA's exact words (how can I create a digital anniversary card, my anniversary with no money, free printable card in PDF for my wife)",
+        "rose line, picnic tag and friends' sample moved off sibling pages (hum, backwards, the remote); award line now a habit they would deny; rose heading no longer says candlelight lifts the glass; one kitchen, not two; picnic advice fits the eight-tag limit; two Spanish wordings smoothed"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 10,
+      "reader": 8,
+      "fixes": [
+        "held: not 10/10/10 within five rounds. Applied to the draft: The Letter's words 'appear' in handwriting (a sender can switch the message style to fade, words.tsx), and its body and brief reworded away from the Christmas page",
+        "section 1 heading 'One memory, told properly'; award heading names the habit, line 'Twelve Years of Just Resting My Eyes'; Spanish rose line says who warms the mug; one Saturday, not two; the dog line replaced; Spanish FAQ 1 word order; Spanish printable question in searchers' words"
+      ]
+    }
+  ]
+}
