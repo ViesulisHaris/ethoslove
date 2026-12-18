@@ -1,0 +1,138 @@
+{
+  "slug": "monthiversary-ideas",
+  "keyword": "monthiversary ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new title matches the two biggest searches and the meaning intent; the first section answers every query in the data before the ideas start, and the 12-row table can be used tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for updated to move to today, the Spanish FAQ not to claim mesiversario came from English, and the English FAQ not to call monthsary a spelling of monthiversary (it is its own coinage)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked the lead to say month anniversary, monthly anniversary and monthaversary mean the same thing, and the first h2 to use the searched words."
+        }
+      ],
+      "applied": [
+        "Lead: \"Month anniversary, monthly anniversary and monthaversary mean the same thing.\"",
+        "First h2: \"Monthiversary meaning: month anniversary, monthaversary and monthsary\"",
+        "English spelling FAQ: \"they're all informal names for the same date\"",
+        "Spanish spelling FAQ: \"mesiversario junta mes y aniversario, igual que el inglés monthiversary\"",
+        "Polish: FAQ 1 drops \"(or monthversary)\" and names the three-month case (both languages); the weird FAQ retitled \"Are monthly anniversaries a thing, or is it weird to celebrate them?\""
+      ],
+      "rejected": [
+        "updated to 2026-12-18: the owner's rule of 6 Dec 2026 in docs/blog/seo-backlog.md moves the Updated date only when every h2 has its 40 to 60 word opening answer, which this snippet-and-FAQ change does not do; the round 2 and 3 editors confirmed the rule holds"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes all in; the lead now answers all four real searches in one sentence, and the sample lines are specific enough to send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The retitled FAQ still answered \"No\" to \"are they a thing?\", the opposite of what the post means; asked it to open \"They are, and it isn't weird\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It settles the naming question in the lead and the first heading, which the forums, dictionary stubs and calculator on page one only argue about, then gives a usable table, first-month options and messages."
+        }
+      ],
+      "applied": [
+        "The are-they-a-thing FAQ answer now opens \"They are, and it isn't weird, as long as you both enjoy it.\""
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers the search at once, the 31st rule keeps the description's promise, and the month table works whatever month you are in."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checked against the code (the 29th to 31st rule in src/lib/together/dates.ts, the three templates' manifests and schemas, the free note); the Spanish is localized, not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People also ask question in the data is answered, and it covers what the top pages do not: a month-by-month table with times, the 29th to 31st rule and lines that name one thing from the month."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Body paragraph 1 repeats the month-anniversary equivalence from the lead",
+        "Month 6 row \"(more options below)\" could point at the 6 month link",
+        "The Spanish question could mirror the retitled English FAQ"
+      ]
+    }
+  ]
+}

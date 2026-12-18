@@ -374,11 +374,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
   - 2026-12-17 (second run): done. The English letter phrase is tiny (10 to 20 a month), so the entry is
     `christmas-wishes-for-daughter` ("christmas wishes for daughter" 590, 5,400 in December, KD 0; "christmas message for
     daughter" and "merry christmas daughter" answered in it), Spanish "carta de navidad para mi hija", first in the queue.
-- [ ] **monthiversary-ideas: seen but not clicked** (not before 11 Dec: its Spanish changed 27 Nov). Search Console, 28
+- [x] (2026-12-18) **monthiversary-ideas: seen but not clicked** (not before 11 Dec: its Spanish changed 27 Nov). Search Console, 28
   days to 1 Dec, brand left out: 1,129 impressions at 9.7 with 2 clicks; "monthiversary" 618 at 8.3 with none, "month
   anniversary" 117 at 9.7, "monthaversary" 66 at 6.3, "monthiversary meaning" 40 at 8.3. Rewrite the English title and
   description so they say what those searchers typed (the meaning, the spelling, what to do), get the top 10 for
   "monthiversary" to see what the five above it promise, and keep the keyword.
+  - 2026-12-18: done. Title "Monthiversary or month anniversary? Meaning and 12 ideas", a description with the spelling,
+    the 31st rule, ideas and lines; the searched words in the lead and first h2; a spelling FAQ in both languages
+    (1,571 impressions at 10.3, 2 clicks, 28 days to 16 Dec). Check on 5 Jan.
 
 ## For a person (outside the blog: a session on the owner's computer applies these)
 

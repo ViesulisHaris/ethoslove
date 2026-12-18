@@ -8,10 +8,10 @@ export const post: BlogPost = {
   templates: ["fortune-cookie", "sticker-bomb", "the-letter"],
   content: {
     en: {
-      title: "Monthiversary meaning, 12 date ideas and what to say",
-      description: "A monthiversary (or monthsary) is the same date each month as the day you got together. Twelve small ideas for the first year, and happy monthiversary messages.",
+      title: "Monthiversary or month anniversary? Meaning and 12 ideas",
+      description: "Monthiversary, monthaversary or monthsary: the same date each month, which spelling is right, what to do on the 31st, 12 small ideas and lines to send.",
       keyword: "monthiversary ideas",
-      lead: "A monthiversary (or monthsary) is the same date each month as the day you got together. The best monthiversary ideas cost little and change every month, so the date stays a treat instead of a test. Below is a rotation of twelve, one for each month of the first year, most taking between ten minutes and one evening, and lines to send on the day.",
+      lead: "A monthiversary (or monthsary) is the same date each month as the day you got together. Month anniversary, monthly anniversary and monthaversary mean the same thing. The best monthiversary ideas cost little and change every month, so the date stays a treat instead of a test. Below is a rotation of twelve, one for each month of the first year, most taking between ten minutes and one evening, and lines to send on the day.",
       takeaways: [
         "Keep each month small: ten minutes to one evening, no presents required.",
         "Take turns planning, so it's a game and not one person's job.",
@@ -19,7 +19,7 @@ export const post: BlogPost = {
         "At a year, switch to counting years. Most couples do.",
       ],
       body: [
-        { type: "h2", text: "What a monthiversary is, and what else it's called" },
+        { type: "h2", text: "Monthiversary meaning: month anniversary, monthaversary and monthsary" },
         {
           type: "p",
           text: "A monthiversary (or monthsary) is the same date each month as the day you got together: the 14th, if it started on the 14th. If it started on the 29th, 30th or 31st, use the last day of any month that's shorter; our [together calculator](/tools/how-long-have-we-been-together) shows the date of your next one. Plenty of couples mark it in the first year, when every month still feels like a milestone, and quietly stop after that. It only works if you both enjoy it. If one of you thinks it's sweet and the other thinks it's a lot, keep it to a text and save the plans for the half-year and the year. A month anniversary or monthly anniversary is the same thing, and \"happy monthiversary\" is what you say on the day.",
@@ -133,16 +133,16 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "What is a monthiversary (or monthversary)?",
-          a: "The same date each month as the day you got together. If you started dating on the 14th, every 14th is a monthiversary. It's also called a monthsary, monthaversary or a one-month (two-month, three-month) anniversary. Couples usually mark them in the first year and switch to counting years after that.",
+          q: "What is a monthiversary?",
+          a: "The same date each month as the day you got together. If you started dating on the 14th, every 14th is a monthiversary. It's also called a monthsary, a monthaversary or simply a month anniversary, so three months is a three-month anniversary: there's no separate word for each number. Couples usually mark them in the first year and switch to counting years after that.",
         },
         {
           q: "Can 7 months be an anniversary?",
           a: "Strictly, no: anniversary comes from the Latin for a year turning. Seven months is a monthiversary, also called a monthsary or a seven-month anniversary, and all three are understood. The Latin-correct mensiversary exists but is rarely used. On a card, \"Happy seven months\" sidesteps the argument.",
         },
         {
-          q: "Is it weird to celebrate monthiversaries?",
-          a: "No, as long as you both enjoy it. Keep them small, so they feel like a treat rather than an obligation, and drop them without fuss if one of you would rather not.",
+          q: "Are monthly anniversaries a thing, or is it weird to celebrate them?",
+          a: "They are, and it isn't weird, as long as you both enjoy it. Keep them small, so they feel like a treat rather than an obligation, and drop them without fuss if one of you would rather not.",
         },
         {
           q: "How do you celebrate a monthiversary?",
@@ -153,8 +153,8 @@ export const post: BlogPost = {
           a: "Name one thing from the month instead of the relationship as a whole: \"One month today. I still have the receipt from our first coffee in my wallet, and I'm keeping it.\" Something only the two of you would recognize beats any greeting-card line.",
         },
         {
-          q: "What is the 1 month rule in a relationship?",
-          a: "It isn't one fixed rule, and there's no single definition online. The best-documented one is the three-month rule: wait about three months before big decisions, like defining the relationship. For a first monthiversary the same sense applies: keep it small, a coffee or a text, and save the plans for later months.",
+          q: "Is it monthiversary, monthversary or monthsary?",
+          a: "Any of them: they're all informal names for the same date, and none is wrong. Monthiversary is the one you'll see most, monthsary is the everyday word in the Philippines, and monthaversary and monthversary are variants of the same blend. If you'd rather skip the question altogether, \"Happy one month\" or \"Happy three months\" works anywhere.",
         },
       ],
     },
@@ -285,7 +285,7 @@ export const post: BlogPost = {
       faq: [
         {
           q: "¿Qué es un cumplemes?",
-          a: "La misma fecha de cada mes que el día en que empezasteis. Si empezasteis un 14, cada día 14 cumplís meses. También se llama mesiversario. Las parejas suelen celebrarlo el primer año y después pasan a contar años.",
+          a: "La misma fecha de cada mes que el día en que empezasteis. Si empezasteis un 14, cada día 14 cumplís meses. También se llama mesiversario, y a los tres meses basta con decir «cumplimos tres meses»: no hay una palabra para cada número. Las parejas suelen celebrarlo el primer año y después pasan a contar años.",
         },
         {
           q: "¿Siete meses pueden ser un aniversario?",
@@ -304,8 +304,8 @@ export const post: BlogPost = {
           a: "Nombra una cosa de este mes en vez de la relación entera: «Hoy hacemos un mes. Sigo teniendo en la cartera el ticket de nuestro primer café, y no pienso tirarlo». Algo que solo reconozcáis vosotros vale más que cualquier frase de tarjeta.",
         },
         {
-          q: "¿Qué es la regla del primer mes en una relación?",
-          a: "No es una regla fija, y en internet no hay una única definición. La más conocida es la regla de los tres meses: esperar unos tres meses antes de decidir nada grande, como ponerle nombre a la relación. Para el primer cumplemes vale lo mismo: algo pequeño, un café o un mensaje, y los planes para más adelante.",
+          q: "¿Se dice cumplemes o mesiversario?",
+          a: "Las dos valen: son palabras informales para lo mismo, y ninguna está mal. Cumplemes es la que más se oye; mesiversario junta mes y aniversario, igual que el inglés *monthiversary*. Si prefieres no elegir, «Hoy cumplimos un mes» o «Feliz tercer mes» sirve en cualquier parte.",
         },
       ],
     },

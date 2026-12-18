@@ -5563,3 +5563,7 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |
 | 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |
 | 2026-12-17T18:21Z | on_page/content_parsing/live | 0.00015 | blog: christmas-wishes-for-daughter |
+| 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
+| 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
+| 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |
+| 2026-12-18T04:42Z | serp/google/organic/live/advanced | 0.002 | seo: monthiversary-ideas |

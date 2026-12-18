@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-18: monthiversary-ideas retitled for what people type, with the spelling question answered
+- **Page:** /blog/monthiversary-ideas (and /es)
+- **Why:** First run of a Friday (no weekly jobs; ranks checked 17 Dec). No comparison post is 60 days old (the oldest
+  was checked 16 Nov). The Valentine item waits (virtual-flowers-for-girlfriend 19 Dec, love-letter-for-girlfriend 21
+  Dec), as does "push the pages that sit just off page one" (21 Dec). The next open item, monthiversary-ideas seen but
+  not clicked, is the routine's best Search Console case: 28 days to 16 Dec, brand left out, 1,571 impressions at 10.3
+  with 2 clicks; "monthiversary" 693 at 9.0, "month anniversary" 194 at 9.3, "monthaversary" 105 at 6.6, "monthly
+  anniversary" 84 at 8.9, "monthiversary meaning" 48 at 7.0, and about 70 for spelling questions ("monthversary or
+  monthsary", "monthiversary or monthsary"), all unclicked. US mobile page one for the four phrases (18 Dec) opens with
+  an AI overview that defines the word, then forums, a dictionary, a calculator and social posts; People also ask: "Is
+  it monthversary or monthiversary?", "What is a 3 month anniversary called?", "Are monthly anniversaries a thing?",
+  "What do you say for a monthly anniversary?". The old title ("Monthiversary meaning, 12 date ideas and what to say")
+  said only the meaning, which the overview already gives.
+- **What changed:** English title "Monthiversary or month anniversary? Meaning and 12 ideas" and a description that
+  promises the spelling, the 31st rule, 12 ideas and lines to send; a lead sentence and first h2 with "month
+  anniversary", "monthly anniversary", "monthaversary" and "monthsary"; the off-intent "1 month rule" FAQ became "Is it
+  monthiversary, monthversary or monthsary?" (Spanish: "¿Se dice cumplemes o mesiversario?"), FAQ 1 names the
+  three-month case, and "Are monthly anniversaries a thing?" is answered. `updated` left at 27 Nov: not every h2 has
+  its 40 to 60 word opening yet (backlog rule).
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/monthiversary-ideas-2026-12-18.json`): round 1 the
+  searched words in the lead and first h2, and two FAQ wordings; round 2 an FAQ answer that said "No" to "are they a
+  thing?". Blog tests, lint and type check pass; `npm run build` fails here on Turbopack fetching Google fonts (as on 7
+  Dec), so the check used `next build --webpack`; `npm run test` had one timeout in ad-catalog.test.ts under load,
+  which passes alone.
+- **Cost:** $0.008 (four top 10s); balance $11.95
+- **Check on:** 2027-01-05 whether "monthiversary" and "month anniversary" get clicks at about position 9 (0 of 693 and
+  194). Search Console for /blog/monthiversary-ideas: the 14 days before against the latest 14. Next run: the Spanish
+  side's next post (anniversary-letter-to-boyfriend, "carta de aniversario" 19 impressions at 9.5) or a post from
+  "Posts with no outside source"; virtual-flowers-for-girlfriend from 19 Dec.
+
 ## 2026-12-17 (second run): a Christmas post for a daughter, measured and put first in the queue
 - **Page:** the queue (`christmas-wishes-for-daughter`, top of `docs/blog/queue.json`)
 - **Why:** No comparison post is 60 days old. The Valentine item waits (virtual-flowers-for-girlfriend 19 Dec,
