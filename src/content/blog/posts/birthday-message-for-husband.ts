@@ -224,7 +224,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "There are more ideas on our page of [digital gifts for your husband](/gifts/for-husband), and on the [birthday](/occasions/birthday) page.",
+          text: "There are more ideas on our page of [digital gifts for your husband](/gifts/for-husband), and on the [birthday](/occasions/birthday) page. When it's her turn, he'll find lines to borrow in our [birthday wishes for your wife](/blog/birthday-wishes-for-wife).",
         },
       ],
       faq: [
@@ -467,7 +467,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Tienes más ideas en nuestra página de [regalos digitales para tu marido](/gifts/for-husband) y en la de [cumpleaños](/occasions/birthday).",
+          text: "Tienes más ideas en nuestra página de [regalos digitales para tu marido](/gifts/for-husband) y en la de [cumpleaños](/occasions/birthday). Cuando te toque a ti, él tiene frases para copiar en nuestras [felicitaciones de cumpleaños para tu mujer](/blog/birthday-wishes-for-wife).",
         },
       ],
       faq: [

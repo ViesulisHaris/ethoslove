@@ -5582,3 +5582,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-18T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: anniversary-ecards |
 | 2026-12-18T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: anniversary-ecards |
 | 2026-12-18T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: anniversary-ecards |
+| 2026-12-18T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:21Z | serp/google/organic/live/advanced | 0.002 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:21Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-wife |
+| 2026-12-18T10:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-wife |

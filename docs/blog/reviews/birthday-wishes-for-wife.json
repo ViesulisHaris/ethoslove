@@ -1,0 +1,35 @@
+{
+  "slug": "birthday-wishes-for-wife",
+  "keyword": "birthday wishes for wife",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Better than the first-page lists because it teaches a formula that makes any line land, then gives usable lines sorted by years married, her year and mood, plus a midnight plan and a worked fortieth-birthday letter. Polish only: a copy-ready line after the lead, US-neutral words (car park, biscuit), move the privacy sentence." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "Two accuracy fixes in both languages: the love-letter-to-wife link said it 'walks through it paragraph by paragraph' (it gives questions and three full letters), and the UGA study was described as 'married couples' when the source supports only 'married people'. Polish on UK-only words, an overclaim ('the one day a year'), a ten-word 'under ten words' line and 'tres largos'." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "The People-also-ask question 'What is the best line for wife?' wasn't answered directly (the FAQ asked about a short line), and the lead had no copyable wish on the first screen, where the AI overview and every top list put one." }
+      ],
+      "applied": [
+        "Editor: love-letter-to-wife link now says it has questions to start from and three full letters (es too); UGA study now 'married people' / 'personas casadas'",
+        "Search: FAQ question is now 'What is the best line for my wife's birthday?' with the answer opening 'The best line is one only you could write, and it can be short' (es mirrored); the lead now carries a copyable wish after its first sentence (es too)",
+        "Polish taken to head off fixes: 'last biscuit' to 'last bite', 'car park' to 'car' (es 'aparcamiento' to 'coche'), 'the one day a year' to 'a day', dropped 'Keep anything private out of a public post.' (es too), 'cuando tú quieras' to 'cuando quieras', 'tres largos' to 'tres tamaños'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "The lead now gives the formula and a sendable line at once; the post sorts lines by years married, her year and mood, with a midnight plan and a worked milestone letter, which no first-page list does." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both round-one fixes made correctly; every product claim checks against the manifests, schemas, extras.tsx and pricing copy, the {note} token is true both ways, both sources are paraphrased within what they say, and the Spanish reads native to Spain." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Answers every People-also-ask question in its own words and beats the 100-line lists with a formula, lines sorted by marriage length and the year she's had, a midnight plan and a milestone letter, with a copyable wish in the first screen." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: US/UK-neutral wording for 'favourite' and 'practising' in sample lines; a note to swap the letter's details; 'since the year we met' instead of 'since 2014'",
+        "Editor: es 'Esta noche nos vamos pronto de la fiesta' is ten words under a 'menos de diez' promise; 'empieza una pista' to 'la primera pista' / 'rastro de notas'; FAQ 1 repeats 'this year'; 'sala' to 'sitio'",
+        "Search: sample openings for a 30th and 50th; use 'birthday message for wife' once; three or four more short lines; optional poetic lines"
+      ]
+    }
+  ]
+}
