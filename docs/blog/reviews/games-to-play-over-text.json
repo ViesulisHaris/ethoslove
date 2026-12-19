@@ -1,0 +1,152 @@
+{
+  "slug": "games-to-play-over-text",
+  "keyword": "games to play over text",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The lead promised a duration for every game, which only the table gives; emoji movie titles, kiss marry avoid and 21 questions had no first message to copy, against the takeaway's promise."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"Rate my\" rounds were named but never explained and disagreed with the Spanish; the Spanish called the weekly challenge \"reto de la semana\", but the site names it \"desafío de la semana\" (\"reto\" is the dare on that page). Polish: Tate says the surrealists invented their version, Spanish phrasing in two places, one filler line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Truth or dare and never have I ever, two of the most common texting games in the results, were missing; the People-also-ask question \"What are some spicy games to play over text?\" went unanswered; the Spanish flirty heading read as a translation."
+        }
+      ],
+      "applied": [
+        "Lead in both languages now promises a first message per game and a table, not a duration per game",
+        "Added first messages to emoji movie titles, 21 questions and kiss, marry, avoid",
+        "Renamed the flirty would you rather item so the count reads right",
+        "Added truth or dare (linking the truth-or-dare post) and never have I ever; count now sixteen",
+        "Added the FAQ on spicy games to play over text, in both languages",
+        "\"rate my\" rounds replaced with guess my answer",
+        "Spanish: \"desafío de la semana\"; heading \"Juegos para ligar por chat y cómo jugarlos\"; phrasing polish in the lead section and two FAQs",
+        "Tate line now says the surrealists invented their version of consequences",
+        "Cut \"That last part matters more than it sounds\" in both languages",
+        "Shortened the English description; added a flirty variant to twenty questions"
+      ],
+      "rejected": [
+        "Polish to add a real emoji string: VOICE.md allows no emoji, so the example describes the three emoji in words instead",
+        "Polish to retitle the Spanish to the shorter \"juegos para jugar por chat\": kept the entry's keyword, which the title already contains in full",
+        "Polish to add a line about friends and siblings: left out to keep the post on partners and crushes, the intent of the queue entry"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly; the meta description still promised a duration for every game, as the old lead had."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly; the new emoji Send line said \"a film you saw together\" twice in two sentences, in both languages. Polish: three emoji in the table, the reason boards and timers are clumsy in text, vosotros throughout the Spanish spicy FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every game has a message to paste in the next minute, a table picks the game for your moment, every People-also-ask question is answered, and it hands off to free two-phone games for what plain text can't do."
+        }
+      ],
+      "applied": [
+        "Descriptions in both languages promise a first message per game and a table, not a duration",
+        "Removed the repeated \"a film you saw together\" from the emoji item, both languages",
+        "Table says three emoji; guess my answer has one wording in list and table",
+        "Boards and timers: says there's nowhere to keep score or time, both languages",
+        "Spanish spicy FAQ kept in vosotros"
+      ],
+      "rejected": [
+        "Polish to write real emoji in the sample: VOICE.md allows no emoji",
+        "Polish to swap \"recognised\", \"favourite\" and \"Mr Darcy\": both spellings read fine to US and UK readers, and Mr Darcy is a widely known character"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a ready-to-send first message for every game and a moment-by-moment table, where the top results are mostly bare lists of game names with no openers, no pacing and no honest limits of plain text."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Each of the sixteen games comes with a real first message to copy, a table matches the game to how busy you both are, and the game links and both templates describe exactly what the code does."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top pages are bare lists of 23 to 46 games, this gives sixteen with a first message you can send in the next minute, a table by moment, direct answers to every People-also-ask question and which games survive slow replies."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: a more intimate late-night opener in the table; name the slow-reply games in the table",
+        "Editor: say the parlour game consequences is played blind, since the post's own story game is not hidden",
+        "Search: add a word game such as hangman (would make seventeen); \"Darcy\" without \"Mr\"; one spelling for US readers"
+      ]
+    }
+  ]
+}

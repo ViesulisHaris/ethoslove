@@ -5646,3 +5646,15 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
 | 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
 | 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: games-to-play-over-text |
+| 2026-12-19T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: games-to-play-over-text |
+| 2026-12-19T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: games-to-play-over-text |
+| 2026-12-19T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: games-to-play-over-text |
+| 2026-12-19T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: games-to-play-over-text |
+| 2026-12-19T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |

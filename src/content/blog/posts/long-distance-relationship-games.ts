@@ -87,7 +87,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Long distance games across time zones" },
         {
           type: "p",
-          text: "With eight hours or more between you, a live game night can only happen at the weekend. In between, play games where each of you takes a turn when you're awake. The word puzzle, the story and the photo prompt all fit in your chat; chess is played on Lichess, and Words With Friends in its own app. To see the hours you're both up, put your two towns into our free [long distance planner](/long-distance).",
+          text: "With eight hours or more between you, a live game night can only happen at the weekend. In between, play games where each of you takes a turn when you're awake. The word puzzle, the story and the photo prompt all fit in your chat, and our [games to play over text](/blog/games-to-play-over-text) gives more, each with the first message to send; chess is played on Lichess, and Words With Friends in its own app. To see the hours you're both up, put your two towns into our free [long distance planner](/long-distance).",
         },
         {
           type: "list",
@@ -253,7 +253,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Juegos por WhatsApp y con diferencia horaria" },
         {
           type: "p",
-          text: "Con ocho horas o más entre vosotros, una noche de juegos en directo solo cabe el fin de semana. Entre medias, jugad a cosas en las que cada uno mueve cuando está despierto. La palabra del día, la historia y la foto del día caben en vuestro chat de WhatsApp; el ajedrez se juega en Lichess, y Apalabrados, en su app. Para ver las horas en las que estáis despiertos los dos, poned vuestras dos ciudades en nuestro [planificador para parejas a distancia](/long-distance), que es gratis.",
+          text: "Con ocho horas o más entre vosotros, una noche de juegos en directo solo cabe el fin de semana. Entre medias, jugad a cosas en las que cada uno mueve cuando está despierto. La palabra del día, la historia y la foto del día caben en vuestro chat de WhatsApp, y en nuestros [juegos para jugar por chat con tu pareja](/blog/games-to-play-over-text) tienes más, cada uno con el primer mensaje; el ajedrez se juega en Lichess, y Apalabrados, en su app. Para ver las horas en las que estáis despiertos los dos, poned vuestras dos ciudades en nuestro [planificador para parejas a distancia](/long-distance), que es gratis.",
         },
         {
           type: "list",
