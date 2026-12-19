@@ -1,5 +1,62 @@
 [
  {
+  "slug": "valentine-for-best-friend",
+  "keyword": "valentine for best friend",
+  "keyword_es": "mensajes de san valentín para amigos",
+  "occasion": "valentines",
+  "templates": [
+   "favorite-person",
+   "the-award",
+   "fortune-cookie"
+  ],
+  "angle": "What to send your best friend on Valentine's Day: messages that are clearly friendship, funny and sincere ones, and small things to do or send, for any gender. Distinct from galentines-day (a party among women on 13 Feb); this one is for the day itself and the one friend. Check the top 10 against galentines-day before writing.",
+  "volume": 5400,
+  "volume_es": 40,
+  "difficulty": 1
+ },
+ {
+  "slug": "valentines-day-photo-ideas",
+  "keyword": "valentines day photo ideas",
+  "keyword_es": "ideas de fotos de san valentín en pareja",
+  "occasion": "valentines",
+  "templates": [
+   "photo-booth",
+   "digicam",
+   "xoxo"
+  ],
+  "angle": "Valentine's Day photo ideas for couples you can take at home with a phone: poses, light, a timer trick, props from the kitchen, and what to do with the photos afterwards (a strip, a printed polaroid, a gift). Shows Photo Booth and Digicam doing what the searcher wants.",
+  "volume": 1600,
+  "difficulty": 0
+ },
+ {
+  "slug": "valentines-day-scavenger-hunt",
+  "keyword": "valentines day scavenger hunt",
+  "keyword_es": "búsqueda del tesoro de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "scratch-card",
+   "the-letter",
+   "do-not-press"
+  ],
+  "angle": "A Valentine's scavenger hunt you can set up in an evening: clue lines that rhyme and ones that don't, where to hide them at home, how many, and a printed QR code as the last clue that opens the gift.",
+  "volume": 720,
+  "difficulty": 0
+ },
+ {
+  "slug": "valentines-day-message-for-mom",
+  "keyword": "valentines day message for mom",
+  "keyword_es": "mensaje de san valentín para mi madre",
+  "occasion": "valentines",
+  "templates": [
+   "bouquet",
+   "the-letter",
+   "recipe-box"
+  ],
+  "angle": "Valentine's messages for your mother, from a son or a daughter, short ones for a text and longer ones for a card, with what to write when she is on her own this year.",
+  "volume": 480,
+  "difficulty": 0
+ },
+ {
   "slug": "graduation-wishes-for-best-friend",
   "keyword": "graduation wishes for best friend",
   "keyword_es": "mensaje de graduación para mi mejor amiga",
@@ -135,5 +192,255 @@
   "difficulty": 0,
   "rd": 2,
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason."
+ },
+ {
+  "slug": "pet-names-for-boyfriend",
+  "keyword": "pet names for boyfriend",
+  "keyword_es": "apodos para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "xoxo",
+   "text-thread",
+   "the-letter"
+  ],
+  "angle": "Pet names for a boyfriend sorted by the kind of couple you are (sweet, funny, private, from an inside joke), with how to tell whether he likes it and how to use the name in a message. Picked by its Spanish keyword: the Spanish results are translated lists and forums.",
+  "volume": 14800,
+  "volume_es": 590,
+  "difficulty": 0
+ },
+ {
+  "slug": "cute-nicknames-for-girlfriend",
+  "keyword": "cute nicknames for girlfriend",
+  "keyword_es": "apodos para mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "xoxo",
+   "text-thread",
+   "bloom"
+  ],
+  "angle": "Nicknames for a girlfriend that sound like you, sorted by tone, with the ones to avoid and how to turn one into a message she keeps. Picked by its Spanish keyword: thin translated lists.",
+  "volume": 12100,
+  "volume_es": 590,
+  "difficulty": 2
+ },
+ {
+  "slug": "love-quotes-for-him",
+  "keyword": "love quotes for him",
+  "keyword_es": "frases de amor para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "paper-hearts",
+   "text-thread"
+  ],
+  "angle": "Love quotes for him checked to their real authors, each with where it fits (a card, a caption, a text), plus original lines. Picked by its Spanish keyword (720, KD 0), where the results are unsourced lists. Distinct from quotes-about-love (general) and love-notes-for-him (your own notes).",
+  "volume": 18100,
+  "volume_es": 720,
+  "difficulty": 6
+ },
+ {
+  "slug": "love-quotes-for-her",
+  "keyword": "love quotes for her",
+  "keyword_es": "frases para mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bloom",
+   "paper-hearts"
+  ],
+  "angle": "Love quotes for her, each checked to its real author, and how to make one personal in a line or two. Picked by its Spanish keyword, where the results are unsourced lists.",
+  "volume": 18100,
+  "volume_es": 480,
+  "difficulty": 22
+ },
+ {
+  "slug": "love-poems-for-her",
+  "keyword": "love poems for her",
+  "keyword_es": "poemas de amor para mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake",
+   "rose-dome"
+  ],
+  "angle": "The twin of love-poems-for-him: public-domain poems quoted with their real authors and short original verses for her, by occasion, plus how to write one. Picked by its Spanish keyword.",
+  "volume": 14800,
+  "volume_es": 480,
+  "difficulty": 5
+ },
+ {
+  "slug": "virtual-hug",
+  "keyword": "virtual hug",
+  "keyword_es": "abrazo virtual",
+  "occasion": "just-because",
+  "templates": [
+   "xoxo",
+   "text-thread",
+   "paper-crane"
+  ],
+  "angle": "How to send a virtual hug that lands: the words, the right moment (bad day, long distance, grief), what to send instead of a gif, and a gift that opens on their phone. Check the top 10: if they are only gif sites, skip.",
+  "volume": 8100,
+  "volume_es": 210,
+  "difficulty": 0
+ },
+ {
+  "slug": "virtual-kiss",
+  "keyword": "virtual kiss",
+  "keyword_es": "beso virtual",
+  "occasion": "long-distance",
+  "templates": [
+   "xoxo",
+   "text-thread",
+   "the-letter"
+  ],
+  "angle": "Ways to send a virtual kiss to a partner far away, from a one-line text to a gift sealed with a lipstick kiss (XOXO does exactly this), with lines to send.",
+  "volume": 480,
+  "volume_es": 50,
+  "difficulty": 2
+ },
+ {
+  "slug": "maid-of-honor-speech",
+  "keyword": "maid of honor speech",
+  "keyword_es": "discurso de dama de honor",
+  "occasion": "wedding",
+  "templates": [
+   "the-toast",
+   "the-letter",
+   "our-timeline"
+  ],
+  "angle": "A maid of honor speech in a structure you can fill in tonight: length in minutes, the opening, one story, the turn to the couple and the toast, with sample lines and what to leave out. Shows The Toast for a guest who can't be there.",
+  "volume": 5400,
+  "difficulty": 0
+ },
+ {
+  "slug": "best-man-speech",
+  "keyword": "best man speech",
+  "keyword_es": "discurso de padrino de boda",
+  "occasion": "wedding",
+  "templates": [
+   "the-toast",
+   "the-award",
+   "front-page"
+  ],
+  "angle": "A best man speech that's funny without embarrassing anyone: a timed structure, how to pick the one story, jokes that work for the grandparents too, and the toast line.",
+  "volume": 6600,
+  "volume_es": 20,
+  "difficulty": 14
+ },
+ {
+  "slug": "wedding-wishes",
+  "keyword": "wedding wishes",
+  "keyword_es": "felicitaciones de boda",
+  "occasion": "wedding",
+  "templates": [
+   "our-timeline",
+   "the-toast",
+   "the-letter"
+  ],
+  "angle": "Wedding wishes for the card, by how well you know the couple (sibling, best friend, colleague, plus-one) and by tone. Picked by its Spanish keyword (880, KD 0), where the results are lists and AI-tool blogs.",
+  "volume": 14800,
+  "volume_es": 880,
+  "difficulty": 17
+ },
+ {
+  "slug": "engagement-wishes",
+  "keyword": "engagement wishes",
+  "keyword_es": "felicitaciones de compromiso",
+  "occasion": "wedding",
+  "templates": [
+   "the-toast",
+   "scratch-card",
+   "the-letter"
+  ],
+  "angle": "Engagement wishes for the text, the card and the party, by how close you are, plus what to say when you heard last.",
+  "volume": 4400,
+  "difficulty": 0
+ },
+ {
+  "slug": "anniversary-quotes",
+  "keyword": "anniversary quotes",
+  "keyword_es": "frases de aniversario",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter",
+   "museum"
+  ],
+  "angle": "Anniversary quotes checked to their authors, for a partner and for a couple you love, and how to pair one with a line of your own. Distinct from happy-anniversary-wishes (your own wishes). Picked by its Spanish keyword.",
+  "volume": 6600,
+  "volume_es": 320,
+  "difficulty": 8
+ },
+ {
+  "slug": "happy-anniversary-to-my-husband",
+  "keyword": "happy anniversary to my husband",
+  "keyword_es": "feliz aniversario esposo",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter",
+   "vinyl"
+  ],
+  "angle": "Anniversary messages for a husband by year (the first, the tenth, the hard one), short and long, with what to write after a difficult year. Check overlap with happy-anniversary-wishes before writing.",
+  "volume": 2900,
+  "difficulty": 13
+ },
+ {
+  "slug": "birthday-wishes-for-boyfriend",
+  "keyword": "birthday wishes for boyfriend",
+  "keyword_es": "felicidades mi amor",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "the-letter",
+   "party-animals"
+  ],
+  "angle": "Birthday wishes for a boyfriend for the midnight text, the card and the caption, by how long you've been together. Picked by its Spanish keyword. Check overlap with birthday-letter-to-boyfriend and what-to-write-in-boyfriends-birthday-card.",
+  "volume": 1900,
+  "volume_es": 320,
+  "difficulty": 0
+ },
+ {
+  "slug": "10-year-anniversary-ideas",
+  "keyword": "10 year anniversary ideas",
+  "keyword_es": "ideas para 10 años de casados",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "museum",
+   "unwrapped"
+  ],
+  "angle": "Ten-year anniversary ideas: the traditional tin and aluminium gifts with their real source, things to do, and a decade in photos as a timeline or a gallery.",
+  "volume": 1300,
+  "difficulty": 1
+ },
+ {
+  "slug": "family-recipe-book",
+  "keyword": "family recipe book",
+  "keyword_es": "recetario familiar",
+  "occasion": "mothers-day",
+  "templates": [
+   "recipe-box",
+   "favorite-person",
+   "the-letter"
+  ],
+  "angle": "How to make a family recipe book: collecting the recipes before it's too late, what to write beside each one, photos, and a digital version that the whole family can open. Recipe Box shows one recipe doing it.",
+  "volume": 1300,
+  "volume_es": 20,
+  "difficulty": 9
+ },
+ {
+  "slug": "origami-crane-meaning",
+  "keyword": "origami crane meaning",
+  "keyword_es": "significado de la grulla de papel",
+  "occasion": "just-because",
+  "templates": [
+   "paper-crane",
+   "the-letter",
+   "paper-moon"
+  ],
+  "angle": "What a paper crane means (the thousand-crane legend and Sadako Sasaki, from sourced accounts), when it is a fitting gift and what to write with one. Paper Crane folds one with your words.",
+  "volume": 1300,
+  "difficulty": 7
  }
 ]

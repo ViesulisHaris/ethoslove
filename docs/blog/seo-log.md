@@ -5664,3 +5664,26 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-19T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-graduation-card |
 | 2026-12-19T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-graduation-card |
 | 2026-12-19T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T14:21Z | dataforseo_labs/google/keyword_ideas/live | 0.06 | blog: refill ideas US |
+| 2026-12-19T14:21Z | dataforseo_labs/google/keyword_ideas/live | 0.06 | blog: refill ideas ES |
+| 2026-12-19T14:21Z | dataforseo_labs/google/keyword_overview/live | 0.021 | blog: refill overview US |
+| 2026-12-19T14:22Z | dataforseo_labs/google/keyword_overview/live | 0.01548 | blog: refill overview US2 |
+| 2026-12-19T14:22Z | dataforseo_labs/google/keyword_overview/live | 0.01824 | blog: refill overview ES |
+| 2026-12-19T14:23Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | serp/google/organic/live/advanced | 0.002 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:24Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:25Z | on_page/content_parsing/live | 0.0015 | blog: valentines-day-poems |
+| 2026-12-19T14:25Z | on_page/content_parsing/live | 0.0015 | blog: valentines-day-poems |
+| 2026-12-19T14:25Z | on_page/content_parsing/live | 0.0015 | blog: valentines-day-poems |
+| 2026-12-19T14:26Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:26Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T14:32Z | on_page/content_parsing/live | 0.0015 | blog: valentines-day-poems |
+| 2026-12-19T14:32Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |

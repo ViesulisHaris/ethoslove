@@ -157,7 +157,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If he reads Spanish, Gustavo Adolfo Bécquer's [Rima XXI](https://es.wikisource.org/wiki/Rima_XXI) is four lines long and ends on the answer to \"What is poetry?\": \"Poesía... eres tú\" (\"Poetry... is you\"). Whichever you borrow, copy the words exactly, put the poet's name underneath, and add one line of your own so he knows why you chose it. For more lines with their authors, see our [Valentine's Day quotes](/blog/valentines-day-quotes).",
+          text: "If he reads Spanish, Gustavo Adolfo Bécquer's [Rima XXI](https://es.wikisource.org/wiki/Rima_XXI) is four lines long and ends on the answer to \"What is poetry?\": \"Poesía... eres tú\" (\"Poetry... is you\"). Whichever you borrow, copy the words exactly, put the poet's name underneath, and add one line of your own so he knows why you chose it. For more lines with their authors, see our [Valentine's Day quotes](/blog/valentines-day-quotes), and for poems about the day itself, with \"roses are red\" lines to finish yourself, our [Valentine's Day poems](/blog/valentines-day-poems).",
         },
         { type: "h2", text: "Where to put the poem: a card, a text or a gift" },
         {
@@ -375,7 +375,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "En castellano, la [Rima XXI](https://es.wikisource.org/wiki/Rima_XXI) de Gustavo Adolfo Bécquer tiene cuatro versos y termina respondiendo a \"¿Qué es poesía?\" con \"Poesía... eres tú\". Elijas el que elijas, copia las palabras exactas, pon debajo el nombre del poeta y añade una frase tuya para que sepa por qué la has elegido. Para más frases con su autor, mira nuestras [frases de San Valentín](/blog/valentines-day-quotes).",
+          text: "En castellano, la [Rima XXI](https://es.wikisource.org/wiki/Rima_XXI) de Gustavo Adolfo Bécquer tiene cuatro versos y termina respondiendo a \"¿Qué es poesía?\" con \"Poesía... eres tú\". Elijas el que elijas, copia las palabras exactas, pon debajo el nombre del poeta y añade una frase tuya para que sepa por qué la has elegido. Para más frases con su autor, mira nuestras [frases de San Valentín](/blog/valentines-day-quotes), y para poemas sobre el propio día, con versos de \"las rosas son rojas\" para terminar tú, nuestros [poemas de San Valentín](/blog/valentines-day-poems).",
         },
         { type: "h2", text: "Dónde poner el poema: una tarjeta, un WhatsApp o un regalo" },
         {

@@ -168,7 +168,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you want a line someone famous said first, our [Valentine's Day quotes](/blog/valentines-day-quotes) gives each one with who really said it, so you don't sign a misquote.",
+          text: "If you want a line someone famous said first, our [Valentine's Day quotes](/blog/valentines-day-quotes) gives each one with who really said it, so you don't sign a misquote. If you'd rather write a few lines of verse, our [Valentine's Day poems](/blog/valentines-day-poems) are four lines each, ready to copy.",
         },
         { type: "h2", text: "What to write if you're not good with words" },
         {
@@ -424,7 +424,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si quieres una frase que alguien famoso dijo antes, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién la dijo de verdad, para que no firmes una cita mal atribuida.",
+          text: "Si quieres una frase que alguien famoso dijo antes, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién la dijo de verdad, para que no firmes una cita mal atribuida. Si prefieres unos versos, nuestros [poemas de San Valentín](/blog/valentines-day-poems) tienen cuatro versos cada uno, listos para copiar.",
         },
         { type: "h2", text: "Qué escribir si no se te dan bien las palabras" },
         {

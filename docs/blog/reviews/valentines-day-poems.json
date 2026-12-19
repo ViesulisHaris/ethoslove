@@ -1,0 +1,143 @@
+{
+  "slug": "valentines-day-poems",
+  "keyword": "valentines day poems",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Print one classic in full, since the heading promises poems to copy whole; drop 'Few poets wrote about the day itself', which the post contradicts; replace unsourced 'most often chosen/borrowed' rankings; US/UK wording ('Practise', 'shop-bought')."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Drop the unsourced 'Few poets wrote about the day'; quote the Gammer Gurton lines that actually mention the valentine; two Spanish lines read as translation ('desde aquí lejos', a forced 'todavía' rhyme)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The top results and the AI overview print full classics; add one in full (Burns) under the 'copy whole' heading. Polish: for-him/for-her wording, a sixth FAQ for the short-poems variant."
+        }
+      ],
+      "applied": [
+        "Burns's 'A Red, Red Rose' printed in full after the classics table, both languages, with a note that Scots spellings vary by edition",
+        "'Few poets wrote about the day itself' replaced with 'Most classics are about love in general' (both languages)",
+        "Gammer Gurton quote extended to the 'I drew thee to my Valentine' line, with 'turns into a valentine'",
+        "Unsourced rankings reworded ('one of the best loved', 'Three classic poems everyone knows')",
+        "'Practise' to 'Rehearse', 'shop-bought' to 'generic', 'wonky' to 'crooked'",
+        "Spanish: 'desde tan lejos', 'Sigue siendo mi San Valentín, vida mía' (poem and FAQ), 'la primera letra de cada verso', 'aunque sea de madrugada'",
+        "Polish taken: dropped the pizza line (not a poem) and the redundant 'sorted by who it's for' sentence"
+      ],
+      "rejected": [
+        "Search polish: sixth FAQ not added, the playbook asks for three to five questions; for-him/for-her heading rename not taken, love-poems-for-him owns that search"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made. Three unsourced rankings remain ('the one most often copied', 'one of the best loved', 'two of the most quoted'); asks whether 'Thou are' in the 1784 quote is a typo."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because it gives original four-line poems by recipient, full classics checked word for word and credited, the sourced history of 'roses are red' and of the day, and a working acrostic method, in native Spanish too."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for the search pairing original four-line poems by recipient with a sourced 'roses are red' frame, the full Burns and Rossetti texts, a worked acrostic and placement and timing advice, where the top results are bare lists of classics."
+        }
+      ],
+      "applied": [
+        "Rankings reworded in both languages: 'the first of them in full', 'a good place to start', 'two lines worth borrowing'",
+        "Kept 'Thou are' as the source prints it and said so in the lead-in, both languages"
+      ],
+      "rejected": [
+        "Reader fix 'Thou are' to 'Thou art': the Wikipedia text the post quotes reads 'Thou are' (the editor confirmed it), so the post quotes it as printed and now says so"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives short poems you can send tonight, sorted by recipient, next to full-text classics with named poets and a sourced origin for 'Roses are red', tied to a dated Sunday plan, where the first-page lists just pile up poems."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beyond the usual lists: original four-line poems by recipient, classics to copy in full with dates checked, the sourced history of 'roses are red' back to Spenser and Gammer Gurton, and two shapes for writing your own; the Spanish stands as its own post, with Bécquer."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only first-page result combining original four-line poems by recipient, funny ones, a sourced 'Roses are red' frame, full-text classics with poets and years and a ten-minute writing method, answering every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Editor: 'Pick one, copy it exactly' in the FAQ answer on beautiful quotes; 'Es ideal para' instead of 'Es el ideal para'",
+        "Search: 'the first poem in full'; optionally print Sonnet 18 in full",
+        "Reader: an optional fourth roses-are-red sample for a sibling"
+      ]
+    }
+  ]
+}
