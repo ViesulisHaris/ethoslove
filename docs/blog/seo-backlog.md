@@ -118,6 +118,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (both languages, about a seventh of the post), with 40 to 60 word openings, a "Too late to post?" section and a
     People also ask FAQ for a long-distance friend. Still to do for (3): love-letter-for-girlfriend →
     valentines-letter-to-girlfriend (its Valentine section). (2) resumes with virtual-flowers-for-girlfriend from 19 Dec.
+  - 2026-12-19: virtual-flowers-for-girlfriend done, so (2) is done: a Valentine's Day section (a dozen red roses set to
+    open at midnight her time, red tulips as the swap) linking /occasions/valentines and /gifts/valentines-ecards in the
+    post's first third, 40 to 60 word openings, the 3:5:8 rule and an "instead of flowers" FAQ (People also ask), two
+    outside sources. Still to do: (3)'s last link, love-letter-for-girlfriend → valentines-letter-to-girlfriend (not
+    before 21 Dec, 14 days after its last change); then tick this item.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,

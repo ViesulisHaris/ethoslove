@@ -1,0 +1,43 @@
+{
+  "slug": "virtual-flowers-for-girlfriend",
+  "keyword": "virtual flowers for girlfriend",
+  "change": "Valentine refresh (backlog item, part 2): a new section \"Virtual flowers for Valentine's Day\" (a dozen red roses set to open at midnight her time, red tulips as the swap, bring real flowers if you're together, links to /occasions/valentines, /gifts/valentines-ecards, valentines-day-ideas-for-girlfriend and valentines-letter-to-girlfriend); 40 to 60 word answer-first openings under every h2; the 3:5:8 rule in the bouquet section; a dozen roses in the 'I love you' FAQ; a new FAQ 'What can I get my girlfriend instead of flowers?'; two outside sources (University of Iowa special collections, Cornell library exhibit) on flower meanings never being fixed; description says Valentine's Day; updated 2026-12-19. Both languages.",
+  "sources": [
+    { "url": "https://blog.lib.uiowa.edu/speccoll/2025/02/19/language-of-flowers-speaks-volumes/", "checked": "2026-12-19" },
+    { "url": "https://exhibits.library.cornell.edu/written-in-petals/about/history", "checked": "2026-12-19" }
+  ],
+  "sources_note": "Read on 19 Dec 2026 through DataForSEO's page reader (on_page/content_parsing), since the cloud can't fetch these hosts directly. The Society of American Florists pages came back empty and weren't used.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Lead answers at once; the Valentine section gives a decision and an honest 'bring real ones if you're together'; situation table, find-her-flower list, card lines and the 3:5:8 rule tied to the 24-stem limit are usable tonight. Polish only ('a couple' vs eight rows, 'supermarket till', price near the end, build time)." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fixes: 'red roses, or her own flower in red' misleads, since Bouquet has red only for rose, tulip and poppy (catalogue.ts): say 'a dozen red roses' (EN and ES); 'supermarket till' is British: 'checkout'. Polish: name Grandville's book, soften 'many florists', ES 'protagonistas/de follaje', 'te delata'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Page one is maker tools, an Etsy listing and short videos; this is the only guide, and it answers every People-also-ask question (instead of flowers, 3:5:8, digital bouquet online, free, 12 roses) while handing off to /templates/bouquet, which ranks first." }
+      ],
+      "applied": ["'send a dozen red roses' / 'manda una docena de rosas rojas'", "'supermarket checkout'", "polish: Les Fleurs animées named (EN, ES); 'A florists' rule of thumb' / 'Una regla práctica de floristería'; 'protagonistas' / 'de follaje'; 'te delata'"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round 1 fixes in; specific, actionable Valentine section and honest free-route FAQ make it the page to send a friend. Polish only." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Round 1 fixes correct. Fix: the ES Valentine link line offered a 'tarjeta' then 'tarjetas si prefieres mandar una tarjeta' (circular, no subject): use 'un regalo de San Valentín digital que ella abre en su móvil'. Polish: 'te has acordado', poppy aside, 'a couple'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Fixes in correctly; still the only long answer on a page one of tools and videos, with every People-also-ask question covered. Polish only." }
+      ],
+      "applied": ["ES 'un [regalo de San Valentín digital](/occasions/valentines) que ella abre en su móvil'", "polish: 'Notará que te has acordado.'"],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A plain Valentine rule (a dozen red roses at midnight her time), the poppy warning most posts miss and lines worth screenshotting beat every result on page one." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every product claim holds in the code, both sources match their quotes, openings are 52 to 60 words in both languages and the Spanish reads as native; last round's fix is in exactly. Polish only: the ES poppy aside, 'a couple' vs eight rows." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The only guide among maker tools and videos: finds her flower, explains meanings with two sourced facts no ranking page has, gives card lines, and answers every People-also-ask question." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": ["'A few are still worth knowing' / 'unos cuantos'", "drop or mirror the ES Remembrance Day aside", "price token beside 'Both are premium'", "FAQ 'Can I send a digital flower bouquet online?'", "'a dozen traditionally means complete, committed love'", "'digital bouquet' / 'virtual bouquet' in a heading at a later refresh"]
+    }
+  ]
+}

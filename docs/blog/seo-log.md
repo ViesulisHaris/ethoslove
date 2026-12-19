@@ -5624,3 +5624,25 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-18T18:21Z | on_page/content_parsing/live | 0.00015 | blog: qr-code-gift-ideas |
 | 2026-12-18T18:21Z | on_page/content_parsing/live | 0.00015 | blog: qr-code-gift-ideas |
 | 2026-12-18T18:21Z | on_page/content_parsing/live | 0.00015 | blog: qr-code-gift-ideas |
+| 2026-12-19T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:42Z | serp/google/organic/live/advanced | 0.006 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:43Z | serp/google/organic/live/advanced | 0.006 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:44Z | serp/google/organic/live/regular | 0.002 | seo: virtual-flowers-for-girlfriend |
+| 2026-12-19T04:44Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:44Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:45Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |
+| 2026-12-19T04:46Z | on_page/content_parsing/live | 0.00015 | seo: virtual-flowers-for-girlfriend source |

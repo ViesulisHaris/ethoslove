@@ -3,13 +3,13 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "virtual-flowers-for-girlfriend",
   published: "2026-11-13",
-  updated: "2026-12-05",
+  updated: "2026-12-19",
   occasion: "just-because",
   templates: ["bouquet", "bloom"],
   content: {
     en: {
       title: "Virtual flowers for your girlfriend that don't feel generic",
-      description: "Virtual flowers for your girlfriend: how to find out her flower without asking, what each one says, how to build the bouquet, and short card lines.",
+      description: "Virtual flowers for your girlfriend, on Valentine's Day or any day: find her flower without asking, what each one says, how to build the bouquet, card lines.",
       keyword: "virtual flowers for girlfriend",
       lead: "Virtual flowers for your girlfriend work when they look chosen for her, not grabbed from a list: her flower, in colours she'd wear, with a short card that only you could write. You build the [digital bouquet](/templates/bouquet) online and she gets a link that opens on her phone, now or at a time you set. Here's how to find out which flower is hers without asking, what the common ones say, how to put a bouquet together, and lines for the card.",
       takeaways: [
@@ -17,12 +17,13 @@ export const post: BlogPost = {
         "One flower she loves, two or three that suit it, and something green is enough for a bouquet that looks deliberate.",
         "The card is where it becomes yours. Keep it to a few words and put the rest in a letter.",
         "Send them on an ordinary day, or on the day real flowers can't reach her.",
+        "For Valentine's Day, a dozen red roses set to open at midnight her time is the classic, done well.",
       ],
       body: [
         { type: "h2", text: "When virtual flowers are the better choice" },
         {
           type: "p",
-          text: "Virtual flowers aren't a cheaper version of the real thing. As a [digital gift](/gifts), they arrive as a link that opens on her phone, with no app to install, and they do a few jobs that a delivery can't:",
+          text: "Virtual flowers are the better choice when real ones can't arrive well: you live apart, she's travelling, it's a weekday with no occasion, or she's allergic. They aren't a cheaper version of the real thing. As a [digital gift](/gifts), they arrive as a link that opens on her phone, with no app to install, and do jobs a delivery can't:",
         },
         {
           type: "table",
@@ -35,10 +36,23 @@ export const post: BlogPost = {
             ["She's allergic, or has a cat that eats leaves", "Nothing to sneeze at, nothing for the cat", "Her flower anyway, since it can't hurt anyone"],
           ],
         },
+        { type: "h2", text: "Virtual flowers for Valentine's Day" },
+        {
+          type: "p",
+          text: "For Valentine's Day, send a dozen red roses, set to open the moment the day starts where she is. Put the real words in the letter inside. Virtual flowers suit the day best when you're apart, or as the first thing she sees on a morning when you'll only meet in the evening.",
+        },
+        {
+          type: "p",
+          text: "Red roses are the default for a reason: a dozen is the classic way to say \"I love you\", and the bouquet takes up to twelve of one flower in one colour, so a dozen red roses is a single choice. If she isn't a roses person, keep the red and change the flower. Red tulips say the same thing and look less like the bucket by the supermarket checkout.",
+        },
+        {
+          type: "p",
+          text: "If you're together on the day and she loves real flowers, bring real ones; send these the night before, or keep them for the day you're apart. For the rest of the day, see our [Valentine's Day ideas for your girlfriend](/blog/valentines-day-ideas-for-girlfriend), a [virtual valentine](/occasions/valentines) she opens on her phone, or [valentine ecards](/gifts/valentines-ecards) if you'd rather send a card. For a letter to go with the flowers, start from our [Valentine's Day letter to your girlfriend](/blog/valentines-letter-to-girlfriend).",
+        },
         { type: "h2", text: "How to find out her flower without asking" },
         {
           type: "p",
-          text: "Asking \"what's your favourite flower?\" gives the game away. These tell you the same thing:",
+          text: "The easiest way to find out her favourite flower without asking is to look at what she already chooses: the flowers in her photos, the ones she stops for on a walk, the prints and plants in her home. Failing that, her best friend will know. Asking \"what's your favourite flower?\" gives the game away, so try these first:",
         },
         {
           type: "list",
@@ -57,7 +71,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What the flowers say: meanings to know" },
         {
           type: "p",
-          text: "Most flowers carry a traditional meaning. Few people read them closely, but a couple are worth knowing so you don't send the wrong message by accident:",
+          text: "Red roses and red tulips say romantic love, pink roses admiration or new love, and yellow roses friendship: those are the meanings most people half know. Almost every flower has one, and few people read further. A couple are still worth knowing, so that you don't send the wrong message by accident:",
         },
         {
           type: "table",
@@ -75,9 +89,13 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "When her favourite and its meaning disagree, go with her favourite. She'll know why you picked it; the dictionary won't be reading.",
+          text: "When her favourite and its meaning disagree, go with her favourite. The meanings were never fixed anyway. Two Victorian flower dictionaries in the [University of Iowa's special collections](https://blog.lib.uiowa.edu/speccoll/2025/02/19/language-of-flowers-speaks-volumes/) give the bachelor's button different meanings, and one of them is \"celibacy\". The fear of sending the wrong flower is old too: [Cornell's library exhibit on the language of flowers](https://exhibits.library.cornell.edu/written-in-petals/about/history) recalls a story in the French caricaturist J. J. Grandville's book Les Fleurs animées, in which a lovers' meeting goes wrong because the wrong flower was sent as the invitation. She'll know why you picked hers. Nobody else is checking.",
         },
         { type: "h2", text: "How to build a digital bouquet that looks chosen" },
+        {
+          type: "p",
+          text: "A digital bouquet looks chosen when one flower is clearly the star and the rest support it. A florists' rule of thumb, the 3:5:8 rule, is a good start: three large focal flowers, five medium flowers or greenery, and eight light fillers. That's sixteen stems, inside the bouquet's limit of twenty-four. Then:",
+        },
         {
           type: "list",
           ordered: true,
@@ -97,7 +115,7 @@ export const post: BlogPost = {
         { type: "h2", text: "What to write on the card" },
         {
           type: "p",
-          text: "A florist's card has room for a few words, so treat it as the label, not the letter. Each of these fits in thirty characters:",
+          text: "Write a few words that point at one real thing, a day, a joke, something she said, and put everything else in the letter behind it. A florist's card has room for a line, and so does the one in the bouquet, which holds up to thirty characters. Treat it as the label, not the letter. Each of these fits:",
         },
         {
           type: "list",
@@ -129,6 +147,10 @@ export const post: BlogPost = {
           text: "\"Sunflowers, because you said this week felt grey. I hope Thursday is better. I love you.\"",
         },
         { type: "h2", text: "When to send them" },
+        {
+          type: "p",
+          text: "Send virtual flowers when real ones would miss the moment: before a hard day starts, on the anniversary of something small, after an argument has cooled, or while you're apart. The timing does as much as the bouquet, so set them to open when she'll actually look at her phone, in her time zone rather than yours.",
+        },
         {
           type: "list",
           items: [
@@ -163,17 +185,21 @@ export const post: BlogPost = {
         },
         {
           q: "What flowers mean I love you?",
-          a: "Red roses and red tulips are the traditional ones. Peonies are linked with romance too. Yellow roses traditionally mean friendship, so mix them with other colours if you're sending them to a partner.",
+          a: "Red roses and red tulips are the traditional ones, and on Valentine's Day a dozen red roses is the classic way to say it. Peonies are linked with romance too. Yellow roses traditionally mean friendship, so mix them with other colours if you're sending them to a partner.",
         },
         {
           q: "Can I send virtual flowers for free?",
           a: "A photo of flowers you saw that made you think of her, with one line, costs nothing and still works. Bouquet and Bloom are premium, paid once, and each has a free live demo you can try first. [The Letter](/templates/the-letter) is {note:free as a short note|free}: no bouquet, but a wax-sealed envelope she opens by hand, with room for those lines. {note:Photos in it are paid once.|Your photos go in free too.} Several sites make a bouquet free, with no account: our [comparison of seven digital bouquet makers](/blog/digital-bouquet-makers-compared) shows which ones.",
         },
+        {
+          q: "What can I get my girlfriend instead of flowers?",
+          a: "Something that does what flowers do, shows you were thinking of her, and lasts longer: a letter about one memory only the two of you share, a playlist with a line on why each song is there, or a plan for a day she's mentioned wanting. Our [sentimental gifts for your girlfriend](/blog/sentimental-gifts-for-girlfriend) has more ideas.",
+        },
       ],
     },
     es: {
       title: "Flores virtuales para mi novia que no parezcan de catálogo",
-      description: "Flores virtuales para tu novia: cómo saber cuál es su flor sin preguntar, qué dice cada una, cómo montar el ramo y frases cortas para la tarjeta.",
+      description: "Flores virtuales para tu novia, en San Valentín o cualquier día: cómo saber su flor sin preguntar, qué dice cada una, cómo montar el ramo y la tarjeta.",
       keyword: "flores virtuales para mi novia",
       lead: "Las flores virtuales para tu novia funcionan cuando se nota que las has elegido para ella y no sacado de una lista: su flor, en colores que ella llevaría, con una tarjeta corta que solo podrías escribir tú. Montas el [ramo de flores virtual](/templates/bouquet) y a ella le llega un enlace que se abre en su móvil, al momento o a la hora que elijas. Aquí tienes cómo averiguar cuál es su flor sin preguntar, qué dicen las más comunes, cómo montar el ramo y frases para la tarjeta.",
       takeaways: [
@@ -181,12 +207,13 @@ export const post: BlogPost = {
         "Una flor que le encante, dos o tres que le vayan bien y algo de verde bastan para un ramo que parezca pensado.",
         "Es en la tarjeta donde el regalo se vuelve tuyo. Que sean pocas palabras, y el resto en una carta.",
         "Mándalas un día normal, o el día en que unas flores de verdad no puedan llegarle.",
+        "Para San Valentín, una docena de rosas rojas que se abra a medianoche en su hora es el clásico bien hecho.",
       ],
       body: [
         { type: "h2", text: "Cuándo son mejor las flores virtuales" },
         {
           type: "p",
-          text: "Las flores virtuales no son una versión barata de las de verdad. Como [regalo digital](/gifts), le llegan en un enlace que se abre en su móvil, sin instalar ninguna app, y hacen cosas que un envío no puede:",
+          text: "Las flores virtuales son mejor opción cuando las de verdad no pueden llegar bien: vivís lejos, está de viaje, es un día sin motivo o tiene alergia. No son una versión barata de las reales. Como [regalo digital](/gifts), le llegan en un enlace que se abre en su móvil, sin instalar nada, y hacen cosas que un envío no puede:",
         },
         {
           type: "table",
@@ -199,10 +226,23 @@ export const post: BlogPost = {
             ["Tiene alergia, o un gato que se come las hojas", "Nada que le haga estornudar, nada para el gato", "Su flor igualmente, porque no puede hacer daño a nadie"],
           ],
         },
+        { type: "h2", text: "Flores virtuales para San Valentín" },
+        {
+          type: "p",
+          text: "Para San Valentín, manda una docena de rosas rojas, programadas para abrirse en cuanto empiece el día donde esté ella. Las palabras de verdad, en la carta de dentro. Las flores virtuales encajan mejor ese día cuando estáis lejos, o como lo primero que vea una mañana en la que solo os vais a ver por la noche.",
+        },
+        {
+          type: "p",
+          text: "Las rosas rojas son lo habitual por algo: una docena es la forma clásica de decir «te quiero», y el ramo admite hasta doce de una misma flor y un mismo color, así que una docena de rosas rojas es una sola elección. Si no es de rosas, quédate con el rojo y cambia la flor. Los tulipanes rojos dicen lo mismo y se parecen menos al cubo que hay junto a la caja del súper.",
+        },
+        {
+          type: "p",
+          text: "Si ese día estáis juntos y a ella le encantan las flores de verdad, llévale unas de verdad; estas, mándalas la noche antes o guárdalas para el día en que estéis lejos. Para el resto del día, mira nuestras [ideas de San Valentín para tu novia](/blog/valentines-day-ideas-for-girlfriend), un [regalo de San Valentín digital](/occasions/valentines) que ella abre en su móvil o las [tarjetas de San Valentín digitales](/gifts/valentines-ecards) si prefieres mandar una tarjeta. Para una carta que acompañe a las flores, empieza por nuestra [carta de San Valentín para tu novia](/blog/valentines-letter-to-girlfriend).",
+        },
         { type: "h2", text: "Cómo saber cuál es su flor sin preguntárselo" },
         {
           type: "p",
-          text: "Preguntarle «¿cuál es tu flor favorita?» lo delata todo. Esto te dice lo mismo:",
+          text: "Lo más fácil para saber su flor favorita sin preguntar es fijarte en lo que ya elige: las flores de sus fotos, las que la hacen pararse en un paseo, las láminas y plantas de su casa. Si no, su mejor amiga lo sabrá. Preguntarle «¿cuál es tu flor favorita?» te delata, así que prueba antes con esto:",
         },
         {
           type: "list",
@@ -221,7 +261,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué dicen las flores: significados que conviene saber" },
         {
           type: "p",
-          text: "Casi todas las flores tienen un significado tradicional. Poca gente se fija, pero conviene conocer un par para no mandar el mensaje equivocado sin querer:",
+          text: "Las rosas rojas y los tulipanes rojos dicen amor romántico, las rosas rosadas admiración o amor que empieza, y las amarillas amistad: son los significados que casi todo el mundo conoce a medias. Casi cada flor tiene el suyo, y poca gente sigue leyendo. Aun así, conviene conocer un par para no mandar el mensaje equivocado sin querer:",
         },
         {
           type: "table",
@@ -239,9 +279,13 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si su favorita y el significado no coinciden, quédate con su favorita. Ella sabrá por qué la elegiste; el diccionario no lo va a leer.",
+          text: "Si su favorita y el significado no coinciden, quédate con su favorita. Los significados nunca fueron fijos. Dos diccionarios de flores victorianos de las [colecciones especiales de la Universidad de Iowa](https://blog.lib.uiowa.edu/speccoll/2025/02/19/language-of-flowers-speaks-volumes/) dan significados distintos al aciano, y uno de ellos es «celibato». El miedo a mandar la flor equivocada también viene de lejos: la [exposición de la biblioteca de Cornell sobre el lenguaje de las flores](https://exhibits.library.cornell.edu/written-in-petals/about/history) recuerda una historia del libro Les Fleurs animées, del caricaturista francés J. J. Grandville, en la que una cita de dos amantes sale mal porque la invitación fue con la flor equivocada. Ella sabrá por qué elegiste la suya. Nadie más lo va a comprobar.",
         },
         { type: "h2", text: "Cómo montar un ramo virtual que parezca elegido" },
+        {
+          type: "p",
+          text: "Un ramo virtual parece elegido cuando una flor es claramente la protagonista y las demás la acompañan. Una regla práctica de floristería, la del 3:5:8, es un buen punto de partida: tres flores grandes protagonistas, cinco medianas o de follaje, y ocho de relleno ligero. Son dieciséis tallos, dentro del límite de veinticuatro del ramo. Después:",
+        },
         {
           type: "list",
           ordered: true,
@@ -261,7 +305,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Qué escribir en la tarjeta" },
         {
           type: "p",
-          text: "En la tarjeta de una floristería caben pocas palabras, así que trátala como la etiqueta, no como la carta. Todas estas caben en treinta caracteres:",
+          text: "Escribe pocas palabras que señalen una cosa real, un día, una broma, algo que dijo, y deja todo lo demás para la carta. En la tarjeta de una floristería cabe una frase, y en la del ramo también: admite hasta treinta caracteres. Trátala como la etiqueta, no como la carta. Todas estas caben:",
         },
         {
           type: "list",
@@ -294,10 +338,14 @@ export const post: BlogPost = {
         },
         { type: "h2", text: "Cuándo mandarlas" },
         {
+          type: "p",
+          text: "Manda flores virtuales cuando unas de verdad llegarían tarde al momento: antes de que empiece un día difícil, en el aniversario de algo pequeño, cuando una discusión ya se ha enfriado o mientras estáis lejos. El momento cuenta tanto como el ramo, así que prográmalas para cuando vaya a mirar el móvil, en su zona horaria, no en la tuya.",
+        },
+        {
           type: "list",
           items: [
             "**Antes de que empiece su día.** La mañana de algo difícil, una entrevista o un turno largo. Prográmalas para que se abran media hora antes de que salga, en su zona horaria, y así las tenga en el móvil antes de empezar.",
-            "**En el aniversario de algo pequeño.** La primera cita, el primer viaje, el día que se vino a vivir contigo. Notará que te acordaste.",
+            "**En el aniversario de algo pequeño.** La primera cita, el primer viaje, el día que se vino a vivir contigo. Notará que te has acordado.",
             "**Cuando una discusión ya se ha enfriado.** No como la disculpa en sí, sino acompañando a una disculpa, después de haber hablado.",
             "**Cuando estáis lejos.** La noche en que aterriza en algún sitio, o la víspera de volver a veros.",
           ],
@@ -327,11 +375,15 @@ export const post: BlogPost = {
         },
         {
           q: "¿Qué flores significan te quiero?",
-          a: "Las rosas rojas y los tulipanes rojos son las tradicionales. Las peonías también se asocian al romance. Las rosas amarillas significan tradicionalmente amistad, así que mézclalas con otros colores si son para tu pareja.",
+          a: "Las rosas rojas y los tulipanes rojos son las tradicionales, y en San Valentín una docena de rosas rojas es la forma clásica de decirlo. Las peonías también se asocian al romance. Las rosas amarillas significan tradicionalmente amistad, así que mézclalas con otros colores si son para tu pareja.",
         },
         {
           q: "¿Puedo mandar flores virtuales gratis?",
           a: "Una foto de unas flores que viste y te hicieron pensar en ella, con una frase, no cuesta nada y funciona. Las plantillas Ramo y Flor son premium, de pago único, y cada una tiene una demo gratis para probarla antes. [La carta](/templates/the-letter) es {note:gratis como nota corta|gratis}: no lleva ramo, pero es un sobre lacrado que ella abre a mano, con sitio para esas frases. {note:Las fotos dentro se pagan una sola vez.|Las fotos dentro también son gratis.} Hay varias páginas para crear un ramo gratis y sin cuenta: en nuestra comparativa de siete [páginas para crear un ramo de flores online](/blog/digital-bouquet-makers-compared) verás cuáles.",
+        },
+        {
+          q: "¿Qué le puedo regalar a mi novia en vez de flores?",
+          a: "Algo que haga lo mismo que las flores, demostrar que pensabas en ella, y que dure más: una carta sobre un recuerdo que solo compartís los dos, una lista de canciones con una frase sobre por qué está cada una, o el plan para un día que ella haya dicho que le apetece. En nuestros [regalos sentimentales para tu novia](/blog/sentimental-gifts-for-girlfriend) tienes más ideas.",
         },
       ],
     },

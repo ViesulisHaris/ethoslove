@@ -3,6 +3,36 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-19: virtual-flowers-for-girlfriend gets its Valentine refresh, the People-also-ask answers and two sources
+- **Page:** /blog/virtual-flowers-for-girlfriend (and /es)
+- **Why:** First run of a Saturday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days old.
+  The first open item is the owner's Valentine item, part (2): this post was due from 19 Dec. Measured today (US): "virtual
+  flowers for girlfriend" 30 a month (50 in February), "virtual flowers" 1,300 (2,900 in February, KD 21), "digital
+  bouquet" 1,000 (3,600, KD 8), "virtual bouquet" 390 (KD 11); Mexico "flores virtuales" 320 (KD 0). US mobile top 30:
+  /templates/bouquet is first for the keyword; the post isn't in the top 30. Page one is maker tools, an Etsy listing and
+  short videos, with no guide. People also ask: "What can I get my girlfriend instead of flowers?", "What is the 3:5:8 rule
+  for flowers?", "Can I send a digital flower bouquet online?", "Where can I send virtual flowers for free?"; for
+  "valentine flowers for girlfriend" (florists' delivery pages), "What does 12 roses mean on Valentine's Day?". Search
+  Console (28 days to 17 Dec, brand left out): the post 15 impressions, no clicks ("flores virtuales" at 73.5). The bouquet
+  pages sell to searchers, and this post links the template in its lead.
+- **What changed:** A "Virtual flowers for Valentine's Day" section (a dozen red roses, which the bouquet makes as a single
+  choice, set to open at midnight her time; red tulips as the swap; real flowers if you're together), linking
+  /occasions/valentines, /gifts/valentines-ecards, valentines-day-ideas-for-girlfriend and valentines-letter-to-girlfriend.
+  A 40 to 60 word answer-first opening under every h2, the 3:5:8 rule tied to the bouquet's 24 stems, a dozen roses in
+  the "I love you" FAQ, a new FAQ "instead of flowers", and two sources read today through DataForSEO's page reader
+  (University of Iowa special collections: two Victorian dictionaries give the bachelor's button different meanings, one
+  "celibacy"; Cornell's library exhibit: Grandville's Les Fleurs animées and the wrong flower sent as an invitation). The
+  description says Valentine's Day; `updated` 2026-12-19, since every h2 now has its opening. Both languages.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/virtual-flowers-for-girlfriend-2026-12-19.json`). Round
+  1: Bouquet has red only in rose, tulip and poppy, so "her own flower in red" became "a dozen red roses"; "till" became
+  "checkout". Round 2: a circular Spanish link line ("tarjeta… tarjetas"). Blog tests, lint, type check, the full tests and
+  the build pass.
+- **Cost:** $0.07 (seven top 10s or 30s, two keyword overviews, a page-one check, twelve page reads); balance $11.67
+- **Check on:** 2027-01-09 whether /blog/virtual-flowers-for-girlfriend shows for "virtual flowers" and "digital bouquet"
+  (Search Console, the 14 days before against the latest 14), and whether it enters the top 30 at the rank checks. If it
+  stays unseen, the next step is a heading with "digital bouquet" (panel polish). Next on the Valentine item: part (3)'s
+  last link, love-letter-for-girlfriend → valentines-letter-to-girlfriend (from 21 Dec).
+
 ## 2026-12-18 (second run): outside sources for graduation-message-for-daughter and christmas-letter-to-mom
 - **Page:** /blog/graduation-message-for-daughter and /blog/christmas-letter-to-mom (and /es)
 - **Why:** Second run of a Friday (no weekly jobs; ranks checked 17 Dec). No comparison post is 60 days old. The
