@@ -48,7 +48,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Plenty of groups move it to the nearest evening that works for everyone, and that's fine. The point is the people, not the date. If there's a partner in the picture too, the 14th comes straight after, so plan both at once: a [virtual valentine](/occasions/valentines) can be made the same evening, and a paid one set to open on the morning of the 14th. Several of our [valentine ecards](/gifts/valentines-ecards), such as the jar of reasons and the music box, suit a best friend as well as a partner.",
+          text: "Plenty of groups move it to the nearest evening that works for everyone, and that's fine. The point is the people, not the date. If there's a partner in the picture too, the 14th comes straight after, so plan both at once: a [virtual valentine](/occasions/valentines) can be made the same evening, and a paid one set to open on the morning of the 14th. Several of our [valentine ecards](/gifts/valentines-ecards), such as the jar of reasons and the music box, suit a best friend as well as a partner. For the one friend on the 14th itself, here are [valentine messages for your best friend](/blog/valentine-for-best-friend).",
         },
         { type: "h2", text: "Galentine's Day ideas at home" },
         {
@@ -270,7 +270,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Muchos grupos lo mueven a la tarde más cercana que les venga bien a todas, y no pasa nada. Lo importante es la gente, no la fecha. Si además tienes pareja, el 14 llega justo después, así que planea los dos días a la vez: un [regalo de San Valentín digital](/occasions/valentines) se puede hacer esa misma tarde y, si es de pago, programar para que se abra la mañana del 14. Varias de nuestras [tarjetas de San Valentín virtuales](/gifts/valentines-ecards), como el frasco de razones o la caja de música, sirven igual para una mejor amiga que para una pareja.",
+          text: "Muchos grupos lo mueven a la tarde más cercana que les venga bien a todas, y no pasa nada. Lo importante es la gente, no la fecha. Si además tienes pareja, el 14 llega justo después, así que planea los dos días a la vez: un [regalo de San Valentín digital](/occasions/valentines) se puede hacer esa misma tarde y, si es de pago, programar para que se abra la mañana del 14. Varias de nuestras [tarjetas de San Valentín virtuales](/gifts/valentines-ecards), como el frasco de razones o la caja de música, sirven igual para una mejor amiga que para una pareja. Para esa amiga el propio día 14, aquí tienes [mensajes de San Valentín para tu mejor amiga o amigo](/blog/valentine-for-best-friend).",
         },
         { type: "h2", text: "Ideas de Galentine's Day en casa" },
         {

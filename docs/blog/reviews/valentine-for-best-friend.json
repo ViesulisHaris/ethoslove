@@ -1,0 +1,95 @@
+{
+  "slug": "valentine-for-best-friend",
+  "keyword": "valentine for best friend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Two absolutes to soften: the takeaway 'nobody reads it as romance' and 'nobody mistakes' the pizza line, both contradicted by the post's own caution about partners. Polish: cut the lead's roadmap sentence, trim Finland repeats, 'my twenties' too age-specific, repeated 'better offer' joke in the table."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "FAQ said cards go to best friends 'as much as' to partners, more than finland.fi shows (EN and ES). Two unnatural Spanish lines: 'muchísima cantidad'/'un picoteo' and 'la película que lleváis años citándoos'. Polish: carrete, saberte, volvería a elegir, smoother Galentine's and card-season lines, a gender-neutral plaque example."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The People-also-ask question 'What is a cute simple valentine quote?' had no answer; add an FAQ in both languages. Polish: link the virtual valentine guide, a fourth sincere line, a count in the title."
+        }
+      ],
+      "applied": [
+        "Takeaway and the pizza line softened in EN and ES ('reads as friendship almost every time', 'it's hard to mistake'; 'casi nadie', 'cuesta confundir')",
+        "FAQ 1 in both languages: cards go to best friends, not only to partners",
+        "Spanish snack and film lines rewritten as the editor gave them",
+        "New FAQ 'What is a cute simple Valentine's quote for a friend?' in EN and ES, replacing 'Is it weird to give your best friend a valentine?' to stay at five questions, with a line not used elsewhere in the post",
+        "Polish taken: 'the last few years' for 'my twenties', a new table joke ('I'll bring the snacks'), the editor's Spanish polish (carrete, saberte, elegir, Galentine's and card-season lines, Más abajo, gender-neutral plaque line)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly; the only page that shows how to keep a best-friend valentine clearly platonic, with an instead-of table, partner-safe advice and lines specific enough to send tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four fixes in; every template claim matches its manifest, schema and Template.tsx, both sources are cited once and worded within what they say, and the Spanish reads as Spain Spanish, not a translation."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question now answered; unlike the gift roundups and flat message lists ranking now, it teaches how to write the message and keep it clearly friendship, with sourced Finland history and a time-zone tip."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: cut the lead's 'Below:' sentence; trim a Finland mention; free-demo sentence",
+        "Editor: 'Menciona' for 'Nombra' in the ES lead; time-zone line in the tip",
+        "Search: link /blog/how-to-send-a-virtual-valentine; fourth sincere line; count in title"
+      ]
+    }
+  ]
+}
