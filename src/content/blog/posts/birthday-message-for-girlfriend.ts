@@ -8,10 +8,10 @@ export const post: BlogPost = {
   templates: ["birthday-cinema", "popup-card", "the-letter"],
   content: {
     en: {
-      title: "Birthday messages for your girlfriend: 42 lines to borrow",
-      description: "Birthday messages for your girlfriend sorted by how long you've been together: long distance, romantic, funny and short lines, a paragraph, and when to send it.",
+      title: "Birthday messages for your girlfriend: 46 lines to borrow",
+      description: "Birthday messages and wishes for your girlfriend by how long you've been together: long distance, romantic, touching, funny and short, and when to send them.",
       keyword: "birthday message for girlfriend",
-      lead: "A good birthday message for your girlfriend names one thing you noticed about her this year, one thing about her that hasn't changed since you met, and one thing you're planning together. Below are lines sorted by how long you've been together, for long distance, romantic, funny and short ones, a longer paragraph to borrow, and when to send it so yours is the first message she reads.",
+      lead: "A good birthday message for your girlfriend names one thing you noticed about her this year, one thing about her that hasn't changed since you met, and one thing you're planning together. Below are lines sorted by how long you've been together, for long distance, romantic, touching, funny and short ones, a longer paragraph to borrow, and when to send it so yours is the first message she reads.",
       takeaways: [
         "Three parts: something you noticed this year, something that hasn't changed, something ahead of you both.",
         "Match it to how long you've been together. Two months in, keep forever out of it.",
@@ -102,7 +102,7 @@ export const post: BlogPost = {
           type: "p",
           text: "If you can, plan a video call at a time that suits her day, not yours, and have something open on both screens at once. Our [long distance gifts for your girlfriend](/blog/long-distance-gifts-for-girlfriend) has more that works across a time difference.",
         },
-        { type: "h2", text: "Romantic birthday messages for her" },
+        { type: "h2", text: "Romantic birthday wishes and messages for her" },
         {
           type: "p",
           text: "Romantic doesn't mean ornate. These work because each says one true, small thing out loud. Swap the detail for yours:",
@@ -115,6 +115,20 @@ export const post: BlogPost = {
             "\"Happy birthday to the person I want to tell everything to first, including the boring parts.\"",
             "\"I don't say it enough when you're laughing at something on your phone at midnight, so here it is: I love you.\"",
             "\"You're the reason I believe in being lucky. Happy birthday, my love.\"",
+          ],
+        },
+        { type: "h2", text: "Touching birthday messages that might make her cry" },
+        {
+          type: "p",
+          text: "A touching birthday message says something she hasn't heard you say before: what she changed in you, a moment you never mentioned, or a wish for her that isn't about you. Keep the words plain. The line that makes her cry is usually the most specific one, not the most poetic. Send it when she can read it slowly:",
+        },
+        {
+          type: "list",
+          items: [
+            "\"I never told you this. The night you stayed on the phone with me until 3 a.m., after the worst week of my year, is when I knew. Happy birthday.\"",
+            "\"You've made me kinder. I notice it when I'm patient with people, and I know where I learned it.\"",
+            "\"I hope this year gives you back some of what you give everyone else. You deserve the care you hand out.\"",
+            "\"Some mornings I still can't believe I'm the one who gets to wake up next to you. Today is one of them. Happy birthday.\"",
           ],
         },
         { type: "h2", text: "Funny birthday messages for your girlfriend" },
@@ -211,6 +225,10 @@ export const post: BlogPost = {
         },
         {
           type: "p",
+          text: "Skipping the expensive present has research behind it. [Stanford Graduate School of Business researchers](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts) asked people about a recent birthday gift: givers expected the pricier presents to be appreciated more, but people who had received one didn't feel any more grateful. And people want a sentimental gift more often than they get one. In a 2017 Carnegie Mellon study, [reported by ScienceDaily](https://www.sciencedaily.com/releases/2017/07/170725100701.htm), people choosing for a partner picked a gift card to the partner's favourite store more often than the partner wanted. The partner would have preferred a sentimental gift, like a framed photo of the two of them.",
+        },
+        {
+          type: "p",
           text: "For ideas beyond the message, see [how to surprise your girlfriend](/blog/how-to-surprise-your-girlfriend), [sentimental gifts for your girlfriend](/blog/sentimental-gifts-for-girlfriend) she'll keep, and our page of [digital gifts for your girlfriend](/gifts/for-girlfriend). Writing for a best friend instead? Try our [birthday letter to a best friend](/blog/birthday-letter-to-best-friend). If you like to open with \"happy birthday, beautiful\", here is [how to make happy birthday, beautiful sound like you](/blog/happy-birthday-beautiful).",
         },
         {
@@ -254,13 +272,17 @@ export const post: BlogPost = {
           q: "What should I write if we've only just started dating?",
           a: "Keep it light and about the time you've actually had: a detail from a date, something she said, what you're looking forward to next. \"I'm very glad I sat at the end of that table in September\" works. Save \"forever\" and \"soulmate\" for a later birthday.",
         },
+        {
+          q: "How can I wish my girlfriend a happy birthday with a prayer?",
+          a: "Keep it short and about her year, and send it only if faith is part of her life: \"Happy birthday. I thank God for you, and I pray this year brings you rest, good health and the job you've been working towards.\" Name one real thing you're asking for on her behalf, so it reads as yours rather than a verse anyone could forward.",
+        },
       ],
     },
     es: {
-      title: "Mensajes de cumpleaños para mi novia: 42 frases",
-      description: "Mensajes de cumpleaños para tu novia según el tiempo que lleváis juntos: a distancia, románticos, graciosos y cortos, un párrafo largo y cuándo mandarlo.",
+      title: "Mensajes de cumpleaños para mi novia: 46 frases",
+      description: "Mensajes de cumpleaños para tu novia según el tiempo que lleváis juntos: a distancia, románticos, emotivos, graciosos y cortos, y cuándo mandarlos.",
       keyword: "mensaje de cumpleaños para mi novia",
-      lead: "Un buen mensaje de cumpleaños para tu novia nombra algo en lo que te has fijado este año, algo suyo que no ha cambiado desde que os conocisteis y algo que tenéis pensado hacer juntos. Aquí tienes frases según el tiempo que lleváis, para una relación a distancia, románticas, graciosas y cortas, un párrafo más largo para copiar y cuándo mandarlo para que el tuyo sea el primero que lea.",
+      lead: "Un buen mensaje de cumpleaños para tu novia nombra algo en lo que te has fijado este año, algo suyo que no ha cambiado desde que os conocisteis y algo que tenéis pensado hacer juntos. Aquí tienes frases según el tiempo que lleváis, para una relación a distancia, románticas, emotivas, graciosas y cortas, un párrafo más largo para copiar y cuándo mandarlo para que el tuyo sea el primero que lea.",
       takeaways: [
         "Tres partes: algo que has notado este año, algo que no ha cambiado y algo que tenéis por delante.",
         "Ajústalo al tiempo que lleváis. Con dos meses, deja el «para siempre» fuera.",
@@ -366,6 +388,20 @@ export const post: BlogPost = {
             "«Eres la razón por la que creo en la suerte. Feliz cumpleaños, mi amor.»",
           ],
         },
+        { type: "h2", text: "Mensajes de cumpleaños emotivos que pueden hacerla llorar" },
+        {
+          type: "p",
+          text: "Un mensaje de cumpleaños emotivo dice algo que nunca le has dicho: lo que ha cambiado en ti, un momento que no llegaste a mencionar o un deseo para ella que no va de ti. Escríbelo sencillo. La frase que la hace llorar suele ser la más concreta, no la más poética. Mándalo cuando tenga tiempo de leerlo despacio:",
+        },
+        {
+          type: "list",
+          items: [
+            "«Nunca te lo he dicho. La noche que te quedaste al teléfono conmigo hasta las tres, después de la peor semana de mi año, lo supe. Feliz cumpleaños.»",
+            "«Me has hecho más amable. Lo noto cuando tengo paciencia con la gente, y sé dónde lo aprendí.»",
+            "«Ojalá este año te devuelva algo de lo que tú das a todo el mundo. Te mereces el mismo cariño que repartes.»",
+            "«Hay mañanas en que todavía no me creo que sea yo quien se despierta a tu lado. Hoy es una de ellas. Feliz cumpleaños.»",
+          ],
+        },
         { type: "h2", text: "Mensajes de cumpleaños graciosos para tu novia" },
         {
           type: "p",
@@ -460,6 +496,10 @@ export const post: BlogPost = {
         },
         {
           type: "p",
+          text: "Saltarse el regalo caro tiene estudios detrás. [Investigadores de la escuela de negocios de Stanford](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts) preguntaron por un regalo de cumpleaños reciente: quienes regalaban esperaban que los regalos más caros se agradecieran más, pero quienes habían recibido uno no se sentían más agradecidos. Y la gente quiere un regalo sentimental más a menudo de lo que lo recibe. En un estudio de 2017 de la Universidad Carnegie Mellon, [del que informó ScienceDaily](https://www.sciencedaily.com/releases/2017/07/170725100701.htm), quienes elegían para su pareja escogían una tarjeta regalo de la tienda favorita de esa persona más a menudo de lo que la pareja quería. La pareja habría preferido un regalo sentimental, como una foto enmarcada de los dos.",
+        },
+        {
+          type: "p",
           text: "Para ideas más allá del mensaje, mira [cómo sorprender a tu novia](/blog/how-to-surprise-your-girlfriend), [regalos sentimentales para tu novia](/blog/sentimental-gifts-for-girlfriend) que va a guardar y nuestra página de [regalos digitales para tu novia](/gifts/for-girlfriend). ¿Le escribes a tu mejor amiga? Prueba con nuestra [carta de cumpleaños para tu mejor amiga](/blog/birthday-letter-to-best-friend). Si te gusta empezar con «feliz cumpleaños, guapa», aquí tienes [cómo hacer que feliz cumpleaños, guapa suene a ti](/blog/happy-birthday-beautiful).",
         },
         {
@@ -502,6 +542,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué le escribo si acabamos de empezar a salir?",
           a: "Que sea ligero y sobre el tiempo que habéis tenido de verdad: un detalle de una cita, algo que dijo, lo que te apetece hacer después. «Me alegro mucho de haberme sentado en la punta de aquella mesa en septiembre» funciona. Guarda «para siempre» y «alma gemela» para otro cumpleaños.",
+        },
+        {
+          q: "¿Cómo felicito a mi novia por su cumpleaños con una oración?",
+          a: "Que sea corta y sobre su año, y mándala solo si la fe forma parte de su vida: «Feliz cumpleaños. Doy gracias a Dios por ti y le pido que este año te traiga descanso, salud y el trabajo por el que tanto te esfuerzas». Nombra una cosa real que pides por ella, para que suene tuya y no a un versículo que cualquiera podría reenviar.",
         },
       ],
     },

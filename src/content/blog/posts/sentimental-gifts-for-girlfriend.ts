@@ -29,6 +29,10 @@ export const post: BlogPost = {
         },
         {
           type: "p",
+          text: "Going sentimental is a safer bet than it feels. In a 2017 Carnegie Mellon study, [reported by ScienceDaily](https://www.sciencedaily.com/releases/2017/07/170725100701.htm), couples chose between a gift card to their partner's favourite store and a sentimental gift, such as a framed photo of the two of them with their initials carved in the frame. The people receiving wanted the sentimental gift more often than the givers picked it: the givers weren't sure it would land, so they played safe. Price matters less than givers think, too. In a 2008 study, [Stanford Graduate School of Business researchers](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts) found that men thought the more their engagement ring cost, the more their fiancées appreciated it. The fiancées didn't rate themselves any more appreciative.",
+        },
+        {
+          type: "p",
           text: "Before choosing anything, spend ten minutes with your phone's search bar and your messages. Search for words like \"I wish\", \"I've always wanted\" or \"I miss\" in your chat with her. Most people mention what they'd love months before any birthday, and then assume the person they told forgot. Write down three things you find. That list is where every idea below starts.",
         },
         { type: "h2", text: "Sentimental gifts by how long you've been together" },
@@ -201,6 +205,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "Casi todas las listas que salen primero en esta búsqueda son cosas para grabar: collares, joyeros, portavelas con un nombre. Grabar puede funcionar, pero solo cuando las palabras son suyas. «Para siempre» en un colgante es un colgante bonito. Las coordenadas del banco donde os disteis el primer beso, o una palabra que solo dice ella, eso sí es un regalo sentimental.",
+        },
+        {
+          type: "p",
+          text: "Lo sentimental es una apuesta más segura de lo que parece. En un estudio de 2017 de la Universidad Carnegie Mellon, [del que informó ScienceDaily](https://www.sciencedaily.com/releases/2017/07/170725100701.htm), varias parejas elegían entre una tarjeta regalo de la tienda favorita de la otra persona y un regalo sentimental, como una foto enmarcada de los dos con sus iniciales grabadas en el marco. Quienes recibían preferían el regalo sentimental más a menudo de lo que lo elegía quien regalaba, porque quien regalaba no estaba seguro de acertar y tiraba por lo seguro. El precio también importa menos de lo que creen quienes regalan. En un estudio de 2008, [investigadores de la escuela de negocios de Stanford](https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts) vieron que los hombres creían que, cuanto más costaba el anillo de compromiso, más lo agradecía su prometida. Ellas no se declaraban más agradecidas por eso.",
         },
         {
           type: "p",

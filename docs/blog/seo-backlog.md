@@ -227,6 +227,12 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (463 + 162 in Spanish), sentimental-gifts-for-girlfriend, birthday-message-for-girlfriend,
     anniversary-message-for-parents, what-to-write-in-an-anniversary-card. christmas-letter-to-mom still owes 40 to 60
     word openings under five h2s, graduation-message-for-daughter under most of its twelve, before their dates move.
+  - 2026-12-19 (second run): sentimental-gifts-for-girlfriend and birthday-message-for-girlfriend done, both languages:
+    ScienceDaily on Givi and Galak (Carnegie Mellon, 2017) and Stanford GSB on Flynn and Adams (2008), read through
+    DataForSEO's page reader. The birthday post also gained a touching / emotivos section (its Spanish page's top query is
+    "mensaje de cumpleaños para mi novia que lo haga llorar") and a prayer FAQ. Next by impressions:
+    anniversary-message-for-parents, what-to-write-in-an-anniversary-card, then birthday-letter-to-best-friend (from 21
+    Dec). Both posts still owe 40 to 60 word openings under most h2s before their dates move.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

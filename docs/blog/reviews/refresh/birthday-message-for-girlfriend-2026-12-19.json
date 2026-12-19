@@ -1,0 +1,152 @@
+{
+  "slug": "birthday-message-for-girlfriend",
+  "keyword": "birthday message for girlfriend",
+  "refresh": "Two outside sources in 'How to make her feel special on her birthday' and a People-also-ask FAQ on a birthday prayer, both languages (backlog: Posts with no outside source)",
+  "sources": [
+    {
+      "source": "Stanford GSB Insights, 'Research Confirms: It's The Thought That Counts' (Flynn & Adams, 2008)",
+      "url": "https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts",
+      "checked": "2026-12-19"
+    },
+    {
+      "source": "ScienceDaily, 'Secret to giving the perfect gift: Stop being afraid' (Givi & Galak, Carnegie Mellon, Journal of Consumer Psychology, 2017)",
+      "url": "https://www.sciencedaily.com/releases/2017/07/170725100701.htm",
+      "checked": "2026-12-19"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Carnegie Mellon sentence compares 'wanted' with 'chose' and has to be read twice: say plainly that givers picked the gift card more often than partners wanted. Same in Spanish."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Neither study tests 'plan one thing she mentioned': frame the paragraph as research on skipping the expensive present, and the Carnegie study as people wanting sentimental gifts more often than they get them. Also asked to move `updated` to today."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Nine of ten top titles say 'wishes' ('birthday wishes for girlfriend' 1,900 a month) and the post never does: add it to the description and the romantic h2. The Spanish page's top query is 'mensaje de cumpleaños para mi novia que lo haga llorar' and top titles say 'touching': add a touching/emotivos section. Clarify the Carnegie sentence."
+        }
+      ],
+      "applied": [
+        "Study paragraph reframed: 'Skipping the expensive present has research behind it' / 'Saltarse el regalo caro tiene estudios detrás'; Carnegie sentence now says givers picked the gift card more often than partners wanted, who would have preferred a sentimental gift (EN and ES); 'quienes regalaban'",
+        "Description: 'Birthday messages and wishes for your girlfriend...', with 'touching'; h2 'Romantic birthday wishes and messages for her'",
+        "New section 'Touching birthday messages that might make her cry' / 'Mensajes de cumpleaños emotivos para hacerla llorar de emoción', a 40 to 60 word opening and four lines; title count 42 → 46 in both languages ('melt her heart' is on the test's filler list, so the heading says 'might make her cry')"
+      ],
+      "rejected": [
+        "`updated` to today: the backlog's link rule (owner, 6 Dec 2026) moves the date only once every h2 has its 40 to 60 word opening, which this post doesn't have yet",
+        "A further FAQ 'What do I say to my girlfriend on her birthday?': the post is at the test's six-FAQ cap, and the lead and first section answer it"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The round-1 fix reads cleanly in one pass; the three-part formula, the lines by time together, the touching section (the 3 a.m. line) and the timing section are what the top lists of 100+ wishes lack."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made correctly and the 46 count is true in both languages. \"Some mornings... on your birthday\" doesn't hold together (one morning a year): rewrite in both languages. The Spanish description still lacks \"emotivos\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes all in. The Spanish description, the snippet of the page with most impressions, doesn't name the emotivos section that answers its top query (\"que lo haga llorar\")."
+        }
+      ],
+      "applied": [
+        "Last touching line: \"...wake up next to you. Today is one of them. Happy birthday.\" / \"...a tu lado. Hoy es una de ellas. Feliz cumpleaños.\"",
+        "Spanish description: \"...a distancia, románticos, emotivos, graciosos y cortos, y cuándo mandarlos.\"",
+        "Polish raised by two reviewers, taken to head off a fix: \"touching\" / \"emotivas\" in both leads; Spanish h2 \"Mensajes de cumpleaños emotivos que pueden hacerla llorar\"; \"la tienda favorita de esa persona\""
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-2 changes in and correct, 46 count true; lines sorted by time together with real nouns, the touching section and the timing section beat top lists of 100+ unsorted wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-2 fixes made correctly; the study paragraph stays inside its sources; product claims, links and the 46 count verified in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The Spanish description and h2 now answer the page's top query (\"que lo haga llorar\"); the formula, the sorting by time together, the send-time section and the sourced research are what the top 10 lacks."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Say which study \"people want a sentimental gift more often than they get one\" comes from (reader)",
+        "\"wishes\" in the English title (search)",
+        "\"Felicitaciones y mensajes...\" in the Spanish romantic h2; \"Escríbelo con palabras sencillas\" (editor)"
+      ]
+    }
+  ]
+}

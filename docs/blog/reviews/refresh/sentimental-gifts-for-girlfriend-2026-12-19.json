@@ -1,0 +1,107 @@
+{
+  "slug": "sentimental-gifts-for-girlfriend",
+  "keyword": "sentimental gifts for girlfriend",
+  "refresh": "Two outside sources in 'What makes a gift sentimental to her', both languages (backlog: Posts with no outside source)",
+  "sources": [
+    {
+      "source": "ScienceDaily, 'Secret to giving the perfect gift: Stop being afraid' (Givi & Galak, Carnegie Mellon, Journal of Consumer Psychology, 2017)",
+      "url": "https://www.sciencedaily.com/releases/2017/07/170725100701.htm",
+      "checked": "2026-12-19"
+    },
+    {
+      "source": "Stanford GSB Insights, 'Research Confirms: It's The Thought That Counts' (Flynn & Adams, 2008)",
+      "url": "https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts",
+      "checked": "2026-12-19"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorting by time together and time left, each idea with a line to write, beats lists of things to engrave; the new paragraph is short, sourced and matches both studies."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "ScienceDaily gives the photo only as an example of a sentimental gift: say 'a sentimental gift, such as'. 'the safer bet than' is ungrammatical. Spanish: two stacked 'quienes' and an unclear subject. Polish: date the Stanford study (2008); 'de lo que creen quienes regalan'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No ranking page organises gifts by how long you've been together or gives lines to write, and none cites research; every People-also-ask question has a heading."
+        }
+      ],
+      "applied": [
+        "'a sentimental gift, such as a framed photo...' and 'wanted the sentimental gift more often' (EN and ES)",
+        "'a safer bet than it feels'",
+        "Spanish comparison rewritten without the stacked 'quienes'; 'grabadas'",
+        "Polish taken: 'In a 2008 study' / 'En un estudio de 2008'; 'de lo que creen quienes regalan'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 1 edits are in; the studies paragraph sits between the engraving point and the search-your-messages step and makes the case without slowing the reader; the time-together table with a line per row is what no top-10 page offers."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round-1 fix made correctly; the paragraph paraphrases ScienceDaily and the Stanford GSB page faithfully (\"such as\" keeps the photo an example; 2008 matches the GSB page); the Spanish reads as Spanish from Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gifts sorted by time together with a line to write, hour-tonight and week sections, People-also-ask headings, and the only sourced research among the top 10."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Spanish: drop the second \"quien regalaba\" and the seguro/lo seguro echo (editor)",
+        "Title test with the sorting in it if clicks stay at 0 (search)",
+        "One line on writing the date on the back of a photo (reader)"
+      ]
+    }
+  ]
+}

@@ -3,6 +3,42 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-19 (second run): outside sources for sentimental-gifts-for-girlfriend and birthday-message-for-girlfriend
+- **Page:** /blog/sentimental-gifts-for-girlfriend and /blog/birthday-message-for-girlfriend (and /es)
+- **Why:** Second run of a Saturday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days
+  old (gifft-me-alternatives checked 16 Nov is the oldest). The Valentine item waits for love-letter-for-girlfriend (21
+  Dec), and "push the pages that sit just off page one" has nothing doable at 11 to 20 before then. This morning's run
+  took the Valentine item, so the next open item, "Posts with no outside source", may take this one. Its next posts by
+  impressions: birthday-letter-to-best-friend is inside 14 days (7 Dec), so sentimental-gifts-for-girlfriend and
+  birthday-message-for-girlfriend. Search Console (28 days to 17 Dec, brand left out): /blog/sentimental-gifts-for-girlfriend
+  182 impressions, no clicks ("sentimental gifts for girlfriend" 124 at 11.1); /es/blog/birthday-message-for-girlfriend 208
+  at 13.1, 1 click ("mensaje de cumpleaños para mi novia que lo haga llorar" 67 at 9.2), the English page 173 at 56.
+  Measured today (US): "sentimental gifts for girlfriend" 880 a month (KD 2), "birthday message for girlfriend" 720 (KD
+  5), "birthday wishes for girlfriend" 1,900 (KD 2). The birthday top 10 is lists of 40 to 200 "wishes", several titled
+  "touching" or "melt her heart"; People also ask includes "How can I wish my girlfriend happy birthday with prayers?".
+  The birthday occasion page sells to searchers, and the birthday post links it.
+- **What changed:** Both posts, both languages, two sources each, read today through DataForSEO's page reader:
+  ScienceDaily on Givi and Galak (Carnegie Mellon, 2017: couples chose a gift card over a sentimental gift such as a
+  framed photo of the two of them more often than the receivers wanted) and Stanford GSB on Flynn and Adams (2008:
+  givers expect pricier gifts, engagement rings included, to be appreciated more; receivers don't). Sentimental: one
+  paragraph in its first section. Birthday: one paragraph in "make her feel special" ("Skipping the expensive present has
+  research behind it"), a prayer FAQ (People also ask), "wishes" in the description and the romantic h2, and a new
+  "Touching birthday messages that might make her cry" / "Mensajes de cumpleaños emotivos que pueden hacerla llorar"
+  section with four lines, so the titles say 46 lines. `updated` left as it was in both: not every h2 has its 40 to 60
+  word opening yet (backlog rule).
+- **Panel:** sentimental 10/10/10 after 2 rounds, birthday 10/10/10 after 3 rounds
+  (`docs/blog/reviews/refresh/<slug>-2026-12-19.json`). Round 1: the photo is ScienceDaily's example of a sentimental
+  gift, not the only option; "the safer bet than"; neither study tests "plan one thing she mentioned", so the birthday
+  paragraph is framed on price; the Spanish page's top query wanted an emotivos section. Round 2: "Some mornings... on
+  your birthday" didn't hold together; the Spanish description lacked "emotivos". Blog tests, lint, type check, the full
+  tests and the build pass.
+- **Cost:** $0.02 (three top 10s, a keyword overview, four page reads); balance $11.36
+- **Check on:** 2027-01-09 whether /es/blog/birthday-message-for-girlfriend gets clicks for "mensaje de cumpleaños para mi
+  novia que lo haga llorar" (67 impressions at 9.2, none clicked) now that a section answers it, and whether
+  /blog/sentimental-gifts-for-girlfriend moves from 11.1 onto page one. Search Console, the 14 days before against the
+  latest 14. Next on the sources item: anniversary-message-for-parents
+  and what-to-write-in-an-anniversary-card, then birthday-letter-to-best-friend (from 21 Dec).
+
 ## 2026-12-19: virtual-flowers-for-girlfriend gets its Valentine refresh, the People-also-ask answers and two sources
 - **Page:** /blog/virtual-flowers-for-girlfriend (and /es)
 - **Why:** First run of a Saturday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days old.

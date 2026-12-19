@@ -5687,3 +5687,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-19T14:26Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
 | 2026-12-19T14:32Z | on_page/content_parsing/live | 0.0015 | blog: valentines-day-poems |
 | 2026-12-19T14:32Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-poems |
+| 2026-12-19T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources sentimental-gifts-for-girlfriend |
+| 2026-12-19T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources sentimental-gifts-for-girlfriend |
+| 2026-12-19T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources sentimental-gifts-for-girlfriend |
+| 2026-12-19T16:43Z | on_page/content_parsing/live | 0.00015 | seo: sources sentimental-gifts-for-girlfriend |
+| 2026-12-19T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: sources sentimental-gifts-for-girlfriend |
+| 2026-12-19T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: sources birthday-message-for-girlfriend |
+| 2026-12-19T16:44Z | serp/google/organic/live/advanced | 0.002 | seo: sources birthday-message-for-girlfriend |
+| 2026-12-19T16:44Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: sources |
