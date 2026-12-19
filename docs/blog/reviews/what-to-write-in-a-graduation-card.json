@@ -1,0 +1,189 @@
+{
+  "slug": "what-to-write-in-a-graduation-card",
+  "keyword": "what to write in a graduation card",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to correct the sample's word count (38, not 45) and to make US-only words work for UK readers too: 'first apartment', 'first grade', 'Mom and Dad', and 'check' in the money section and tip title."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "One checkable figure is wrong. The English sample card is 38 words, but the post says \"That's about 45 words.\" The Spanish sample is 44 words, so its \"Son unas 45 palabras\" is correct. It's a one-line fix (first item in fixes). Every product claim and source claim checked out."
+          ],
+          "summary": "Every product claim and both sources checked out. Asked to fix the English word count to under 40, replace UK-only 'lie-in' and 'apartment', and smooth three Spanish lines ('Me sacaste de Estadística', 'durante todo él', 'Tuyo, también en lo siguiente')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The 'what to say to a high school graduate' People-also-ask question had only a table row: asked for a paragraph and an FAQ answering it, a line on how much money (no set amount, no invented figure), and neutral wording for 'Mom and Dad' and 'apartment'."
+        }
+      ],
+      "applied": [
+        "English sample count now 'under 40 words'; Spanish kept at 'unas 45' (44 words), after a brief wrong edit was reverted",
+        "'first apartment' -> 'first place of your own'; 'first grade' -> 'your first day of school'; 'Proud of you, Mom and Dad' -> 'So proud of you, from both of us'; 'lie-in' -> 'sleeping until noon'",
+        "Money section opens 'When there's money inside'; tip retitled 'Get the envelope ready before the ceremony' and says 'check or cheque'",
+        "Added a paragraph after the level table for a high school graduate (leave the college and job questions out), in both languages",
+        "Added FAQ 'What do you say to someone who just graduated high school?' in both languages",
+        "Added 'There's no set amount: give what you can comfortably give, and let how close you are decide' to the money section, in both languages",
+        "Spanish: 'Me salvaste en Estadística', 'y por que lo empieces durmiendo', 'Contigo también en lo que venga'",
+        "Polish taken: 'Three or four sentences', 'Pick your section', takeaway 'adjust for the level: high school, college or university'",
+        "Replaced 'The tassel was worth the hassle' (the search reviewer noted it appears in Google's AI overview) with an original line"
+      ],
+      "rejected": [
+        "Reader's 'a cheque in the UK' parenthetical in the money opener: replaced by neutral 'money' instead, which fixes the same problem without the aside"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly; the formula with a worked, counted example, lines by recipient and level, the leave-the-questions-out advice and the sourced money section make it the page to send a friend instead of a list of 100 interchangeable lines."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes verified and every product and source claim checked out. Asked to reword three new lines: 'college and jobs' (US-only on its own), the doubled 'give what you can comfortably give', and the Spanish 'deja que decida lo cerca que estéis'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all four People-also-ask questions, including the high school one and the cash-amount one without an invented figure, and covers more than Hallmark, Grammarly or Minted: lines by recipient and by level, a money section with sources, and sign-offs."
+        }
+      ],
+      "applied": [
+        "'ask about college and jobs' -> 'ask what they'll study or where they'll work'",
+        "'give what you can comfortably give, and let how close you are decide' -> 'give what you can comfortably afford, and let how close you are guide it'",
+        "Spanish: 'y deja que decida lo cerca que estéis' -> ', según lo cerca que estéis'",
+        "Editor polish that heads off a likely fix: the examples in the high school paragraph in brackets (both languages); 'A college or university grad' to match the table"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A formula with a worked, counted example, lines sorted by who the card is for and by level, honest money advice with sources and a late, plain product mention: the page to send a friend instead of a list of 260 wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes verified and every claim checked again. One Spanish fix: «mitades» in the lead copies the English 'middles' and means halves."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers every People-also-ask question and adds what the top pages lack: the level table, the advice to leave the questions out of a high school card, and a sourced money section."
+        }
+      ],
+      "applied": [
+        "Spanish lead: «primeras frases, mitades y despedidas» -> «frases para empezar, para el medio y para despedirte»",
+        "Editor polish that heads off a likely fix: «Luego firma y para» -> «Luego firma y ya está»; the level heading now says 'college or university' like the rest of the post"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The three-part formula with a counted example, lines by recipient and level, the leave-the-questions-out advice and an honest money section answer everything a phone searcher needs tonight, with the product only at the end."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product claim matches the code, both sources are quoted within what they say, the word counts are honest, and the Spanish reads as written in Spain; it beats the top results by giving a formula and placed lines instead of a list of interchangeable wishes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers all of Google's People-also-ask questions and adds a level table, high school advice and a sourced money section that Hallmark, Minted and the list pages don't have."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: tassel line is a US custom; two sleep jokes in the short list; a plainer partner sign-off; a 'count it before you write' cue",
+        "Editor: «Esa es la persona que se ha graduado hoy»; «Un padre o una madre»; 'varios Sam' in Spanish",
+        "Search: a sourced typical cash range; a faith-based sign-off; a primary or middle school row; «Orgullosos de ti, los dos»"
+      ]
+    }
+  ]
+}

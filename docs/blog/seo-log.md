@@ -5658,3 +5658,9 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
 | 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
 | 2026-12-19T06:21Z | on_page/content_parsing/live | 0.00015 | blog: games-to-play-over-text |
+| 2026-12-19T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T10:20Z | serp/google/organic/live/advanced | 0.002 | blog: what-to-write-in-a-graduation-card |
+| 2026-12-19T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: what-to-write-in-a-graduation-card |

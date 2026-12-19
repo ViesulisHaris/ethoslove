@@ -34,7 +34,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Then sign it the way you sign everything and stop. A card holds about 60 words without cramming. If you have more to say, it's a letter, and there's a shape for that further down. Put together, the three parts read like this:",
+          text: "Then sign it the way you sign everything and stop. A card holds about 60 words without cramming. If you have more to say, it's a letter, and there's a shape for that further down. (Writing a card for someone else's graduation, a grandchild, a friend, a student? [What to write in a graduation card](/blog/what-to-write-in-a-graduation-card) has lines for each.) Put together, the three parts read like this:",
         },
         {
           type: "quote",
@@ -281,7 +281,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Luego fírmalo como firmas siempre y para ahí. En una tarjeta caben unas 60 palabras sin apretar la letra. Si tienes más que decir, es una carta, y más abajo tienes cómo darle forma. Juntas, las tres partes quedan así:",
+          text: "Luego fírmalo como firmas siempre y para ahí. En una tarjeta caben unas 60 palabras sin apretar la letra. Si tienes más que decir, es una carta, y más abajo tienes cómo darle forma. (¿Escribes la tarjeta de otra persona, un nieto, una amiga, un alumno? En [qué escribir en una tarjeta de graduación](/blog/what-to-write-in-a-graduation-card) tienes frases para cada uno.) Juntas, las tres partes quedan así:",
         },
         {
           type: "quote",
