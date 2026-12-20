@@ -1,0 +1,101 @@
+{
+  "slug": "valentines-day-photo-ideas",
+  "keyword": "valentines day photo ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Lead answers at once and every idea says where the phone goes. Fixes: a phone timer fires once, so 'keep the timer running' and 'the timer will catch the second after' mislead; say how to stack a strip on a phone; 'every digital gift' can be scheduled overclaims (premium only)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "A claim about Ethos the files don't support: 'like every digital gift on Ethos it can be set to open at midnight' (scheduling is premium: pricing.faqFreeNote, extras.tsx PremiumBadge).",
+            "A factual error in the FAQ: 'the four-frame photo-booth strip, which turned a hundred in 2025' (the 1925 Photomaton printed eight photos; it is the booth that turned 100)."
+          ],
+          "summary": "Scheduling must say premium; the centenary belongs to the booth, not the four-frame strip. Spanish: 'fijarse en' grammar, 'daos frases' for prompts, 'en vertical', 'con calma', a calqued link sentence; English 'timings' and a repeated 'have the rest of the evening'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Beats the top results on placed, timed ideas, solo-with-a-phone tips and prompts. Fixes: the PAA 'What are some unique Valentine's Day ideas?' is unanswered; no heading uses 'photoshoot', the variant with 1,600 searches."
+        }
+      ],
+      "applied": [
+        "Scheduling now says 'every premium digital gift' in both languages.",
+        "Trends FAQ: the photo booth itself turned a hundred in 2025, not the four-frame strip.",
+        "Timer lines replaced with a burst or short video; the hold-the-pose line reworded; collage app for stacking the strip.",
+        "Link sentence after the ideas rewritten in both languages ('timings' and the repeated phrase gone).",
+        "Lighting heading uses 'photoshoot' (ES: 'sesión de fotos').",
+        "FAQ: 'without a photographer' (fully covered in the body) replaced with 'What are some unique Valentine's Day photo ideas?' to stay at five questions.",
+        "Spanish: fijarse en, 'Poneos retos', 'justo desde arriba', 'con pinzas', dejad/grabad/haced, 'cámara compacta', 'será... tengáis'.",
+        "Polish taken: '14 February' to 'Valentine's Day'; Photo Booth card describes curtain, flashes and the strip coming out grey; a link to photo-gift-ideas-for-boyfriend."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly. Better than the top results because every one of the fifteen shots says where the phone goes and what to do, so two people can do it tonight with nothing bought."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 dealbreakers fixed in both languages (scheduling is premium; the booth, not the four-frame strip, turned 100) and every Spanish fix is in; every claim checks against the templates, pricing and scheduling code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six People-also-ask questions answered and 'photoshoot' now in a heading; rival pages are bare lists of 25 to 55 ideas, and this is the only one built for two people alone with one phone."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: optionally cut 'A hundred years later, four frames...' or move the 'frame after the pose' tip up.",
+        "Editor: 'have the rest of the evening' in the tip still echoes the link sentence; ES 'borrosas' could be 'con velo'; vary the repeated ES FAQ closing line.",
+        "Search: use 'picture' once for the 880/month variant; vary two FAQ closings; optional Galentine's pointer and an editing note."
+      ]
+    }
+  ]
+}

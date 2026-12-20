@@ -36,7 +36,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you have too many, keep the ones with a story you can tell in a sentence, and cut the ones that only look nice.",
+          text: "If you have too many, keep the ones with a story you can tell in a sentence, and cut the ones that only look nice. Not enough photos of the two of you? Our [Valentine's Day photo ideas](/blog/valentines-day-photo-ideas) show how to take a set at home with one phone and a timer.",
         },
         { type: "h2", text: "What to write under each photo" },
         {
@@ -177,7 +177,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si tienes demasiadas, quédate con las que tienen una historia que puedes contar en una frase y quita las que solo son bonitas.",
+          text: "Si tienes demasiadas, quédate con las que tienen una historia que puedes contar en una frase y quita las que solo son bonitas. ¿Tenéis pocas fotos juntos? Nuestras [ideas de fotos de San Valentín en pareja](/blog/valentines-day-photo-ideas) explican cómo hacer unas cuantas en casa con un móvil y el temporizador.",
         },
         { type: "h2", text: "Qué escribir debajo de cada foto" },
         {
