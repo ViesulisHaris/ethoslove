@@ -1,0 +1,197 @@
+{
+  "slug": "valentines-day-scavenger-hunt",
+  "keyword": "valentines day scavenger hunt",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The whole hunt is on one page: a backwards plan to do tonight, a hiding-spot table with the ways each spot fails, clue lines to copy, and an ending that adds a scannable gift only after the practical part. Polish: the first-clue card's count, tip heading should say 'schedule', 'clothespin', a weak kids' rhyme."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "The post misstates Wikipedia. It says the article 'defines ... the treasure hunt as following a series of clues to one prize'. The page actually says a treasure hunt 'is another term for the game, but it may involve following a series of clues to find objects or a single prize'. So it is the same game under another name, not a separate definition, and the prize is not always single. The Spanish has the same error.",
+            "'Nobody searches for \"Valentine's treasure hunt\", though' is an absolute claim about search volume. No data supports it, and it is almost certainly false: some people do search it, just fewer.",
+            "'sorts ideas by what he would actually open twice' describes /gifts/for-boyfriend, a page on Ethos. Nothing in src/content/recipients.ts supports it. The page is a fixed list of ten template ideas ('10 Ideas He'll Keep') with no sorting. The Spanish 'ordena las ideas por lo que de verdad abriría dos veces' has the same problem."
+          ],
+          "summary": "Fix the Wikipedia paraphrase, the 'nobody searches' claim and the /gifts/for-boyfriend description; fix the first-clue card logic and the car clue that points to its own spot; Spanish: a non-rhyme (ver/ver), anglicised gerunds, 'cuatro a seis' grammar, 'algo que se quede'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Page one for the bare keyword is mostly children's printables: add more kids' clues, say in the lead that a children's set is included, and use 'easy clues' in the kids' heading. Off-topic PAA questions (general activities, gift lists) not counted as gaps."
+        }
+      ],
+      "applied": [
+        "Wikipedia sentence now says the treasure hunt is another name for the game that may mean following clues to objects or a single prize (EN and ES)",
+        "'Nobody searches' replaced with 'Far more people search for \"Valentine's scavenger hunt\"' (DataForSEO, US: 720 a month against 20-30 for the treasure-hunt variants)",
+        "/gifts/for-boyfriend described as ten ideas, from a love letter to a surprise trip on a departures board, as src/content/recipients.ts has it (EN and ES)",
+        "First-clue card: 'you're holding the first. The next one is...' (EN and ES)",
+        "Car clue: 'Check the glovebox, I'll wait here.'",
+        "Spanish: serie poner/ver, gerunds removed in the lead, The Letter card and the taxi line, 'cuatro, cinco o seis', 'puedan comerse o quedarse', 'entre cuatro y seis', 'sin que rechistes', RAE parenthesis",
+        "Lead says a shorter set for children is included; kids' heading now 'Valentine's Day scavenger hunt for kids: easy clues'; four more kids' clues (coat hooks, toy box, shoes, kitchen table) in both languages",
+        "Polish taken: clothespin; tip title 'Schedule it, then hide the code the night before'; scratch-card note 'Put a last clue under the foil of each card'; kids' bookshelf rhyme"
+      ],
+      "rejected": [
+        "Search: 'Only the first and last clues have to stay in order; the ones in between can be found in any order'. In a chained hunt each clue names the next spot, so this would be false advice; replaced with a correct way for two children to hunt at once (two trails in two colors ending at the same prize)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The page I'd send a friend instead of the printable-clue lists on page one: a plan to do tonight, a table of where clues fail, rhymes and non-rhymes to copy, and a kids' set, all on one page. Polish: the first-clue card's count, 'a last clue' on every scratch card, clothespin/peg."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "The closing line says the Valentine's page has ideas 'for children and grown-ups'. It doesn't. The valentines entry in src/content/occasions.ts (lines 465 to 667) is all about couples: The Letter, XOXO, a jar of reasons, Bouquet and so on. Nothing in it is for children. The Spanish 'para niños y para mayores' has the same error.",
+            "The Spanish brings back the error round 1 flagged. It opens with 'En inglés distinguen dos juegos', then two clauses later quotes Wikipedia calling the *treasure hunt* 'otro nombre del juego'. The source treats it as the same game under another term, not a second game. The English is careful here ('Strictly speaking, this is closer to a treasure hunt'); the Spanish needs to match."
+          ],
+          "summary": "Drop 'for children and grown-ups' from the occasion-page line; fix the Spanish 'dos juegos' opening; 'before anything else' for Hallmark is unsupported by the quoted text; quote the measured phrase 'Valentine's Day scavenger hunt'; 'a last clue' on every scratch card contradicts itself; one Spanish gerund left; 'con un NO PULSAR'; 'de risa'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made correctly and the 'any order' rejection agreed. Wants one line on printing and cutting the clue cards (the titles on page one say 'printable'), and a description that mentions clues to copy or print and a set for kids. Off-topic PAA: general activities, gift lists, conversation questions."
+        }
+      ],
+      "applied": [
+        "Occasion-page line no longer claims ideas for children (EN and ES)",
+        "Spanish opening now 'En rigor, en inglés esto se parece más a un *treasure hunt*', matching the English; 'haber popularizado' in place of 'la moda del juego', and 'popularizing' in place of 'a craze' in the English, as Wikipedia says",
+        "Hallmark line now 'Hallmark's guide makes this its first step': the guide's first heading is 'First, choose a path', under which it asks the whole-house-or-one-room question (ES 'lo pone como primer paso')",
+        "'Far more people search for \"Valentine's Day scavenger hunt\"', the phrase measured",
+        "Scratch Card note: 'Write a clue in the line under each card's foil' (EN and ES); caption sits under the foil (Template.tsx)",
+        "Spanish: 'y que cada una le lleve', 'con NO PULSAR grabado debajo', 'de broma'",
+        "Polish taken to head off fixes: 'There are eight clues around the house, and you're holding the first' (ES 'Hay ocho pistas'); Spanish leísmo removed in the opening; the café rhyme filler replaced",
+        "Search: printing and cutting line added after the kids' clues (EN and ES); descriptions mention clues to copy or print and a set for kids"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 polish handled (first-clue card, scratch-card clue line). Better than the top results because the plan, a hiding-spot table with failure modes, clues to copy and a kids' set are all on one page. Polish: '(a peg, in the UK)' after clothespin."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every round 2 fix made correctly and every claim verified against the code and sources. One fix: the new Spanish café clue doesn't rhyme (hable/escapa). Polish: 'each card before the last', 'lo llamamos', 'ver cómo busca' to avoid leísmo."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fixes made correctly. Beats the kids' printable packs and five-clue couples sets on page one with a method, a hiding-spot table with failure modes, clues matched to spots and a couples-and-kids split on one page; the FAQ matches the on-topic PAA questions."
+        }
+      ],
+      "applied": [
+        "Spanish café clue: «Sin café no hay quien te aguante. Mira en la cafetera, que la pista está delante»",
+        "Polish taken to head off fixes: 'on each card before the last' (ES 'menos la última'), 'lo llamamos', 'donde puedas ver cómo busca'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The whole job in one place: a backwards plan, a hiding-spot table with the ways each spot fails, rhyming and memory clues to copy tonight, a first-clue card, a kids' set and an ending that is the reason for the hunt; the top results mostly give thin clue lists or printable packs."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 3 fix and polish in and correct; every claim checks out against the code and sources. Beats the top results with a full method: plan backwards, a hiding-spot table that lists what goes wrong, rhyming clues matched to spots in natural Spanish, and an ending true to what the templates do."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Pairs a planning method, a hiding-spot table with failure modes, clues matched to each spot, couples themes and a kids' set on one page, while page one is printable packs or short clue lists; all on-topic PAA questions answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: '(a peg, in the UK)' after clothespin; shorten the Wikipedia paragraph",
+        "Editor: drop 'que es justo lo que proponemos aquí' in the Spanish",
+        "Search: an invisible-ink clue; open the riddles FAQ with a one-line definition"
+      ]
+    }
+  ]
+}

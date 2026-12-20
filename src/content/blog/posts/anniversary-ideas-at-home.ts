@@ -113,7 +113,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**A scavenger hunt instead of handing over the gift.** Five clues around the house, each hidden in something from your story: the coat they wore on your first date, the book they lent you. The last one leads to the gift.",
+            "**A scavenger hunt instead of handing over the gift.** Five clues around the house, each hidden in something from your story: the coat they wore on your first date, the book they lent you. The last one leads to the gift. Our [Valentine's Day scavenger hunt](/blog/valentines-day-scavenger-hunt) has clues that work for an anniversary too.",
             "**A film night instead of the memory game.** The film you saw on your first date, or the one you've both quoted for years. Blankets on the floor and the same snacks you had that night.",
             "**A picnic on the living-room floor instead of the table.** The same menu on a blanket, with cushions and the candles on a tray.",
             "**A first dance instead of dessert.** Push the furniture back and play your song. If you never had a first dance, this is it.",
@@ -288,7 +288,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Una búsqueda del tesoro en vez de dar el regalo sin más.** Cinco pistas por la casa, cada una escondida en algo de vuestra historia: el abrigo que llevaba en vuestra primera cita, el libro que te prestó. La última lleva al regalo.",
+            "**Una búsqueda del tesoro en vez de dar el regalo sin más.** Cinco pistas por la casa, cada una escondida en algo de vuestra historia: el abrigo que llevaba en vuestra primera cita, el libro que te prestó. La última lleva al regalo. Nuestra [búsqueda del tesoro de San Valentín](/blog/valentines-day-scavenger-hunt) tiene pistas que también sirven para un aniversario.",
             "**Una noche de peli en vez del juego de recuerdos.** La película que visteis en vuestra primera cita, o la que lleváis años citando. Mantas en el suelo y lo mismo para picar que aquella noche.",
             "**Un pícnic en el suelo del salón en vez de la mesa.** El mismo menú sobre una manta, con cojines y las velas en una bandeja.",
             "**Un primer baile en vez del postre.** Apartad los muebles y poned vuestra canción. Si nunca tuvisteis primer baile, este es.",

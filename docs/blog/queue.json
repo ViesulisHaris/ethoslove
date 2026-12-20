@@ -1,19 +1,5 @@
 [
  {
-  "slug": "valentines-day-scavenger-hunt",
-  "keyword": "valentines day scavenger hunt",
-  "keyword_es": "búsqueda del tesoro de san valentín",
-  "occasion": "valentines",
-  "templates": [
-   "scratch-card",
-   "the-letter",
-   "do-not-press"
-  ],
-  "angle": "A Valentine's scavenger hunt you can set up in an evening: clue lines that rhyme and ones that don't, where to hide them at home, how many, and a printed QR code as the last clue that opens the gift.",
-  "volume": 720,
-  "difficulty": 0
- },
- {
   "slug": "valentines-day-message-for-mom",
   "keyword": "valentines day message for mom",
   "keyword_es": "mensaje de san valentín para mi madre",
