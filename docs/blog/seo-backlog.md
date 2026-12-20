@@ -385,6 +385,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     the Spanish post with the most Search Console impressions not yet done (anniversary-letter-to-boyfriend: "carta de
     aniversario" 19 at 9.5; digital-gift-websites-compared: "regalos digitales" 16 at 7.9), measured in the countries Search
     Console names.
+  - 2026-12-20: golden-birthday done. Its Spanish impressions are Mexico 61, Spain 34, Argentina 28, Colombia 25, and all four
+    search "cumpleaños de oro" two to three times as often as "cumpleaños dorado" (Mexico 320 against 110). Spanish title and
+    keyword now "cumpleaños de oro", with "dorado" as the other name, a not-the-50th line in the lead and two People also ask
+    FAQs. Five posts still link it as «cumpleaños dorado», which is still true. Next: the Spanish post with the most Search
+    Console impressions not yet done (happy-belated-birthday: "feliz cumpleaños atrasado" 42 at 7.8, none clicked;
+    i-love-you-in-german: "ich liebe dich significado" 34 and "te quiero en alemán" 24 at about 10), measured in the
+    countries Search Console names.
 - [x] (2026-12-17) **A Christmas letter to a daughter, before 20 Dec** (for the queue): "carta de navidad para mi hija" gets 260 a month in
   Mexico and 2,900 in December (Colombia 170 / 1,600), KD 0, informational (measured 4 Dec). No post answers it. Measure the
   English side ("christmas letter to my daughter") and add it to the top of `docs/blog/queue.json` while there's time.

@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-20: golden-birthday's Spanish says "cumpleaños de oro", the words people search
+- **Page:** /es/blog/golden-birthday (and the English page's h2 openings)
+- **Why:** First run of a Sunday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days old.
+  The Valentine item's last step and "push the pages that sit just off page one" both wait until 21 Dec, and yesterday's
+  second run took the sources item, so this run is data-led: the next open item that can run is "The Spanish side of every
+  post", and Search Console points at the same page as "seen but not clicked". Search Console (28 days to 18 Dec, brand left
+  out): /es/blog/golden-birthday 201 impressions at 7.8, no clicks; "cumpleaños de oro" 112 at 7.9, "año de oro cumpleaños"
+  12, "que es el cumpleaños de oro" 8, "golden birthday in spanish" 8, "como se llama cuando cumples la edad de tu fecha de
+  nacimiento" 7 (Mexico 61, Spain 34, Argentina 28, Colombia 25). The Spanish title said "Cumpleaños dorado". Measured today:
+  "cumpleaños de oro" 320 a month in Mexico (KD 0) against 110 for "dorado"; Spain 140 against 50; Argentina 140 against 70;
+  Colombia 90 against none. Page one in Mexico and Spain is English Pinterest pins, Etsy and images, with no Spanish guide;
+  the AI overview defines it and adds that people confuse it with the 50th; People also ask: "¿Cuál es el cumpleaños de
+  oro?", "¿Qué significa?", "¿Qué son los cumpleaños de oro y diamante?". The birthday occasion page sells to searchers,
+  and this post links it.
+- **What changed:** Spanish title "Cumpleaños de oro: qué es, cómo calcularlo e ideas", keyword "cumpleaños de oro",
+  "dorado" kept as the other name in the lead and first section; the lead and a "¿Y los 50?" paragraph separate it from
+  the 50th (bodas de oro); FAQs "¿El cumpleaños de oro es a los 50?" and "¿Qué son los cumpleaños de oro y de diamante?".
+  Every h2 in both languages now opens with a 40 to 60 word answer, so `updated` moved to today.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/golden-birthday-2026-12-20.json`). Round 1: repeated
+  "you only get one" lines cut, "doble cumpleaños de oro" named in full, the Crown line names its three numbers, the
+  not-the-50th line moved into the Spanish lead. Round 2: that line no longer equates a 50th with a golden wedding; one more
+  repeat cut. Blog tests, lint, type check, the full tests and the build pass.
+- **Cost:** $0.06 (four keyword overviews, two top 10s); balance $11.27
+- **Check on:** 2027-01-07 whether /es/blog/golden-birthday gets clicks for "cumpleaños de oro" (112 impressions at 7.9,
+  none clicked) and moves up from 7.9. Search Console, the 14 days before against the latest 14.
+
 ## 2026-12-19 (second run): outside sources for sentimental-gifts-for-girlfriend and birthday-message-for-girlfriend
 - **Page:** /blog/sentimental-gifts-for-girlfriend and /blog/birthday-message-for-girlfriend (and /es)
 - **Why:** Second run of a Saturday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days

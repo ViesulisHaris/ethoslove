@@ -5707,3 +5707,9 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-19T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentine-for-best-friend |
 | 2026-12-19T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentine-for-best-friend |
 | 2026-12-19T18:21Z | on_page/content_parsing/live | 0.00015 | blog: valentine-for-best-friend |
+| 2026-12-20T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: golden-birthday es |
+| 2026-12-20T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: golden-birthday es |
+| 2026-12-20T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | seo: golden-birthday es |
+| 2026-12-20T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: golden-birthday es |
+| 2026-12-20T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: golden-birthday es |
+| 2026-12-20T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: golden-birthday es |

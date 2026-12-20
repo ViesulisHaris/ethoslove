@@ -1,0 +1,143 @@
+{
+  "slug": "golden-birthday",
+  "keyword": "golden birthday",
+  "refresh": "Spanish side aimed at 'cumpleaños de oro' (searched two to three times as often as 'cumpleaños dorado' in Mexico, Spain, Argentina and Colombia; 112 Search Console impressions at 7.9, none clicked), a not-the-50th line in the Spanish lead, two People-also-ask FAQs, and 40 to 60 word answer-first openings under every h2 in both languages (backlog: The Spanish side of every post)",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Crown line's 'all three numbers' didn't name them; the 'only one / can't be repeated' paragraph repeated the lead and opening. Optional signpost to the double golden. Polish: a free-demo line, which ideas work tonight, a 'yours has passed' example."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Template, scheduling, link, table and date claims verified against the code (22 June 2027 is a Tuesday). Cut the repeated once-only paragraph in both languages; 'el doble de oro' alone reads as 'twice the gold', so name 'doble cumpleaños de oro' in the takeaway, lead and definition; 'Del dorado' was ambiguous and dropped 'the gold theme comes free'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Searches for 'cumpleaños de oro qué es' return 50th-birthday and bodas de oro pages, and the AI overview names the same mix-up: put the not-the-50th correction in the Spanish lead. Polish: reorder the description, champán variant, a meaning FAQ, 'año de oro'."
+        }
+      ],
+      "applied": [
+        "EN and ES: the 31-days paragraph cut to 'nobody has a golden birthday after 31'",
+        "ES: 'doble cumpleaños de oro' named in full in the takeaway, lead and definition ('es cuando cumples el doble')",
+        "ES: 'El color dorado viene solo: basta con una o dos cosas.'",
+        "EN and ES: the Crown line names age, date and year digits",
+        "ES lead: a not-the-50th line; EN lead: 'and it isn't your 50th'",
+        "Polish: ES description reordered; 'Mayoría de edad y cumpleaños de oro el mismo día'; 'es aquel en el que'"
+      ],
+      "rejected": [
+        "Reader's optional double-golden signpost: the reader made it optional if the repeat cut was taken, and the takeaways already say 'Missed it?'",
+        "Search polish for a separate meaning FAQ: the first h2 answers it in its first sentence and the FAQ count must match the English's five"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers the search, its 50th confusion and 'find mine' in the first screen, then gives a 1-to-31 table with a 2027 column and number-based ideas no idea-list page has."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made. 'No son los 50: esos son las bodas de oro' equated a 50th birthday with a golden wedding and contradicted the body; 'what makes it special is that it happens once' now repeats the new opening in both languages. Polish: 'from 20 to 31'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "For 'cumpleaños de oro' page one has no Spanish guide at all; this is the only page that defines it, separates it from the 50th, and gives a table and the diamond answer."
+        }
+      ],
+      "applied": [
+        "ES lead: 'No tiene nada que ver con los 50 años de las bodas de oro.'",
+        "EN and ES: the repeated 'happens once' clause cut",
+        "Polish: 'from 20 to 31' in the EN by-age opening"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers the search and the 50th question before any scrolling, and the table, worked example and number-based ideas let a reader plan this week."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page with a find-yours table and a 2027 column that also explains the 50th confusion plainly in Spanish and is honest about where the newer names come from."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The Mexico and Spain page one for 'cumpleaños de oro' shows only English pins, shops and news; this post defines it, handles the bodas de oro mix-up, and adds the table and the diamond and leap-year answers the 'golden birthday' idea lists lack."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'arrive 45 minutes before it'; a line for a birthday that has already passed",
+        "Search: 'No son los 50 años de las bodas de oro'; 'cumpleaños de champán o de la suerte' higher up",
+        "Editor: ES by-age opening could say 'de 20 a 31' but is at 60 words"
+      ]
+    }
+  ]
+}
