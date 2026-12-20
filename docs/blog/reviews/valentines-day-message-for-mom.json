@@ -1,0 +1,96 @@
+{
+  "slug": "valentines-day-message-for-mom",
+  "keyword": "valentines day message for mom",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead answers the search at once, and the memory/now/kept/plan recipe, the swap table, the daughter and son sections and the 'on her own' section give lines a reader can send tonight; the product appears only where distance makes it useful. Polish only: US spellings, a second example in place of the repeated sandwich detail."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Every product claim checked against the manifests, pricing FAQ and scheduling code. Asked for Spanish fixes (\"hacer caso\" misused, \"lo que la llamas\", \"aguantaste viendo\", \"pedir las gracias\", \"los estudios dicen\" overstating one study) and for the sample lines that say \"on Sunday\" to be changed, since 14 Feb 2027 is itself a Sunday."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Beats the listicles with the swap table, the son/daughter split and the 'on her own' section, but two People-also-ask questions on every SERP (\"What is a cute Valentine's message?\", \"How do you say happy Valentine's Day in a unique way?\") were not answered in those words; asked for FAQ entries in both languages."
+        }
+      ],
+      "applied": [
+        "Spanish: \"Si no le gustan los aspavientos\" (list and table), \"llámala como la llamas de verdad\", \"aguantaste de pie y muerta de frío para verme\", \"nunca esperaste que te diera las gracias\", \"un estudio sugiere\"",
+        "Every \"on Sunday\" sample line changed to today, at lunch or tonight, in both languages, including the 'One plan' list item",
+        "Two FAQ entries added in both languages (cute message; unique way), replacing the 'Is it normal' entry to stay within five",
+        "Polish taken: \"of US adults\" on the NRF figure, \"se te hace cuesta arriba\", \"sin abarrotarla\", \"No espera que la felicites por San Valentín\", \"desde el pie de la escalera\", \"te dice que te pongas\", \"by the coffee\", \"Mothers rarely hear\""
+      ],
+      "rejected": [
+        "Search polish to add six FAQ entries: the test allows at most five, so the 'Is it normal' entry made way (its NRF figure stays in the body)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the ranking quote lists with real lines and full messages for each situation (daughter, son, funny, on her own, card), a swap-in table and a send plan by situation; the new FAQs and the today/lunch/tonight lines read right."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made and natural in Spanish; every product claim, link and date checks out against the code. Polish only: «comemos juntos» in the two non-daughter spots, a softer bouquet line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every People-also-ask question is now answered, and the four-part recipe, swap table, on-her-own section and timing table give far more than the bare listicles on page one, with no overlap with existing posts."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: \"any of this\" for \"any of these\"",
+        "Editor: «comemos juntos» in the general Spanish examples; bouquet line 'closest to the ones she grows'",
+        "Search: make the Spanish \"soy maravilloso\" line gender-neutral"
+      ]
+    }
+  ]
+}

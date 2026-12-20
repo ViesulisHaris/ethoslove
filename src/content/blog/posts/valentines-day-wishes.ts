@@ -160,6 +160,10 @@ export const post: BlogPost = {
             "**To a child:** \"I love you to the moon and back, and then once around the block. Happy Valentine's Day.\"",
           ],
         },
+        {
+          type: "p",
+          text: "For more lines for her, from a daughter or a son, and what to write if she's on her own this year, see our [Valentine's Day messages for your mother](/blog/valentines-day-message-for-mom).",
+        },
         { type: "h2", text: "Valentine's Day wishes for coworkers" },
         {
           type: "p",
@@ -415,6 +419,10 @@ export const post: BlogPost = {
             "**A tu hermana o tu hermano:** «Feliz San Valentín. Eres la única persona con permiso para sacarme de quicio».",
             "**A un niño o una niña:** «Te quiero hasta la luna y vuelta, y luego una vuelta a la manzana. Feliz San Valentín».",
           ],
+        },
+        {
+          type: "p",
+          text: "Si quieres más frases para ella, de hija o de hijo, y qué escribirle si este año está sola, tienes nuestros [mensajes de San Valentín para tu madre](/blog/valentines-day-message-for-mom).",
         },
         { type: "h2", text: "Felicitaciones de San Valentín para compañeros de trabajo" },
         {
