@@ -1,0 +1,94 @@
+{
+  "slug": "graduation-wishes-for-best-friend",
+  "keyword": "graduation wishes for best friend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "One caption (\"She did it\") assumed a woman while the post addresses a gender-neutral best friend; change to \"They did it\". Polish: October assumes a spring ceremony, UK words (toilets, queue, timetable), repeated sentence on splitting up."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The 2015 Roberts & Dunbar paper is not shown to use phone records: cut the clause in both languages; 'fade fastest' overstates the finding and 'los estudios' makes one study several; UK 'toilets'; Spanish 'tomar apuntes' should be 'tomar la lección' and 'roast' should be 'vacile'; mixed favorite/favourite spelling."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"The tassel was worth the hassle\" is a stock line printed by ranking pages; replace it with an original line. Otherwise all People-also-ask questions are answered and the formula, moving-apart section, letter and timing table beat the list pages."
+        }
+      ],
+      "applied": [
+        "Caption changed to \"They did it. I cried. Both true.\"",
+        "Phone-records clause removed from the Roberts & Dunbar sentence (en, es); the opening of the moving-apart section rewritten to say friendships fade unless you keep making the effort, citing one study in Spanish",
+        "\"Toilets\" lines replaced with \"too shy to put your hand up in class\" (en, es)",
+        "Spanish: \"tomaste la lección\", \"vacile\"",
+        "\"favorite\" samples changed to \"number one\"; FAQ spelling made \"favorite\"",
+        "Tassel line replaced with \"The cap and gown were worth it. So were the 1 a.m. calls.\" (en, es)",
+        "Polish taken to head off fixes: October changed to a month or two later; timetable to schedule; queue to line; Spanish caption tenses, 'Que vuelen los birretes', and 'mantiene el regalo cerrado'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the usual lists of wishes because it tells you how to write the message (one scene, what it says about them, a line about after graduation), with separate lines for funny, sincere, graduating together and moving apart, a full letter and a send-time table you can use tonight. Polish: 'Four years' appears twice; the Roberts & Dunbar paragraph could be shorter."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product and research claim checks out against the code and the primary sources, and the Spanish reads as native Spain Spanish with the same content. Polish: full stop after 'Your mountain is waiting'; the study is introduced twice in a row; 'en cuanto acabe el acto' in the Spanish takeaway."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four main-keyword People-also-ask questions are answered in the body and FAQ, and the formula, the graduating-together and moving-apart sections with sourced research, captions, a sample letter and the timing table give what the ranking message dumps don't. Polish: a gift sentence for a variant PAA question, a title variant, one more quote."
+        }
+      ],
+      "applied": [
+        "None: the post passed as reviewed. Final-round polish recorded here, not applied, per RUBRIC.md step 4."
+      ],
+      "rejected": []
+    }
+  ]
+}

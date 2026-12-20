@@ -114,6 +114,10 @@ export const post: BlogPost = {
             "\"Graduated. Still my favorite person to sit next to in a boring room.\"",
           ],
         },
+        {
+          type: "p",
+          text: "For a best friend, there are short texts, funny lines, captions and a sample letter in [graduation wishes for your best friend](/blog/graduation-wishes-for-best-friend).",
+        },
         { type: "h3", text: "For a student, an employee or someone you know a little" },
         {
           type: "list",
@@ -371,6 +375,10 @@ export const post: BlogPost = {
             "«Nadie se ha ganado una siesta más que tú. Échatela y luego me llamas.»",
             "«Graduada. Y sigues siendo mi persona favorita para sentarme al lado en un sitio aburrido.»",
           ],
+        },
+        {
+          type: "p",
+          text: "Si es tu mejor amiga, en [mensajes de graduación para tu mejor amiga](/blog/graduation-wishes-for-best-friend) tienes mensajes cortos, frases divertidas, pies de foto y una carta de ejemplo.",
         },
         { type: "h3", text: "Para un alumno, alguien del trabajo o alguien que conoces poco" },
         {
