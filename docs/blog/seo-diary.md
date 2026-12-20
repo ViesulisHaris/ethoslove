@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-20 (second run): outside sources for fortune-cookie-messages, on where the cookie comes from
+- **Page:** /blog/fortune-cookie-messages (and /es)
+- **Why:** Second run of a Sunday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days
+  old. The Valentine item and "push the pages that sit just off page one" both wait until 21 Dec, and this morning's run
+  was data-led, so the sources item may take this one. Ranked by Search Console impressions (28 days to 18 Dec, brand
+  left out), fortune-cookie-messages is the most visited post with no outside source that wasn't touched in the last 14
+  days (last 1 Dec): 924 impressions, almost all on the Spanish page ("frases para galletas de la fortuna" 104 at 7.4,
+  "frases de galletas de la fortuna" 52 at 7.6, 13 clicks in all). Its origin section said "historians trace it" with no
+  source, and a line ("In China it's still rare") that no source read today supports. For "fortune cookie history" page
+  one is small sites, and People also ask has "Are fortune cookies a Chinese or American thing?". The post sends readers
+  to the Fortune Cookie template.
+- **What changed:** Both languages: the origin section opens with a 40 to 60 word answer (most likely Japanese, through
+  Japanese-run bakeries in California, a fixture at Chinese restaurants from the Second World War), then a paragraph on
+  Kyoto's tsujiura senbei and the 1878 woodblock print (Smithsonian magazine, on Jennifer 8. Lee and Yasuko Nakamachi)
+  and one on Makoto Hagiwara, Benkyodo, Fugetsu-Do's rival story and the 1942 internment (KQED), both read today through
+  DataForSEO's page reader. The unsourced line is gone. `updated` left at 1 Dec: most h2s still open with a short intro,
+  not a 40 to 60 word answer (backlog rule). A seventh FAQ for the People-also-ask question was cut: the test caps FAQs at 6.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/fortune-cookie-messages-2026-12-20.json`). Round 1:
+  "Chinese bakers took the cookie over for good" overstated the sources (Benkyodo reopened after the camps); "part of the
+  bill" read as a charge; the long paragraph split; Spain's "confitería" and "estadounidenses de origen japonés". Round 2:
+  "started coming with the bill" contradicted KQED's 1910s restaurants, so "became a fixture"; «» quotes in the Spanish.
+  Blog tests, lint, type check, the full tests and the build pass.
+- **Cost:** $0.01 (two top 10s, eight page reads, five of them empty); balance $11.16
+- **Check on:** 2027-01-07 whether /es/blog/fortune-cookie-messages moves from 7.4 for "frases para galletas de la
+  fortuna" and gains clicks. Search Console, the 14 days before against the latest 14.
+
 ## 2026-12-20: golden-birthday's Spanish says "cumpleaños de oro", the words people search
 - **Page:** /es/blog/golden-birthday (and the English page's h2 openings)
 - **Why:** First run of a Sunday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days old.

@@ -233,6 +233,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     "mensaje de cumpleaños para mi novia que lo haga llorar") and a prayer FAQ. Next by impressions:
     anniversary-message-for-parents, what-to-write-in-an-anniversary-card, then birthday-letter-to-best-friend (from 21
     Dec). Both posts still owe 40 to 60 word openings under most h2s before their dates move.
+  - 2026-12-20 (second run): fortune-cookie-messages done, both languages (924 impressions, the most of any unsourced post
+    free to touch): Smithsonian magazine and KQED on the Japanese origin, read through DataForSEO's page reader (WebSearch
+    finds the addresses; DataForSEO's results only give redirect links). It still owes 40 to 60 word openings under most
+    h2s. Next by impressions: anniversary-message-for-parents (160, mostly Spanish "feliz aniversario papás" at 7 to 9),
+    then birthday-letter-to-best-friend (from 21 Dec), anniversary-letter-to-boyfriend, cute-things-to-say-to-your-girlfriend.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

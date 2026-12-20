@@ -46,7 +46,15 @@ export const post: BlogPost = {
         { type: "h2", text: "Where fortune cookies come from" },
         {
           type: "p",
-          text: "A fortune cookie is a thin, crisp cookie folded around a paper slip while it's still warm. It isn't Chinese: historians trace it to Japanese-run bakeries in California in the early 1900s, and it spread through Chinese restaurants in the US after the Second World War. In China it's still rare.",
+          text: "A fortune cookie is a thin, crisp cookie folded around a paper slip while it's still warm. It isn't Chinese. It most likely began in Japan, reached the US through Japanese-run bakeries in California in the early 1900s, and became a fixture at Chinese restaurants during and after the Second World War.",
+        },
+        {
+          type: "p",
+          text: "A few family bakeries by a Shinto shrine in Kyoto still make *tsujiura senbei*, \"fortune crackers\": larger and darker than the American cookie, made with sesame and miso, with the slip tucked into the fold rather than hidden inside. An 1878 woodblock print shows a man baking them on the same kind of long-handled iron press. [Smithsonian magazine tells the story](https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/) from Jennifer 8. Lee's book, which follows the Japanese researcher Yasuko Nakamachi.",
+        },
+        {
+          type: "p",
+          text: "In San Francisco, [KQED followed the American version](https://kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie) to Makoto Hagiwara, who served fortune cookies with green tea at the Japanese Tea Garden in Golden Gate Park, and to Benkyodo, the Japantown bakery that took over making them. The same report notes that Fugetsu-Do, a Los Angeles sweet shop, tells a similar family story. When Japanese Americans were sent to internment camps in 1942, their bakeries closed. Chinese-run businesses stepped in, and by the end of the war the cookie belonged to Chinese restaurants; many Japanese bakeries never made it again.",
         },
         { type: "h2", text: "What makes a fortune cookie message funny" },
         {
@@ -296,7 +304,15 @@ export const post: BlogPost = {
         { type: "h2", text: "De dónde vienen las galletas de la fortuna" },
         {
           type: "p",
-          text: "Una galleta de la fortuna, o de la suerte, es una galleta fina y crujiente que se dobla sobre una tira de papel cuando aún está caliente. No es china: los historiadores la sitúan en pastelerías japonesas de California a principios del siglo XX, y se extendió por los restaurantes chinos de Estados Unidos después de la Segunda Guerra Mundial. En China sigue siendo rara.",
+          text: "Una galleta de la fortuna, o de la suerte, es una galleta fina y crujiente que se dobla sobre una tira de papel cuando aún está caliente. No es china. Lo más probable es que naciera en Japón, llegara a Estados Unidos con las pastelerías japonesas de California a principios del siglo XX y se volviera habitual en los restaurantes chinos durante y después de la Segunda Guerra Mundial.",
+        },
+        {
+          type: "p",
+          text: "Unas cuantas pastelerías familiares junto a un santuario sintoísta de Kioto siguen haciendo *tsujiura senbei*, «galletas de la fortuna» en japonés: más grandes y oscuras que las americanas, con sésamo y miso, y con el papel metido en el pliegue en lugar de escondido dentro. Un grabado en madera de 1878 muestra a un hombre horneándolas con el mismo tipo de molde de hierro de mango largo. [La revista Smithsonian cuenta la historia](https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/) a partir del libro de Jennifer 8. Lee, que sigue a la investigadora japonesa Yasuko Nakamachi.",
+        },
+        {
+          type: "p",
+          text: "En San Francisco, [la emisora KQED siguió la versión americana](https://kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie) hasta Makoto Hagiwara, que servía las galletas con té verde en el Jardín de Té Japonés del parque Golden Gate, y hasta Benkyodo, la pastelería de Japantown que se encargó de hacerlas. El mismo reportaje recoge que Fugetsu-Do, una confitería de Los Ángeles, cuenta una historia familiar parecida. Cuando los estadounidenses de origen japonés fueron enviados a campos de internamiento en 1942, sus pastelerías cerraron. Los negocios chinos ocuparon su lugar, y al acabar la guerra la galleta ya era de los restaurantes chinos; muchas pastelerías japonesas no volvieron a hacerla.",
         },
         { type: "h2", text: "Qué hace graciosa una frase de galleta de la fortuna" },
         {

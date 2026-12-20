@@ -1,0 +1,66 @@
+{
+  "slug": "fortune-cookie-messages",
+  "keyword": "fortune cookie messages",
+  "refresh": "Two outside sources in 'Where fortune cookies come from', both languages: a 40 to 60 word answer, then the Kyoto tsujiura senbei and the 1878 print (Smithsonian) and the San Francisco story, Hagiwara, Benkyodo and the 1942 internment (KQED); the unsourced 'In China it's still rare' removed (backlog: Posts with no outside source)",
+  "sources": [
+    {
+      "source": "Smithsonian magazine, 'Cracking Open the History of Fortune Cookies' (on Jennifer 8. Lee's The Fortune Cookie Chronicles and Yasuko Nakamachi's research)",
+      "url": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/",
+      "checked": "2026-12-20"
+    },
+    {
+      "source": "KQED, 'Unwrapping the California Origins of the Fortune Cookie'",
+      "url": "https://kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie",
+      "checked": "2026-12-20"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 10, "trust": 9 }, "overall": 9, "dealbreakers": [], "summary": "Delete the Fugetsu-Do sentence as unsourced; 'became part of the bill' reads as a charge; split the 190-word second paragraph after the Smithsonian sentence. Polish: move the origin section lower; larger print cells." },
+        { "reviewer": "editor", "scores": { "accuracy": 8, "voice": 9, "spanish": 8 }, "overall": 8, "dealbreakers": [], "summary": "'Chinese bakers took the cookie over for good' overstates the sources (Benkyodo reopened after the camps; the sources say Chinese entrepreneurs and restaurants); 'part of the bill'; Spanish 'japoneses-estadounidenses' is a calque and 'dulcería' is Latin American. Polish: credit Yasuko Nakamachi, reword three phrases that echo the sources, 'long-handled iron press'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The only page for the search with original lines sorted by who reads them, a method for writing one person's fortunes and a print-and-fold how-to; the new answer covers People also ask 'Are fortune cookies Chinese or American?'." }
+      ],
+      "applied": [
+        "EN and ES: 'Chinese-run businesses stepped in, and by the end of the war the cookie belonged to Chinese restaurants; many Japanese bakeries never made it again'",
+        "'started coming with the bill' / 'empezara a llegar con la cuenta' in place of 'part of the bill' (changed again in round 2)",
+        "The second paragraph split into a Smithsonian paragraph and a KQED paragraph",
+        "'estadounidenses de origen japonés', 'confitería'",
+        "Polish taken: Nakamachi credited; 'by a Shinto shrine', 'larger and darker', 'tucked into the fold'; 'long-handled iron press'"
+      ],
+      "rejected": [
+        "Deleting the Fugetsu-Do sentence: KQED reports it, so it stays, now introduced by 'The same report notes that'"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Lines to borrow the moment you land, swap-in lines that become one person's joke, lucky numbers that mean something, exact print sizes, and now a sourced, readable origin answer." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "'Started coming with the bill' contradicts KQED (Japanese-run Chinese restaurants served them in the 1910s and 1920s): 'became a fixture at'. Spanish: 'se volviera habitual en', and «» quotes like the rest of the post. Polish: 'que servía las galletas'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Page one is lists of generic fortunes, Wikipedia and generators; this post adds the four-shape table, the in-joke method, print sizes and a sourced origin section." }
+      ],
+      "applied": [
+        "'became a fixture at Chinese restaurants' / 'se volviera habitual en los restaurantes chinos'",
+        "«galletas de la fortuna» in the Spanish",
+        "Polish taken: 'que servía las galletas con té verde'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Copyable lines for every reader and a print-your-own method, and the origin question answered with named sources, which the top lists skip or give as folklore." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every claim in the section is in the two sources and in the post's own words, the disputed origin is shown as disputed, and the Spanish reads as Spain's." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Answers 'Chinese or American?' in its first three sentences with sources the page-one history sites lack, on top of tools no fortune list on page one has." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'It isn't a Chinese tradition' (some Chinese companies also claim it); check whether 'premium' should use a VOICE.md token",
+        "Editor: name the Kyoto bakeries as what 'the same kind of press' refers to; 'pasó a hacerlas'; 'stopped making it after the war'",
+        "Search: h2 'Where fortune cookies come from: a short history'; a Spanish h2 with 'mensajes'; move the origin section lower if it grows"
+      ]
+    }
+  ]
+}

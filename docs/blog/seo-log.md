@@ -5737,3 +5737,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-20T14:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-message-for-mom |
 | 2026-12-20T14:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-message-for-mom |
 | 2026-12-20T14:21Z | on_page/content_parsing/live | 0.00015 | blog: valentines-day-message-for-mom |
+| 2026-12-20T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:43Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:43Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:43Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:43Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:43Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:44Z | serp/google/organic/live/regular | 0.004 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:44Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:44Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
+| 2026-12-20T16:44Z | on_page/content_parsing/live | 0.00015 | seo: fortune-cookie-messages sources |
