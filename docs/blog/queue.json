@@ -1,20 +1,5 @@
 [
  {
-  "slug": "miss-you-messages-for-her",
-  "keyword": "miss you messages for her",
-  "keyword_es": "mensajes de te echo de menos para mi novia",
-  "occasion": "long-distance",
-  "templates": [
-   "text-thread",
-   "the-letter",
-   "halfway"
-  ],
-  "angle": "Miss-you messages for her sorted by the moment (the first night apart, the long week, the morning she wakes up without you, the day before you see her), short enough to send, without sliding into guilt-trip territory; the her-twin of thinking-of-you-messages-for-him.",
-  "volume": 170,
-  "volume_es": null,
-  "difficulty": 0
- },
- {
   "slug": "happy-mothers-day-messages",
   "keyword": "happy mothers day messages",
   "keyword_es": "mensajes para el día de la madre",
@@ -370,5 +355,77 @@
   "angle": "What a paper crane means (the thousand-crane legend and Sadako Sasaki, from sourced accounts), when it is a fitting gift and what to write with one. Paper Crane folds one with your words.",
   "volume": 1300,
   "difficulty": 7
+ },
+ {
+  "slug": "36-questions-to-fall-in-love",
+  "keyword": "36 questions to fall in love",
+  "keyword_es": "36 preguntas para enamorarse",
+  "occasion": "just-because",
+  "templates": [
+   "scratch-card",
+   "fortune-cookie"
+  ],
+  "angle": "Arthur Aron's 36 questions as the study actually ran them (three sets, rising closeness, the four minutes of eye contact), checked against the 1997 paper, with how a couple who already know each other can play them tonight; the Spanish results are thin translations and forums.",
+  "volume": 18100,
+  "volume_es": 1000,
+  "difficulty": 28
+ },
+ {
+  "slug": "things-to-talk-about-with-your-boyfriend",
+  "keyword": "things to talk about with your boyfriend",
+  "keyword_es": "temas de conversación con tu novio",
+  "occasion": "just-because",
+  "templates": [
+   "fortune-cookie",
+   "text-thread"
+  ],
+  "angle": "Topics rather than a question list: what to talk about on the phone, over text, on a long drive and when the conversation has gone flat, with a first line for each; distinct from questions-to-ask-your-boyfriend, which it links up to as its hub.",
+  "volume": 5400,
+  "volume_es": 30,
+  "difficulty": 3,
+  "group": "questions"
+ },
+ {
+  "slug": "never-have-i-ever-questions-for-couples",
+  "keyword": "never have i ever questions for couples",
+  "keyword_es": "preguntas de yo nunca para parejas",
+  "occasion": "just-because",
+  "templates": [
+   "scratch-card",
+   "fortune-cookie"
+  ],
+  "angle": "Never have I ever for couples sorted by how well you know each other (new, years in, long distance), with the rules for two players and a spicy set kept tasteful; shows a scratch card revealing one statement at a time. Found in trycandle.app and connectedcouples.app's rankings, 21 Dec 2026.",
+  "volume": 1300,
+  "volume_es": null,
+  "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-daughter",
+  "keyword": "letter to my daughter",
+  "keyword_es": "carta a mi hija",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake",
+   "recipe-box"
+  ],
+  "angle": "A letter to your daughter for the moments parents actually write one (a birthday, leaving home, a hard year, her wedding), with a structure, sample paragraphs and what not to put in it; the Spanish results for 'frases para mi hija' (1,600) are thin quote lists.",
+  "volume": 2400,
+  "volume_es": 390,
+  "difficulty": 7
+ },
+ {
+  "slug": "letter-to-my-granddaughter",
+  "keyword": "letter to my granddaughter",
+  "keyword_es": "frases para mi nieta",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "recipe-box"
+  ],
+  "angle": "What a grandparent writes to a granddaughter (family stories, a recipe, advice from a long life) with sample lines; chosen by the Spanish search 'abuela frases para mi nieta' (1,300, difficulty 0), where the results are thin quote lists.",
+  "volume": 320,
+  "volume_es": 170,
+  "difficulty": 0
  }
 ]

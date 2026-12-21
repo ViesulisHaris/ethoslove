@@ -1,0 +1,97 @@
+{
+  "slug": "miss-you-messages-for-her",
+  "keyword": "miss you messages for her",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a worn-out reader sendable, specific lines sorted by the exact moment (first night, her morning, the day before you meet), with a rule for when to send each and a swap table for needy lines, where the top results are long undifferentiated lists. Polish: US wording for 'journey', a clearer line on bids versus 'no reply needed'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "A takeaway put the deep message on the night before you meet, contradicting the body (both languages). Spanish: «una llamada de atención» reads as a telling-off, use «intento de conexión»; «una foto con un pie» reads as a foot. Polish on several Spanish calques."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The variant People-also-ask 'How do I say I miss you romantically?' was unanswered and 'romantic' appeared in no heading: add it to the deep section's heading and a FAQ, in both languages."
+        }
+      ],
+      "applied": [
+        "Takeaway on the deep message now says a morning when she has time to read it twice (EN and ES)",
+        "Spanish gloss of 'bid' changed to «intento de conexión»; «una foto con una frase debajo»",
+        "Deep section heading now 'Deep and romantic…' (ES 'profundos y románticos'), with a new FAQ on saying I miss you romantically in both languages",
+        "Polish taken: the bid line now says she doesn't have to reply but answer when she reaches out; 'journey' to 'trip'; Spanish: husos horarios, día empezando por el final, risa por la nariz, volver a preguntar, resultan cariñosos, word order for the countdown line"
+      ],
+      "rejected": [
+        "Polish 'film' to 'movie': 'film' reads naturally in US and UK English",
+        "Polish 'How do you flirty say I miss you?': kept as the exact People-also-ask wording"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Lines sorted by the moment apart, a rule for writing one and a swap table for guilt-trip lines give a phone reader something to send tonight, where the top results are bulk lists; the round-1 bid line now agrees with 'no reply needed'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly in both languages; every template, scheduling and link claim checks out against the code, both sources are reported without overstatement, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six People-also-ask questions now have a heading or FAQ in the searcher's words, and sorting by the moment apart, the send-time list and the sourced advice beat the generic 150-line lists ranking now."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'film' to 'movie'; one plain sincere line in the long-week list",
+        "Editor: smoother wording in the Spanish romantic FAQ; vary the 'time to read it twice' cue",
+        "Search: short-and-sweet label; 'Cute and flirty I miss you messages for her' heading"
+      ]
+    }
+  ]
+}

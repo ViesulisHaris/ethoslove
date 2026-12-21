@@ -6304,3 +6304,23 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-21T04:58Z | on_page/content_parsing/live | 0.00015 | seo: birthday-letter-to-best-friend |
 | 2026-12-21T04:58Z | on_page/content_parsing/live | 0.00015 | seo: birthday-letter-to-best-friend |
 | 2026-12-21T04:58Z | on_page/content_parsing/live | 0.00015 | seo: birthday-letter-to-best-friend |
+| 2026-12-21T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:20Z | serp/google/organic/live/advanced | 0.002 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:21Z | serp/google/organic/live/advanced | 0.002 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | on_page/content_parsing/live | 0.00015 | blog: miss-you-messages-for-her |
+| 2026-12-21T06:22Z | dataforseo_labs/google/ranked_keywords/live | 0.036 | blog: queue refill |
+| 2026-12-21T06:22Z | dataforseo_labs/google/ranked_keywords/live | 0.036 | blog: queue refill |
+| 2026-12-21T06:23Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-21T06:23Z | dataforseo_labs/google/keyword_ideas/live | 0.024 | blog: queue refill |
+| 2026-12-21T06:23Z | dataforseo_labs/google/keyword_overview/live | 0.01368 | blog: queue refill |
+| 2026-12-21T06:23Z | dataforseo_labs/google/keyword_overview/live | 0.01344 | blog: queue refill |

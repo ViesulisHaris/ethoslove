@@ -98,6 +98,10 @@ export const post: BlogPost = {
             "\"I missed you at the bank today, which is ridiculous, because you hate banks.\"",
           ],
         },
+        {
+          type: "p",
+          text: "If he's the one far away and you're writing for her, our [miss you messages for her](/blog/miss-you-messages-for-her) are sorted by the moment, from the first night apart to the day before you meet.",
+        },
         { type: "h2", text: "What to say when he's had a bad day and you're far away" },
         {
           type: "p",
@@ -322,6 +326,10 @@ export const post: BlogPost = {
             "«Esta noche no es un “te echo de menos” enorme. Es uno pequeño y constante. Sigue ahí, como yo, que sigo siendo tuya».",
             "«Hoy te he echado de menos en el banco, que tiene gracia, porque odias los bancos».",
           ],
+        },
+        {
+          type: "p",
+          text: "Si el que escribe es él, nuestros [mensajes de te echo de menos para tu novia](/blog/miss-you-messages-for-her) van ordenados por momentos, de la primera noche separados al día antes de veros.",
         },
         { type: "h2", text: "Qué decirle cuando ha tenido un mal día y estás lejos" },
         {
