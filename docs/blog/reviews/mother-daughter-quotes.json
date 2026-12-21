@@ -1,0 +1,197 @@
+{
+  "slug": "mother-daughter-quotes",
+  "keyword": "mother daughter quotes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 8,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Lead gives no quote to send tonight; the section says five quotes but holds four; gloss 'cathexis'; the misattribution heading over-promises; 'real in spirit' casts doubt on the Jarvis quote; drop the unsupported 'most quoted' in the FAQ."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The best-quotes section said five but held four (EN and ES); 'most quoted' was an unsupported superlative; a takeaway offered Ruth for a hard relationship, which the body doesn't; Spanish Woolf line was a calque ('pensamos hacia atrás', now 'miramos el pasado'); Rich's 'misused' mistranslated and the term should be 'catexis'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Marmee line repeated between the table and the funny section; add a real 'becoming your mother' line (Wilde, Algernon, The Importance of Being Earnest, act 1) to the funny section and the short table; say why the set is smaller than the 60-300-quote lists; note that in the Bennet quote the mother is the one insisting."
+        }
+      ],
+      "applied": [
+        "Lead now gives a quote to send (Woolf) in both languages, without the 'short' claim",
+        "'five' corrected to 'four', with a line on why the set is smaller than the 60-300-quote lists (EN and ES)",
+        "'Cathexis' glossed; Spanish Rich line now 'La catexis… —esencial, distorsionada, mal empleada—'",
+        "Heading now 'Quotes with the wrong credit, or none' (ES 'Frases mal atribuidas o sin autor')",
+        "Jarvis item no longer says 'real in spirit'; it is a real quote given without a date; 'in the US' added to the English to match the Spanish",
+        "FAQ: 'most quoted' replaced by 'a strong choice' (EN and ES)",
+        "Takeaway on hard relationships now names only Rich",
+        "Spanish Woolf line now 'Las mujeres miramos el pasado a través de nuestras madres' everywhere",
+        "Funny section: Marmee (already in the table) replaced with Wilde's Algernon line, also added to the short table; Bennet item notes that Mrs Bennet is the one insisting",
+        "Polish taken: 'An old English rhyme' (not 'Old English'), 'refrán' for 'copla', the meme claim removed, the Recipe Box note says the recipe is the one you write for her"
+      ],
+      "rejected": [
+        "Search polish 'mom and daughter' in a heading: VOICE.md asks for 'your mother' over 'mom'",
+        "Editor polish John Ray 1670 for the rhyme: the writer could not confirm it in Ray's text this run",
+        "Reader polish moving the quotes above the how-to: the formula is short and the lead now gives a quote at once"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly. The funny section's intro promised mothers knowing everything, which neither quote is about; the caption rule 'under ten words' was broken by a ten-word line in the table (make it 'ten words or fewer' in body, takeaway and FAQ). Polish: the 'short sweet' FAQ led with the dry Marmee line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes verified. The wrong-credit intro still claimed lines 'never said by the person credited' and 'most shared'; the funny intro no longer matched its quotes; Spanish: 'la publican' after 'refrán', ungrammatical 'el nombre que solo ella te llama', 'su autora' in the title and a takeaway when not every author is a woman. Polish: inventó, huerto, acordarse, 'Love you, Mom' for UK readers."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All four round-1 fixes made correctly. The ranking pages lead with sweet attributed lines and the post had few warm ones: add Dorothy Canfield Fisher's 'A mother is not a person to lean on, but a person to make leaning unnecessary' after tracing it to a book."
+        }
+      ],
+      "applied": [
+        "Wrong-credit intro rewritten without the misattribution and 'most shared' claims (EN and ES)",
+        "Funny-section intro now about daughters turning into their mothers and mothers with opinions (EN and ES)",
+        "'Ten words or fewer' in the caption paragraph, takeaway and FAQ (EN and ES)",
+        "Spanish: 'lo publican', 'el mote que solo ella usa contigo', title 'con su fuente real', 'quien la escribió' in place of 'la autora'",
+        "Fisher line added to the short table (traced to Her Son's Wife, Harcourt, Brace, 1926), marked as better for a card than a caption, and used in the 'short sweet' FAQ in place of the dry Marmee line",
+        "Polish taken: 'Love you', then whatever you call her (UK readers say Mum); creó, jardín, 'me acuerdo de ella', 'cuyo autor'"
+      ],
+      "rejected": [
+        "Editor polish 'Marmee to Meg and Jo': not confirmed against the chapter this run; the cite stays as Marmee to Meg, who is the one she answers",
+        "Reader polish adding more funny lines: round two changes only what was asked; the caption list carries the lighter lines",
+        "Search polish FAQ for 'short family quote': the caption table and the short-quotes FAQ already answer it"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It hands over a real, dated quote in the first paragraph, then the way to use it and sourced lines for every case (captions, mother to daughter, daughter to mother, funny, complicated), with misattributions flagged, where the top lists are 60 to 300 unsourced lines."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes all correct. Two captions broke the post's own 'ten words or fewer' rule: 'She taught me to parallel park and when to leave a party' (12 words, and 14 in Spanish) and the Spanish rhyme row (11 words). Polish: 'para ella' in the Recipe Box note, 'esa frase' for the Woolf sample."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Fisher fix is correct. The People-also-ask question 'What is a good short family quote?' was still unanswered: add a FAQ entry in both languages. Polish: say the Fisher line suits a card rather than a photo in the FAQ."
+        }
+      ],
+      "applied": [
+        "Caption shortened to 'She taught me when to leave a party.' (ES 'Me enseñó cuándo irme de una fiesta.')",
+        "Spanish rhyme row shortened to «Mi hija es mi hija toda su vida».",
+        "New FAQ 'What is a good short family quote?' in both languages, answered with Ruth 1:16 and Woolf, both already sourced in the post",
+        "Polish taken: the Fisher FAQ says it suits a card rather than a photo; 'para ella'; 'esa frase'"
+      ],
+      "rejected": [
+        "Search's suggested Jane Howard family quote: the writer could not open its source this run, so the answer uses two lines already sourced in the post"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A phone reader gets a real, dated Woolf quote in the first paragraph, a three-part formula with a worked example, and every line with a checkable source, plus the misattributed lines flagged, which no 60-to-300-quote list offers. Polish (not applied): say the Fisher row is a card line in the caption paragraph; mention the rhyme in the lead."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote is pinned to a book, chapter or verse and checked, context is given honestly (Ezekiel's rebuke, Ruth and Naomi, Mrs Bennet insisting), template claims match the manifests, and the Spanish reads like Spain. Polish (not applied): 'send' for 'post', wording of the link sentence in the older post, «Te vi hacer esa entrevista»."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Today's top pages are 50 to 300 lines with mixed 'unknown' credits; this is the one you'd send a friend because each line has a source you can check, it names the misattributed lines, it shows how to add your own sentence, and all ten People-also-ask questions are answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Round-4 polish kept in the record, not the post, so the version the panel passed is the one published"
+      ]
+    }
+  ]
+}
