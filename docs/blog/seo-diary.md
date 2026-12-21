@@ -3,6 +3,40 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-21: birthday-letter-to-best-friend gets what page one has, answer-first openings and two sources
+- **Page:** /blog/birthday-letter-to-best-friend (and /es)
+- **Why:** First run of a Monday: the rank check and link prospects ran (below). No comparison post is 60 days old. The
+  Valentine item was already done (the blog routine linked valentines-letter-to-girlfriend from love-letter-for-girlfriend
+  when it published it), so it is ticked. Next, "push the pages that sit just off page one": "carta de san valentín para
+  mi novia" fell out of today's mobile top 30, and every post that would link it was touched 8 to 16 Dec. So the page
+  nearest page one with real searches that is free to touch: Search Console (28 days to 19 Dec, brand left out) gives
+  /blog/birthday-letter-to-best-friend 463 impressions at 15.3 and no clicks ("birthday letter for friend" 73 at 9.4,
+  "birthday letter for best friend" 61 at 12.6, "short birthday letter for best friend" 10), and the Spanish page 287 at
+  8.7. Measured today (US): "birthday letter to best friend", "for best friend" and "for friend" 880 a month each (KD 0
+  to 2), "emotional birthday letter for best friend" 70; Mexico "carta para mi mejor amiga" 4,400, "carta de cumpleaños
+  para una amiga" 1,900. Page one is Pinterest and "50 touching" / "emotional" letter lists; the AI overview gives
+  ready-to-use letters; People also ask includes "What is the best heart touching message for a best friend?".
+- **What changed:** Both languages: a 40 to 60 word opening answer under every h2 (the first names the five parts), so
+  `updated` moved to today; two sources read today through DataForSEO's page reader (UChicago News on Kumar and Epley,
+  2018: letter writers underestimate how surprised and happy the reader will be; KU News on Jeffrey Hall, 2018: more
+  than 200 hours together to become close friends); an emotional sample for a friend who had a hard year and a short
+  one for a best friend (eight in all, title "8 examples"); the Gen Z FAQ replaced by the heart-touching question.
+- **Panel:** 10/10/10 after 3 rounds (`docs/blog/reviews/refresh/birthday-letter-to-best-friend-2026-12-21.json`).
+  Round 1: "your mum" and "realised" (VOICE.md), no short letter for a best friend, Spanish "para cuando" and "nada sobre
+  ex", the Spanish Hall sentence read as women-only. Round 2: the new short letter's "you know what you did" broke the
+  post's own one-specific-day rule; the giving section's opening repeated its bullets; two Spanish grammar slips.
+  Blog tests, lint, type check, the full tests and the build pass.
+- **Rank check:** lost, my mistake: the full 466-phrase check ran but was stopped at its time limit before it wrote
+  anything ($2.65 gone). A re-check of 74 phrases (the 17 Dec top 30 plus Search Console's at 30 or better) is in
+  seo-ranks.md: top 10 for 4, top 30 for 8; "virtual valentine" 16 for /occasions/valentines (2,900 a month, 33,100 in
+  February). Thursday's check will save as it goes.
+- **Link prospects:** 14 makers, followed links first seen since 7 Dec: one new page worth asking, bonobology.com's
+  Spanish anniversary article recommending 2Luv for a digital love letter.
+- **Cost:** $3.48 (rank check $3.10, of it $2.65 lost; link prospects $0.37; this change $0.05); balance $7.64
+- **Check on:** 2027-01-07 whether /blog/birthday-letter-to-best-friend moves from 15.3 onto page one and gets its
+  first clicks for "birthday letter for friend" (73 at 9.4) and "birthday letter for best friend" (61 at 12.6). Search
+  Console, the 14 days before against the latest 14.
+
 ## 2026-12-20 (second run): outside sources for fortune-cookie-messages, on where the cookie comes from
 - **Page:** /blog/fortune-cookie-messages (and /es)
 - **Why:** Second run of a Sunday (no weekly jobs; ranks checked 17 Dec, next 21 Dec). No comparison post is 60 days

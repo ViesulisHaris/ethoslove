@@ -4,6 +4,50 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-21
+
+The Monday check, cut short: the full list (466 phrases: 255 US, 19 UK, 192 Spain, built as before plus every post
+since 17 Dec) ran, but the run's script was stopped at its time limit before it wrote anything down, so those 442
+searches ($2.65) are lost. Re-checked instead: the 16 phrases in the top 30 on 17 Dec and every phrase on the list
+that Search Console shows at 30 or better with 5 or more impressions (74 phrases, $0.44). Matched as before, on the
+breadcrumb or a title ending "- Ethos". Page one on mobile is still mostly Pinterest, Etsy and image results for the
+Spanish letter and birthday phrases, so a phrase dropping out here while Search Console holds it at 7 to 9 (for
+example "carta de navidad para mi mamá", 7.7 there) is a reading of today's mobile page, not a fall.
+
+**Top 10: 4 of 74. Top 30: 8 of 74** (a narrower list than 17 Dec's 10 and 16 of 423, so not comparable).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| virtual flowers for girlfriend | US | 1 | /templates/bouquet (title "Bouquet - Ethos") | 30 |
+| notas de amor para mi novio | Spain | 5 | /es/blog/love-notes-for-him | 40 |
+| carta de navidad para mi novio | Spain | 6 | /es/blog/christmas-letter-to-boyfriend | 10 |
+| carta de aniversario para mi novio | Spain | 6 | /es/blog/anniversary-letter-to-boyfriend | – |
+| yourlovepage alternatives | US | 13 | /blog/yourlovepage-alternatives | – |
+| virtual valentine | US | 16 | /occasions/valentines | 2,900 (33,100 in Feb) |
+| scratch card ideas | US | 17 | /blog/scratch-card-ideas | 90 |
+| mejores páginas para hacer regalos digitales | Spain | 23 | /es/gifts | – |
+
+**What moved since 17 Dec:** new: "carta de aniversario para mi novio" at 6, and "virtual valentine" at 16 for the
+occasion page (2,900 a month, 33,100 in February). Up: "virtual flowers for girlfriend" 1 (2). Down five or more:
+"scratch card ideas" 17 (8). Out of today's mobile top 30: "carta de navidad para mi mamá" (3), "mensaje de perdón
+para mi novia" (3), "mensajes de pienso en ti para él" (5), "ideas para tarjetas de cumpleaños" (8), "textos para mi
+novio" (10), "digital wedding gift" (13), "carta de san valentín para mi novia" (14), "feliz cumpleaños hasta el
+cielo" (17), "tiempo de calidad en pareja" (19, the 17 Dec links to it are read again on Thursday), "mensajes de san
+valentín para mi novia" (24). Search Console's averages below say most of these haven't moved.
+
+`ranked_keywords` not pulled today (the budget went on the lost check). Next full check Thursday 24 Dec, written to
+disk as it goes.
+
+**Search Console (28 days to 19 Dec, brand left out)**: 35,597 impressions, 391 clicks (29,793 and 339 to 15 Dec).
+Blog pages: /es/blog/gifft-me-alternatives 9,088 at 3.9 (79 clicks); /blog/monthiversary-ideas 1,506 at 10.7 (2;
+"monthiversary" 626 at 9.0); /es/blog/christmas-letter-to-mom 884 at 7.7 (7); /blog/deep-questions-to-ask-your-boyfriend
+834 at 27.8 (3; its keyword 335 at 11.7); /es/blog/graduation-message-for-daughter 546 at 9.7 (2);
+/es/blog/fortune-cookie-messages 512 at 7.8 (13); /blog/birthday-letter-to-best-friend 463 at 15.3, no clicks;
+/es/blog/happy-heavenly-birthday 383 at 9.2 (1; "feliz cumpleaños hasta el cielo" 166 at 9.2); /blog/the-5-love-languages
+382 at 70.5; /blog/galentines-day 374 at 26.3. Site pages: /es/gifts 1,620 at 17.5 (140; "regalos virtuales gratis"
+573 at 7.8), /templates/scratch-card 1,055 at 24.7 (3), /es/templates/bouquet 531 at 16.8 (28), /dates/dublin 364 at
+13.1, /digital-cards 350 at 44.1, /occasions/christmas 308 at 22.5 (6), /templates/snow-globe 213 at 8.0 (4).
+
 ## 2026-12-17
 
 The Thursday check: Google's mobile top 30 for 429 phrases (233 US, 23 UK for the product phrases with UK

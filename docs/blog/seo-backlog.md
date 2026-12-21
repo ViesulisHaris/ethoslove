@@ -16,7 +16,7 @@ check both directions each time one of them is touched. When a run refreshes an 
 reason, it also gives each `h2` section its 40 to 60 word opening answer (PLAYBOOK, step 3) and
 only then moves the "Updated" date: the date changes when the words are better, never by itself.
 
-- [ ] **Valentine's Day, early (the owner, 6 Dec 2026: "everything we did for Christmas, do for
+- [x] (2026-12-21) **Valentine's Day, early (the owner, 6 Dec 2026: "everything we did for Christmas, do for
   Valentine's nice and early, so we rank high").** The Christmas posts were written and refreshed
   only five to six weeks before the day; Valentine pages get ten. Three things, in this order,
   one per run until done: (1) the Valentine entries at the front of queue.json are written before
@@ -123,6 +123,8 @@ only then moves the "Updated" date: the date changes when the words are better, 
     post's first third, 40 to 60 word openings, the 3:5:8 rule and an "instead of flowers" FAQ (People also ask), two
     outside sources. Still to do: (3)'s last link, love-letter-for-girlfriend → valentines-letter-to-girlfriend (not
     before 21 Dec, 14 days after its last change); then tick this item.
+  - 2026-12-21: (3)'s last link was already there: the blog routine added valentines-letter-to-girlfriend to
+    love-letter-for-girlfriend's Valentine section when it published the post (commit dbb7888). All three parts done.
 
 - [ ] **Push the pages that sit just off page one (the owner, 4 Dec 2026: "think of a solution for
   the ranks").** Top 10 is 3 of 351 tracked phrases while 12 more sit at 11 to 30 (seo-ranks.md,
@@ -209,6 +211,14 @@ only then moves the "Updated" date: the date changes when the words are better, 
     language" / "tiempo de calidad en pareja"). Re-read at the 21 Dec rank check. Next on this item: the next page at 11
     to 20 in the newest seo-ranks section ("carta de san valentín para mi novia", 14, once love-letter-for-girlfriend
     links it on 21 Dec under the Valentine item), then `/digital-cards` once the test knows it.
+  - 2026-12-21: valentines-letter-to-girlfriend fell out of the mobile top 30 today, and the posts that would link it
+    (the Valentine card, messages, quotes, wishes and love-letter guides) were all touched 8 to 16 Dec, inside 14 days. So
+    birthday-letter-to-best-friend, at 15.3 in Search Console (463 impressions, no clicks): few posts can link it in
+    their first third (happy-belated-birthday's friend section could, from 4 Jan), so the post itself got what page one
+    has (an emotional sample, the heart-touching People-also-ask answer, answer-first openings, two sources). Next on
+    this item: valentines-letter-to-girlfriend from 22 Dec (links from what-to-write-in-a-valentines-card and
+    valentines-day-messages-for-her, "carta de San Valentín para mi novia"), then `/occasions/valentines` ("virtual
+    valentine" 16 today, 2,900 a month) from posts outside the Valentine set.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
@@ -238,6 +248,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     finds the addresses; DataForSEO's results only give redirect links). It still owes 40 to 60 word openings under most
     h2s. Next by impressions: anniversary-message-for-parents (160, mostly Spanish "feliz aniversario papás" at 7 to 9),
     then birthday-letter-to-best-friend (from 21 Dec), anniversary-letter-to-boyfriend, cute-things-to-say-to-your-girlfriend.
+  - 2026-12-21: birthday-letter-to-best-friend done inside the day's data-led refresh, both languages: UChicago News on Kumar
+    and Epley (2018, gratitude letters) and KU News on Jeffrey Hall (2018, 200 hours to a close friend), read through
+    DataForSEO's page reader (the text is in `items[0].page_as_markdown`, not inside `page_content`). Next by
+    impressions: anniversary-message-for-parents, anniversary-letter-to-boyfriend, cute-things-to-say-to-your-girlfriend.
 
 - [x] (2026-11-20) **digital-love-letter-websites-compared, the Spanish side.** Asked in Spanish on 20 Nov 2026
   ("página para hacer una carta digital para mi novio", Mexico), ChatGPT named LovePaper, Just Meant

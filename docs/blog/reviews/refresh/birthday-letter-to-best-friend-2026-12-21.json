@@ -1,0 +1,146 @@
+{
+ "slug": "birthday-letter-to-best-friend",
+ "keyword": "birthday letter to best friend",
+ "refresh": "Striking distance (Search Console, 28 days to 19 Dec: 463 impressions at 15.3, no clicks; 'birthday letter for friend' 73 at 9.4, 'birthday letter for best friend' 61 at 12.6): answer-first 40 to 60 word openings under every h2, two outside sources (Kumar and Epley on gratitude letters; Jeffrey Hall on the hours it takes to make a close friend), an emotional sample letter and a short one for a best friend (eight in all), the Gen Z FAQ replaced by the People-also-ask 'best heart-touching message for a best friend'. Both languages.",
+ "sources": [
+  {
+   "source": "UChicago News, 'People underestimate value of sending letters of appreciation' (Sandra M. Jones, 5 Sep 2018, on Kumar and Epley, Psychological Science 2018)",
+   "url": "https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation",
+   "checked": "2026-12-21"
+  },
+  {
+   "source": "KU News, 'How to make friends? Study reveals how many hours it takes' (Rick Hellman, 6 Mar 2018, on Jeffrey Hall, Journal of Social and Personal Relationships)",
+   "url": "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+   "checked": "2026-12-21"
+  }
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 9,
+      "trust": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "'visit to your mum' breaks VOICE.md (your mother); 'I realised' is UK spelling in a line readers copy. Polish: 'a paragraph each' vs the name; 'by post'; male-friend note; point to the fill-in letter."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 9,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "'mum'; Spanish 'para cuando se acaben' reads as the preposition and dropped the padding clause; 'horas juntas… amigas íntimas' made Hall's study sound women-only. Polish: Kumar/Epley closer to the release (surprised by what they were thanked for; happy with the warmth); 'first-year students at the University of Kansas'; Spanish description lacked 'cuándo dársela'. All product claims and links verified against the code."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 9,
+      "search": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "No short letter for a best friend (Search Console 'short birthday letter for best friend'; the AI overview leads with copy-ready letters): add one and count eight; 'mum'; Spanish 'para cuando'; 'nada sobre ex'. Polish: tones in the title, an 'emotional' h2, a Spanish FAQ for '¿Cómo hacer una carta de cumpleaños fácil y bonita?'."
+    }
+   ],
+   "applied": [
+    "EN: 'your mum' -> 'your mother'; 'then I realised' -> 'then saw that'; 'If it has to travel by post' -> 'If it has to travel'.",
+    "EN and ES: a new 'A short birthday letter for your best friend' / 'Una carta de cumpleaños corta para tu mejor amiga' sample; title, description, lead and section intro count eight letters.",
+    "ES: 'para cuando se acaben los detalles' -> 'deja de escribir cuando se acaben los detalles, porque el relleno es lo que se salta' (the móvil sentence shortened to keep the opening at 60 words); 'nada sobre ex' -> 'nada sobre exparejas'; Hall: 'para que dos personas lleguen a ser amigas íntimas'.",
+    "Polish taken (heads off fixes): Kumar/Epley wording closer to the release in both languages; 'first-year students at the University of Kansas' in both; Spanish description ends 'y cuándo dársela'.",
+    "Polish not taken: tones in the title (the count and 'examples and tips' already match what ranks); renaming h2s (they already hold the searched words); male-friend note and a jump link (padding); a seventh FAQ (the test caps FAQs at 6)."
+   ]
+  },
+  {
+   "round": 2,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 9,
+      "trust": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Round-1 fixes all in. The new short best-friend letter said 'Thank you for March: you know what you did', which breaks the post's own one-specific-day rule; the last section's opening repeated two of its bullets. Polish: the short letter's song-on-the-way-home echoed the bus example; male-friend sample; a full-page sample."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Round-1 fixes in; the Spanish Hall sentence had a comma between subject and verb, and the rewritten Spanish Kumar/Epley sentence put its subject eleven words after the verb. Polish: 'two studies' (the KU release describes two), 'Busca' twice, a clipped table cell, the week-early repeat."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Eight differently-toned short letters with unguessable details plus a fill-in version (the AI overview's shape), the digging method, a length table and two sources the '50 touching' and '9 tips' pages lack; every People-also-ask question answered."
+    }
+   ],
+   "applied": [
+    "EN and ES short best-friend letter: a specific memory (the drive to the coast at two in the morning, replacing the song on the way home that echoed the bus example) and a specific thank-you ('the night in March you came over with soup and didn't ask a single question').",
+    "EN and ES 'How and when to give' opening: the two sentences repeating the bullets replaced by 'choose a moment with no audience, so they can react however they like' (45 and 44 words).",
+    "ES: comma removed after the Hall link; Kumar/Epley sentence rewritten as the editor gave it.",
+    "Polish taken: 'two studies' / 'dos estudios' (exact to the KU release). Not taken: male-friend sample and a full-page sample (new text for the next panel, not needed), the 'Busca' and table-cell wording (minor)."
+   ]
+  },
+  {
+   "round": 3,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Round-2 fixes in and correct. Better than the top results: eight short letters in different tones with details nobody could guess, each ending on a dated plan, plus a fill-in letter, the digging method and a length table. Polish (in the record, not the post): a gender-neutral sample, movie for film, the Hall paragraph after the Mel letter."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Round-2 fixes in; every product claim, link and source claim verified; Spain Spanish throughout. Polish: a fuller Spanish table cell, a second Busca, the midnight post is titled for a boyfriend."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Round-2 edits lost nothing; every People-also-ask question and the Search Console long tail (emotional, short) answered. Polish: a male-friend or full-page sample; 'to' rather than 'for' in the title."
+    }
+   ],
+   "applied": [
+    "None: published as passed. The final round's polish stays in this record."
+   ]
+  }
+ ]
+}
