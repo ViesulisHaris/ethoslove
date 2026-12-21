@@ -6324,3 +6324,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-21T06:23Z | dataforseo_labs/google/keyword_ideas/live | 0.024 | blog: queue refill |
 | 2026-12-21T06:23Z | dataforseo_labs/google/keyword_overview/live | 0.01368 | blog: queue refill |
 | 2026-12-21T06:23Z | dataforseo_labs/google/keyword_overview/live | 0.01344 | blog: queue refill |
+| 2026-12-21T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: anniversary-ecards |
+| 2026-12-21T08:22Z | serp/google/organic/live/advanced | 0.002 | ecards: anniversary-ecards |
