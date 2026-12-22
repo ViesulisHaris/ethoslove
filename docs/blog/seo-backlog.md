@@ -219,6 +219,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     this item: valentines-letter-to-girlfriend from 22 Dec (links from what-to-write-in-a-valentines-card and
     valentines-day-messages-for-her, "carta de San Valentín para mi novia"), then `/occasions/valentines` ("virtual
     valentine" 16 today, 2,900 a month) from posts outside the Valentine set.
+  - 2026-12-22: valentines-letter-to-girlfriend now linked in the first third of
+    what-to-write-in-a-valentines-card (with its boyfriend twin) and valentines-day-messages-for-her ("Valentine's letter
+    for your girlfriend" / "carta de San Valentín para mi novia"); its title, H1 and lead already say the phrase. Re-read
+    at the 24 Dec rank check. Next on this item: `/occasions/valentines` ("virtual valentine" 16 on 21 Dec, 2,900 a
+    month) from posts outside the Valentine set, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

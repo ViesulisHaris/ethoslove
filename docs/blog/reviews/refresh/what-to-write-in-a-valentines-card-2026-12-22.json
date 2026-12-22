@@ -1,0 +1,97 @@
+{
+  "slug": "what-to-write-in-a-valentines-card",
+  "keyword": "what to write in a valentines card",
+  "change": "Push the pages that sit just off page one (seo-backlog): one sentence in the first quarter, both languages, after the turn-it-into-a-letter line, linking /blog/valentines-letter-to-girlfriend (\"Valentine's letter for your girlfriend\" / \"carta de San Valentín para mi novia\") and /blog/valentines-letter-to-boyfriend; the poems link corrected to \"start with short four-line ones\". updated left as it was (links only).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error in the new sentence (EN and ES): it says both linked posts have three letters, but /blog/valentines-letter-to-boyfriend has four."
+          ],
+          "summary": "The new sentence said both Valentine letter posts have three letters; the boyfriend post has four. Fix the count in both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 6,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 6,
+          "dealbreakers": [
+            "Factual error in today's new sentence, in both languages: the boyfriend Valentine letter post has four whole letters, not three."
+          ],
+          "summary": "Fix the letter count; in Spanish add \"nuestra guía\" before the title-style anchor and drop the calque \"de las que tomar prestado\"; the poems line said \"four lines each\" though the poems post also prints longer classics."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error in today's added sentence: /blog/valentines-letter-to-boyfriend has four letters, not three."
+          ],
+          "summary": "Fix the count; the Spanish bare title and calque. Polish: shorten the later longer-than-a-card paragraph, a crush section."
+        }
+      ],
+      "applied": [
+        "EN: \"has three whole letters to borrow from, and our [Valentine's letter for your boyfriend] has four\"; \"If it's\".",
+        "ES: \"en nuestra guía [carta de San Valentín para mi novia] tienes tres cartas completas que puedes adaptar, y en la guía [carta de San Valentín para mi novio], cuatro\".",
+        "Poems line, both languages: \"start with short four-line ones\" / \"empiezan por unos cortos de cuatro versos\"."
+      ],
+      "rejected": [
+        "Polish not taken (outside today's change, new text the next panel would have to clear): the crush section, shortening the longer-than-a-card paragraph, \"orgulloso u orgullosa\", \"te citará\"."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lead gives the shape and a whole sample card, then a length table by stage and real moments to borrow, where the ranking pages give lists; the counts now match (three and four)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four fixes made and correct (three and four letters counted; the poems post opens with four-line poems); every stage gets a worked card and a how-much-to-write table, where the ranking pages give generic lines."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the long message lists on page one (papier, theknot, parade, paperlesspost) by teaching a three-line shape, how much to write per relationship and a method for people stuck for words; the new links sit where a reader outgrows the card."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

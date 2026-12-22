@@ -91,7 +91,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "When a line isn't enough, write her a page. Our [love letter for your girlfriend](/blog/love-letter-for-girlfriend) walks you through it, with openings and letters to borrow from.",
+          text: "When a line isn't enough, write her a page. Our guide to a [Valentine's letter for your girlfriend](/blog/valentines-letter-to-girlfriend) gives you the five parts of one and three letters to borrow from. For any other day of the year, see our [love letter for your girlfriend](/blog/love-letter-for-girlfriend).",
         },
         { type: "h2", text: "Valentine's Day messages for your wife" },
         {
@@ -338,7 +338,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Cuando una frase no basta, escríbele una página. Nuestra [carta de amor para tu novia](/blog/love-letter-for-girlfriend) te guía paso a paso, con comienzos y cartas de las que tomar prestado.",
+          text: "Cuando una frase no basta, escríbele una página. En nuestra guía [carta de San Valentín para mi novia](/blog/valentines-letter-to-girlfriend) tienes las cinco partes de la carta y tres cartas de ejemplo. Para cualquier otro día del año, mira nuestra [carta de amor para tu novia](/blog/love-letter-for-girlfriend).",
         },
         { type: "h2", text: "Mensajes de San Valentín para tu mujer" },
         {

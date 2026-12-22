@@ -3,6 +3,33 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-22: valentines-letter-to-girlfriend linked from the Valentine card and messages posts with the searched words
+- **Page:** /blog/valentines-letter-to-girlfriend (links from /blog/what-to-write-in-a-valentines-card and
+  /blog/valentines-day-messages-for-her)
+- **Why:** A Tuesday, so no weekly job (the newest ranks section is 21 Dec). No comparison post is 60 days old (the
+  oldest check is gifft-me-alternatives, 16 Nov). First open backlog item, "push the pages that sit just off page one",
+  named this page from today: "carta de san valentín para mi novia" was 14 on Spain mobile on 17 Dec and outside the
+  top 30 on 21 Dec, and the page was linked from only four posts. Measured today: US "valentine letter for girlfriend"
+  210 a month (1,900 in February 2026), "valentines letter to girlfriend" 70 (720), both KD 0 to 2; Spain "carta de san
+  valentín para mi novia" 30 (320 in February), KD 0. Search Console (28 days to 20 Dec, brand left out) shows the
+  page barely seen yet (the boyfriend twin gets the Spanish letter searches at 5 to 13), so links are the nudge. Both
+  hosts were last touched by this routine on 8 Dec.
+- **What changed:** what-to-write-in-a-valentines-card, at about a fifth of the post: "If it's for the 14th, our
+  Valentine's letter for your girlfriend has three whole letters to borrow from, and our Valentine's letter for your
+  boyfriend has four" (Spanish "en nuestra guía carta de San Valentín para mi novia ..."), and its poems link corrected
+  to "start with short four-line ones". valentines-day-messages-for-her, at about a third: the write-her-a-page
+  paragraph now sends readers to the Valentine letter guide first, the love letter post for any other day. Both
+  languages; `updated` left as it was (links only).
+- **Panel:** 10/10/10 after 2 rounds for each host (`docs/blog/reviews/refresh/<slug>-2026-12-22.json`). Round 1: my
+  first sentence said the boyfriend letter post has three letters (it has four), a dealbreaker; the Spanish anchors
+  read as bare titles with a calque ("de las que tomar prestado"); the poems line said "four lines each" though the
+  page also prints longer classics. Blog tests, lint, type check, the full tests (one ad-catalog image check timed out
+  at 5 s under load and passes on its own) and the build pass.
+- **Cost:** $0.03 (two keyword overviews); balance $7.30
+- **Check on:** 2027-01-08 whether "carta de san valentín para mi novia" is back in the Spain top 30 and
+  /blog/valentines-letter-to-girlfriend starts getting impressions for "valentine letter for girlfriend". Search
+  Console, the 14 days before against the latest 14.
+
 ## 2026-12-21: birthday-letter-to-best-friend gets what page one has, answer-first openings and two sources
 - **Page:** /blog/birthday-letter-to-best-friend (and /es)
 - **Why:** First run of a Monday: the rank check and link prospects ran (below). No comparison post is 60 days old. The

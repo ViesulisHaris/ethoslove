@@ -6358,3 +6358,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
 | 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
 | 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
+| 2026-12-22T16:51Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: valentines-letter-to-girlfriend links |
+| 2026-12-22T16:51Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: valentines-letter-to-girlfriend links |
