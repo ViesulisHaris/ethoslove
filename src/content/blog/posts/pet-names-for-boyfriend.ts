@@ -168,7 +168,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Put his pet name in a message he keeps" },
         {
           type: "p",
-          text: "A pet name works best inside a message that says why you call him that. Tell him the story of the name: when it started, what he did, why it stuck. It takes three lines and he'll reread it. Swap your own pet name into these. For more, try our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend).",
+          text: "A pet name works best inside a message that says why you call him that. Tell him the story of the name: when it started, what he did, why it stuck. It takes three lines and he'll reread it. Swap your own pet name into these. For more, try our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend), and if he's stuck for one to call you, send him our [cute nicknames for your girlfriend](/blog/cute-nicknames-for-girlfriend).",
         },
         { type: "quote", text: "Morning, Expresso. Three years on and you still order it that way just to annoy me. I love you." },
         { type: "quote", text: "I call you Bear because you're warm, you're grumpy before coffee and you give the best hugs. All three are compliments." },
@@ -377,7 +377,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Pon su apodo en un mensaje que guarde" },
         {
           type: "p",
-          text: "Un apodo funciona mejor dentro de un mensaje que explica por qué le llamas así. Cuéntale la historia del nombre: cuándo empezó, qué hizo él, por qué se quedó. Son tres líneas y las releerá. Cambia el apodo por el vuestro en estas. Para más, mira nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend).",
+          text: "Un apodo funciona mejor dentro de un mensaje que explica por qué le llamas así. Cuéntale la historia del nombre: cuándo empezó, qué hizo él, por qué se quedó. Son tres líneas y las releerá. Cambia el apodo por el vuestro en estas. Para más, mira nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend), y si él no sabe cómo llamarte, pásale nuestros [apodos para tu novia](/blog/cute-nicknames-for-girlfriend).",
         },
         { type: "quote", text: "Buenos días, Almóndiga. Tres años después sigues diciéndolo así solo para picarme. Te quiero." },
         { type: "quote", text: "Te llamo Osito porque eres calentito, gruñes antes del café y das los mejores abrazos. Las tres cosas son piropos." },

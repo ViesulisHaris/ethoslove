@@ -172,7 +172,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Call her what you already call her.** A pet name she's never heard from you will read like someone else wrote it.",
+            "**Call her what you already call her.** A pet name she's never heard from you will read like someone else wrote it. Still choosing one? Our [cute nicknames for your girlfriend](/blog/cute-nicknames-for-girlfriend) are sorted by tone.",
             "**One at a time.** Send a line and wait for her reply. A burst of five looks copied, even if you wrote them.",
             "**Notice first, say second.** The best lines come from something you saw her do this week.",
           ],
@@ -389,7 +389,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Llámala como ya la llamas.** Un apodo que nunca le has dicho suena a que lo ha escrito otro.",
+            "**Llámala como ya la llamas.** Un apodo que nunca le has dicho suena a que lo ha escrito otro. ¿Aún no tienes uno? Nuestros [apodos para tu novia](/blog/cute-nicknames-for-girlfriend) están ordenados por tono.",
             "**De una en una.** Manda una frase y espera a que te conteste. Cinco de golpe parecen copiadas, aunque las hayas escrito tú.",
             "**Primero fíjate, luego dilo.** Las mejores frases salen de algo que le has visto hacer esta semana.",
           ],
