@@ -16,97 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "proposal-letter",
-  "keyword": "proposal letter",
-  "keyword_es": "carta de pedida de matrimonio",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "heart-popup",
-   "rose-dome"
-  ],
-  "angle": "How to write a proposal letter (the one read before or after the question), with a structure, three sample letters and when to hand it over; distinct from what-to-say-when-you-propose, which covers the spoken words.",
-  "volume": 590,
-  "volume_es": 10,
-  "difficulty": 4
- },
- {
-  "slug": "countdown-until-we-meet-ideas",
-  "keyword": "long distance countdown",
-  "keyword_es": "ideas de cuenta atrás para vernos",
-  "occasion": "long-distance",
-  "templates": [
-   "midnight-countdown",
-   "halfway",
-   "pack-your-bags"
-  ],
-  "angle": "Long-distance countdown ideas that are more than an app number: something to open each day, a shared list, plans for the first hour together, and what to do with the last night before the flight.",
-  "volume": 10,
-  "volume_es": 0,
-  "difficulty": null,
-  "group": "long-distance",
-  "note": "Skipped 16 Dec 2026: the top 10 for \"long distance countdown\" (20 a month, US) and its variants are countdown apps, widgets, App Store pages and Reddit threads asking for an app; the searchers want a tool, not a post."
- },
- {
-  "slug": "joygram-alternatives",
-  "keyword": "joygram alternatives",
-  "keyword_es": "alternativas a joygram",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bouquet",
-   "scratch-card"
-  ],
-  "angle": "People who look for an alternative to Joygram: first find Joygram's own site and read what it offers, then compare it with the real alternatives that show up for the search, and Ethos. If Joygram's own site cannot be found or read, skip this entry and say so in the diary. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where Joygram is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
-  "for": "ai-answers",
-  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: find the maker's own site from the search results before writing. Skipped 10 Dec 2026: no Joygram site found in search (Google shows none for \"joygram\"; joygram.io did not answer the page reader), and this run's web fetch could not open any outside site. Skipped again 16 Dec 2026: no Joygram site found in search (the nearest are Joyogram on Product Hunt and unrelated apps), and the web fetch could not open outside sites."
- },
- {
-  "slug": "myheartcraft-alternatives",
-  "keyword": "myheartcraft alternatives",
-  "keyword_es": "alternativas a myheartcraft",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bouquet",
-   "keepsake"
-  ],
-  "angle": "People who look for an alternative to MyHeartCraft: read what MyHeartCraft offers on its own site first, then compare it with the real alternatives that show up for the search, and Ethos. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where MyHeartCraft is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
-  "for": "ai-answers",
-  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: https://myheartcraft.com. Skipped 10 Dec 2026: this run's web fetch could not open any outside site, and the page reader returned nothing for myheartcraft.com, so no maker's own page could be checked. Skipped again 16 Dec 2026: myheartcraft.com does not resolve from the cloud session, so no maker's own page could be checked."
- },
- {
-  "slug": "good-morning-beautiful",
-  "keyword": "good morning beautiful",
-  "keyword_es": "buenos días hermosa",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bloom",
-   "text-thread"
-  ],
-  "angle": "Good morning beautiful texts for her: short ones for a weekday, long-distance ones for a different time zone, funny ones, and ones for after a fight, plus how not to send the same line every day.",
-  "volume": 22200,
-  "difficulty": 0,
-  "rd": 2,
-  "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason."
- },
- {
-  "slug": "pet-names-for-boyfriend",
-  "keyword": "pet names for boyfriend",
-  "keyword_es": "apodos para mi novio",
-  "occasion": "just-because",
-  "templates": [
-   "xoxo",
-   "text-thread",
-   "the-letter"
-  ],
-  "angle": "Pet names for a boyfriend sorted by the kind of couple you are (sweet, funny, private, from an inside joke), with how to tell whether he likes it and how to use the name in a message. Picked by its Spanish keyword: the Spanish results are translated lists and forums.",
-  "volume": 14800,
-  "volume_es": 590,
-  "difficulty": 0
- },
- {
   "slug": "cute-nicknames-for-girlfriend",
   "keyword": "cute nicknames for girlfriend",
   "keyword_es": "apodos para mi novia",
@@ -412,5 +321,82 @@
   "volume": 320,
   "volume_es": 170,
   "difficulty": 0
+ },
+ {
+  "slug": "proposal-letter",
+  "keyword": "proposal letter",
+  "keyword_es": "carta de pedida de matrimonio",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "heart-popup",
+   "rose-dome"
+  ],
+  "angle": "How to write a proposal letter (the one read before or after the question), with a structure, three sample letters and when to hand it over; distinct from what-to-say-when-you-propose, which covers the spoken words.",
+  "volume": 590,
+  "volume_es": 10,
+  "difficulty": 4,
+  "note": "Skipped 22 Dec 2026: the top 10 for \"proposal letter\" (590 a month, US, KD 4) are business and job proposal letters (templates, definitions, cover letters), not love letters. Retry as \"marriage proposal letter\" (70, KD 0, romantic results and \"People also ask\": \"How do I write a proposal letter?\", \"What to write in a marriage proposal?\")."
+ },
+ {
+  "slug": "countdown-until-we-meet-ideas",
+  "keyword": "long distance countdown",
+  "keyword_es": "ideas de cuenta atrás para vernos",
+  "occasion": "long-distance",
+  "templates": [
+   "midnight-countdown",
+   "halfway",
+   "pack-your-bags"
+  ],
+  "angle": "Long-distance countdown ideas that are more than an app number: something to open each day, a shared list, plans for the first hour together, and what to do with the last night before the flight.",
+  "volume": 10,
+  "volume_es": 0,
+  "difficulty": null,
+  "group": "long-distance",
+  "note": "Skipped 16 Dec 2026: the top 10 for \"long distance countdown\" (20 a month, US) and its variants are countdown apps, widgets, App Store pages and Reddit threads asking for an app; the searchers want a tool, not a post. Still skipped 22 Dec 2026 for the same reason."
+ },
+ {
+  "slug": "joygram-alternatives",
+  "keyword": "joygram alternatives",
+  "keyword_es": "alternativas a joygram",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "scratch-card"
+  ],
+  "angle": "People who look for an alternative to Joygram: first find Joygram's own site and read what it offers, then compare it with the real alternatives that show up for the search, and Ethos. If Joygram's own site cannot be found or read, skip this entry and say so in the diary. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where Joygram is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
+  "for": "ai-answers",
+  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: find the maker's own site from the search results before writing. Skipped 10 Dec 2026: no Joygram site found in search (Google shows none for \"joygram\"; joygram.io did not answer the page reader), and this run's web fetch could not open any outside site. Skipped again 16 Dec 2026: no Joygram site found in search (the nearest are Joyogram on Product Hunt and unrelated apps), and the web fetch could not open outside sites. Skipped again 22 Dec 2026: the cloud session cannot reach outside sites (myheartcraft.com refused by the network policy), so no maker page could be checked."
+ },
+ {
+  "slug": "myheartcraft-alternatives",
+  "keyword": "myheartcraft alternatives",
+  "keyword_es": "alternativas a myheartcraft",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "keepsake"
+  ],
+  "angle": "People who look for an alternative to MyHeartCraft: read what MyHeartCraft offers on its own site first, then compare it with the real alternatives that show up for the search, and Ethos. Follow the gifft.me alternatives post: say near the top that we make Ethos, check every maker on its own site the day you write (price and currency, what is free, what you can add, how it opens, scheduling, languages), put it in one dated table, say where MyHeartCraft is the better pick, include Ethos's weak points. Never a claim you did not see on the maker's own site that day; leave out any maker whose site you cannot read.",
+  "for": "ai-answers",
+  "note": "Owner, 6 Dec 2026: one fair alternatives post for each main competitor, because gifft-me-alternatives is the blog's best-ranking page. Maker's site: https://myheartcraft.com. Skipped 10 Dec 2026: this run's web fetch could not open any outside site, and the page reader returned nothing for myheartcraft.com, so no maker's own page could be checked. Skipped again 16 Dec 2026: myheartcraft.com does not resolve from the cloud session, so no maker's own page could be checked. Skipped again 22 Dec 2026: the cloud session cannot reach outside sites (myheartcraft.com refused by the network policy), so no maker page could be checked."
+ },
+ {
+  "slug": "good-morning-beautiful",
+  "keyword": "good morning beautiful",
+  "keyword_es": "buenos días hermosa",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bloom",
+   "text-thread"
+  ],
+  "angle": "Good morning beautiful texts for her: short ones for a weekday, long-distance ones for a different time zone, funny ones, and ones for after a fight, plus how not to send the same line every day.",
+  "volume": 22200,
+  "difficulty": 0,
+  "rd": 2,
+  "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason. Still skipped 22 Dec 2026 for the same reason."
  }
 ]

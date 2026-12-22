@@ -6347,3 +6347,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-21T10:23Z | on_page/content_parsing/live | 0.00015 | blog: mother-daughter-quotes |
 | 2026-12-21T10:23Z | on_page/content_parsing/live | 0.00015 | blog: mother-daughter-quotes |
 | 2026-12-21T10:24Z | on_page/content_parsing/live | 0.00015 | blog: mother-daughter-quotes |
+| 2026-12-22T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: proposal-letter |
+| 2026-12-22T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: proposal-letter |
+| 2026-12-22T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: proposal-letter |
+| 2026-12-22T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: proposal-letter |
+| 2026-12-22T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: proposal-letter |
+| 2026-12-22T14:21Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: pet-names-for-boyfriend |
+| 2026-12-22T14:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: pet-names-for-boyfriend |
+| 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
+| 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
+| 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
+| 2026-12-22T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: pet-names-for-boyfriend |
