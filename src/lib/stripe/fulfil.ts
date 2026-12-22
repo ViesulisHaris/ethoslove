@@ -318,6 +318,7 @@ export async function fulfilCheckoutSession(session: Stripe.Checkout.Session): P
   }
 
   if (buyer.guest && buyer.createdUser) void notifyWelcome(buyer.email!, sold.locale).catch(() => {});
+  if (claimed && session.metadata?.regional_price) await noteCardCountry(session, session.metadata.regional_price);
   if (claimed) {
     const label = sold.bump
       ? lines.withBump(LABELS[buyer.locale][sold.product])
@@ -619,6 +620,25 @@ function paymentIntentOf(session: Stripe.Checkout.Session): string | null {
   return typeof session.payment_intent === "string"
     ? session.payment_intent
     : (session.payment_intent?.id ?? null);
+}
+
+/**
+ * Says in the logs which country's price was paid and where the card is from, so a run of cards from
+ * elsewhere (people behind a VPN) can be seen. Nobody is refused for it: they have paid, and plenty of
+ * people live away from their bank. Countries only, and never an error for the buyer.
+ */
+async function noteCardCountry(session: Stripe.Checkout.Session, priceCountry: string): Promise<void> {
+  const stripe = getStripe();
+  const paymentIntent = paymentIntentOf(session);
+  if (!stripe || !paymentIntent) return;
+  try {
+    const intent = await stripe.paymentIntents.retrieve(paymentIntent, { expand: ["latest_charge"] });
+    const charge = intent.latest_charge;
+    const card = typeof charge === "object" && charge !== null ? (charge.payment_method_details?.card?.country ?? null) : null;
+    console.info(`[regional] price=${priceCountry} card=${card ?? "none"} ${card === null ? "unknown" : card === priceCountry ? "same" : "other"}`);
+  } catch (e) {
+    console.error("[regional] card country not read", (e as Error).message);
+  }
 }
 
 /** Whether the money already went back: the charge was fully refunded or is disputed. */

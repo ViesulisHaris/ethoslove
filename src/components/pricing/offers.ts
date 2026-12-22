@@ -34,6 +34,9 @@ export type CheckoutRequest = {
   giftCard?: { recipientName?: string; note?: string };
   /** The pay sheet showed a personal price from an offer email and asks checkout for it (lib/commerce/personal-price.ts). */
   personalPrice?: boolean;
+  /** The pay sheet showed the regional price and asks checkout for it, with the device's time zone (lib/pricing/regional.ts). */
+  regionalPrice?: boolean;
+  timeZone?: string;
   /** Two more gifts added to this gift ("Or this one and your next two"), for a reader a reminder e-mail brought. */
   addPair?: boolean;
 };
@@ -51,6 +54,7 @@ export type CheckoutError =
   | "unavailable"
   | "network"
   | "personalPriceEnded"
+  | "regionalPriceEnded"
   | "generic";
 
 export function checkoutErrorKey(error: string): CheckoutError {
@@ -76,6 +80,8 @@ export function checkoutErrorKey(error: string): CheckoutError {
     case "personal_price_ended":
     case "personal_price_unavailable":
       return "personalPriceEnded";
+    case "regional_price_unavailable":
+      return "regionalPriceEnded";
     case "network":
       return "network";
     default:

@@ -6,6 +6,7 @@ import { REF_PATTERN } from "@/lib/attribution/ref";
 import { checkoutSourceInput, checkoutSourceRow, saveCheckoutSource } from "@/lib/attribution/checkout-source";
 import { AD_FBC, AD_FBP, AD_TTCLID, AD_TTP } from "@/lib/ads/purchase";
 import { CHARGED_CURRENCIES, checkoutCodesFor, giftCardsOnSale, isProductId, pairOnSaleFor, subscriptionsEnabled, visitorCurrency, type Currency } from "@/lib/pricing/products";
+import { regionalCountryFor } from "@/lib/pricing/regional";
 import { getStripe, stripeProductIds } from "@/lib/stripe/server";
 import { RETURN_PATH, membershipSessionParams, metadataRef, oneTapSessionParams, sellsInOneTap, sessionParams, withdrawalNotice } from "@/lib/stripe/line-items";
 import { createCheckoutSession } from "@/lib/stripe/create-session";
@@ -75,6 +76,10 @@ const input = z.object({
   // The pay sheet showed a personal price (lib/commerce/personal-price.ts) and asks for it. The price
   // itself comes from the cookie the offer email's link set, checked here, never from the page.
   personalPrice: z.literal(true).optional(),
+  // The pay sheet showed the regional price (lib/pricing/regional.ts) and asks for it, with the device's
+  // time zone: the country of the connection is read here, and the two have to agree.
+  regionalPrice: z.literal(true).optional(),
+  timeZone: z.string().max(60).optional().catch(undefined),
   // "Or this one and your next two": two more gifts added to this gift, offered on the pay panel only
   // to a reader who came from a reminder e-mail (lib/commerce/plan.ts decides whether it may be).
   addPair: z.literal(true).optional(),
@@ -131,9 +136,9 @@ export async function POST(request: NextRequest) {
     ? { onSale: pairSelling, ready, memberRunning: Boolean(membership?.running), paidProducts: owned.purchases.map((p) => p.product) }
     : undefined;
   const plan = planCheckout(
-    { product, templateSlugs: body.templateSlugs, packId: body.packId, addEverything: body.addEverything, secondSlug: body.secondSlug, currency, plan: body.plan, personalPrice: body.personalPrice, addPair: body.addPair },
+    { product, templateSlugs: body.templateSlugs, packId: body.packId, addEverything: body.addEverything, secondSlug: body.secondSlug, currency, plan: body.plan, personalPrice: body.personalPrice, regionalPrice: body.regionalPrice, addPair: body.addPair },
     // A creator's discount code, typed on the pay sheet or carried by their link, takes its share off (creator-price.ts).
-    { signedIn: Boolean(user), creatorCode, creatorDiscountPct: creatorCode ? CREATOR_DISCOUNT_PCT : 0, giftCardsOnSale: giftCardsOnSale(), subscriptions: subscriptionsEnabled(), membership, personalPrice, groupOnSale: groupGiftsEnabled(), ...owned, ...(pair ? { pair } : {}), ...(addPair ? { addPair } : {}) },
+    { signedIn: Boolean(user), creatorCode, creatorDiscountPct: creatorCode ? CREATOR_DISCOUNT_PCT : 0, giftCardsOnSale: giftCardsOnSale(), subscriptions: subscriptionsEnabled(), membership, personalPrice, regionalPrice: body.regionalPrice ? regionalCountryFor(request.headers, body.timeZone) : null, groupOnSale: groupGiftsEnabled(), ...owned, ...(pair ? { pair } : {}), ...(addPair ? { addPair } : {}) },
   );
   if (!plan.ok) return NextResponse.json({ error: plan.error, ...(plan.needed ? { needed: plan.needed } : {}) }, { status: plan.status });
   // Before any purchase row: a one-tap session only for what the buttons sell, and only ticked.

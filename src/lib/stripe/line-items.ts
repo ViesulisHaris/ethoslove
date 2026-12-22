@@ -310,6 +310,8 @@ export function sessionMetadata(plan: CheckoutPlan, options: SessionOptions): Re
     ...(plan.creatorDiscount > 0 ? { creator_off: String(plan.creatorDiscount) } : {}),
     // Only the monthly idea's price says its kind: an offer email's session metadata stays as it was.
     ...(plan.personalPrice?.kind === "monthly" ? { personal_price_kind: "monthly" } : {}),
+    // The regional price (lib/pricing/regional.ts): whose it was, so fulfilment can compare the card's country.
+    ...(plan.regionalPrice ? { regional_price: plan.regionalPrice } : {}),
     ...(ref ? { ref } : {}),
     ...adsMetadata(options.ads),
   };

@@ -15,6 +15,7 @@ import { FreeNoteOption } from "./free-note-option";
 import { pickPaySheet, type PayArm } from "@/lib/editor/pay-sheet-split";
 import { canKeepPhotos, pickKeep, rememberLetterClick, type KeepArm } from "@/lib/editor/keep-split";
 import { CAMPAIGN_GIFT_LIMIT } from "@/lib/commerce/campaign-rules";
+import { useGiftPrice } from "@/components/pricing/use-regional-price";
 import { PRODUCTS, extrasAmount, formatAmount, hasGroupUnlock, photosUnlock } from "@/lib/pricing/products";
 import { startCheckout, useCheckoutError } from "@/components/pricing/checkout";
 import { useCurrency } from "@/lib/pricing/use-currency";
@@ -113,7 +114,9 @@ export function PublishSheet({
   const signingIn = useRef(false);
   const currency = useCurrency();
   // The price a guest is told before signing in: what this gift's own row costs.
-  const priceHint = formatAmount(PRODUCTS[templatePlan(manifest.tier)].amounts[currency], currency, locale);
+  const giftPrice = useGiftPrice(currency);
+  const ownPlan = templatePlan(manifest.tier);
+  const priceHint = formatAmount(giftPrice.amount(ownPlan, PRODUCTS[ownPlan].amounts[currency]), currency, locale);
   // "Send one back" from a paid premium gift opens this editor with ?reply=<token>: the reply is free
   // (footer on, no extras). Only the server can open the token; until it says otherwise at publish,
   // the sheet takes it at its word. A premium template only: a free one is free anyway.
@@ -342,13 +345,16 @@ export function PublishSheet({
     track("pay_clicked", { template: slug, product, bump: false, second: false, reply: false, guest: !state.authed });
     track("letter_pay_keep", { guest: !state.authed });
     rememberLetterClick("keep");
-    const total = product === "photos" ? PRODUCTS.photos.amounts[currency] : extrasAmount(currency, ownedRows, slug);
-    const result = await startCheckout({ product, templateSlugs: [slug], currency, returnTo: next, locale }, { total, category: manifest.tier });
+    const listed = extrasAmount(currency, ownedRows, slug);
+    const total = product === "photos" ? PRODUCTS.photos.amounts[currency] : giftPrice.amount("extras", listed);
+    const lower = product === "extras" ? giftPrice.asks("extras", listed) : {};
+    const result = await startCheckout({ product, templateSlugs: [slug], currency, returnTo: next, locale, ...lower }, { total, category: manifest.tier });
     if ("url" in result) {
       window.location.assign(result.url);
       return;
     }
     setKeepPaying(false);
+    if (result.error.startsWith("regional_price_")) giftPrice.forget();
     showCheckoutError(result.error);
   };
   // The simpler panel for a premium gift: named for who it is for, with their first photos.
@@ -589,7 +595,7 @@ export function PublishSheet({
       ? {
           thumbs: noteThumbs,
           price: keepPrice,
-          fullPrice: money(extrasAmount(currency, ownedRows, slug)),
+          fullPrice: money(giftPrice.amount("extras", extrasAmount(currency, ownedRows, slug))),
           paying: keepPaying,
           onKeep: () => void payFromKeepStep("photos"),
           onKeepFull: () => void payFromKeepStep("extras"),

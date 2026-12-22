@@ -20,6 +20,7 @@ import { applyCreatorCode, removeCreatorCode, useCreatorCode } from "@/component
 import { creatorDiscounts, creatorPrice } from "@/lib/commerce/creator-price";
 import { currentRef } from "@/lib/attribution/ref";
 import { personalPriceEnds, usePersonalPrice } from "@/components/pricing/use-personal-price";
+import { useRegionalPrice } from "@/components/pricing/use-regional-price";
 import { IdeaWhereNote } from "./idea-where-note";
 import { useInApp } from "@/lib/app/use-bridge";
 import { extraOnOffer } from "@/lib/lifecycle/holiday-extras";
@@ -136,21 +137,34 @@ export function Paywall({
   // An offer email's price shows as it always has (at most the listed price); the monthly idea's only
   // where it is lower than the price they would pay anyway (as lib/commerce/plan.ts charges it).
   const offered = personal !== null && personal.onto.includes(forTemplate) ? personal.amounts[forTemplate][currency] : null;
-  const personalFor =
+  const emailFor =
     offered === null ? null : personal?.kind === "monthly" ? (offered < listedForTemplate ? offered : null) : Math.min(listedForTemplate, offered);
-  const forTemplateAmount = personalFor ?? listedForTemplate;
+  // The regional price (lib/pricing/regional.ts), where it is lower than the usual one. It goes before an
+  // e-mail's price unless that one is lower still. Shown as the price, never as a reduction from another.
+  const { price: regional, forget: forgetRegional } = useRegionalPrice(currency);
+  const regionalAmount = regional ? regional.amounts[forTemplate] : null;
+  const regionalFor = regionalAmount !== null && regionalAmount < listedForTemplate && (emailFor === null || regionalAmount <= emailFor) ? regionalAmount : null;
+  const personalFor = regionalFor === null ? emailFor : null;
+  // What a premium template costs this visitor, for the lines that set another price beside it.
+  const premiumAmount = regional && regionalFor !== null ? regional.amounts.single : PRODUCTS.single.amounts[currency];
+  const lowerFor = regionalFor ?? personalFor;
+  const forTemplateAmount = lowerFor ?? listedForTemplate;
   // A discount code (a creator's, lib/commerce/creator-price.ts) takes its share off what it covers,
   // as checkout charges it; never on top of a personal price.
   const code = useCreatorCode();
   const withCode = (minor: number, product: PaywallPlan) => (code && creatorDiscounts(product) ? creatorPrice(minor, code.pct) : minor);
-  const shownForTemplate = personalFor ?? withCode(listedForTemplate, forTemplate);
+  const shownForTemplate = lowerFor ?? withCode(listedForTemplate, forTemplate);
+  const wasForTemplate = regionalFor === null && shownForTemplate !== listedForTemplate ? listedForTemplate : null;
   // Null until the sender picks a row: the default can change when the upgrade quote arrives.
   const [plan, setPlan] = useState<PaywallPlan | null>(null);
   // A plan that stopped existing (the upgrade quote arrived, or went) falls back to its row.
   const chosen: PaywallPlan =
-    plan === null ? (note || one || personalFor !== null ? forTemplate : defaultPaywallPlan(forTemplate, all, currency)) : plan === forTemplate ? forTemplate : all.plan;
+    plan === null ? (note || one || lowerFor !== null ? forTemplate : defaultPaywallPlan(forTemplate, all, currency)) : plan === forTemplate ? forTemplate : all.plan;
   // The personal price is for this one gift: no add-ons with it.
   const personalOn = personalFor !== null && chosen === forTemplate;
+  const regionalOn = regionalFor !== null && chosen === forTemplate;
+  const lowerOn = personalOn || regionalOn;
+  const priceAsked = personalOn ? { personalPrice: true } : regionalOn && regional ? { regionalPrice: true, timeZone: regional.timeZone } : {};
   const [bump, setBump] = useState(false);
   const [paying, setPaying] = useState(false);
   // Which button the spinner belongs on: the pay button, or "Or this one and your next two".
@@ -196,12 +210,12 @@ export function Paywall({
   const planAmount = chosen === forTemplate ? forTemplateAmount : all.amount;
   // Read once, when the panel opens: the sheet is never rendered on the server.
   const [treeTag] = useState(() => extraOnOffer() === "tree-tag");
-  const showBump = !personalOn && bumpOffered(chosen, all);
+  const showBump = !lowerOn && bumpOffered(chosen, all);
   const bumpOn = showBump && bump;
   // "A second gift" is no longer offered here: two more gifts are, after payment, on the share
   // screen (components/editor/two-more-gifts.tsx). Checkout still takes one from a page opened before.
   const second: string | null = null;
-  const total = payTotalWithCode(chosen, planAmount, bumpOn, currency, false, personalOn || !code ? 0 : code.pct);
+  const total = payTotalWithCode(chosen, planAmount, bumpOn, currency, false, lowerOn || !code ? 0 : code.pct);
   // "Or this one and your next two": this gift with two more, for a reader a reminder e-mail brought
   // here, on this gift's own price only. Everyone else's panel is exactly as it was.
   const [fromReminder] = useState(() => currentRef()?.startsWith("email-reminder") === true);
@@ -220,7 +234,7 @@ export function Paywall({
       live = false;
     };
   }, [fromReminder]);
-  const pairOn = addPair && fromReminder && chosen === forTemplate && !personalOn && !bumpOn;
+  const pairOn = addPair && fromReminder && chosen === forTemplate && !lowerOn && !bumpOn;
   const withPairTotal = withCode(forTemplateAmount, forTemplate) + PRODUCTS.pair.amounts[currency];
 
   useEffect(() => {
@@ -260,7 +274,7 @@ export function Paywall({
       rememberPayClick(payArm);
     }
     const result = await startCheckout(
-      { ...paywallRequest({ plan: chosen, slug, bump: bumpOn, second }), currency, returnTo, locale, ...(personalOn ? { personalPrice: true } : {}), ...(withPair ? { addPair: true } : {}) },
+      { ...paywallRequest({ plan: chosen, slug, bump: bumpOn, second }), currency, returnTo, locale, ...priceAsked, ...(withPair ? { addPair: true } : {}) },
       { total: withPair ? withPairTotal : total, category: manifest.tier },
     );
     if ("url" in result) {
@@ -271,6 +285,7 @@ export function Paywall({
     setPaying(false);
     // Ended or used since the sheet opened: the usual price shows again, and the next tap pays it.
     if (result.error.startsWith("personal_price_")) forgetPersonal();
+    if (result.error.startsWith("regional_price_")) forgetRegional();
     showCheckoutError(result.error);
   };
 
@@ -280,7 +295,7 @@ export function Paywall({
       name: forTemplate === "extras" ? tm("extras") : t("planSingle"),
       blurb: forTemplate === "extras" ? tm(note ? "extrasBlurbNote" : "extrasBlurb") : t("planSingleBlurb"),
       price: money(shownForTemplate),
-      ...(shownForTemplate !== listedForTemplate ? { was: money(listedForTemplate) } : {}),
+      ...(wasForTemplate !== null ? { was: money(wasForTemplate) } : {}),
     },
     {
       id: all.plan,
@@ -336,7 +351,8 @@ export function Paywall({
           })}
         </div>
 
-        {pick3Offered(manifest.tier, currency, all) && !pairOn ? (
+        {/* Only where three together cost less than three one at a time at this visitor's price. */}
+        {pick3Offered(manifest.tier, currency, all) && !pairOn && (regionalFor === null || PRODUCTS.pick3.amounts[currency] < 3 * premiumAmount) ? (
           // Three templates is the better deal for anyone with more than one occasion coming; the
           // choosing happens on the pricing page, with this one already picked. Not beside "Or this
           // one and your next two gifts": two offers of three side by side read as one muddle.
@@ -424,7 +440,7 @@ export function Paywall({
             {panel.headline}
           </p>
           <p className="mt-2 text-base" data-testid="pay-note-price">
-            {shownForTemplate !== listedForTemplate ? <s className="mr-1.5 text-muted-foreground">{money(listedForTemplate)}</s> : null}
+            {wasForTemplate !== null ? <s className="mr-1.5 text-muted-foreground">{money(wasForTemplate)}</s> : null}
             <span className="font-semibold">{money(shownForTemplate)}</span> <span className="text-ink-soft">{tm("noteOnce")}</span>
           </p>
           <ul className="mt-3 grid gap-1.5 text-sm text-ink" data-testid="pay-note-checks">
@@ -485,7 +501,7 @@ export function Paywall({
         </p>
       ) : null}
 
-      {personalOn ? null : <CreatorCodeField disabled={paying} applied={code} />}
+      {lowerOn ? null : <CreatorCodeField disabled={paying} applied={code} />}
 
       <Button
         className="mt-4 h-12 w-full rounded-full text-base"
@@ -497,7 +513,7 @@ export function Paywall({
         <span>{paying && !payingPair ? t("paying") : t("payButton", { price: money(total) })}</span>
       </Button>
       <OneTapPay
-        request={{ ...paywallRequest({ plan: chosen, slug, bump: bumpOn, second }), currency, returnTo, locale, ...(personalOn ? { personalPrice: true } : {}) }}
+        request={{ ...paywallRequest({ plan: chosen, slug, bump: bumpOn, second }), currency, returnTo, locale, ...priceAsked }}
         locale={locale}
         disabled={paying || blocked}
         sale={{ template: slug, product: chosen, bump: bumpOn, second: second !== null, reply: freeReply, guest, total, category: manifest.tier, currency, letterArm, payArm, keepArm }}
@@ -516,9 +532,9 @@ export function Paywall({
       ) : null}
       {panel ? (
         <>
-          {note ? (
+          {note && (regionalFor === null || forTemplateAmount < premiumAmount) ? (
             <p className="mt-4 text-center text-[13px] text-balance text-ink-soft" data-testid="pay-note-compare">
-              {tm("noteCompare", { premium: money(PRODUCTS.single.amounts[currency]), price: money(forTemplateAmount) })}
+              {tm("noteCompare", { premium: money(premiumAmount), price: money(forTemplateAmount) })}
             </p>
           ) : null}
           <details className={cn("group rounded-lg border border-line px-3", note ? "mt-3" : "mt-4")} data-testid={panel.kind === "note" ? "pay-note-more" : "pay-one-more"}>

@@ -21,6 +21,7 @@ import {
   type MembershipPlan,
   type ProductId,
 } from "@/lib/pricing/products";
+import { REGIONAL_PRICE, regionalAmounts, type RegionalCountry } from "@/lib/pricing/regional";
 import type { MembershipProvider, MembershipStatus } from "@/lib/membership/types";
 import { sellsNotePhotos } from "@/lib/gift/free-tier";
 import { getManifest, isTemplateSlug } from "@/templates/manifests";
@@ -53,6 +54,11 @@ export type CheckoutRequest = {
    */
   personalPrice?: boolean;
   /**
+   * The pay sheet showed the regional price (lib/pricing/regional.ts) and asks for it. Charged only while
+   * the server agrees (CheckoutContext.regionalPrice); otherwise refused, like a personal price.
+   */
+  regionalPrice?: boolean;
+  /**
    * Two more gifts added to this gift, in the same payment ("Or this one and your next two"): offered
    * only to a reader who came from a reminder e-mail, on a single or "Make it special".
    */
@@ -84,6 +90,8 @@ export type CheckoutContext = {
   membership?: MembershipContext | null;
   /** The personal price the request's cookie holds, checked and not spent (lib/commerce/personal-price.ts); null without one. */
   personalPrice?: { id: string; kind?: PersonalPriceKind } | null;
+  /** The country whose regional price this request may have, as the server checked it; null for none. */
+  regionalPrice?: RegionalCountry | null;
   /** Group cards are sold only while groupGiftsEnabled() (lib/group/flag.ts); absent or false, product "group" is refused. */
   groupOnSale?: boolean;
   /**
@@ -133,6 +141,8 @@ export type CheckoutPlan = {
   billing: "one_time" | "subscription";
   /** The personal price charged (its link's account id) and how much it took off the catalogue price; null at full price. */
   personalPrice: { id: string; discount: number; kind: PersonalPriceKind } | null;
+  /** The country whose regional price was charged; absent at any other price. */
+  regionalPrice?: RegionalCountry;
 };
 
 export type PlanError = { error: string; status: number; needed?: number };
@@ -152,8 +162,9 @@ function alreadyCovered(owned: string[], unlock: string): boolean {
 /**
  * Checks a checkout request against the catalogue and works out every amount. Pure: the route
  * looks things up, this decides. Amounts only ever come from the catalogue (or, for an upgrade, from
- * what the buyer really paid), never from the request. Two discounts exist, never together: a
- * personal price from an offer email (PERSONAL_PRICE), which the route has checked before it gets
+ * what the buyer really paid), never from the request. Three lower prices exist, never together: the
+ * regional price (lib/pricing/regional.ts), whose country the route has checked, a personal price
+ * from an offer email (PERSONAL_PRICE), which the route has checked before it gets
  * here, and a creator's discount code (creator-price.ts) on gifts and packs. A reply to a paid gift
  * is free without checkout (lib/commerce/free-reply.ts).
  */
@@ -165,6 +176,11 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
   if (req.personalPrice) {
     if (!PERSONAL_PRICE.onto.includes(req.product)) return fail("personal_price_unavailable", 400);
     if (!ctx.personalPrice) return fail("personal_price_ended", 409);
+  }
+  // The regional price is for one gift on its own, in euros, and only while the server's own check holds.
+  if (req.regionalPrice) {
+    if (!REGIONAL_PRICE.onto.includes(req.product) || req.personalPrice || req.addEverything || req.secondSlug !== undefined || req.addPair) return fail("regional_price_unavailable", 400);
+    if (!ctx.regionalPrice || currency !== REGIONAL_PRICE.currency) return fail("regional_price_unavailable", 409);
   }
   if (req.product === "membership" || req.product === "pass") {
     const membership = planMembership(req, ctx);
@@ -275,7 +291,10 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
   if (req.personalPrice && ctx.personalPrice && (bump || second !== null)) return fail("personal_price_unavailable", 400);
   const applies = offered !== null && (kind === "offer" || offered < listed);
   const personal = req.personalPrice && ctx.personalPrice && applies ? ctx.personalPrice : null;
-  const charged = personal && offered !== null ? Math.min(listed, offered) : listed;
+  // The regional price, where it is lower than what they would pay anyway.
+  const regionalAmount = req.regionalPrice && ctx.regionalPrice && (product === "single" || product === "extras") ? regionalAmounts(ctx.regionalPrice)[product] : null;
+  const regional = regionalAmount !== null && regionalAmount < listed ? (ctx.regionalPrice ?? null) : null;
+  const charged = regional && regionalAmount !== null ? regionalAmount : personal && offered !== null ? Math.min(listed, offered) : listed;
   const lines: PlanLine[] = [{ key: product, amount: charged }];
   // The bump takes the order to exactly Everything's price.
   if (bump) lines.push({ key: "bump", amount: bumpAmount(product, currency) });
@@ -283,7 +302,7 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
   // A creator's discount code takes its share off the gift and what rides with it (the bump, a
   // second gift), each line rounded on its own as the pay sheet shows it; never on top of a personal
   // price, and never off the two more gifts, which are a product of their own.
-  const pct = !personal && ctx.creatorCode && creatorDiscounts(product) ? (ctx.creatorDiscountPct ?? 0) : 0;
+  const pct = !personal && !regional && ctx.creatorCode && creatorDiscounts(product) ? (ctx.creatorDiscountPct ?? 0) : 0;
   let creatorDiscount = 0;
   if (pct > 0)
     for (const line of lines) {
@@ -310,6 +329,7 @@ export function planCheckout(req: CheckoutRequest, ctx: CheckoutContext): ({ ok:
     plan: product === "pass" ? "yearly" : null,
     billing: "one_time",
     personalPrice: personal ? { id: personal.id, discount: listed - charged, kind } : null,
+    ...(regional ? { regionalPrice: regional } : {}),
     creatorDiscount,
   };
 }
@@ -325,6 +345,7 @@ function planPair(req: CheckoutRequest, ctx: CheckoutContext): ({ ok: true } & C
   if (req.addEverything) return fail("bump_not_available", 400);
   if (req.secondSlug !== undefined) return fail("second_not_available", 400);
   if (req.personalPrice) return fail("personal_price_unavailable", 400);
+  if (req.regionalPrice) return fail("regional_price_unavailable", 400);
   const pair = ctx.pair;
   const allowed = pairAllowed({
     onSale: pair?.onSale === true,

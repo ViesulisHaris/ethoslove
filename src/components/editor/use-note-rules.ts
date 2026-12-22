@@ -5,6 +5,7 @@ import { useLocale } from "next-intl";
 import { getEntitlement } from "@/app/actions/gift";
 import { useEditor } from "@/lib/editor/store";
 import { FREE_NOTE_MAX_CHARS, noteCanBeFree, noteRules } from "@/lib/gift/free-tier";
+import { useGiftPrice } from "@/components/pricing/use-regional-price";
 import { PRODUCTS, formatAmount } from "@/lib/pricing/products";
 import { useCurrency } from "@/lib/pricing/use-currency";
 
@@ -26,6 +27,7 @@ export function useNoteRules(): { note: boolean; /** False for a gift made of ph
   const slug = useEditor((s) => s.slug);
   const currency = useCurrency();
   const locale = useLocale();
+  const giftPrice = useGiftPrice(currency);
   const held = manifest !== null && noteRules(manifest, { freeTier });
   const [unlocked, setUnlocked] = useState(false);
 
@@ -52,6 +54,6 @@ export function useNoteRules(): { note: boolean; /** False for a gift made of ph
     note: held && !(authed && unlocked),
     free: manifest !== null && noteCanBeFree(manifest),
     max: FREE_NOTE_MAX_CHARS,
-    price: formatAmount(PRODUCTS.extras.amounts[currency], currency, locale),
+    price: formatAmount(giftPrice.amount("extras", PRODUCTS.extras.amounts[currency]), currency, locale),
   };
 }

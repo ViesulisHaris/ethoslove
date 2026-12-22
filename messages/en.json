@@ -1763,7 +1763,8 @@
       "paymentIssue": "Your last payment didn’t go through: update your card on your account page first.",
       "notOnSale": "That isn’t on sale right now. Reload the page.",
       "toAccount": "Your account",
-      "personalPriceEnded": "Your personal price has ended or has already been used, so the usual price shows again."
+      "personalPriceEnded": "Your personal price has ended or has already been used, so the usual price shows again.",
+      "regionalPriceEnded": "That price isn’t available any more, so the usual price shows again."
     },
     "recovery": {
       "optIn": "If I don’t finish paying, email me one link to come back to it."
