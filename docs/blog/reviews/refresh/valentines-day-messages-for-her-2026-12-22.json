@@ -1,0 +1,90 @@
+{
+  "slug": "valentines-day-messages-for-her",
+  "keyword": "valentines day messages for her",
+  "change": "Push the pages that sit just off page one (seo-backlog): the write-her-a-page paragraph, at about a third of the post, now links /blog/valentines-letter-to-girlfriend first (\"Valentine's letter for your girlfriend\" / \"carta de San Valentín para mi novia\"), then love-letter-for-girlfriend for any other day. updated left as it was (links only).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorts lines by who she is, shows how to make a stock line hers and when to send each on Sunday 14 February 2027; the new paragraph reads naturally and the Valentine letter link is the next step."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Spanish: \"En [carta de San Valentín para mi novia] tienes\" has no article and reads as broken grammar; \"de las que tomar prestado\" is a calque. Use \"nuestra guía\" and \"cartas de ejemplo\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"Our Valentine's letter ... gives\" and \"the five parts\" are muddled; split the sentence and name the guide, in both languages. Polish: link how-to-ask-someone-to-be-your-valentine; move updated."
+        }
+      ],
+      "applied": [
+        "EN: \"Our guide to a [Valentine's letter for your girlfriend] gives you the five parts of one and three letters to borrow from. For any other day of the year, see our [love letter for your girlfriend].\"",
+        "ES: \"En nuestra guía [carta de San Valentín para mi novia] tienes las cinco partes de la carta y tres cartas de ejemplo. Para cualquier otro día del año, mira nuestra [carta de amor para tu novia].\""
+      ],
+      "rejected": [
+        "Polish not taken: the how-to-ask link (new text beyond today's change, for a later run); moving updated (the date moves only once every h2 has its 40 to 60 word opening, backlog rule); anchor \"letter to your girlfriend\" (\"for\" matches the larger search, 210 a month against 70)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a long list of interchangeable lines, it shows how to make one sound like me, sorts lines by situation and says when to send each on Sunday the 14th."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Each group of lines comes with how to make it hers, a timing plan for a Sunday Valentine's and a cited reason the thank-you lands; the fix is made and every Ethos claim and link checks out."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the message collections in search, it shows how to turn a stock line into her own and when on the 14th to send each, with lines sorted by relationship; the new anchors match the target searches."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

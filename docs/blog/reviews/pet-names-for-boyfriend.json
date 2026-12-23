@@ -1,0 +1,197 @@
+{
+  "slug": "pet-names-for-boyfriend",
+  "keyword": "pet names for boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "\"His pet name goes on the front\" (XOXO note) is not what the template does. The front is the sealed envelope (src/templates/xoxo/Template.tsx, Sealed), which shows the recipient's name. The cut-out letters (fields.headline) are at the top of the page inside, after it opens. The third fix below clears this."
+          ],
+          "summary": "Asked to clarify 'swap your own name' (his pet name, not yours), say three templates not two, fix the XOXO card (the pet name is inside, not on the envelope), and stop the 'how to tell' section treating a private-only name as a failure."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 8,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Fixed the XOXO card in both languages, added the {note:} qualifier to The Letter card, 'three' not 'two', 'car park' and 'biscuit' made US-and-UK, and Spanish fixes: a real mispronunciation (almóndigas), Gordi replaced (contradicted the avoid list), calques and agreement fixed, a repeated phrase cut. Moved the link-in in cute-things-to-say-to-your-boyfriend onto the 'Use his words' item so the colon still introduces its table."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for 'nicknames' in the title (bigger variants), more staple names (sweetie, boo, sunshine) against 50-140-name lists, a line answering 'What nicknames turn guys on?', an answer to 'What do Gen Z call their boyfriend?', and twenty English names in the Spanish for the Spanish PAA."
+        }
+      ],
+      "applied": [
+        "Title: 'Pet names and nicknames for your boyfriend, sorted by tone'; lead says 'sorted by tone'",
+        "XOXO card corrected in both languages: the name is at the top inside, after the lipstick-sealed envelope opens",
+        "The Letter card gets a {note:} saying what goes free, both languages",
+        "'three' templates; 'Swap your own pet name into these'",
+        "'shouted down the street' / 'a gritos por la calle'; 'Ate the last slice'",
+        "'If he only likes it in private, keep it for private' in both languages",
+        "Extra staples paragraph after the cute list (with pookie, bae and boo for younger couples) and a 'turns him on' paragraph after the flirty list, both languages",
+        "Spanish: twenty English names, Almóndiga, Lapa for Gordi, 'dicen algo de él', 'pone mala cara', new description, 'se empiezan', repeated phrase cut; polish: correlación, Pajarito, medio dormida",
+        "Polish taken: the funny-names intro uses Professor and Grandpa so it doesn't repeat the list",
+        "Link-in moved onto the 'Use his words' list item in cute-things-to-say-to-your-boyfriend, both languages"
+      ],
+      "rejected": [
+        "Search: Gen Z as a sixth FAQ. The playbook allows three to five questions, so it's answered in the body instead (the paragraph after the cute list)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes confirmed. Asked to cut the Professor/Grandpa examples from the funny-names opening, since the list right below repeats them almost word for word (both languages)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes confirmed, The Letter's {note:} right both ways. Asked to remove a stray '.:' left in cute-things-to-say-to-your-boyfriend (both languages), a repeated 'boo'/'bebé' in the staples paragraph, and 'hero' from the Spanish English-names list (padded to twenty, and tú not os)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes confirmed; the Gen Z answer belongs in the body but must say 'Gen Z'. Asked for that wording without the repeated 'boo'/'bebé', and for more than one romantic name ('my love or my heart'; 'mi amor o mi vida') for 'How can I call my lover romantically?'."
+        }
+      ],
+      "applied": [
+        "Stray '.:' restored to ':' in cute-things-to-say-to-your-boyfriend, both languages",
+        "'Gen Z couples also call their boyfriend pookie or bae' (and the Spanish), which removes the repeated boo/bebé",
+        "'My love or my heart' / 'Mi amor o mi vida' for the romantic names",
+        "Spanish English-names list: 'Si buscas apodos en inglés para tu novio, aquí tienes unos cuantos', without 'hero'",
+        "Funny-names opening without the repeated examples, both languages",
+        "Polish taken: 'que le ponga' and 'fiera' in place of the repeated 'mi rey'; 'couples married under five years' for 'newlyweds' (both languages); 'o su apodo' to match the English; 'nunca suena excesivo'"
+      ],
+      "rejected": [
+        "Editor: drop 'boo'/'bebé' from the staples list. The search reviewer's wording removes the same repeat from the Gen Z sentence instead, which also answers the Gen Z question."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fix confirmed. Asked to fix 'Gen Z couples also call their boyfriend', which is muddled (a couple doesn't have a boyfriend)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-2 fixes confirmed and every claim verified. Asked for the same Gen Z grammar fix, and for the Spanish heading 'Cómo llamar a tu novio en WhatsApp', which first reads as making a call, to say saving him in the phone."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results because they are long undifferentiated lists, while this sorts names by tone and then shows how to avoid cringe, invent a private one, tell whether he likes it, save it in your phone and put it in a message worth keeping."
+        }
+      ],
+      "applied": [
+        "'Gen Z couples also use pookie or bae' (matches the Spanish)",
+        "Spanish heading: 'Cómo guardar a tu novio en el móvil y en WhatsApp' (keeps the WhatsApp search words)",
+        "Polish taken to head off fixes: 'An easy formula for his contact is…' for the unsourced 'Most people…' (both languages); 'trouble'/'peligro' no longer repeated in the flirty opening and FAQ; 'se envía como una nota corta… con una canción'; 'our guide to pet names…' in the link-in",
+        "'How to tell if he likes his pet name' opening trimmed to 60 words (the round-1 addition had taken it over the 40-60 answer-first limit), both languages"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a long list of names because it helps you choose one tonight: names sorted by tone with when to use each, a way to invent a private one, signs he likes or hates it, and lines to send with it."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the templates, VOICE.md and the three sources, and the Spanish is localised rather than translated (cari, lapa, pichurri, croquetas, Almóndiga), so it is a more trustworthy and more usable page than the unsourced lists that rank."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of another list of 50 to 181 names, it sorts a shorter set by tone and adds what the reader needs to choose and use one, and it answers every People also ask question in the data."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'Not sure? Ask him straight out.' for 'Or ask him straight out.'; 'A temporary one: \"Ate the last slice\"' for the contact example.",
+        "Editor: 'Si la mandas gratis, va como una nota corta…' in The Letter note.",
+        "Search: 'Cute nicknames for your boyfriend' as the cute heading; add pookie to the Spanish English-names list.",
+        "Not applied: the panel passed this version, and polish from the final round goes in the record, not the post (RUBRIC.md, The loop, step 4)."
+      ]
+    }
+  ]
+}

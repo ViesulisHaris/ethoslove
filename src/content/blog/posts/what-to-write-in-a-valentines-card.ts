@@ -58,7 +58,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you find yourself writing past the card's edge, stop and turn it into a letter. Our [guide to writing a love letter](/blog/how-to-write-a-love-letter) walks through one part by part.",
+          text: "If you find yourself writing past the card's edge, stop and turn it into a letter. Our [guide to writing a love letter](/blog/how-to-write-a-love-letter) walks through one part by part. If it's for the 14th, our [Valentine's letter for your girlfriend](/blog/valentines-letter-to-girlfriend) has three whole letters to borrow from, and our [Valentine's letter for your boyfriend](/blog/valentines-letter-to-boyfriend) has four.",
         },
         { type: "h2", text: "What to write in a Valentine's card when you've just started dating" },
         {
@@ -168,7 +168,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you want a line someone famous said first, our [Valentine's Day quotes](/blog/valentines-day-quotes) gives each one with who really said it, so you don't sign a misquote. If you'd rather write a few lines of verse, our [Valentine's Day poems](/blog/valentines-day-poems) are four lines each, ready to copy.",
+          text: "If you want a line someone famous said first, our [Valentine's Day quotes](/blog/valentines-day-quotes) gives each one with who really said it, so you don't sign a misquote. If you'd rather write a few lines of verse, our [Valentine's Day poems](/blog/valentines-day-poems) start with short four-line ones, ready to copy.",
         },
         { type: "h2", text: "What to write if you're not good with words" },
         {
@@ -314,7 +314,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si te ves escribiendo más allá del borde, para y conviértelo en una carta. Nuestra [guía para escribir una carta de amor](/blog/how-to-write-a-love-letter) la explica parte por parte.",
+          text: "Si te ves escribiendo más allá del borde, para y conviértelo en una carta. Nuestra [guía para escribir una carta de amor](/blog/how-to-write-a-love-letter) la explica parte por parte. Si es para el 14, en nuestra guía [carta de San Valentín para mi novia](/blog/valentines-letter-to-girlfriend) tienes tres cartas completas que puedes adaptar, y en la guía [carta de San Valentín para mi novio](/blog/valentines-letter-to-boyfriend), cuatro.",
         },
         { type: "h2", text: "Qué escribir en una tarjeta de San Valentín si acabáis de empezar" },
         {
@@ -424,7 +424,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si quieres una frase que alguien famoso dijo antes, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién la dijo de verdad, para que no firmes una cita mal atribuida. Si prefieres unos versos, nuestros [poemas de San Valentín](/blog/valentines-day-poems) tienen cuatro versos cada uno, listos para copiar.",
+          text: "Si quieres una frase que alguien famoso dijo antes, nuestras [frases de San Valentín](/blog/valentines-day-quotes) dicen quién la dijo de verdad, para que no firmes una cita mal atribuida. Si prefieres unos versos, nuestros [poemas de San Valentín](/blog/valentines-day-poems) empiezan por unos cortos de cuatro versos, listos para copiar.",
         },
         { type: "h2", text: "Qué escribir si no se te dan bien las palabras" },
         {

@@ -189,7 +189,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Use his words, not a card's.** If you never say \"babe\", don't start in a text.",
+            "**Use his words, not a card's.** If you never say \"babe\", don't start in a text. Start with what you actually call him, and if you don't have a name for him yet, our guide to [pet names for your boyfriend](/blog/pet-names-for-boyfriend) has ideas.",
             "**Say it at the moment it's about.** A good-luck message after the interview is just a nice message.",
             "**Don't stack them.** One line, then let him answer. Five in a row reads like a list you found online.",
           ],
@@ -428,7 +428,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Usa tus palabras, no las de una tarjeta.** Si nunca le llamas «cari», no empieces por mensaje.",
+            "**Usa tus palabras, no las de una tarjeta.** Si nunca le llamas «cari», no empieces por mensaje. Empieza por cómo le llamas de verdad y, si aún no tenéis apodo, mira nuestros [apodos para tu novio](/blog/pet-names-for-boyfriend).",
             "**Dilo en el momento del que habla.** Un mensaje de buena suerte después de la entrevista es solo un mensaje bonito.",
             "**No los amontones.** Una frase, y deja que conteste. Cinco seguidas parecen una lista sacada de internet.",
           ],
