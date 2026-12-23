@@ -74,6 +74,13 @@ function noiseBuffer(c: BaseAudioContext, kind: NoiseKind) {
   return buffer;
 }
 
+/** Everything the first effect would otherwise stop to build: the room's echo, and the noise most effects are cut from. */
+export function build(c: BaseAudioContext) {
+  busFor(c);
+  noiseBuffer(c, "white");
+  noiseBuffer(c, "pink");
+}
+
 /** A stretch of noise, started somewhere random in a long loop so no two strikes are the same strike. */
 export function noiseSource(v: Voice, kind: NoiseKind, at: number, length: number) {
   const src = v.c.createBufferSource();

@@ -12,7 +12,7 @@
  * piece of pumpkin makes its noise when it reaches the table and not when the knife lets go.
  */
 import { guard } from "../synth";
-import { busFor, filter, glide, hit, noiseSource, ring, send, sine, sprinkle, swell, sweepPan, tap, wobble, bubble, type Voice } from "./foley";
+import { build, busFor, filter, glide, hit, noiseSource, ring, send, sine, sprinkle, swell, sweepPan, tap, wobble, bubble, type Voice } from "./foley";
 import { BELL, BONE_MODES, BOTTLE_MODES, CARD_MODES, CELESTA, DESK_MODES, DOOR_MODES, GLASS, HATCH, HATCH_MODES, JINGLE, JINGLE_HZ, RENDER_LAG_S, RIND_MODES, bellHz, between, bubbleSpec, clamp, creakPitch, creakSlips, dB, glassHz, grains, sparkHz, thunderEnvelope } from "./sound-math";
 
 /** When a sound that follows a movement starts and how long it runs: `delay` seconds after the call, over `ms`. */
@@ -56,6 +56,9 @@ const MIX = {
   hatch: -5.5,
   envelope: 3.6,
   ting: 0.1,
+  peg: 9.7,
+  slosh: -5.4,
+  crunch: -6.8,
 };
 
 /** The arch of a sound that comes up out of nothing and goes back into it. */
@@ -749,8 +752,65 @@ const ting = (v: Voice, step = 0, level = 1) => {
   click(v, t, 0.015 * k, 4200, 1, 0.006, { wet: 0.2, pan });
 };
 
+/** Something small and wooden closing on its place: a clothes peg on a line, a jigsaw piece in its gap. Two touches, the second the firmer. */
+const peg = (v: Voice, level = 1) => {
+  const { t, rnd } = v;
+  const k = dB(MIX.peg) * level;
+  const pan = between(rnd, -0.2, 0.2);
+  const tune = between(rnd, 0.94, 1.08);
+  const modes = [
+    { hz: 820 * tune, q: 9, gain: 1 },
+    { hz: 1640 * tune, q: 12, gain: 0.7 },
+    { hz: 2750 * tune, q: 10, gain: 0.4 },
+  ];
+  tap(v, t, modes.map((m) => ({ ...m, hz: m.hz * 1.12 })), { level: 0.7 * k, burst: 0.0015, tone: 5200, wet: 0.1, pan });
+  tap(v, t + between(rnd, 0.034, 0.046), modes, { level: 1.7 * k, burst: 0.002, tone: 4600, wet: 0.14, pan });
+};
+
+/** A shallow tray of water tilted from one hand to the other, over `ms`: it runs to the far side and laps there. */
+const slosh = (v: Voice, o: Timing & { level?: number } = {}) => {
+  const { c, t, rnd } = v;
+  const k = dB(MIX.slosh) * (o.level ?? 1);
+  const length = (o.ms ?? 620) / 1000;
+  const side = rnd() < 0.5 ? -1 : 1;
+  const run = noiseSource(v, "pink", t, length);
+  const band = filter(c, "bandpass", 620, 0.9);
+  band.frequency.setValueAtTime(520, t);
+  band.frequency.exponentialRampToValueAtTime(between(rnd, 1050, 1300), t + length * 0.6);
+  band.frequency.exponentialRampToValueAtTime(600, t + length);
+  const g = c.createGain();
+  swell(g.gain, t, 0.5 * k, length * 0.58, 0, length * 0.42);
+  run.connect(band).connect(g);
+  send(v, sweepPan(v, g, t, length, -0.3 * side, 0.3 * side), { dry: 1, wet: 0.18 });
+  // where it laps: a few small round drops
+  const n = 3 + Math.floor(rnd() * 2);
+  for (let i = 0; i < n; i++) {
+    bubble(v, t + length * (0.5 + 0.42 * (i / n)) + rnd() * 0.03, { hz: between(rnd, 620, 1150), rise: between(rnd, 1.25, 1.6), ring: between(rnd, 0.035, 0.06), level: between(rnd, 0.35, 0.8) }, { level: 0.09 * k, wet: 0.25, pan: 0.3 * side });
+  }
+};
+
+/** Snow pressed under something round and heavy, over `ms`: a dense, dry creaking with no pitch of its own. */
+const crunch = (v: Voice, o: Timing & { level?: number } = {}) => {
+  const { c, t, rnd } = v;
+  const k = dB(MIX.crunch) * (o.level ?? 1);
+  const length = (o.ms ?? 300) / 1000;
+  const pan = between(rnd, -0.2, 0.2);
+  const dry = noiseSource(v, "pink", t, length);
+  const fb = filter(c, "bandpass", 1500, 1.1);
+  const fg = c.createGain();
+  sprinkle(fg.gain, fb.frequency, t, grains(rnd, { length, rate: 95, hz: [900, 2300], len: [0.006, 0.02], level: [0.25, 1] }));
+  dry.connect(fb).connect(fg);
+  send(v, fg, { dry: 1, wet: 0.06, pan, level: k });
+  const press = noiseSource(v, "pink", t, length);
+  const low = filter(c, "bandpass", 560, 0.8);
+  const pg = c.createGain();
+  swell(pg.gain, t, 0.22 * k, length * 0.4, 0, length * 0.6);
+  press.connect(low).connect(pg);
+  send(v, pg, { dry: 1, wet: 0.05, pan });
+};
+
 /** Every effect as a function of a voice, for anything that wants to render them without a speaker. */
-export const EFFECTS = { thunder, creak, scrape, tink, whoosh, flutter, bubbles, splash, boil, cork, sparkle, glow, ignite, carve, thunk, chime, knock, flap, rattle, jingle, scribble, stamp, rustle, snap, crackle, tear, hatch, envelope, ting };
+export const EFFECTS = { thunder, creak, scrape, tink, whoosh, flutter, bubbles, splash, boil, cork, sparkle, glow, ignite, carve, thunk, chime, knock, flap, rattle, jingle, scribble, stamp, rustle, snap, crackle, tear, hatch, envelope, ting, peg, slosh, crunch };
 
 const play =
   <A extends unknown[]>(effect: (v: Voice, ...args: A) => void) =>
@@ -815,3 +875,17 @@ export const playHatch = play(hatch);
 export const playEnvelope = play(envelope);
 /** A small bell touched once. `step` picks the note; `level` as above. */
 export const playTing = play(ting);
+/** A clothes peg closing, or a jigsaw piece going in. `level` (1 by default) as above. */
+export const playPeg = play(peg);
+/** Water running from one side of a tray to the other, over `ms`. */
+export const playSlosh = play(slosh);
+/** Snow under something heavy, over `ms`. */
+export const playCrunch = play(crunch);
+
+/**
+ * Gets the effects ready from inside a first touch, while nothing moves yet. Without it the first effect
+ * builds the room it sounds in, which on a slow phone is a stop in the middle of the movement it belongs to.
+ */
+export function readyEffects(muted: Parameters<typeof guard>[0]): void {
+  guard(muted, (c) => build(c));
+}

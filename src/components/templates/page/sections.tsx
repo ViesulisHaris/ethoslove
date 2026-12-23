@@ -345,7 +345,7 @@ export function experienceChecks(
   note: boolean,
   /** The page's translator for templates.guide. Not named `t`: tests/unit/messages.test.ts checks every literal key handed to a `t` against the translator declared above it in the file. */
   say: (key: ExperienceKey, values?: Record<string, string | number>) => string,
-  /** The gift's own choice, already as a line (choiceCheck). */
+  /** The gift's own choice, already as a line (choiceCheck), or where it has none the line written for it (`also`, content/template-steps.ts). */
   choice: string | null = null,
 ): string[] {
   const { photos, music, needs = [] } = manifest.features;
@@ -364,11 +364,11 @@ export function experienceChecks(
 export type ExperienceKey = "experienceOpens" | "experienceNote" | "experiencePhotosNone" | "experiencePhotosOne" | "experiencePhotosMany" | "experienceMic" | "experienceMotion" | "experienceSong" | "experienceTouch" | "experienceChoice" | "experienceChoiceMore";
 
 /** (4) The experience: the deeper band with soft curved edges, a large picture and three checks. */
-export async function Experience({ manifest, locale, flowers, photo, line, note }: { manifest: TemplateManifest; locale: GiftLocale; flowers: Flowers; photo: SamplePhoto; line: string | null; note: boolean }) {
+export async function Experience({ manifest, locale, flowers, photo, line, also, note }: { manifest: TemplateManifest; locale: GiftLocale; flowers: Flowers; photo: SamplePhoto; line: string | null; also: string | null; note: boolean }) {
   const t = await getTranslations({ locale, namespace: "templates.guide" });
   const say = (key: ExperienceKey, values?: Record<string, string | number>) => t(key, values);
   const choice = giftChoice(await fieldMetaOf(manifest.slug, "en"), await fieldMetaOf(manifest.slug, locale));
-  const checks = experienceChecks(manifest, line, note, say, choice ? choiceCheck(choice, locale, say) : null);
+  const checks = experienceChecks(manifest, line, note, say, choice ? choiceCheck(choice, locale, say) : also);
   return (
     <Band labelledBy="template-experience" picture={<ExperienceFlatlay flowers={flowers} photo={photo} poster={manifest.thumbnail.poster} />}>
       <BandWords id="template-experience" label={t("experienceLabel")} heading={t("experienceHeading")} line={t("experienceBody", { name: manifest.name[locale] })} checks={checks} />

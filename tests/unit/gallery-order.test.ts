@@ -20,8 +20,6 @@ describe("the gallery's “Sort by”", () => {
     // Among themselves, and among the rest, later in the catalogue comes first.
     const at = (slug: string) => TEMPLATE_SLUGS.indexOf(slug);
     for (const part of [lead, slugs.slice(NEW_SLUGS.length)]) expect(part).toEqual([...part].sort((a, b) => at(b) - at(a)));
-    // Snow Globe is an older address rebuilt for Christmas: it is new, and not the last one added.
-    expect(lead).toContain("snow-globe");
     expect(slugs).toHaveLength(manifests.length);
     expect(slugs.at(-1)).toBe(TEMPLATE_SLUGS[0]);
   });

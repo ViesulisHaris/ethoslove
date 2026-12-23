@@ -25,12 +25,12 @@ test.describe("the template gallery", () => {
 
     // NEW_SLUGS in src/config/featured.ts, in its order: change both when the next batch ships.
     const fresh = page.locator("[data-shelf=new]");
-    await expect(fresh.getByRole("heading", { level: 3 })).toHaveText(["The Nice List", "Unwrapped", "Snow Globe", "Frosted Window", "String the Lights", "Gingerbread House", "Light the Candles", "Wishbone"]);
+    await expect(fresh.getByRole("heading", { level: 3 })).toHaveText(["The Ornament", "Christmas Cracker", "The Stocking", "Build a Snowman", "Northern Lights", "Box of Chocolates", "Fireflies", "The Last Piece", "Darkroom"]);
     // An older arrival is back in the catalogue below, and so is last season's batch.
     // The funny gifts have their shelf above the rest (FUNNY_SLUGS, in its order).
     const funny = page.locator("[data-shelf=funny]");
     await expect(funny.getByRole("heading", { level: 2, name: "The funny ones" })).toBeVisible();
-    await expect(funny.getByRole("heading", { level: 3 })).toHaveText(["The Announcement", "The Award", "Do Not Press", "Sticker Bomb", "Party Animals", "Fortune Cookie", "Arcade"]);
+    await expect(funny.getByRole("heading", { level: 3 })).toHaveText(["The Fine Print", "The Announcement", "The Award", "Do Not Press", "Sticker Bomb", "Party Animals", "Fortune Cookie", "Arcade"]);
     await expect(page.locator("[data-shelf=all]").getByRole("heading", { level: 3, name: "Bat Swarm" })).toBeVisible();
     await expect(page.locator("[data-shelf=all]").getByRole("heading", { level: 3, name: "Coquette" })).toBeVisible();
 
@@ -140,10 +140,10 @@ test.describe("the template gallery", () => {
     await expect(page).toHaveURL(/[?&]sort=new/);
     await expect(page.locator("[data-shelf]")).toHaveCount(1);
     // The cards follow a press a moment after the select and the address (useDeferredValue, template-gallery.tsx).
-    await expect(page.locator("[data-shelf] h3").first()).toHaveText("Gingerbread House");
+    await expect(page.locator("[data-shelf] h3").first()).toHaveText("Fireflies");
     const newest = await page.locator("[data-shelf] h3").allTextContents();
     // The catalogue is listed in the order its gifts were added: the last one in is the first one shown.
-    expect(newest[0]).toBe("Gingerbread House");
+    expect(newest[0]).toBe("Fireflies");
     expect(newest.at(-1)).toBe("The Letter");
     // Every card wearing "New" stands before every card that does not: Snow Globe, an older address
     // rebuilt for Christmas, was 39th under "Newest" with "New" on it (the review of 22 Nov 2026).
@@ -154,7 +154,7 @@ test.describe("the template gallery", () => {
     await expect(page.locator("[data-shelf] header p").first()).toHaveText(`${newest.length} gifts`);
     await sort.selectOption("az");
     await expect(page).toHaveURL(/[?&]sort=az/);
-    await expect(page.locator("[data-shelf] h3").first()).not.toHaveText("Gingerbread House");
+    await expect(page.locator("[data-shelf] h3").first()).not.toHaveText("Fireflies");
     const names = await page.locator("[data-shelf] h3").allTextContents();
     // By name without its article: The Letter is under L, between Kawaii and Light the Candles.
     expect(names).toEqual([...names].sort((a, b) => filedUnder(a, "en").localeCompare(filedUnder(b, "en"), "en", { sensitivity: "base" })));

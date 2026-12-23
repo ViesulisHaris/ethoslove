@@ -17,8 +17,8 @@ describe("what the gallery leads with", () => {
     for (const slug of POPULAR_SLUGS) expect(manifests.find((m) => m.slug === slug)?.tier, slug).toBe("premium");
   });
 
-  it("leads what is new with the six Christmas gifts, then the two for Thanksgiving", () => {
-    expect(NEW_SLUGS).toEqual(["nice-list", "unwrapped", "snow-globe", "frosted-window", "string-the-lights", "gingerbread-house", "light-the-candles", "wishbone"]);
+  it("leads what is new with the five winter gifts of December, then the four for a couple", () => {
+    expect(NEW_SLUGS).toEqual(["the-ornament", "christmas-cracker", "the-stocking", "build-a-snowman", "northern-lights", "box-of-chocolates", "fireflies", "the-last-piece", "darkroom"]);
   });
 
   it("shelves every template exactly once: best sellers, new, then the rest in the order given, out of season last", () => {
@@ -55,7 +55,7 @@ describe("what the gallery leads with", () => {
 
   it("gives the group cards a shelf of their own under the best sellers, each gift still listed once", () => {
     const g = { group: { min: 3, max: 25 } };
-    const items = [{ slug: "the-letter" }, { slug: "jar", features: g }, { slug: "nice-list" }, { slug: "bouquet" }, { slug: "cake", features: g }, { slug: "seance" }];
+    const items = [{ slug: "the-letter" }, { slug: "jar", features: g }, { slug: "the-ornament" }, { slug: "bouquet" }, { slug: "cake", features: g }, { slug: "seance" }];
     const shelves = galleryShelves(items);
     expect(shelves.map((s) => s.id)).toEqual(["popular", "group", "new", "all"]);
     expect(shelves[1].items.map((m) => m.slug)).toEqual(["jar", "cake"]);
@@ -74,7 +74,7 @@ describe("what the gallery leads with", () => {
       expect(featuredFor(slug), slug).toBeUndefined();
     }
     expect(new Set(funny).size).toBe(funny.length);
-    const items = [{ slug: "the-letter" }, { slug: "arcade" }, { slug: "nice-list" }, { slug: "bouquet" }, { slug: "the-award" }, { slug: "seance" }];
+    const items = [{ slug: "the-letter" }, { slug: "arcade" }, { slug: "the-ornament" }, { slug: "bouquet" }, { slug: "the-award" }, { slug: "seance" }];
     const shelves = galleryShelves(items);
     expect(shelves.map((s) => s.id)).toEqual(["popular", "new", "funny", "all"]);
     expect(shelves[2].items.map((m) => m.slug)).toEqual(["the-award", "arcade"]);
@@ -106,7 +106,7 @@ describe("what the gallery leads with", () => {
   it("badges a card by the shelf it belongs to", () => {
     expect(featuredFor("bouquet")).toBe("popular");
     expect(featuredFor("the-council")).toBe("popular");
-    expect(featuredFor("nice-list")).toBe("new");
+    expect(featuredFor("the-ornament")).toBe("new");
     expect(featuredFor("the-letter")).toBeUndefined();
     expect(featuredFor("vinyl")).toBeUndefined();
   });

@@ -73,13 +73,13 @@ function maxOf(schema: unknown): number | null {
 /** The fields every gift has: their limit, the line it is written on, and how a template is seen to draw them. */
 const SHARED: Record<string, { limit: number | null; at: string | null; drawn: RegExp }> = {
   title: { limit: maxOf(giftDataBaseSchema.shape.title), at: lineIn("src/lib/gift/schema.ts", /^\s*title: z\.string/), drawn: /data\.title|\btitle\b/ },
-  message: { limit: maxOf(giftDataBaseSchema.shape.message), at: lineIn("src/lib/gift/schema.ts", /^\s*message: z\.string/), drawn: /MessageBody|RichMessage|Typewriter|data\.message|parseMessage|blocks/ },
+  message: { limit: maxOf(giftDataBaseSchema.shape.message), at: lineIn("src/lib/gift/schema.ts", /^\s*message: z\.string/), drawn: /MessageBody|RichMessage|Typewriter|data\.message|parseMessage|blocks|<StepNote/ },
   note: { limit: FREE_NOTE_MAX_CHARS, at: lineIn("src/lib/gift/free-tier.ts", /FREE_NOTE_MAX_CHARS = /), drawn: /MessageBody|RichMessage|Typewriter|data\.message|blocks/ },
   recipientName: { limit: maxOf(giftDataBaseSchema.shape.recipientName), at: lineIn("src/lib/gift/schema.ts", /^\s*recipientName: z\.string/), drawn: /recipientName/ },
   senderName: { limit: maxOf(giftDataBaseSchema.shape.senderName), at: lineIn("src/lib/gift/schema.ts", /^\s*senderName: z\.string/), drawn: /senderName/ },
   caption: { limit: maxOf(giftPhotoSchema.shape.caption), at: lineIn("src/lib/gift/schema.ts", /^\s*caption: z\.string/), drawn: /caption/ },
-  "countdown.label": { limit: maxOf(giftCountdownSchema.shape.label), at: lineIn("src/lib/gift/schema.ts", /^\s*label: z\.string\(\)\.max/), drawn: /<Countdown|data\.countdown|HolidayPage|holidaySteps/ },
-  "surprise.text": { limit: maxOf(giftSurpriseSchema.shape.text), at: lineIn("src/lib/gift/schema.ts", /^\s*text: z\.string\(\)\.min\(1\)\.max/), drawn: /<SurpriseReveal|data\.surprise|HolidayPage|holidaySteps/ },
+  "countdown.label": { limit: maxOf(giftCountdownSchema.shape.label), at: lineIn("src/lib/gift/schema.ts", /^\s*label: z\.string\(\)\.max/), drawn: /<Countdown|data\.countdown|HolidayPage|holidaySteps|<StepNote/ },
+  "surprise.text": { limit: maxOf(giftSurpriseSchema.shape.text), at: lineIn("src/lib/gift/schema.ts", /^\s*text: z\.string\(\)\.min\(1\)\.max/), drawn: /<SurpriseReveal|data\.surprise|HolidayPage|holidaySteps|<StepNote/ },
 };
 
 /**
@@ -117,6 +117,16 @@ const SAID: Record<string, Record<number, RegExp[]>> = {
   coquette: { 1: [/note/], 3: [/label/], 5: [/polaroid/i], 6: [/the letter/, /TornPaper/] },
   "dark-romance": { 2: [/tarot/i], 3: [/bet/], 5: [/seal|wax/i] },
   digicam: { 1: [/birthday/], 2: [/stamp/i], 5: [/strip/i], 6: [/stampDate/] },
+  "the-ornament": { 1: [/fields\.line|\bline\b/], 2: [/year/], 3: [/box-lit/], 4: [/look/i], 5: [/photos/, /caption/], 6: [/StepNote/] },
+  "the-stocking": { 1: [/notes/], 2: [/orange/], 3: [/ginger/i], 4: [/box/i], 5: [/caption/], 6: [/roll|ribbon/i] },
+  "northern-lights": { 1: [/fields\.line|\bline\b/], 2: [/name="two"/], 3: [/fields\.lights/], 4: [/mirror|reflect|ice/i], 5: [/italic/, /caption/], 6: [/star/i] },
+  "christmas-cracker": { 1: [/joke/], 2: [/answer/, /rotate/], 3: [/joke/], 4: [/crown/i], 5: [/paper/], 6: [/italic/, /caption/] },
+  "build-a-snowman": { 1: [/sign/], 2: [/roll/i], 3: [/snow/i], 4: [/sign/], 5: [/<Front/, /caption/], 6: [/<Back/] },
+  "box-of-chocolates": { 1: [/lines/], 2: [/lines/], 3: [/bite/i], 4: [/lines/], 5: [/leaf/i], 6: [/italic/, /caption/] },
+  "darkroom": { 1: [/roll/], 2: [/photos/], 3: [/tray/i, /hung/], 4: [/cord/i], 5: [/StepNote/], 6: [/<Closer/, /caption/] },
+  "the-last-piece": { 1: [/label/], 2: [/missing/i], 3: [/data\.photos\[0\]/], 4: [/loose/i], 5: [/StepNote/], 6: [/caption/] },
+  "fireflies": { 1: [/lines/], 2: [/glow/], 3: [/recipientName/, /write/], 4: [/lines/], 5: [/<Tag/], 6: [/italic/, /caption/] },
+  "the-fine-print": { 1: [/good/], 2: [/small/], 3: [/<Slip/, /stamped/], 4: [/final/], 5: [/leanIn/], 6: [/boxShadow/, /caption/] },
   "rose-dome": { 1: [/petal/i], 2: [/recipientName/], 3: [/candle/i, /glass/i], 4: [/line-clamp-2/], 5: [/italic/, /caption/], 6: [/senderName/] },
   "do-not-press": { 1: [/uppercase/, /plateText/], 2: [/\{NAME\}/], 3: [/gift-font-hand/], 4: [/goDark/, /spoken/], 5: [/startAlarm/, /alarm-down/], 6: [/italic/, /caption/] },
   "the-announcement": { 1: [/buildup\.map/], 2: [/catOn/], 3: [/KICKER/], 4: [/fillName/], 5: [/startRoll/, /CAT_HIT/], 6: [/evidence/, /caption/] },

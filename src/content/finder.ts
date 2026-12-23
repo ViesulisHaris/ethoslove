@@ -1056,6 +1056,198 @@ export const FINDER_FITS: Record<string, FinderFit> = {
       },
     },
   },
+  "the-ornament": {
+    for: EVERYONE,
+    feels: ["sentimental", "romantic"],
+    only: CHRISTMAS,
+    why: {
+      base: {
+        en: "Under a dark tree sits a glass ornament in its box. They hang it on a branch and every light comes on. Your line is lettered on it in gold.",
+        es: "Bajo un árbol a oscuras hay una bola de cristal en su caja. La cuelga de una rama y se encienden todas las luces. Tu frase va en letras doradas.",
+      },
+      sentimental: {
+        en: "Turning the ornament with a finger shows your photos, printed around the back. The letter is on the paper tag tied to it.",
+        es: "Al girar la bola con el dedo aparecen tus fotos, impresas por detrás. La carta va en la etiqueta de papel.",
+      },
+      romantic: {
+        en: "Both your names are on the glass, under your line in gold. Add the year, and it is this Christmas for good.",
+        es: "Vuestros nombres van en el cristal, bajo tu frase en dorado. Añade el año, y será esta Navidad para siempre.",
+      },
+    },
+  },
+  "the-stocking": {
+    for: EVERYONE,
+    feels: ["sentimental", "funny"],
+    only: CHRISTMAS,
+    why: {
+      base: {
+        en: "A knitted stocking hangs by the fire with their name on the cuff. They pull out a candy cane, an orange and three more things, each with a line from you.",
+        es: "Un calcetín de punto cuelga junto al fuego con su nombre. Saca un bastón de caramelo, una naranja y tres cosas más, cada una con una frase tuya.",
+      },
+      funny: {
+        en: "Put a joke on the gingerbread man. Each of the five things has a line of up to 64 characters, and it goes flatter with every pull.",
+        es: "Ponle una broma al muñeco de jengibre. Cada cosa lleva una frase de hasta 64 caracteres, y el calcetín se vacía con cada tirón.",
+      },
+      sentimental: {
+        en: "At the very bottom is a rolled letter tied with a red ribbon. Your photos are tucked in with it.",
+        es: "En el fondo hay una carta enrollada con un lazo rojo. Tus fotos van con ella.",
+      },
+    },
+  },
+  "northern-lights": {
+    for: PARTNER,
+    feels: ["romantic", "unusual"],
+    why: {
+      base: {
+        en: "Drawing on the night sky with a finger brings up the northern lights. The ice below mirrors every stroke, and your line comes up when the sky is full.",
+        es: "Con el dedo sobre el cielo de noche van saliendo las auroras boreales. El hielo refleja cada trazo, y tu frase aparece cuando el cielo se llena.",
+      },
+      romantic: {
+        en: "The two of you stand on a frozen lake, under lights they paint themselves. Your line, up to 60 characters, comes up over your heads.",
+        es: "Estáis en un lago helado, bajo unas luces que pinta con el dedo. Tu frase, de hasta 60 caracteres, aparece sobre vuestras cabezas.",
+      },
+      unusual: {
+        en: "No two skies are the same, because they draw it. Choose green, rose or blue lights, and your letter is written among the stars.",
+        es: "No hay dos cielos iguales, porque lo dibuja quien lo recibe. Elige luces verdes, rosas o azules, y tu carta se escribe entre las estrellas.",
+      },
+    },
+  },
+  "christmas-cracker": {
+    for: EVERYONE,
+    feels: ["funny", "unusual"],
+    only: CHRISTMAS,
+    why: {
+      base: {
+        en: "You hold one end of the cracker and they pull the other. It goes bang, and out fall a paper crown, your joke and a small rolled letter.",
+        es: "Sujetas una punta del petardo de papel y tira de la otra. Suena un pum y caen una corona, tu chiste y una cartita enrollada.",
+      },
+      funny: {
+        en: "Your worst joke is on the slip that falls out. It takes 90 characters, and the answer is printed upside down, as it should be.",
+        es: "Tu peor chiste va en el papelito que cae. Tiene hasta 90 caracteres, y la respuesta va impresa del revés, como debe ser.",
+      },
+      unusual: {
+        en: "Few people have been sent a cracker to pull on their phone. It takes a real tug, and it gives a little before it goes.",
+        es: "A poca gente le han mandado un cracker para tirar en el móvil. Hay que tirar de verdad, y cede un poco antes de romperse.",
+      },
+    },
+  },
+  "build-a-snowman": {
+    for: EVERYONE,
+    feels: ["funny", "sentimental"],
+    only: CHRISTMAS,
+    why: {
+      base: {
+        en: "Three snowballs, rolled bigger with a finger across a snowy yard. They stack them, add the coal, the carrot and the hat, and your sign goes up beside him.",
+        es: "Tres bolas de nieve que crecen al rodarlas con el dedo por un jardín. Las apila, pone el carbón, la zanahoria y el sombrero, y aparece tu cartel.",
+      },
+      funny: {
+        en: "He is a bit of work: rolling, stacking, and a hat to find. Then your sign, up to 34 characters, has the last word.",
+        es: "Cuesta un poco de trabajo: rodar, apilar y ponerle el sombrero. Luego tu cartel, de hasta 34 caracteres, tiene la última palabra.",
+      },
+      sentimental: {
+        en: "Snow in the front yard, whatever the weather is where they are. Your letter arrives on postcards, with your photos.",
+        es: "Nieve en el jardín, haga el tiempo que haga donde esté. Tu carta llega en postales, con tus fotos.",
+      },
+    },
+  },
+  "box-of-chocolates": {
+    for: PARTNER,
+    feels: ["sentimental", "romantic"],
+    why: {
+      base: {
+        en: "Six chocolates lie in a red heart, no two the same. Each one they pick up comes with a line from you, and then they take a bite.",
+        es: "Seis bombones en un corazón rojo, todos distintos. Cada uno que coge trae una frase tuya, y luego le da un mordisco.",
+      },
+      romantic: {
+        en: "Their name is in gold on the lid of a red heart. Inside are six things you love about them, up to 70 characters each.",
+        es: "Su nombre va en dorado en la tapa de un corazón rojo. Dentro hay seis cosas que te encantan, de hasta 70 caracteres cada una.",
+      },
+      sentimental: {
+        en: "When only the paper cups are left, the leaflet is still there. That is your letter, with your photos after it.",
+        es: "Cuando solo quedan los papelitos, sigue ahí el folleto. Esa es tu carta, con tus fotos detrás.",
+      },
+    },
+  },
+  "darkroom": {
+    for: EVERYONE,
+    feels: ["sentimental", "romantic", "unusual"],
+    why: {
+      base: {
+        en: "They rock the tray and your photo comes up out of the white. Under a red lamp they hang it on the line, then do the next.",
+        es: "Tu foto va saliendo del papel en blanco al mecer la cubeta. Bajo una lámpara roja, la cuelga en la cuerda y va a por la siguiente.",
+      },
+      sentimental: {
+        en: "Up to six photos, each one developed by hand. When the last is hanging they pull the cord, and all of them are there in color.",
+        es: "Hasta seis fotos, reveladas una a una. Con la última colgada tira del cordón, y ahí están todas en color.",
+      },
+      romantic: {
+        en: "Watching the two of you appear on a blank sheet takes a few seconds. Name the roll in 32 characters: a summer, a street, a year.",
+        es: "Veros aparecer en una hoja en blanco lleva unos segundos. Ponle nombre al carrete en 32 caracteres: un verano, una calle, un año.",
+      },
+      unusual: {
+        en: "Hardly anyone has stood in a darkroom. This one has the tray, the red light and the clothespins, and your letter on the back of a print.",
+        es: "Casi nadie ha estado en un cuarto oscuro. Este tiene la cubeta, la luz roja y las pinzas, y tu carta en el dorso de una copia.",
+      },
+    },
+  },
+  "the-last-piece": {
+    for: EVERYONE,
+    feels: ["romantic", "sentimental"],
+    why: {
+      base: {
+        en: "Your photo is a jigsaw on a wooden table. They drag the loose pieces in until one is missing, and it is in the little box you left there.",
+        es: "Tu foto es un puzle sobre una mesa de madera. Coloca las piezas sueltas hasta que falta una, y está en la cajita que dejaste ahí.",
+      },
+      romantic: {
+        en: "The missing piece goes right in the middle of the two of you. Your words are on its box, up to 44 characters.",
+        es: "La pieza que falta va justo en medio de vuestra foto. En su cajita van tus palabras, hasta 44 caracteres.",
+      },
+      sentimental: {
+        en: "Turn the finished picture over and the letter is on the back. The rest of your photos come after it.",
+        es: "Al darle la vuelta a la foto terminada, la carta está detrás. Después vienen las demás fotos.",
+      },
+    },
+  },
+  "fireflies": {
+    for: EVERYONE,
+    feels: ["sentimental", "romantic", "unusual"],
+    why: {
+      base: {
+        en: "Catching six fireflies in a jar, one by one, each with a line from you. Then they let them go, and the lights write their name in the sky.",
+        es: "Seis luciérnagas que atrapa en un tarro, una a una, cada una con una frase tuya. Luego las suelta y escriben su nombre en el cielo.",
+      },
+      romantic: {
+        en: "A meadow at dusk, a jar, and their name in lights over the trees. The six lines take up to 64 characters each.",
+        es: "Un prado al anochecer, un tarro y su nombre en luces sobre los árboles. Las seis frases son de hasta 64 caracteres.",
+      },
+      sentimental: {
+        en: "Each firefly can hold one small memory. The jar glows a little brighter with every one, and your letter hangs from it on a tag.",
+        es: "Cada luciérnaga puede llevar un recuerdo pequeño. El tarro brilla un poco más con cada una, y tu carta cuelga de él en una etiqueta.",
+      },
+      unusual: {
+        en: "The fireflies fly off if they are dropped, and they really do have to be caught. At the end, every light goes where their name needs it.",
+        es: "Las luciérnagas se escapan si las suelta, y hay que atraparlas de verdad. Al final, cada luz va adonde su nombre la necesita.",
+      },
+    },
+  },
+  "the-fine-print": {
+    for: [...PARTNER, "best-friend"],
+    feels: ["funny", "romantic"],
+    why: {
+      base: {
+        en: "Tear-off coupons, each good for something you promise. The small print underneath takes it back: \"Sighing voids this coupon.\"",
+        es: "Vales para arrancar, cada uno para algo que prometes. La letra pequeña de debajo lo retira: \"Suspirar anula este vale.\"",
+      },
+      funny: {
+        en: "They have to lean in to read the joke, since it is in the small print. You get 110 characters under each coupon to take the promise back.",
+        es: "Tiene que acercarse para leer el chiste, porque está en la letra pequeña. Tienes 110 caracteres bajo cada vale para retirar la promesa.",
+      },
+      romantic: {
+        en: "When the book is empty, the last page says what you mean. A back rub, breakfast in bed, one argument won: the coupons are for the two of you.",
+        es: "Con el talonario vacío, la última página dice lo que piensas de verdad. Un masaje, el desayuno en la cama, una discusión ganada: los vales son para vosotros.",
+      },
+    },
+  },
   "rose-dome": {
     for: PARTNER,
     feels: ["sentimental", "romantic"],

@@ -124,7 +124,7 @@ describe("the three checks of “The experience”", () => {
   /** The three checks as the page builds them: the gift's own choice read from its editor's names. */
   const checksOf = async (slug: string, l: (typeof LOCALES)[number], note = false) => {
     const choice = giftChoice(await metaOf(slug, "en"), await metaOf(slug, l));
-    return experienceChecks(getManifest(slug)!, TEMPLATE_STEPS[slug].line[l], note, t(l), choice ? choiceCheck(choice, l, t(l)) : null);
+    return experienceChecks(getManifest(slug)!, TEMPLATE_STEPS[slug].line[l], note, t(l), choice ? choiceCheck(choice, l, t(l)) : (TEMPLATE_STEPS[slug].also?.[l] ?? null));
   };
 
   it("are the gift's own: what they do, how many photos it is made of, and something the first has not said", async () => {

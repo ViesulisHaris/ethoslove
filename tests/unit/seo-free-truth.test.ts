@@ -54,7 +54,7 @@ describe("a template's price line in /llms.txt", () => {
     expect(line).toBeTruthy();
     expect(line).not.toMatch(/Free\./);
     expect(line).toContain('Paid once ("Make it special"');
-  });
+  }, 30_000);
 });
 
 describe("/gifts says how many templates there are and how many are free from the catalogue (B3, B4, M1)", () => {

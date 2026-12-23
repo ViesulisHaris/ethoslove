@@ -396,6 +396,7 @@ const MOST_SECONDS: Record<keyof typeof EFFECTS, number> = {
   thunder: 5, creak: 1.6, scrape: 1.4, tink: 1.5, whoosh: 1.7, flutter: 2, bubbles: 0.9, splash: 1.4, boil: 3, cork: 0.5, sparkle: 2, glow: 2.6, ignite: 2, carve: 1.3, thunk: 1.4, chime: 4, knock: 0.9,
   flap: 0.8, rattle: 0.5, jingle: 1.6, scribble: 0.9, stamp: 0.6, rustle: 1.6, snap: 0.4, crackle: 0.9, tear: 1,
   hatch: 1.1, envelope: 0.7, ting: 2,
+  peg: 0.5, slosh: 1.3, crunch: 0.8,
 };
 /** How each is played by the gifts that play it with a timing. */
 const ARGS: Partial<Record<keyof typeof EFFECTS, unknown[]>> = {
@@ -419,6 +420,9 @@ const ARGS: Partial<Record<keyof typeof EFFECTS, unknown[]>> = {
   hatch: [0.33],
   envelope: [0.35],
   ting: [2, 0.3],
+  peg: [0.5],
+  slosh: [{ ms: 620, level: 0.5 }],
+  crunch: [{ ms: 300, level: 0.5 }],
 };
 
 describe("every night sound, built against a recording stand-in", () => {

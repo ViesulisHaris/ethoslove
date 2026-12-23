@@ -6,6 +6,7 @@ import { chromium, devices } from "@playwright/test";
 import { mkdirSync, readdirSync, renameSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
+import { DECEMBER_FILMS, NOT_ON_A_COVER, hands } from "./lib/plays/_hands.mjs";
 
 const base = process.argv[2] ?? "http://localhost:3000";
 const W = 390;
@@ -1071,6 +1072,26 @@ const SCRIPTS = {
     return poster;
   },
 };
+
+// The ten of December 2026 are played by the same scripts as their browser tests (scripts/lib/plays).
+for (const [slug, [cover, end]] of Object.entries(DECEMBER_FILMS)) {
+  SCRIPTS[slug] = async (page) => {
+    await hideControls(page);
+    const { default: play } = await import(`./lib/plays/${slug}.mjs`);
+    let poster;
+    const over = new Error("the film ends here");
+    const shot = async (name) => {
+      if (name === cover) poster = await page.screenshot({ style: NOT_ON_A_COVER });
+      if (name !== end) return;
+      await page.waitForTimeout(1500);
+      throw over;
+    };
+    await play(hands(page, { shot })).catch((e) => {
+      if (e !== over) throw e;
+    });
+    return poster;
+  };
+}
 
 const onlySlugs = process.argv.slice(3);
 const browser = await chromium.launch();

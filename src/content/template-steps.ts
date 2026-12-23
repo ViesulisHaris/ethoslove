@@ -24,6 +24,11 @@ import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
  *   the field, and only where one is needed: tests/unit/template-page-sections.test.ts fails a
  *   sample the field no longer needs.
  *
+ * - `also`: the third check of "The experience", for a gift with nothing its sender picks from a list
+ *   (no `options` of three or more in its field-meta.ts) and nothing to blow or shake: one more thing
+ *   that happens in it, which `line` has not said. Without it such a page says "Carries the song you
+ *   choose", as every other one does.
+ *
  * A row's `line` says what the person who gets the gift does. It was the line under "How to send"
  * and opened "Three steps." on all 61 pages (the review of 21 Nov 2026); the numbered cards say
  * that, so it is now the first of the three checks of "The experience", beside the gift's picture.
@@ -35,7 +40,7 @@ export type StepPictureKind = "photo" | "note" | "phone";
 
 export type TemplateStep = { picture: StepPictureKind; quote?: string | readonly string[]; sample?: Partial<Record<GiftLocale, string>> } & Record<GiftLocale, string>;
 
-export type TemplateSteps = { line: Record<GiftLocale, string>; steps: readonly [TemplateStep, TemplateStep, TemplateStep] };
+export type TemplateSteps = { line: Record<GiftLocale, string>; also?: Record<GiftLocale, string>; steps: readonly [TemplateStep, TemplateStep, TemplateStep] };
 
 export const TEMPLATE_STEPS: Record<string, TemplateSteps> = {
   arcade: {
@@ -147,6 +152,93 @@ export const TEMPLATE_STEPS: Record<string, TemplateSteps> = {
     steps: [
       { picture: "photo", en: "Load the photos", es: "Carga las fotos" },
       { picture: "note", quote: "caption", en: "Caption each one", es: "Ponles pie" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-ornament": {
+    line: { en: "They hang it on the branch and the whole tree lights up.", es: "La cuelga de la rama y se enciende todo el árbol." },
+    steps: [
+      { picture: "note", quote: "fields.line", en: "Write your line", es: "Escribe tu frase" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-stocking": {
+    line: { en: "They pull out five small things, each with a line from you.", es: "Va sacando cinco cositas, cada una con una frase tuya." },
+    also: { en: "The stocking goes flatter with every pull", es: "El calcetín se vacía con cada tirón" },
+    steps: [
+      { picture: "note", quote: "fields.notes", en: "Fill the stocking", es: "Llena el calcetín" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "northern-lights": {
+    line: { en: "They draw on the sky and the lights come up there.", es: "Dibuja en el cielo y ahí salen las auroras." },
+    steps: [
+      { picture: "note", quote: "fields.line", en: "Write your line", es: "Escribe tu frase" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "christmas-cracker": {
+    line: { en: "They pull until it bangs, then read your joke.", es: "Tira hasta que hace pum y lee tu chiste." },
+    steps: [
+      { picture: "note", quote: "fields.joke", sample: { en: "Where do snowmen go to dance?", es: "¿Qué hace un pez? Nada." }, en: "Write the joke", es: "Escribe el chiste" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "build-a-snowman": {
+    line: { en: "They roll three snowballs, stack them and put the hat on.", es: "Hace rodar tres bolas, las apila y pone el sombrero." },
+    also: { en: "Every snowball grows as it rolls", es: "Cada bola crece al rodar" },
+    steps: [
+      { picture: "note", quote: "fields.sign", en: "Write the sign", es: "Escribe el cartel" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "box-of-chocolates": {
+    line: { en: "They lift the lid and try six chocolates, one by one.", es: "Levanta la tapa y prueba seis bombones, uno a uno." },
+    also: { en: "No two chocolates have the same filling", es: "No hay dos bombones con el mismo relleno" },
+    steps: [
+      { picture: "note", quote: "fields.lines", en: "Write six lines", es: "Escribe seis frases" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "darkroom": {
+    line: { en: "They rock the tray until your photos come up.", es: "Mece la cubeta hasta que salen las fotos." },
+    also: { en: "The light stays red until they pull the cord", es: "La luz es roja hasta que tira del cordón" },
+    steps: [
+      { picture: "photo", en: "Choose your photos", es: "Elige las fotos" },
+      { picture: "note", quote: "fields.roll", en: "Name the roll", es: "Ponle nombre al carrete" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-last-piece": {
+    line: { en: "They fit the pieces, then find the last one in a box.", es: "Encaja las piezas y encuentra la última en una cajita." },
+    also: { en: "Your letter is on the back of the puzzle", es: "Tu carta está detrás del puzle" },
+    steps: [
+      { picture: "photo", en: "Choose the photo", es: "Elige la foto" },
+      { picture: "note", quote: "fields.label", en: "Write on the box", es: "Escribe en la cajita" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "fireflies": {
+    line: { en: "They fill a jar with fireflies, then let them go.", es: "Llena un tarro de luciérnagas y luego las suelta." },
+    also: { en: "The jar glows brighter with every one", es: "El tarro brilla más con cada una" },
+    steps: [
+      { picture: "note", quote: "fields.lines", en: "Write the six lines", es: "Escribe las seis frases" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
+      { picture: "phone", en: "Send the link", es: "Envía el enlace" },
+    ],
+  },
+  "the-fine-print": {
+    line: { en: "They read the small print, then tear the coupon off.", es: "Lee la letra pequeña y luego arranca el vale." },
+    also: { en: "Every coupon is stamped as it comes off", es: "A cada vale le cae un sello al arrancarlo" },
+    steps: [
+      { picture: "note", quote: "fields.coupons", en: "Write the coupons", es: "Escribe los vales" },
+      { picture: "photo", en: "Add your photos", es: "Añade tus fotos" },
       { picture: "phone", en: "Send the link", es: "Envía el enlace" },
     ],
   },

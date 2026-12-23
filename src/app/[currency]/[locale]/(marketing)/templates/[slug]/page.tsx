@@ -252,7 +252,7 @@ export default async function TemplateDetailPage({
           poster={manifest.thumbnail.poster}
         />
         {guide ? <WhatToWrite manifest={manifest} locale={l} guide={guide} flowers={flowers} /> : null}
-        <Experience manifest={manifest} locale={l} flowers={flowers} photo={samples.photo} line={steps?.line[l] ?? null} note={note} />
+        <Experience manifest={manifest} locale={l} flowers={flowers} photo={samples.photo} line={steps?.line[l] ?? null} also={steps?.also?.[l] ?? null} note={note} />
         <Questions manifest={manifest} locale={l} faq={faq} guide={guide} about={about.rest} />
         <MoreLikeThis manifest={manifest} locale={l} flowers={flowers} />
       </div>

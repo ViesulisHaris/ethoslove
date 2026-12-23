@@ -70,6 +70,10 @@ const SCENES = {
   "hatch-doors": [5, [0, 1, 2, 3].map((i) => [i * 0.9, "hatch", [0.33]])],
   envelope: [2, [[0, "envelope", []]]],
   ting: [6, [0, 1, 2, 3].map((i) => [i * 1.1, "ting", [i]])],
+  // the ten gifts of December 2026: pegs and puzzle pieces, a tray of water, a snowball rolled
+  peg: [2.5, [0, 0.6, 1.2, 1.8].map((t) => [t, "peg", []])],
+  slosh: [3.5, [0, 0.8, 1.6].map((t) => [t, "slosh", [{ ms: 620 }]])],
+  crunch: [2.5, [0, 0.3, 0.6, 0.9].map((t) => [t, "crunch", [{ ms: 300 }]])],
 };
 
 /**
@@ -107,6 +111,9 @@ const TARGETS = {
   hatch: ["hatch", -13],
   envelope: ["envelope", -17],
   ting: ["ting", -15],
+  peg: ["peg", -17],
+  slosh: ["slosh", -21],
+  crunch: ["crunch", -23],
 };
 
 /* ------------------------------------------------------------------ bundle the effects for the page */

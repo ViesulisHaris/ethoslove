@@ -9,14 +9,12 @@
  * offers these from its own editor, and the "Free" filter and the catalogue below still have it.
  * Keep it to one row of four.
  *
- * NEW is the latest templates: the holiday gifts of 11 and 16 Nov, Christmas first (Nice List,
- * Unwrapped, Snow Globe, Frosted Window, String the Lights, Gingerbread House), then the two for
- * Thanksgiving (Light the Candles, Wishbone). A template leaves this list when the next batch ships
- * (the Halloween and autumn ones left with this one, three weeks after Halloween, and are in the
- * catalogue below); a slug that no longer exists is simply skipped, and a unit test says so out loud.
+ * NEW is the latest templates: the ten of 22 Dec 2026, the winter ones first, then the ones for a
+ * couple (The Fine Print, the tenth, is on the funny shelf). A template leaves this list when the next
+ * batch ships (the holiday gifts of November left with this one, and are in the catalogue below); a slug that no longer exists is simply skipped, and a unit test says so out loud.
  */
 export const POPULAR_SLUGS = ["bouquet", "xoxo", "birthday-cinema", "the-council"] as const;
-export const NEW_SLUGS = ["nice-list", "unwrapped", "snow-globe", "frosted-window", "string-the-lights", "gingerbread-house", "light-the-candles", "wishbone"] as const;
+export const NEW_SLUGS = ["the-ornament", "christmas-cracker", "the-stocking", "build-a-snowman", "northern-lights", "box-of-chocolates", "fireflies", "the-last-piece", "darkroom"] as const;
 
 /**
  * LATER is the gifts out of season: the ten whose first occasion is Halloween. From the morning after
@@ -46,7 +44,7 @@ export const MOVE_TO_SLUGS = ["bouquet", "xoxo", "birthday-cinema"] as const;
  * playful ones the catalogue already had. Hand-kept, because funny is an editorial call no manifest makes. The
  * Council is funny too and stays with the best sellers: a gift stands on one shelf.
  */
-export const FUNNY_SLUGS = ["the-announcement", "the-award", "do-not-press", "sticker-bomb", "party-animals", "fortune-cookie", "arcade"] as const;
+export const FUNNY_SLUGS = ["the-fine-print", "the-announcement", "the-award", "do-not-press", "sticker-bomb", "party-animals", "fortune-cookie", "arcade"] as const;
 
 export type Featured = "popular" | "new";
 export type GallerySection<T> = { id: Featured | "group" | "funny" | "all"; items: T[] };

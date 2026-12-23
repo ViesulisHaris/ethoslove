@@ -873,6 +873,146 @@ export const TEMPLATE_SEO: Record<string, Record<GiftLocale, TemplateSeo>> = {
       howTo: "Cómo enviar una casita de jengibre virtual",
     },
   },
+  "the-ornament": {
+    en: {
+      keyword: "Digital Christmas ornament",
+      title: "The Ornament: A Digital Christmas Ornament With Photos",
+      description: "A digital Christmas ornament with your words in gold. They hang it on the tree, the lights come on, and your photos are printed around the back.",
+      howTo: "How to send a digital Christmas ornament",
+    },
+    es: {
+      keyword: "Bola de Navidad virtual",
+      title: "Bola de Navidad virtual con tus fotos y tu mensaje",
+      description: "Una bola de Navidad virtual con tus palabras en dorado. La cuelga del árbol, se encienden las luces y tus fotos están impresas por detrás.",
+      howTo: "Cómo enviar una bola de Navidad virtual",
+    },
+  },
+  "the-stocking": {
+    en: {
+      keyword: "Virtual Christmas stocking",
+      title: "The Stocking: A Virtual Christmas Stocking to Send",
+      description: "A virtual Christmas stocking with their name on the cuff. They pull out five small things, each with a line from you, and a letter at the bottom.",
+      howTo: "How to send a virtual Christmas stocking",
+    },
+    es: {
+      keyword: "Calcetín de Navidad virtual",
+      title: "El calcetín: un calcetín de Navidad virtual",
+      description: "Un calcetín de Navidad virtual con su nombre. Saca cinco cositas, cada una con una frase tuya, y en el fondo hay una carta con un lazo rojo.",
+      howTo: "Cómo enviar un calcetín de Navidad virtual",
+    },
+  },
+  "northern-lights": {
+    en: {
+      keyword: "Northern lights ecard",
+      title: "Northern Lights: A Romantic Ecard They Paint",
+      description: "A northern lights ecard for two. They draw across the night sky with a finger, the lights come up where they touch, and your line appears.",
+      howTo: "How to send a northern lights ecard",
+    },
+    es: {
+      keyword: "Tarjeta virtual de auroras boreales",
+      title: "Auroras boreales: una tarjeta virtual que se pinta",
+      description: "Una tarjeta virtual de auroras boreales para dos. Pinta el cielo de noche con el dedo, las luces salen donde toca y aparece tu frase.",
+      howTo: "Cómo enviar una tarjeta de auroras boreales",
+    },
+  },
+  "christmas-cracker": {
+    en: {
+      keyword: "Virtual Christmas cracker",
+      title: "Christmas Cracker: A Virtual Cracker With Your Joke",
+      description: "A virtual Christmas cracker with your own joke inside. They pull until it bangs, put the paper crown on, read the joke, and find your letter.",
+      howTo: "How to send a virtual Christmas cracker",
+    },
+    es: {
+      keyword: "Cracker de Navidad virtual",
+      title: "Cracker de Navidad virtual con tu propio chiste",
+      description: "Un cracker de Navidad virtual con tu chiste dentro. Tira hasta que hace pum, se pone la corona de papel, lee el chiste y encuentra tu carta.",
+      howTo: "Cómo enviar un cracker de Navidad virtual",
+    },
+  },
+  "build-a-snowman": {
+    en: {
+      keyword: "Build a snowman ecard",
+      title: "Build a Snowman: A Christmas Ecard They Play",
+      description: "A build a snowman ecard for Christmas. They roll the snow with a finger, stack him, put his hat on, and your sign goes up beside him.",
+      howTo: "How to send a snowman they can build",
+    },
+    es: {
+      keyword: "Tarjeta de muñeco de nieve",
+      title: "Haz un muñeco de nieve: tarjeta de Navidad",
+      description: "Una tarjeta de Navidad para hacer un muñeco de nieve. Hace rodar la nieve con el dedo, lo monta, le pone el sombrero y aparece tu cartel.",
+      howTo: "Cómo enviar un muñeco de nieve para montar",
+    },
+  },
+  "box-of-chocolates": {
+    en: {
+      keyword: "Virtual box of chocolates",
+      title: "Box of Chocolates: Virtual Chocolates With Your Words",
+      description: "A virtual box of chocolates in a red heart. They lift the lid and try six, each with a line about them, then read your letter on the leaflet.",
+      howTo: "How to send a virtual box of chocolates",
+    },
+    es: {
+      keyword: "Caja de bombones virtual",
+      title: "Caja de bombones virtual con tus palabras",
+      description: "Una caja de bombones virtual en un corazón rojo. Levanta la tapa y prueba seis, cada uno con una frase tuya, y en el folleto está tu carta.",
+      howTo: "Cómo enviar una caja de bombones virtual",
+    },
+  },
+  "darkroom": {
+    en: {
+      keyword: "Digital photo gift",
+      title: "Darkroom: A Digital Photo Gift They Develop",
+      description: "A digital photo gift for an anniversary. They develop your photos one by one under a red light, hang them up, then switch on the light.",
+      howTo: "How to send a photo gift they develop",
+    },
+    es: {
+      keyword: "Regalo digital con fotos",
+      title: "Cuarto oscuro: un regalo digital con fotos",
+      description: "Un regalo digital con fotos. Las revela una a una bajo una luz roja, las cuelga en la cuerda y enciende la luz para verlas en color.",
+      howTo: "Cómo enviar un regalo con fotos para revelar",
+    },
+  },
+  "the-last-piece": {
+    en: {
+      keyword: "Digital photo puzzle gift",
+      title: "The Last Piece: A Digital Photo Puzzle Gift",
+      description: "A digital photo puzzle gift made from your own picture. They fit the pieces, find the last one in your little box, then turn it over to read.",
+      howTo: "How to send a photo puzzle online",
+    },
+    es: {
+      keyword: "Puzle con foto online",
+      title: "La última pieza: un puzle con foto para regalar",
+      description: "Un puzle con foto para regalar online, hecho con la tuya. Encaja las piezas, encuentra la última en tu cajita y le da la vuelta para leer.",
+      howTo: "Cómo enviar un puzle con foto online",
+    },
+  },
+  "fireflies": {
+    en: {
+      keyword: "Firefly jar gift",
+      title: "Fireflies: A Digital Firefly Jar With Their Name",
+      description: "A digital jar of fireflies at dusk. They catch six, each with a line from you, then let them go to write their name across the sky.",
+      howTo: "How to send a jar of fireflies",
+    },
+    es: {
+      keyword: "Tarro de luciérnagas",
+      title: "Luciérnagas: un tarro digital con su nombre",
+      description: "Un tarro de luciérnagas digital al anochecer. Atrapa seis, cada una con una frase tuya, y al soltarlas escriben su nombre en el cielo.",
+      howTo: "Cómo enviar un tarro de luciérnagas",
+    },
+  },
+  "the-fine-print": {
+    en: {
+      keyword: "Digital love coupons",
+      title: "The Fine Print: Digital Love Coupons With a Catch",
+      description: "Digital love coupons with funny small print. They lean in to read it, tear the coupon off, and it gets stamped. The last page is what you mean.",
+      howTo: "How to send a digital coupon book",
+    },
+    es: {
+      keyword: "Vales de amor digitales",
+      title: "La letra pequeña: vales de amor digitales",
+      description: "Vales de amor digitales con letra pequeña graciosa. Se acerca a leerla, arranca el vale y le cae el sello. La última página dice la verdad.",
+      howTo: "Cómo enviar un talonario de vales digital",
+    },
+  },
   "rose-dome": {
     en: {
       keyword: "Digital rose for her",

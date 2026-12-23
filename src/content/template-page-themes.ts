@@ -89,6 +89,16 @@ export const TEMPLATE_PAGE_THEMES: Record<string, PageTheme> = {
   // Red on cream.
   xoxo: { ground: "#f5e6de", raised: "#faf0ea", band: "#ebd2ca", ink: "#2f1216", body: "#6c4c4d", accent: "#8f1a2c", badge: "#d1a99d", footer: "#3a0a14", footerText: "#dfbfc0", flowers: "wine" },
   // A red rose and a candle in a dark room: a pale candlelit rose cream, deep wine, the brown-black of the room.
+  "the-ornament": { ground: "#e8ede3", raised: "#f3f6ef", band: "#d0dcc8", ink: "#18231a", body: "#46574a", accent: "#96222e", badge: "#e8c4bf", footer: "#101a13", footerText: "#cfdccd", flowers: "wine" },
+  "the-stocking": { ground: "#f6e7dc", raised: "#fcf3ec", band: "#ecd1bd", ink: "#2c1810", body: "#604737", accent: "#9c2a21", badge: "#f0c3b2", footer: "#1e120b", footerText: "#e6d2c2", flowers: "wine" },
+  "northern-lights": { ground: "#dfeeea", raised: "#eef7f4", band: "#c5dfd8", ink: "#12262a", body: "#3f5a5a", accent: "#1f6b55", badge: "#bfe0d0", footer: "#0b1a20", footerText: "#c5dcd8", flowers: "moonlight" },
+  "christmas-cracker": { ground: "#f5e8d9", raised: "#fbf4ea", band: "#e9d2b7", ink: "#2b1a12", body: "#5d493a", accent: "#96242e", badge: "#f0c9b2", footer: "#1b120c", footerText: "#e5d3bf", flowers: "ivory" },
+  "build-a-snowman": { ground: "#e2eaf3", raised: "#f0f5fa", band: "#c9d8e8", ink: "#16202e", body: "#44546a", accent: "#9c2a30", badge: "#c6d8ea", footer: "#0f1826", footerText: "#cdd9e8", flowers: "moonlight" },
+  "box-of-chocolates": { ground: "#f4e4dd", raised: "#fbf1ec", band: "#e8ccc1", ink: "#2a1511", body: "#5f433b", accent: "#8f2029", badge: "#ecbdb2", footer: "#1d0f0c", footerText: "#e6cfc5", flowers: "wine" },
+  "darkroom": { ground: "#f4e1dd", raised: "#fbefec", band: "#ebc9c2", ink: "#2a1110", body: "#61413d", accent: "#9c221d", badge: "#f0bbb2", footer: "#190a09", footerText: "#e7cbc6", flowers: "wine" },
+  "the-last-piece": { ground: "#f3e8d9", raised: "#faf4eb", band: "#e6d3b8", ink: "#2a1e12", body: "#5d4c38", accent: "#8a3727", badge: "#ebcfa8", footer: "#1c140c", footerText: "#e2d4c0", flowers: "ivory" },
+  "fireflies": { ground: "#e8e5f0", raised: "#f3f1f8", band: "#d3cde3", ink: "#1c1a2c", body: "#504c68", accent: "#6f5417", badge: "#ecdfb0", footer: "#12121f", footerText: "#d5d2e4", flowers: "moonlight" },
+  "the-fine-print": { ground: "#f5e6dc", raised: "#fcf3ec", band: "#ecd0bd", ink: "#2c1711", body: "#604538", accent: "#9c1f2b", badge: "#f2c5b8", footer: "#1f110b", footerText: "#e8d0c1", flowers: "blush" },
   "rose-dome": { ground: "#f5e4de", raised: "#fbf0ec", band: "#eacdc4", ink: "#2b1612", body: "#5f4540", accent: "#a1202f", badge: "#eebcb8", footer: "#1c120d", footerText: "#e4d0c4", flowers: "wine" },
   // A dark control desk: pale steel-grey paper, the button's red, hazard-stripe yellow, the black of the desk.
   "do-not-press": { ground: "#f2ebe3", raised: "#f9f5f0", band: "#e6dcd0", ink: "#1c1a1d", body: "#55504f", accent: "#b0202f", badge: "#e8c25a", footer: "#151417", footerText: "#d9d4c8", flowers: "ivory" },

@@ -496,6 +496,16 @@ export function defaultCoverFor(slug: string): CoverId {
     case "do-not-press":
     case "the-announcement":
     case "the-award":
+    case "the-fine-print":
+    case "fireflies":
+    case "the-last-piece":
+    case "darkroom":
+    case "box-of-chocolates":
+    case "build-a-snowman":
+    case "christmas-cracker":
+    case "northern-lights":
+    case "the-stocking":
+    case "the-ornament":
     case "gingerbread-house":
     case "string-the-lights":
     case "light-the-candles":

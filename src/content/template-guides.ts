@@ -5504,6 +5504,786 @@ export const TEMPLATE_GUIDES: Record<string, Record<GiftLocale, TemplateGuideCon
     },
   },
 
+  "the-ornament": {
+    en: {
+      ideas: {
+        title: "What to write on the ornament",
+        items: [
+          {
+            heading: "The first Christmas",
+            how: "Your line is on the front in gold, up to 36 characters, over the year.",
+            borrow: { field: "fields.line", line: "our first Christmas" },
+          },
+          {
+            heading: "The year on it",
+            how: "The small line holds 12 characters: a year, or the name of a street.",
+            borrow: { field: "fields.year", line: "2026" },
+          },
+          {
+            heading: "A Christmas apart",
+            how: "They lift it out and hang it up themselves, and the whole tree lights.",
+            borrow: { field: "fields.line", line: "save me a place by the tree" },
+          },
+          {
+            heading: "A new home",
+            how: "Pick the glass to match the room: red, gold, green or navy.",
+            borrow: { field: "fields.line", line: "first tree in the new house" },
+          },
+          {
+            heading: "The photos on the back",
+            how: "They turn the ball and find your photos. The captions come with the letter.",
+            borrow: { field: "caption", line: "the year the tree fell over" },
+          },
+          {
+            heading: "The tag",
+            how: "Your letter is on the paper tag. Start with something small from this year.",
+            borrow: { field: "message", line: "You still hang the ugly one at the front. I love that." },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en la bola",
+        items: [
+          {
+            heading: "Las primeras Navidades",
+            how: "Tu frase va en letras doradas, hasta 36 caracteres, encima del año.",
+            borrow: { field: "fields.line", line: "nuestra primera Navidad" },
+          },
+          {
+            heading: "El año",
+            how: "La línea pequeña tiene 12 caracteres: un año, o el nombre de una calle.",
+            borrow: { field: "fields.year", line: "2026" },
+          },
+          {
+            heading: "Unas Navidades a distancia",
+            how: "La cuelga con sus manos, y se enciende todo el árbol.",
+            borrow: { field: "fields.line", line: "guárdame sitio junto al árbol" },
+          },
+          {
+            heading: "Casa nueva",
+            how: "Elige el cristal a juego con la habitación: rojo, dorado, verde o azul marino.",
+            borrow: { field: "fields.line", line: "el primer árbol de esta casa" },
+          },
+          {
+            heading: "Las fotos de detrás",
+            how: "Gira la bola y encuentra tus fotos. Los pies van con la carta.",
+            borrow: { field: "caption", line: "el año que se cayó el árbol" },
+          },
+          {
+            heading: "La etiqueta",
+            how: "Tu carta va en la etiqueta de papel. Empieza por algo pequeño de este año.",
+            borrow: { field: "message", line: "Sigues colgando la fea delante del todo. Y me encanta." },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "the-stocking": {
+    en: {
+      ideas: {
+        title: "What to put in the stocking",
+        items: [
+          {
+            heading: "Christmas morning",
+            how: "Five things come out one by one, each with up to 64 characters from you.",
+            borrow: { field: "fields.notes", line: "For the tree you carried up four floors." },
+          },
+          {
+            heading: "The orange",
+            how: "The orange is the second thing out. Give it something plain and kind.",
+            borrow: { field: "fields.notes", line: "Vitamin C. I worry about you." },
+          },
+          {
+            heading: "An inside joke",
+            how: "The gingerbread man comes out fourth. Give him the joke only they will get.",
+            borrow: { field: "fields.notes", line: "He looks like you before coffee." },
+          },
+          {
+            heading: "The small green box",
+            how: "It comes out last and stays shut, so its line can be a hint.",
+            borrow: { field: "fields.notes", line: "Check the top shelf of the closet." },
+          },
+          {
+            heading: "The photos",
+            how: "Your photos are in the stocking with the letter, each with its caption underneath.",
+            borrow: { field: "caption", line: "the year we burned the gingerbread" },
+          },
+          {
+            heading: "The letter at the bottom",
+            how: "The stocking goes flat, and a rolled letter with a red ribbon is left.",
+            borrow: { field: "message", line: "You always fill everyone else’s. This one is yours." },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué meter en el calcetín",
+        items: [
+          {
+            heading: "La mañana de Navidad",
+            how: "Salen cinco cosas, una a una, cada una con hasta 64 caracteres tuyos.",
+            borrow: { field: "fields.notes", line: "Por el árbol que subiste cuatro pisos a pie." },
+          },
+          {
+            heading: "La naranja",
+            how: "La naranja sale en segundo lugar. Ponle algo sencillo y cariñoso.",
+            borrow: { field: "fields.notes", line: "Vitamina C. Es que me preocupo por ti." },
+          },
+          {
+            heading: "Una broma privada",
+            how: "El muñeco de jengibre sale el cuarto. Ponle la broma que nadie más entiende.",
+            borrow: { field: "fields.notes", line: "Tiene tu cara antes del café." },
+          },
+          {
+            heading: "La cajita verde",
+            how: "Sale la última y se queda cerrada, así que su frase puede ser una pista.",
+            borrow: { field: "fields.notes", line: "Mira en lo alto del armario." },
+          },
+          {
+            heading: "Las fotos",
+            how: "Tus fotos van en el calcetín con la carta, cada una con su pie debajo.",
+            borrow: { field: "caption", line: "el año que quemamos las galletas" },
+          },
+          {
+            heading: "La carta del fondo",
+            how: "El calcetín se queda plano, y dentro solo queda la carta con su lazo rojo.",
+            borrow: { field: "message", line: "Siempre llenas los de los demás. Este es el tuyo." },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "northern-lights": {
+    en: {
+      ideas: {
+        title: "What to write in the sky",
+        items: [
+          {
+            heading: "An anniversary",
+            how: "They paint the sky with a finger until your line comes up, in 60 characters.",
+            borrow: { field: "fields.line", line: "the best view is still next to you" },
+          },
+          {
+            heading: "Far apart",
+            how: "Two figures stand on the ice. Write as if you were already there.",
+            borrow: { field: "fields.line", line: "same sky, see you under it soon" },
+          },
+          {
+            heading: "The trip you never took",
+            how: "Choose the lights that color the snow: green, rose or blue.",
+            borrow: { field: "fields.line", line: "one day, for real, with thermos coffee" },
+          },
+          {
+            heading: "Just because",
+            how: "The ice mirrors every stroke. Keep the line short and leave room for the sky.",
+            borrow: { field: "fields.line", line: "I would stand in the cold for you" },
+          },
+          {
+            heading: "The photos after",
+            how: "Your photos come after the letter, large, each with its caption in italics.",
+            borrow: { field: "caption", line: "coldest night, best night" },
+          },
+          {
+            heading: "The letter",
+            how: "Your letter is written among the stars, with the lights turned down behind it.",
+            borrow: { field: "message", line: "Nobody told me to look up until I met you." },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en el cielo",
+        items: [
+          {
+            heading: "Un aniversario",
+            how: "Pinta el cielo con el dedo hasta que aparece tu frase, de 60 caracteres.",
+            borrow: { field: "fields.line", line: "la mejor vista sigue siendo a tu lado" },
+          },
+          {
+            heading: "A distancia",
+            how: "Hay dos figuras sobre el hielo. Escribe como si ya estuvieras allí.",
+            borrow: { field: "fields.line", line: "mismo cielo, nos vemos pronto debajo" },
+          },
+          {
+            heading: "El viaje pendiente",
+            how: "Elige las luces que tiñen la nieve: verdes, rosas o azules.",
+            borrow: { field: "fields.line", line: "un día, de verdad, con café en el termo" },
+          },
+          {
+            heading: "Porque sí",
+            how: "El hielo refleja cada trazo. Una frase corta deja sitio al cielo.",
+            borrow: { field: "fields.line", line: "por ti aguanto el frío que haga falta" },
+          },
+          {
+            heading: "Las fotos de después",
+            how: "Tus fotos salen después de la carta, en grande, cada una con su pie en cursiva.",
+            borrow: { field: "caption", line: "la noche más fría, y la mejor" },
+          },
+          {
+            heading: "La carta",
+            how: "Tu carta está escrita entre las estrellas, con las luces más bajas detrás.",
+            borrow: { field: "message", line: "Nadie me dijo que mirara hacia arriba hasta que llegaste tú." },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "christmas-cracker": {
+    en: {
+      ideas: {
+        title: "What to put in the cracker",
+        items: [
+          {
+            heading: "Christmas dinner",
+            how: "The joke falls out on a slip, up to 90 characters. The worse, the better.",
+            borrow: { field: "fields.joke", line: "What do you call a snowman in July?" },
+          },
+          {
+            heading: "The answer",
+            how: "The answer is printed upside down under the joke, in up to 60 characters.",
+            borrow: { field: "fields.answer", line: "A puddle. I am not sorry." },
+          },
+          {
+            heading: "A joke about them",
+            how: "Make it about something they did this year, and the slip is worth keeping.",
+            borrow: { field: "fields.joke", line: "Why did the turkey need two alarms? You set them." },
+          },
+          {
+            heading: "The crown",
+            how: "They put the paper crown on before your letter, so give it a line.",
+            borrow: { field: "message", line: "The crown suits you. It always did." },
+          },
+          {
+            heading: "Boxing Day",
+            how: "Choose the paper it is wrapped in: red, green, navy or gold.",
+            borrow: { field: "surprise.text", line: "Look behind the cookie tin." },
+          },
+          {
+            heading: "The photos",
+            how: "Your photos follow the letter, each with its caption in italics under it.",
+            borrow: { field: "caption", line: "you, losing at charades" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué meter en el cracker",
+        items: [
+          {
+            heading: "La cena de Navidad",
+            how: "El chiste cae en un papelito, de hasta 90 caracteres. Cuanto peor, mejor.",
+            borrow: { field: "fields.joke", line: "¿Cómo se llama un muñeco de nieve en julio?" },
+          },
+          {
+            heading: "La respuesta",
+            how: "La respuesta va impresa del revés bajo el chiste, en hasta 60 caracteres.",
+            borrow: { field: "fields.answer", line: "Charco. Y no me arrepiento." },
+          },
+          {
+            heading: "Un chiste a su medida",
+            how: "Que hable de algo que hizo este año, y querrá guardar el papelito.",
+            borrow: { field: "fields.joke", line: "¿Por qué el pavo llevaba dos alarmas? Se las pusiste tú." },
+          },
+          {
+            heading: "La corona",
+            how: "Se pone la corona de papel antes de leer tu carta. Merece una línea en ella.",
+            borrow: { field: "message", line: "Te queda bien la corona. Siempre te ha quedado bien." },
+          },
+          {
+            heading: "El día después",
+            how: "Elige el papel en el que va envuelto: rojo, verde, azul marino o dorado.",
+            borrow: { field: "surprise.text", line: "Mira detrás de la lata de galletas." },
+          },
+          {
+            heading: "Las fotos",
+            how: "Tus fotos van tras la carta, cada una con su pie en cursiva debajo.",
+            borrow: { field: "caption", line: "perdiendo a las películas" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "build-a-snowman": {
+    en: {
+      ideas: {
+        title: "What to write on the sign",
+        items: [
+          {
+            heading: "The first snow",
+            how: "The sign goes up beside him when he is finished, with up to 34 characters.",
+            borrow: { field: "fields.sign", line: "do not let him melt" },
+          },
+          {
+            heading: "For the kids",
+            how: "They roll all three balls with a finger. Sign it the way his builder would.",
+            borrow: { field: "fields.sign", line: "built by Nora, aged 6" },
+          },
+          {
+            heading: "A Christmas with no snow",
+            how: "There is snow here whatever the weather is doing outside.",
+            borrow: { field: "fields.sign", line: "our snow, any weather" },
+          },
+          {
+            heading: "Someone far from home",
+            how: "Name a place only they know, as if the sign had stood there for years.",
+            borrow: { field: "fields.sign", line: "the garden on Mill Lane" },
+          },
+          {
+            heading: "The photos",
+            how: "Each photo comes as the front of a postcard, with your caption under it.",
+            borrow: { field: "caption", line: "you threw first" },
+          },
+          {
+            heading: "The letter",
+            how: "Your letter arrives on postcards too. Write it the way you would from somewhere cold.",
+            borrow: { field: "message", line: "It is freezing here and I am thinking about your soup." },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en el cartel",
+        items: [
+          {
+            heading: "La primera nevada",
+            how: "El cartel aparece a su lado cuando está terminado, con hasta 34 caracteres.",
+            borrow: { field: "fields.sign", line: "prohibido derretirse" },
+          },
+          {
+            heading: "Para los peques",
+            how: "Las tres bolas las hace rodar con el dedo. Firma el cartel como quien lo construyó.",
+            borrow: { field: "fields.sign", line: "hecho por Nora, 6 años" },
+          },
+          {
+            heading: "Unas Navidades sin nieve",
+            how: "Aquí hay nieve haga el tiempo que haga fuera.",
+            borrow: { field: "fields.sign", line: "nuestra nieve, pase lo que pase" },
+          },
+          {
+            heading: "Alguien lejos de casa",
+            how: "Nombra un sitio que solo conozca esa persona, como si el cartel llevara años allí.",
+            borrow: { field: "fields.sign", line: "el jardín de la calle del Molino" },
+          },
+          {
+            heading: "Las fotos",
+            how: "Cada foto llega como la cara de una postal, con tu pie debajo.",
+            borrow: { field: "caption", line: "tú tiraste primero" },
+          },
+          {
+            heading: "La carta",
+            how: "Tu carta también llega en postales. Escríbela como se escribe desde un sitio frío.",
+            borrow: { field: "message", line: "Aquí hace un frío horrible y pienso en tu sopa." },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "box-of-chocolates": {
+    en: {
+      ideas: {
+        title: "What to say with each chocolate",
+        items: [
+          {
+            heading: "Valentine’s Day",
+            how: "Six chocolates, six lines of up to 70 characters. One comes up with each.",
+            borrow: { field: "fields.lines", line: "the way you say my name when you are tired" },
+          },
+          {
+            heading: "An anniversary",
+            how: "Say one thing per chocolate, from the first year to this one.",
+            borrow: { field: "fields.lines", line: "year one: you pretended to like my cooking" },
+          },
+          {
+            heading: "What is inside",
+            how: "They take a bite and see the filling: no two are the same.",
+            borrow: { field: "fields.lines", line: "soft in the middle, whatever you say" },
+          },
+          {
+            heading: "Any order they like",
+            how: "They choose which one comes next, so let every line stand on its own.",
+            borrow: { field: "fields.lines", line: "you leave the light on for me" },
+          },
+          {
+            heading: "The leaflet",
+            how: "Your letter is the leaflet, read when only the paper cups are left.",
+            borrow: { field: "message", line: "Real ones would not have lasted the drive home." },
+          },
+          {
+            heading: "The photos",
+            how: "They are in the leaflet after your letter, with the captions in italics.",
+            borrow: { field: "caption", line: "the shop on the corner, before the rain" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué decir con cada bombón",
+        items: [
+          {
+            heading: "San Valentín",
+            how: "Seis bombones, seis frases de hasta 70 caracteres. Sale una con cada bombón.",
+            borrow: { field: "fields.lines", line: "cómo dices mi nombre cuando tienes sueño" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "Di una cosa por bombón, desde el primer año hasta este.",
+            borrow: { field: "fields.lines", line: "año uno: fingiste que te gustaba mi comida" },
+          },
+          {
+            heading: "El relleno",
+            how: "Le da un mordisco y ve lo que hay dentro: no hay dos iguales.",
+            borrow: { field: "fields.lines", line: "por dentro, puro corazón" },
+          },
+          {
+            heading: "Sin orden",
+            how: "Cada cual elige por dónde empezar: que cada frase valga por sí sola.",
+            borrow: { field: "fields.lines", line: "me dejas la luz encendida" },
+          },
+          {
+            heading: "El folleto",
+            how: "Tu carta es el folleto, y se lee cuando solo quedan los papelitos.",
+            borrow: { field: "message", line: "Iba a comprarte unos de verdad. Luego recordé quién se los come." },
+          },
+          {
+            heading: "Las fotos",
+            how: "Van en el folleto, detrás de tu carta, con el pie en cursiva.",
+            borrow: { field: "caption", line: "la tienda de la esquina, antes de llover" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "darkroom": {
+    en: {
+      ideas: {
+        title: "What to write on the roll",
+        items: [
+          {
+            heading: "An anniversary",
+            how: "The tape by the tray carries the name of the roll, up to 32 characters.",
+            borrow: { field: "fields.roll", line: "roll 7: the good years" },
+          },
+          {
+            heading: "A trip",
+            how: "The prints come up in the order you add them. Start with the arrival.",
+            borrow: { field: "caption", line: "first night, no luggage" },
+          },
+          {
+            heading: "A year in photos",
+            how: "Choose up to six photos. Each is rocked in the tray, then hung up.",
+            borrow: { field: "fields.roll", line: "everything since March" },
+          },
+          {
+            heading: "Long distance",
+            how: "Everything is red until they pull the cord. Then it is all in color.",
+            borrow: { field: "fields.roll", line: "until the next roll" },
+          },
+          {
+            heading: "The back of the print",
+            how: "Your letter is written on the back of a print, so write it like one.",
+            borrow: { field: "message", line: "Kitchen, 8am. You had no idea I was taking this." },
+          },
+          {
+            heading: "The moment after",
+            how: "They tap a print to see its caption. Say what happened next.",
+            borrow: { field: "caption", line: "two seconds before the wave" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en el carrete",
+        items: [
+          {
+            heading: "Un aniversario",
+            how: "La cinta junto a la cubeta lleva el nombre del carrete, hasta 32 caracteres.",
+            borrow: { field: "fields.roll", line: "carrete 7: los años buenos" },
+          },
+          {
+            heading: "Un viaje",
+            how: "Las copias salen en el orden en que las pones. Empieza por la llegada.",
+            borrow: { field: "caption", line: "primera noche, sin maletas" },
+          },
+          {
+            heading: "Un año en fotos",
+            how: "Elige hasta seis fotos. Cada una se mece en la cubeta y se cuelga.",
+            borrow: { field: "fields.roll", line: "todo desde marzo" },
+          },
+          {
+            heading: "A distancia",
+            how: "Todo está rojo hasta que tira del cordón. Entonces lo ve en color.",
+            borrow: { field: "fields.roll", line: "hasta el próximo carrete" },
+          },
+          {
+            heading: "El dorso de la copia",
+            how: "Tu carta está en el dorso de una copia, así que escríbela como tal.",
+            borrow: { field: "message", line: "Cocina, 8 de la mañana. No sabías que te hacía esta foto." },
+          },
+          {
+            heading: "Justo después",
+            how: "Toca una copia y ve el pie. Cuenta lo que pasó luego.",
+            borrow: { field: "caption", line: "dos segundos antes de la ola" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "the-last-piece": {
+    en: {
+      ideas: {
+        title: "What to write on the little box",
+        items: [
+          {
+            heading: "An anniversary",
+            how: "Your words are on the little box, up to 44 characters. The last piece is inside.",
+            borrow: { field: "fields.label", line: "the piece I kept since the first day" },
+          },
+          {
+            heading: "Long distance",
+            how: "One piece is missing and you have it, which says most of it already.",
+            borrow: { field: "fields.label", line: "I have the piece you are looking for" },
+          },
+          {
+            heading: "The photo",
+            how: "The first photo is the jigsaw. Pick one where nobody’s face is in the very middle.",
+            borrow: { field: "caption", line: "the one your mother has framed" },
+          },
+          {
+            heading: "A birthday",
+            how: "They drag in six loose pieces first. Then let the box do the talking.",
+            borrow: { field: "fields.label", line: "sorry, I was sitting on it" },
+          },
+          {
+            heading: "The back",
+            how: "They turn the finished picture over and your letter is on the cardboard.",
+            borrow: { field: "message", line: "I looked for you for years, and you were in line behind me." },
+          },
+          {
+            heading: "The other photos",
+            how: "The rest of your photos follow the letter, each with its caption under it.",
+            borrow: { field: "caption", line: "same bench, ten years on" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué escribir en la cajita",
+        items: [
+          {
+            heading: "Un aniversario",
+            how: "Tus palabras van en la cajita, hasta 44 caracteres. Dentro está la última pieza.",
+            borrow: { field: "fields.label", line: "la pieza que guardo desde el primer día" },
+          },
+          {
+            heading: "A distancia",
+            how: "Falta una pieza y la tienes tú, y eso ya dice casi todo.",
+            borrow: { field: "fields.label", line: "tengo la pieza que buscas" },
+          },
+          {
+            heading: "La foto",
+            how: "La primera foto es el puzle. Mejor sin una cara justo en el centro.",
+            borrow: { field: "caption", line: "aquí no nos conocía nadie todavía" },
+          },
+          {
+            heading: "Un cumpleaños",
+            how: "Coloca seis piezas sueltas antes de ver el hueco. Deja que hable la cajita.",
+            borrow: { field: "fields.label", line: "perdona, la tenía en el bolsillo" },
+          },
+          {
+            heading: "El reverso",
+            how: "Le da la vuelta a la foto terminada y tu carta está en el cartón.",
+            borrow: { field: "message", line: "Te busqué durante años y estabas detrás de mí en la cola." },
+          },
+          {
+            heading: "Las otras fotos",
+            how: "Las demás fotos van tras la carta, cada una con su pie debajo.",
+            borrow: { field: "caption", line: "el mismo banco, diez años después" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "fireflies": {
+    en: {
+      ideas: {
+        title: "What each firefly says",
+        items: [
+          {
+            heading: "Just because",
+            how: "Six fireflies, six lines of up to 64 characters. One appears with each.",
+            borrow: { field: "fields.lines", line: "the song you hum when you cook" },
+          },
+          {
+            heading: "An anniversary",
+            how: "The jar glows brighter with every one. Give each a small thing you remember.",
+            borrow: { field: "fields.lines", line: "the night we locked ourselves out" },
+          },
+          {
+            heading: "Long distance",
+            how: "They let all six go, and the lights write a name across the sky.",
+            borrow: { field: "recipientName", line: "Josephine" },
+          },
+          {
+            heading: "A birthday",
+            how: "One line can be a wish. It comes up over the trees, in big letters.",
+            borrow: { field: "fields.lines", line: "another year of you, lucky us" },
+          },
+          {
+            heading: "The letter",
+            how: "Your letter is on a paper tag on a piece of twine, lit from below.",
+            borrow: { field: "message", line: "I wanted to keep this evening, so I put it in a jar." },
+          },
+          {
+            heading: "The photos",
+            how: "Small prints follow on the same tag, each with its caption in italics.",
+            borrow: { field: "caption", line: "the field behind your parents’ house" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué dice cada luciérnaga",
+        items: [
+          {
+            heading: "Porque sí",
+            how: "Seis luciérnagas, seis frases de hasta 64 caracteres. Sale una con cada una.",
+            borrow: { field: "fields.lines", line: "la canción que tarareas cuando cocinas" },
+          },
+          {
+            heading: "Un aniversario",
+            how: "El tarro brilla más con cada una. Dale a cada cual un recuerdo pequeño.",
+            borrow: { field: "fields.lines", line: "la noche que perdimos el último autobús" },
+          },
+          {
+            heading: "A distancia",
+            how: "Las suelta todas, y las luces escriben un nombre en el cielo.",
+            borrow: { field: "recipientName", line: "Vera" },
+          },
+          {
+            heading: "Un cumpleaños",
+            how: "Una de las frases puede ser un deseo. Sale encima de los árboles, en letra grande.",
+            borrow: { field: "fields.lines", line: "otro año contigo, qué suerte" },
+          },
+          {
+            heading: "La carta",
+            how: "Tu carta va en una etiqueta de papel con su cordel, iluminada desde abajo.",
+            borrow: { field: "message", line: "Quería guardar esta tarde, así que la metí en un tarro." },
+          },
+          {
+            heading: "Las fotos",
+            how: "En la misma etiqueta van luego las fotos, cada una con su pie en cursiva.",
+            borrow: { field: "caption", line: "el campo detrás de casa de tus padres" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
+  "the-fine-print": {
+    en: {
+      ideas: {
+        title: "What to promise, and take back",
+        items: [
+          {
+            heading: "An anniversary",
+            how: "Each coupon is good for one thing, in 28 characters. Promise something you can do.",
+            borrow: { field: "fields.coupons", line: "One whole day, your plan" },
+          },
+          {
+            heading: "The small print",
+            how: "It sits under the promise, in up to 110 characters. Take a little of it back.",
+            borrow: { field: "fields.smallPrint", line: "Excludes Sundays, my birthday and anything involving your cousin." },
+          },
+          {
+            heading: "A birthday",
+            how: "They tear the coupons off one by one. Put the best one last.",
+            borrow: { field: "fields.coupons", line: "Dishes, for a month" },
+          },
+          {
+            heading: "The last page",
+            how: "The coupons run out and your line is left, in up to 70 characters.",
+            borrow: { field: "fields.final", line: "All of these were true anyway." },
+          },
+          {
+            heading: "After a silly fight",
+            how: "They have to lean in to read it, so hide the apology there.",
+            borrow: { field: "fields.smallPrint", line: "You were right about the map. This admission expires at midnight." },
+          },
+          {
+            heading: "The photos",
+            how: "Photos come after your letter in a thin red frame. Caption them like evidence.",
+            borrow: { field: "caption", line: "exhibit B, the burnt lasagna" },
+          },
+        ],
+      },
+      faq: [],
+    },
+    es: {
+      ideas: {
+        title: "Qué prometer, y qué retirar",
+        items: [
+          {
+            heading: "Un aniversario",
+            how: "Cada vale sirve para una cosa, en hasta 28 caracteres. Promete algo que puedas cumplir.",
+            borrow: { field: "fields.coupons", line: "Un día entero a tu manera" },
+          },
+          {
+            heading: "La letra pequeña",
+            how: "Va debajo de la promesa, en hasta 110 caracteres. Retira un poco de ella.",
+            borrow: { field: "fields.smallPrint", line: "No válido en domingo, en mi cumpleaños ni con tus primos delante." },
+          },
+          {
+            heading: "Un cumpleaños",
+            how: "Arranca los vales de uno en uno. Deja el mejor para el final.",
+            borrow: { field: "fields.coupons", line: "Fregar los platos, un mes" },
+          },
+          {
+            heading: "La última página",
+            how: "Cuando se acaba el talonario, tu frase está en el cartón, en hasta 70 caracteres.",
+            borrow: { field: "fields.final", line: "Todo esto ya era verdad." },
+          },
+          {
+            heading: "Tras una discusión tonta",
+            how: "Tiene que acercarse para leer lo de abajo, así que esconde ahí la disculpa.",
+            borrow: { field: "fields.smallPrint", line: "Tenías razón con el mapa. Esta confesión caduca a medianoche." },
+          },
+          {
+            heading: "Las fotos",
+            how: "Van tras tu carta, con un marco rojo fino. Ponles pie como si fueran pruebas.",
+            borrow: { field: "caption", line: "prueba B: la lasaña quemada" },
+          },
+        ],
+      },
+      faq: [],
+    },
+  },
   "rose-dome": {
     en: {
       ideas: {
