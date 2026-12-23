@@ -36,7 +36,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Then check the name under it. A lot of the lines on Pinterest boards and quote sites carry the wrong author, and the man who reads \"Winnie the Pooh\" under your message may be the one who knows it isn't. Every quote on this page has its source, and our wider list of [quotes about love](/blog/quotes-about-love) is checked the same way.",
+          text: "Then check the name under it. A lot of the lines on Pinterest boards and quote sites carry the wrong author, and the man who reads \"Winnie the Pooh\" under your message may be the one who knows it isn't. Every quote on this page has its source, and our wider list of [quotes about love](/blog/quotes-about-love) is checked the same way. If you're choosing for a woman instead, our [love quotes for her](/blog/love-quotes-for-her) start with real letters men wrote to the women they loved.",
         },
         { type: "h2", text: "Romantic love quotes for him" },
         {
@@ -274,7 +274,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Después, mira el nombre que lleva debajo. Muchas frases de los tableros de Pinterest y de las webs de citas llevan el autor equivocado, y quizá tu novio sea justo quien sabe que aquello no es de Winnie the Pooh. Todas las frases de esta página tienen su fuente, y nuestra lista más amplia de [frases de amor](/blog/quotes-about-love) está comprobada igual.",
+          text: "Después, mira el nombre que lleva debajo. Muchas frases de los tableros de Pinterest y de las webs de citas llevan el autor equivocado, y quizá tu novio sea justo quien sabe que aquello no es de Winnie the Pooh. Todas las frases de esta página tienen su fuente, y nuestra lista más amplia de [frases de amor](/blog/quotes-about-love) está comprobada igual. Si buscas frases para una mujer, nuestras [frases de amor para tu novia](/blog/love-quotes-for-her) empiezan por cartas reales que escribieron hombres a las mujeres que querían.",
         },
         { type: "h2", text: "Frases de amor románticas para tu novio" },
         {

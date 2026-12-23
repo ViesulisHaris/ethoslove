@@ -1,0 +1,235 @@
+{
+  "slug": "love-quotes-for-her",
+  "keyword": "love quotes for her",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the quote dumps that rank, a short list of correctly sourced lines matched to where you'll send them, with worked examples of adding your own sentence. Polish: open the lead to anyone writing to a woman they love; settle Cash's spelling in the sample. (The first Sonnet reader run was blocked by an API content filter and returned nothing; per the rubric it was rerun on Opus.)"
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Book Darcy doesn't stop at 'unchanged' (the sentence continues); QI's 1985 message was signed, so 'uncredited' not 'unsigned'; FAQ Browning quote must match the letter; the romantic intro promises five and lists four; Paper Hearts tops one or two lines up to three, so 'three to five hearts'; Spanish 'la mujer más grande' should be 'la mejor mujer'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error in the romantic section (EN and ES): it says the quotes were written by men to the women they loved, but the Darcy line is Jane Austen's. It also says the five show 'she is the only one', which none of them says."
+          ],
+          "summary": "Rewrite the romantic intro; add two more short sourced lines (As you wish, Hamlet to Ophelia); answer the PAA 'How to express deep love?'; Wentworth's line isn't an apology, so don't recommend it alone for saying sorry."
+        }
+      ],
+      "applied": [
+        "Romantic intro rewritten in both languages to match the five quotes (two letters, a novel, a poem, the Bible)",
+        "Lead and first section no longer say every quote was written by a man",
+        "Darcy chapter 58 quoted in full in the wrong-name section; 'uncredited' for QI's 1985 find; FAQ Browning quote made exact",
+        "Paper Hearts: 'Three to five hearts'",
+        "Added 'As you wish' (The Princess Bride) and Hamlet's letter to Ophelia to the short quotes, with the 'You complete me' joke line moved into the body ('food' rather than 'fries')",
+        "Wentworth advice changed to saying it first or trying again, with a line of your own",
+        "FAQ 'How do you express deep love in words?' replaces 'What are cute love quotes for her?', which the short-and-cute section answers, to keep the FAQ at five",
+        "Spanish: 'la mejor mujer', 'no nos valoramos lo bastante', 'si son para él', Bécquer 'en sus Rimas'",
+        "Cash sample line now quotes 'Sometimes we irritate each other a little bit' exactly, so no spelling question"
+      ],
+      "rejected": [
+        "Search: adding a sixth FAQ entry. The playbook caps the FAQ at five, so the new question replaced the cute-quotes one instead",
+        "Reader polish: a send time in the FAQ. 'Not mid-meeting' is enough there"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The 'garden line' is named but never shown with its garden half, so it can't be sent as suggested: complete it in the wrong-name intro, and name the quote in the takeaway, where 'the garden line' means nothing yet. Both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly. Unlike the 100-plus-item lists that rank for this search, every quote here is traced to its real letter, chapter or film, the post corrects the two most shared misattributions and shows how to add the line that makes a quote yours."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All four round-1 fixes made. The top results offer 110 to 2,200+ unsourced lines; this gives a shorter set traced to letter, book or film, a table for choosing by where it's going, two misattributions explained and samples for adding your own line, with every People-also-ask question answered."
+        }
+      ],
+      "applied": [
+        "Wrong-name intro now gives the whole garden line in both languages",
+        "Takeaway names the garden line's words instead of 'the garden line', in both languages; shortened to stay under the test's 30-word limit for a takeaway",
+        "Dropped the closing signpost sentence of the wrong-name intro in both languages to keep its answer-first paragraph within 60 words after the addition"
+      ],
+      "rejected": [
+        "Polish (reader: send time, Lisbon sample wording; editor: Spanish joke tense, Keats in the Spanish lead; search: good-morning link, a When Harry Met Sally line) not taken: from round two only requested fixes go in"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-2 fixes in place. Every quote is traced to a real letter, book or film, two famous misattributions are corrected, and each section shows what to write under the quote, so you could send something tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The Spanish Keats paragraph says the short line 'opens this page', but the Spanish lead opens with Bécquer: point to the line further down instead. Polish: restore 'no de Austen' in the Spanish takeaway, past tense in the Spanish joke, and soften 'come from real letters' in the line added to love-quotes-for-him."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are lists of 100 to 2,000+ lines; this gives fewer quotes, each traced to a letter, book, poem or film, with where each fits and lines showing how to make it yours. Round-2 changes read clearly."
+        }
+      ],
+      "applied": [
+        "Spanish Keats paragraph now points to «Quiero una palabra más brillante que brillante» further down instead of 'the line that opens this page'",
+        "Spanish takeaway ends 'no de Austen' again, matching the English",
+        "Spanish joke now «Y además te has comido lo mío»",
+        "love-quotes-for-him: 'start with real letters' / «empiezan por cartas reales» instead of 'come from real letters'"
+      ],
+      "rejected": [
+        "Reader polish (Darcy 'last April' note, evening send time, 'covers' for 'duvet') and search polish (good-morning link) not taken: from round two only requested fixes, and polish that heads off a likely fix, go in"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote comes with who really wrote it to whom, plus the two famous misattributions, and shows how to add the one line only you could write, so you could send something tonight that doesn't sound copied."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix and polish made correctly. Every quote names its real source with chapter, verse or date, the misattribution section is sourced, and the Spanish is adapted, not translated: what sets it apart from the 100-plus-item lists that rank."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the big quote lists: you can send any line here without getting the author wrong, and you learn what to write after it. Headings match the search and its variants, and every People-also-ask question is answered."
+        }
+      ],
+      "applied": [
+        "After round 4 the Spanish third takeaway was found to be 32 words, over the blog test's 30-word limit (it grew with round-3 polish), so it was shortened to «Si tuviera una flor por cada vez...» no es de Tennyson, y «Me has hechizado en cuerpo y alma» sale de la película de 2005, no de Austen. Round 5 reviewed that version."
+      ],
+      "rejected": [
+        "Final-round polish kept in the record, not the post: editor suggested «salen sobre todo de cartas y poemas reales» in the love-quotes-for-him link and «pensando en la mujer que quería» in the Spanish lead"
+      ]
+    },
+    {
+      "round": 5,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every quote says who really wrote it and where it goes, then shows how to add your own line, so you can send something tonight without putting the wrong name under it."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The shortened Spanish takeaway is correct, 28 words, and matches the English. Unlike the top results, lists with no sources, every line is traced to a real letter, book or film, and the post fixes two famous misattributions."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Against long lists of 90 to 250+ lines, a short curated set where each quote names its real source, with a table for choosing by where it's going, two misattribution corrections and worked examples, and every People-also-ask question answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept in the record, not the post: editor suggested «a la mujer a la que quería» in the Spanish lead"
+      ]
+    }
+  ]
+}
