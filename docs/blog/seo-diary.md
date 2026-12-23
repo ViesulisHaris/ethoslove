@@ -3,6 +3,35 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-23: monthiversary-ideas linked from three anniversary and gift posts ("monthiversary", "cumplemes")
+- **Page:** /blog/monthiversary-ideas (links from /blog/anniversary-letter-to-boyfriend,
+  /blog/first-anniversary-ideas-for-boyfriend and /blog/sentimental-gifts-for-boyfriend, both languages)
+- **Why:** Second run of a Wednesday, no weekly job. No comparison post is 60 days old. First open backlog item, "push the
+  pages that sit just off page one": its next pages wait (the Christmas twins from 25 Dec, `/digital-cards` on the
+  test), so the page nearest page one with the most searches. Search Console (28 days to 21 Dec, brand left out; note
+  the 5,000-row default cuts the query list, so pull with `limit=25000`) gives /blog/monthiversary-ideas 1,368
+  impressions at 11.4 with 1 click: "monthiversary" 498 at 9.4, "month anniversary" 179 at 9.9, "monthaversary" 89 at
+  6.8, "1 month anniversary" 41 at 11.3. Its daily position slipped from about 9 to 12 to 19 after 17 Dec (the 18 Dec
+  retitle, or the holidays), and it is not in today's US mobile top 30 for "monthiversary" (Wiktionary, Reddit,
+  Facebook, Urban Dictionary, Pinterest). Measured today (US): "monthiversary" 1,300 a month, "1 month anniversary"
+  1,000, "happy monthiversary" 590, "month anniversary" 480, all KD 0. Only two posts linked it; the monthiversary post
+  already links the anniversary letter and the first-anniversary posts, so this links them back. None of the three
+  hosts was touched by this routine since 26 Nov.
+- **What changed:** One sentence in each, at 18 to 29% of the post: after the six-month link ("If you mark the other
+  months too, our monthiversary ideas go through the first year month by month"), in the first-anniversary photo step
+  ("If you've marked your monthiversaries along the way, the photos from those dates are a head start") and after the
+  four-month line ("a plan for each of the first twelve, most of them ten minutes to one evening, no presents
+  needed"); Spanish anchors with "cumplemes". The sentimental post's description and lead no longer promise a line
+  with every idea (a search-reviewer fix). `updated` left as it was (not every h2 has its 40 to 60 word opening yet).
+  The page's title, H1 and lead already say "monthiversary" and "month anniversary".
+- **Panel:** 10/10/10 after 2 rounds for each host (`docs/blog/reviews/refresh/<slug>-2026-12-23.json`). Round 1: an
+  unclear "the dates in between" and a self-repeating anchor; two sentences on when to stop counting months that broke
+  the first-anniversary photo step; "small things like that" implied the page lists small gifts, and "one for each
+  month" overstated their size. Blog tests, lint and type check pass; the full tests had the ad-catalog image check time out at 5 s under load (it passes alone); `npm run build` and `next build --webpack` fail here fetching Google fonts unless run with `NODE_USE_ENV_PROXY=1`, and with it `next build --webpack` passes and prerenders all six pages with the links.
+- **Cost:** $0.04 (one keyword overview, three top 30s); balance $7.08
+- **Check on:** 2027-01-08 whether /blog/monthiversary-ideas is back to 9 or better for "monthiversary" and "month
+  anniversary" in Search Console (the 14 days before against the latest 14), and whether it enters the mobile top 30.
+
 ## 2026-12-23: /occasions/valentines linked from qr-code-gift-ideas with "virtual valentine"
 - **Page:** /occasions/valentines (link from /blog/qr-code-gift-ideas, both languages)
 - **Why:** A Wednesday, so no weekly job (the newest ranks section is 21 Dec). No comparison post is 60 days old (the

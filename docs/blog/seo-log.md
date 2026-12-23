@@ -6420,3 +6420,7 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-23T14:21Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-her |
 | 2026-12-23T14:21Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-her |
 | 2026-12-23T14:34Z | on_page/content_parsing/live | 0.00015 | blog: love-poems-for-her |
+| 2026-12-23T16:44Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | seo: monthiversary-ideas links |
+| 2026-12-23T16:44Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |
+| 2026-12-23T16:44Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |
+| 2026-12-23T16:45Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |

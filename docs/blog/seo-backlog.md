@@ -234,6 +234,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     first third. Left unchanged. **For the owner:** allow these two links lower in that one post, or leave it. Next on
     this item: `/occasions/valentines` from the Christmas twins once 14 days have passed (christmas-proposal-ideas from
     25 Dec, christmas-message-for-boyfriend from 26 Dec), then `/digital-cards` once the test knows it.
+  - 2026-12-23 (second run): `/blog/monthiversary-ideas`, 1,368 impressions at 11.4 in Search Console (28 days to 21 Dec,
+    brand left out; "monthiversary" 498 at 9.4, 1,300 a month, KD 0), slipping to 12 to 19 a day since 17 Dec and linked
+    from two posts only. Now linked in the first third of anniversary-letter-to-boyfriend,
+    first-anniversary-ideas-for-boyfriend and sentimental-gifts-for-boyfriend ("monthiversary ideas" / "cumplemes"). Its
+    title, H1 and lead already say the phrase. Not in the US mobile top 30 today: re-read at the 24 Dec rank check. Next
+    on this item: `/occasions/valentines` from christmas-proposal-ideas (25 Dec) and christmas-message-for-boyfriend (26
+    Dec), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

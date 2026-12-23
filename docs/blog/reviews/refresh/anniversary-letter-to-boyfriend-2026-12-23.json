@@ -1,0 +1,91 @@
+{
+  "slug": "anniversary-letter-to-boyfriend",
+  "keyword": "anniversary letter to boyfriend",
+  "change": "Push the pages that sit just off page one (seo-backlog): /blog/monthiversary-ideas (1,368 impressions at 11.4 in Search Console, 28 days to 21 Dec, brand left out; \"monthiversary\" 498 at 9.4, 1,300 US searches a month, KD 0; linked from two posts before) now linked in the first third of three posts, both languages. updated left as it was (links and a description fix; not every h2 has its 40 to 60 word opening yet). Here: after the six-month link, about 29% into the post.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"for the dates in between\" has nothing clear to be between, and the anchor \"monthiversary ideas for each month anniversary\" says the same thing twice: say it is for the other months of the first year, with a plain anchor; the same in Spanish (\"de en medio\")."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The anchor repeats itself and reads keyword-stuffed; \"the dates in between\" doesn't say between what. Make it \"the months in between\" with a plain anchor, the Spanish to match."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"The dates in between\" is unclear, so a reader three months in wouldn't see the link is for them: \"If you mark the other months too, our monthiversary ideas ... go through the first year one by one\", Spanish to match."
+        }
+      ],
+      "applied": [
+        "EN: \"If you mark the other months too, our [monthiversary ideas](/blog/monthiversary-ideas) go through the first year month by month.\" ES: \"Si celebráis también los demás meses, nuestras [ideas para celebrar cada cumplemes](/blog/monthiversary-ideas) repasan el primer año mes a mes.\""
+      ],
+      "rejected": [
+        "Search's longer anchor \"monthiversary ideas for every month anniversary\": the reader and editor both said it repeats itself."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A then/now/next method to fill in tonight, a one-line skeleton, three full letters at three lengths and a plan for handing it over beat a generic list of sample letters; last round's fix is in, both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "\"The other months\" points back to the six-month sentence, \"month by month\" matches the linked 12-row table, and the Spanish says the same in the post's tú/vosotros."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "What ranks is mostly lists of sample messages; this gives a method, a table by years together and three full letters, and the link now says why the pages connect."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (search, editor): Spanish anchor \"ideas para el cumplemes\" to avoid celebráis/celebrar. Final-round polish goes in the record, not the post."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "sentimental-gifts-for-boyfriend",
+  "keyword": "sentimental gifts for boyfriend",
+  "change": "Push the pages that sit just off page one (seo-backlog): /blog/monthiversary-ideas (1,368 impressions at 11.4 in Search Console, 28 days to 21 Dec, brand left out; \"monthiversary\" 498 at 9.4, 1,300 US searches a month, KD 0; linked from two posts before) now linked in the first third of three posts, both languages. updated left as it was (links and a description fix; not every h2 has its 40 to 60 word opening yet). Here: after the four-month line in \"Sentimental gifts by how long you've been together\", about 28% into the post; and the description and lead no longer promise a line with every idea.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"keep it to small things like that\" has an unclear it/that, and \"one for each month\" overstates the size (month 6 is a day trip, month 12 as big as you like): say most take ten minutes to one evening, no present."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "In a gift post, \"small things like that\" implies the linked page lists small gifts; it lists twelve plans and says no presents: \"have a small plan for each of the first twelve, no presents needed\", Spanish to match."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Description and lead promise \"each with a line to write inside it\", but most ideas carry none (four sample lines in one later section): \"with lines\" / \"then lines\", both languages; and the link sentence's muddy \"keep it\"."
+        }
+      ],
+      "applied": [
+        "EN link sentence: \"our [monthiversary ideas](/blog/monthiversary-ideas) have a plan for each of the first twelve, most of them ten minutes to one evening, no presents needed.\" ES: \"tienen un plan para cada uno de los doce primeros meses, casi todos de diez minutos a una noche y sin regalos.\"",
+        "Description \"with lines to write inside them\" / \"con frases para escribir dentro\"; lead \"then lines to write inside them\" / \"y después frases para escribir dentro\"."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A test for what makes a gift sentimental, ideas sorted by time together and by tonight or a weekend, borrowable lines and what to skip beat the engraved-item lists; the fixes are in."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "\"Most of them ten minutes to one evening\" holds for ten of the twelve rows, \"no presents needed\" matches the linked takeaway, and \"then lines\" is true to the post's order; Spanish matches."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts by time together and time available and gives lines to write, which the product roundups don't; the description no longer over-promises."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (editor): Spanish \"ideas para celebrarlo\" to avoid cumplemes twice, \"sin necesidad de regalos\". Polish (search): move the sentence to the end of the paragraph. Left for the record."
+      ]
+    }
+  ]
+}

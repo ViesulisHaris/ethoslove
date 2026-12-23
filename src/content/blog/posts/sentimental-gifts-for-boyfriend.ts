@@ -8,9 +8,9 @@ export const post: BlogPost = {
   content: {
     en: {
       title: "Sentimental gifts for your boyfriend that cost time",
-      description: "Sentimental gift ideas for your boyfriend, sorted by how long you've been together and how much time you have, each with a line to write inside it.",
+      description: "Sentimental gift ideas for your boyfriend, sorted by how long you've been together and how much time you have, with lines to write inside them.",
       keyword: "sentimental gifts for boyfriend",
-      lead: "A sentimental gift for your boyfriend is one that holds something only the two of you know: a date, a place, a joke, a sentence he once said. It rarely costs much. It costs an evening of remembering. Below are ideas sorted by how long you've been together and how much time you have, each with a line to write inside it.",
+      lead: "A sentimental gift for your boyfriend is one that holds something only the two of you know: a date, a place, a joke, a sentence he once said. It rarely costs much. It costs an evening of remembering. Below are ideas sorted by how long you've been together and how much time you have, then lines to write inside them.",
       takeaways: [
         "The test: could anyone else have given him this? If yes, it's a nice gift, not a sentimental one.",
         "Every sentimental gift needs one specific memory, written down. That line does more than the object.",
@@ -59,7 +59,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you're early on, keep it light and small. The point of a gift at four months is \"I notice you\", not \"I've planned our future\". If you've been together for years, he probably doesn't need things. He needs to hear what you see in him, which is why letters and timelines land hardest later on.",
+          text: "If you're early on, keep it light and small. The point of a gift at four months is \"I notice you\", not \"I've planned our future\". If you mark each month anniversary, our [monthiversary ideas](/blog/monthiversary-ideas) have a plan for each of the first twelve, most of them ten minutes to one evening, no presents needed. If you've been together for years, he probably doesn't need things. He needs to hear what you see in him, which is why letters and timelines land hardest later on.",
         },
         { type: "h2", text: "Sentimental gifts you can make tonight" },
         {
@@ -182,9 +182,9 @@ export const post: BlogPost = {
     },
     es: {
       title: "Regalos sentimentales para tu novio que cuestan tiempo",
-      description: "Ideas de regalos sentimentales para tu novio, ordenadas según cuánto tiempo lleváis juntos y cuánto tiempo tienes, cada una con una frase para escribir dentro.",
+      description: "Ideas de regalos sentimentales para tu novio, ordenadas según cuánto tiempo lleváis juntos y cuánto tiempo tienes, con frases para escribir dentro.",
       keyword: "regalos sentimentales para mi novio",
-      lead: "Un regalo sentimental para tu novio es uno que guarda algo que solo sabéis vosotros dos: una fecha, un sitio, una broma, una frase que dijo una vez. Casi nunca cuesta mucho dinero. Cuesta una tarde recordando. Aquí tienes ideas ordenadas según cuánto tiempo lleváis juntos y cuánto tiempo tienes, cada una con una frase para escribir dentro.",
+      lead: "Un regalo sentimental para tu novio es uno que guarda algo que solo sabéis vosotros dos: una fecha, un sitio, una broma, una frase que dijo una vez. Casi nunca cuesta mucho dinero. Cuesta una tarde recordando. Aquí tienes ideas ordenadas según cuánto tiempo lleváis juntos y cuánto tiempo tienes, y después frases para escribir dentro.",
       takeaways: [
         "La prueba: ¿podría habérselo regalado cualquier otra persona? Si la respuesta es sí, es un regalo bonito, no sentimental.",
         "Todo regalo sentimental necesita un recuerdo concreto, por escrito. Esa frase pesa más que el objeto.",
@@ -233,7 +233,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si lleváis poco, que sea ligero y pequeño. Lo que dice un regalo a los cuatro meses es «me fijo en ti», no «ya he planeado nuestro futuro». Si lleváis años, probablemente no necesita cosas. Necesita oír lo que ves en él, y por eso las cartas y las líneas del tiempo calan más con el tiempo.",
+          text: "Si lleváis poco, que sea ligero y pequeño. Lo que dice un regalo a los cuatro meses es «me fijo en ti», no «ya he planeado nuestro futuro». Si celebráis cada cumplemes, nuestras [ideas para el cumplemes](/blog/monthiversary-ideas) tienen un plan para cada uno de los doce primeros meses, casi todos de diez minutos a una noche y sin regalos. Si lleváis años, probablemente no necesita cosas. Necesita oír lo que ves en él, y por eso las cartas y las líneas del tiempo calan más con el tiempo.",
         },
         { type: "h2", text: "Regalos sentimentales que puedes hacer esta noche" },
         {

@@ -1,0 +1,91 @@
+{
+  "slug": "first-anniversary-ideas-for-boyfriend",
+  "keyword": "1 year anniversary ideas for boyfriend",
+  "change": "Push the pages that sit just off page one (seo-backlog): /blog/monthiversary-ideas (1,368 impressions at 11.4 in Search Console, 28 days to 21 Dec, brand left out; \"monthiversary\" 498 at 9.4, 1,300 US searches a month, KD 0; linked from two posts before) now linked in the first third of three posts, both languages. updated left as it was (links and a description fix; not every h2 has its 40 to 60 word opening yet). Here: in the photo paragraph of \"First, collect the year\", about 18% into the post.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Advice on whether to keep counting months interrupts the photo-collecting step: keep only \"If you've marked your monthiversaries, the photos from those dates are a head start\", Spanish likewise."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both new sentences hold against the linked post (\"Most couples switch to years after the first anniversary\"; \"let it become smaller\"), and the head start ties the link to the post's own one-photo-a-month method."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Two sentences about after the year pull the reader away mid-step, and \"monthiversary guide\" misses the searched words: trim to one sentence with a better anchor, Spanish to match."
+        }
+      ],
+      "applied": [
+        "Cut to one sentence, as the reader asked: EN \"If you've marked your [monthiversaries](/blog/monthiversary-ideas) along the way, the photos from those dates are a head start.\" ES \"Si habéis celebrado algún [cumplemes](/blog/monthiversary-ideas), las fotos de esas fechas ya te dan parte del trabajo hecho.\""
+      ],
+      "rejected": [
+        "Search's one-sentence version keeping the after-the-year advice: the reader asked to drop that advice entirely, and the shorter sentence still holds the searched word."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A twenty-minute photo scroll with a table of what to look for turns into dates, gifts and card lines only about your own year, beating the product lists; the trim is in, both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One useful, true line right after the twelve-photos step; the Spanish is natural and keeps habéis for the couple and te for the reader."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It starts from the reader's own year where the ranking gift roundups don't; the single sentence sits in the first third."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (editor): EN \"marked any monthiversaries\" to match the Spanish \"algún\". Polish (search): try a \"monthiversary ideas\" anchor elsewhere if the page doesn't move. Left for the record."
+      ]
+    }
+  ]
+}

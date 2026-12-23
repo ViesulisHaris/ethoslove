@@ -38,7 +38,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Then choose one photo for each month. Some months will have fifty, some one blurry picture of a menu, and that's fine. Twelve photos in order are the year in one place, and most of the ideas below use them. Planning this for your girlfriend instead? Our [1 year anniversary messages for your girlfriend](/blog/one-year-anniversary-message-for-girlfriend) turn the same notes into what to write.",
+          text: "Then choose one photo for each month. Some months will have fifty, some one blurry picture of a menu, and that's fine. Twelve photos in order are the year in one place, and most of the ideas below use them. If you've marked your [monthiversaries](/blog/monthiversary-ideas) along the way, the photos from those dates are a head start. Planning this for your girlfriend instead? Our [1 year anniversary messages for your girlfriend](/blog/one-year-anniversary-message-for-girlfriend) turn the same notes into what to write.",
         },
         { type: "h2", text: "1 year anniversary date ideas for your boyfriend" },
         {
@@ -176,7 +176,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Después elige una foto de cada mes. Algunos meses tendrán cincuenta y otros una foto borrosa de una carta de restaurante, y no pasa nada. Doce fotos en orden son el año entero en un solo sitio, y casi todas las ideas de abajo las usan. ¿Lo preparas para tu novia? Nuestros [mensajes de un año de novios para tu novia](/blog/one-year-anniversary-message-for-girlfriend) convierten esas mismas notas en qué escribirle.",
+          text: "Después elige una foto de cada mes. Algunos meses tendrán cincuenta y otros una foto borrosa de una carta de restaurante, y no pasa nada. Doce fotos en orden son el año entero en un solo sitio, y casi todas las ideas de abajo las usan. Si habéis celebrado algún [cumplemes](/blog/monthiversary-ideas), las fotos de esas fechas ya te dan parte del trabajo hecho. ¿Lo preparas para tu novia? Nuestros [mensajes de un año de novios para tu novia](/blog/one-year-anniversary-message-for-girlfriend) convierten esas mismas notas en qué escribirle.",
         },
         { type: "h2", text: "Ideas de citas para el primer aniversario con tu novio" },
         {
