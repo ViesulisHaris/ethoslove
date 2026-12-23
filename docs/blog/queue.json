@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "love-poems-for-her",
-  "keyword": "love poems for her",
-  "keyword_es": "poemas de amor para mi novia",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "keepsake",
-   "rose-dome"
-  ],
-  "angle": "The twin of love-poems-for-him: public-domain poems quoted with their real authors and short original verses for her, by occasion, plus how to write one. Picked by its Spanish keyword.",
-  "volume": 14800,
-  "volume_es": 480,
-  "difficulty": 5
- },
- {
   "slug": "virtual-hug",
   "keyword": "virtual hug",
   "keyword_es": "abrazo virtual",

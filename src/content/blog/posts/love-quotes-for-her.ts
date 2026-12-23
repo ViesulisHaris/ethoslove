@@ -194,7 +194,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you want to go further than a quote, our [love letter for your girlfriend](/blog/love-letter-for-girlfriend) and [love letter to your wife](/blog/love-letter-to-wife) show how to build a whole page around one memory.",
+          text: "If you want to go further than a quote, our [love letter for your girlfriend](/blog/love-letter-for-girlfriend) and [love letter to your wife](/blog/love-letter-to-wife) show how to build a whole page around one memory. To put it in your own verse, our [love poems for her](/blog/love-poems-for-her) give you short originals to copy and a ten-minute way to write one.",
         },
         { type: "h2", text: "Where to send a love quote for her" },
         {
@@ -432,7 +432,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si quieres ir más allá de una frase, nuestra [carta de amor para tu novia](/blog/love-letter-for-girlfriend) y nuestra [carta de amor para tu mujer](/blog/love-letter-to-wife) enseñan a construir una página entera alrededor de un recuerdo.",
+          text: "Si quieres ir más allá de una frase, nuestra [carta de amor para tu novia](/blog/love-letter-for-girlfriend) y nuestra [carta de amor para tu mujer](/blog/love-letter-to-wife) enseñan a construir una página entera alrededor de un recuerdo. Para decirlo en verso, nuestros [poemas de amor para tu novia](/blog/love-poems-for-her) tienen originales cortos para copiar y una forma de escribir el tuyo en diez minutos.",
         },
         { type: "h2", text: "Dónde mandar una frase de amor para tu novia" },
         {

@@ -194,7 +194,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Still want more words around the poem? Our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) are sorted by how long you've been together, and a [love letter for your boyfriend](/blog/love-letter-for-boyfriend) gives you room for the whole story.",
+          text: "Still want more words around the poem? Our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) are sorted by how long you've been together, and a [love letter for your boyfriend](/blog/love-letter-for-boyfriend) gives you room for the whole story. Writing for her instead? Our [love poems for her](/blog/love-poems-for-her) work the same way.",
         },
       ],
       faq: [
@@ -412,7 +412,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Quieres más palabras alrededor del poema? Nuestros [mensajes de San Valentín para él](/blog/valentines-day-messages-for-him) están ordenados según cuánto tiempo lleváis juntos, y una [carta de amor para tu novio](/blog/love-letter-for-boyfriend) te deja sitio para la historia entera.",
+          text: "¿Quieres más palabras alrededor del poema? Nuestros [mensajes de San Valentín para él](/blog/valentines-day-messages-for-him) están ordenados según cuánto tiempo lleváis juntos, y una [carta de amor para tu novio](/blog/love-letter-for-boyfriend) te deja sitio para la historia entera. ¿Escribes para ella? Nuestros [poemas de amor para tu novia](/blog/love-poems-for-her) funcionan igual.",
         },
       ],
       faq: [

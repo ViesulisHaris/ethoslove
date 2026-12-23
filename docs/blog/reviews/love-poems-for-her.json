@@ -1,0 +1,148 @@
+{
+  "slug": "love-poems-for-her",
+  "keyword": "love poems for her",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to allow four-line poems in a text (the post's own text poem has four lines), to introduce the airport-queue poem instead of placing it after a pointer to lines that aren't poems, and to give Sonnet 18 in full since the section says the classics can be copied whole."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All product, template, link and quotation claims verified. Asked to fix the takeaway that says to rhyme only lines two and four (most of the post's poems rhyme in couplets), and in Spanish: 'adelantáis' (says the opposite of 'skip to'), the hoodie poem's 'entonces', the Spanish title's plural/singular mismatch and the unidiomatic '¿Qué largo debe tener?'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10,
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a longer, deeper original poem for a letter (searchers also type 'deep love poems for her', and the FAQ mentions up to twelve lines), the lead to promise it, and full-text links for the classics the post says to copy whole."
+        }
+      ],
+      "applied": [
+        "Text-message advice now allows four short lines, sent when she has a minute to herself (EN and ES)",
+        "Airport poem paragraph reordered so it introduces the poem (EN and ES)",
+        "Sonnet 18 quoted in full (text checked against the Poetry Foundation page) and the repeated couplet replaced by a summary; link to the full 'She Walks in Beauty' at the Poetry Foundation (EN and ES)",
+        "Takeaway on rhyme reworded (EN and ES)",
+        "New twelve-line 'longer, deeper one, for a letter' original poem in both languages, and the lead promises it",
+        "Spanish: 'ponéis', new hoodie poem lines, title 'cortos para mandar y clásicos', '¿Cómo de largo tiene que ser...?'",
+        "Polish taken: heading 'Famous romantic poems for her worth copying'; unsourced superlatives softened (EN, ES, FAQ); dropped the 'this week' Valentine's sentence; 'Hurry, dear'; Spanish phone, birthday, 'Iluminas mi vida', FAQ wording, 'vocal tónica', table line 2 tense"
+      ],
+      "rejected": [
+        "Polish on adding the 'A note with your photos' price route to The Letter's note: left out to keep the note short; the current line is true.",
+        "Polish on Browning's Sonnet 43: already the centrepiece of love-poems-for-him, which this post links."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error: the post presents Sonnet 18 as being about a woman (\"she will live on\", and it appears in the FAQ on poems \"written for a woman\"). It belongs to the Fair Youth sonnets (1–126), which are generally read as addressed to a young man."
+          ],
+          "summary": "All round-1 fixes made. Flagged that round 1's suggested wording made Sonnet 18 about a woman; asked to say it is usually read as written to a young man (EN body, FAQ and ES), and to stop promising that any first line of your own fits Rose Under Glass's 44 characters."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made correctly; Sonnet 18 text exact; the new twelve-line poems are concrete in English and keep one á-e assonance in Spanish. Better than the top results because every claim, quotation and template detail checks out and the Spanish reads as written, not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The results are mostly long collections of poems, while this page gives original ones sorted by where she'll read them, a worked way to write your own from one real memory, and classics with attribution and a copyright warning."
+        }
+      ],
+      "applied": [
+        "Sonnet 18: now says it belongs to the Fair Youth sequence, usually read as written to a young man, with a link to the Wikipedia article on Sonnet 18 (checked today: 'The poem is part of the Fair Youth sequence'), in EN body, EN FAQ and ES body",
+        "Rose Under Glass note: 'so will most short first lines of your own' (EN and ES)",
+        "Polish taken to head off fixes: heading 'For her birthday, at midnight'; ES 'tres muy conocidos son' (last unsourced superlative); ES table line 4 'por volver a aquel día'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives short original poems you can send this week, sorted by the moment, then shows how to write one from your own memory and which classics you can safely copy whole. All round-2 fixes made correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result gives original four-line poems sorted by where she'll read them, a worked line-by-line method (with real Spanish assonance in the ES version), and classics with checked facts, full public-domain text and an honest copyright note, in Spanish that reads as written, not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The ranking pages are mostly long lists and roundups, while this post gives original poems sorted by where she'll read them, a worked way to write your own and attributed classics with a copyright warning; the round-3 changes don't weaken it for the search."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: hoodie poem last line 'You wear it, and it all feels right.'; rhymed table line 4 'I'd miss a hundred trams for that talk.'",
+        "Editor: lighter phrasing of the ES Fair Youth sentence; standardise ES quotes on «»",
+        "Search: 'past one' in the long poem; a sentence on Browning's Sonnet 43"
+      ]
+    }
+  ]
+}
