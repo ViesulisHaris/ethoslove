@@ -6386,3 +6386,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-23T06:28Z | on_page/content_parsing/live | 0.00015 | blog: love-quotes-for-him |
 | 2026-12-23T06:29Z | on_page/content_parsing/live | 0.00015 | blog: love-quotes-for-him |
 | 2026-12-23T06:29Z | on_page/content_parsing/live | 0.00015 | blog: love-quotes-for-him |
+| 2026-12-23T08:22Z | serp/google/organic/live/advanced | 0.004 | ecards: anniversary-ecards |
