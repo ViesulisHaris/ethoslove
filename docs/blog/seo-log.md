@@ -6424,3 +6424,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-23T16:44Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |
 | 2026-12-23T16:44Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |
 | 2026-12-23T16:45Z | serp/google/organic/live/regular | 0.008 | seo: monthiversary-ideas rank |
+| 2026-12-23T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: virtual-hug |
+| 2026-12-23T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: virtual-hug |
+| 2026-12-23T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-hug |
+| 2026-12-23T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-hug |
+| 2026-12-23T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-hug |
+| 2026-12-23T18:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:22Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:22Z | on_page/content_parsing/live | 0.00015 | blog: virtual-hug |
+| 2026-12-23T18:22Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-hug |

@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "virtual-hug",
-  "keyword": "virtual hug",
-  "keyword_es": "abrazo virtual",
-  "occasion": "just-because",
-  "templates": [
-   "xoxo",
-   "text-thread",
-   "paper-crane"
-  ],
-  "angle": "How to send a virtual hug that lands: the words, the right moment (bad day, long distance, grief), what to send instead of a gif, and a gift that opens on their phone. Check the top 10: if they are only gif sites, skip.",
-  "volume": 8100,
-  "volume_es": 210,
-  "difficulty": 0
- },
- {
   "slug": "virtual-kiss",
   "keyword": "virtual kiss",
   "keyword_es": "beso virtual",

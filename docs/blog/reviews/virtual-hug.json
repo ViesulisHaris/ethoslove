@@ -1,0 +1,141 @@
+{
+  "slug": "virtual-hug",
+  "keyword": "virtual hug",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to make the illness line clearer (what would I knock over?) and to replace “holding you in my thoughts”, which sounds like a sympathy card, with a concrete picture. Polish: “twenty-three days to go”, “parentheses” not “brackets”, “a long hug” in the Paper Crane note."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The FAQ named attention, timing and feeling cared for as the study's findings, which the OIST release doesn't say; “brackets” reads as [ ] in the US and a name in stacked parentheses is too close to a hate symbol; three Spanish fixes (a calqued «tu día», a repeated verb in the lead, a description missing the gif point). Polish on Spanish idiom and a repeated “Consider…” pattern."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Top results offer free hug links, so the post should say The Letter goes out free (in a {note} token); the title was close to a ranking page's and should lead with the 1,300-a-month “send a virtual hug” and the messages to copy."
+        }
+      ],
+      "applied": [
+        "Illness line now “A very gentle hug, so I don't squash anything that already hurts” (both languages)",
+        "“holding you in my thoughts” replaced with “I'd be squeezing your hand right now” (both)",
+        "Free Letter line added in a {note:…|…} token after the price sentence (both)",
+        "Titles: “Send a virtual hug: five ways, and messages to copy” / “Abrazo virtual: cinco formas y mensajes para copiar”",
+        "FAQ on the study now says every other part of a hug carries over, without naming parts the release doesn't (both)",
+        "Typed hugs now ((hugs)) / ((abrazo)) in double parentheses, no name",
+        "Spanish: «lo de hoy» in the FAQ, «Los que funcionan» in the lead, description now includes the gif point",
+        "Polish taken: «se ha torcido», «del Reino Unido», “You've been hugged, officially”, “twenty-three days to go”, “a long hug” in the Paper Crane note, cut “each in its own way”, «Describe cómo estarías ahí»"
+      ],
+      "rejected": [
+        "Polish not taken: GIF-button how-to, emoji-search hint, UCD credit and the stressed-boyfriend link, to avoid adding unreviewed text"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made. Better than the usual results because it gives a line for your exact situation (bad day, grief, illness, distance or good news) and tells you how to send it without making them feel they have to reply."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes correct and the {note} line true both ways. One Spanish fix: «su persona» copies “their person” and reads translated. Polish: keep the body from naming the study's parts, and one more repeated “Consider…” line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both fixes made. The one page for this search that gives messages for the actual moment, says which hug and which emoji to send on bad news, and backs it with a named study, instead of a generic hug link or GIF."
+        }
+      ],
+      "applied": [
+        "ES grief line: «Si conocías a quien ha muerto, di su nombre…»",
+        "Polish taken to head off fixes: “The touch is missing. Almost everything else isn't.” / «Casi todo lo demás sigue ahí»; “Consider it done from here” now “That one's from here” / «Ese va desde aquí»"
+      ],
+      "rejected": [
+        "Polish not taken: emoji-search hint, “the two rules, below”, GIF-button how-to, stressed-boyfriend link, title comma, «descompuso», «a solas»: unreviewed new text"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It says what a virtual hug is in the first line, then gives messages you could send tonight sorted by what's going on, including grief and illness, plus a plain warning about which hug emoji not to send with bad news."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-two fix and polish correct; the study and Emojipedia are reported straight from the source with details most pages on this search lack, the {note} line is true both ways, and the Spanish adapts rather than translates."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are gif galleries, single-purpose hug tools and generic explainers; this one post gives lines to copy for five situations, explains both hug emojis, answers the real-hug question with a sourced study and offers something bigger to send."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Final-round polish kept out of the post per the rubric: “Consider yourself squeezed” for “That one's from here”; GIF-button how-to; stressed-boyfriend link; «donde toque la pantalla» in the ES XOXO card"
+      ]
+    }
+  ]
+}

@@ -144,7 +144,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "More ideas that travel well are in our guides to [virtual date ideas](/blog/virtual-date-ideas-long-distance) and [long distance relationship gifts](/blog/long-distance-relationship-gifts).",
+          text: "More ideas that travel well are in our guides to [virtual date ideas](/blog/virtual-date-ideas-long-distance) and [long distance relationship gifts](/blog/long-distance-relationship-gifts). For the days when words are all you can send, our guide to [sending a virtual hug](/blog/virtual-hug) has lines for a bad day, a loss or a night apart.",
         },
         { type: "h2", text: "What hurts someone with this love language" },
         {
@@ -358,7 +358,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Tienes más ideas que viajan bien en nuestras guías de [citas virtuales a distancia](/blog/virtual-date-ideas-long-distance) y de [regalos para relaciones a distancia](/blog/long-distance-relationship-gifts).",
+          text: "Tienes más ideas que viajan bien en nuestras guías de [citas virtuales a distancia](/blog/virtual-date-ideas-long-distance) y de [regalos para relaciones a distancia](/blog/long-distance-relationship-gifts). Para los días en que solo puedes mandar palabras, nuestra guía para [enviar un abrazo virtual](/blog/virtual-hug) tiene frases para un mal día, una pérdida o una noche separados.",
         },
         { type: "h2", text: "Lo que le hace daño a quien habla este lenguaje" },
         {
