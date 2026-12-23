@@ -1,0 +1,35 @@
+{
+  "slug": "qr-code-gift-ideas",
+  "keyword": "qr code gift",
+  "change": "Push the pages that sit just off page one (seo-backlog): one sentence at the end of the treasure-hunt idea, both languages, about 28% into the post, linking /occasions/valentines (\"virtual valentine\" / \"regalo digital de San Valentín\"; 2,900 US searches a month, KD 12, 16 on US mobile on 21 Dec). updated left as it was (links only).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "\"the last code\" reads as if there were several codes, since the item says only the last clue is a code: make it \"that code\" / \"ese código\". Polish: a minimum printed size; a different anchor from the later \"sending a virtual valentine\" link." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every part of the new sentence matches the occasion page (its lead and its FAQ \"What is a virtual valentine?\") and the Letter, Bouquet and Constellations manifests; it makes no price or free claim. Polish: Spanish word order \"regalo digital de San Valentín\", as the page's own title." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The link sits where a reader chooses what the hunt ends on and does not compete with the post's keyword; page one is Etsy listings and QR-vendor blogs, and this post gives ideas by what the code opens, where to hide it and how to print it. Polish: \"that code\"." }
+      ],
+      "applied": [
+        "EN \"On the 14th, that code can open\"; ES \"El día 14, ese código puede abrir\".",
+        "ES anchor \"regalo digital de San Valentín\" (editor polish, the occasion page's own word order)."
+      ],
+      "rejected": [
+        "Polish: a minimum printed size, which needs a source and is outside today's change.",
+        "Polish: a different anchor. \"virtual valentine\" is the occasion page's searched phrase and the reason for the link; the later link's text is \"sending a virtual valentine\" and goes to the how-to guide."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It takes you from what to hide behind the code through where to put it, what to write beside it and how to print it so it scans, so you could do it tonight; last round's fix is in both languages." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both edits are in and correct; the sentence checks against the occasion page and the three manifests again, and the whole post still holds in both languages." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Results for both searches are Etsy listings and QR-vendor blogs; this page gives ideas by what the code opens, where and when to hide it, what to write beside it and how to make sure it scans." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (reader): split a Spanish sentence on the QR code's history with two \"y\" clauses. It is outside today's change and the editor passed it; for a later refresh."
+      ]
+    }
+  ]
+}

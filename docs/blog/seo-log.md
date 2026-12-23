@@ -6366,3 +6366,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-22T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: cute-nicknames-for-girlfriend |
 | 2026-12-22T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: cute-nicknames-for-girlfriend |
 | 2026-12-22T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: cute-nicknames-for-girlfriend |
+| 2026-12-23T04:43Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: occasions/valentines links |
