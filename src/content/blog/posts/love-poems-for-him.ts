@@ -73,7 +73,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "The most romantic note for him is often shorter still: one line about something he did today. Our [love notes for him](/blog/love-notes-for-him) are one or two lines, sorted by where he'll find them.",
+          text: "The most romantic note for him is often shorter still: one line about something he did today. Our [love notes for him](/blog/love-notes-for-him) are one or two lines, sorted by where he'll find them. For a line someone else wrote, our [love quotes for him](/blog/love-quotes-for-him) come with each author checked.",
         },
         { type: "h2", text: "How to write a love poem for him in ten minutes" },
         {
@@ -291,7 +291,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "La nota más romántica para él suele ser aún más corta: una frase sobre algo que ha hecho hoy. Nuestras [notas de amor para él](/blog/love-notes-for-him) son de una o dos frases, ordenadas según dónde las va a encontrar.",
+          text: "La nota más romántica para él suele ser aún más corta: una frase sobre algo que ha hecho hoy. Nuestras [notas de amor para él](/blog/love-notes-for-him) son de una o dos frases, ordenadas según dónde las va a encontrar. Si prefieres una frase que escribió otra persona, nuestras [frases de amor para tu novio](/blog/love-quotes-for-him) llevan cada autor comprobado.",
         },
         { type: "h2", text: "Cómo escribir un poema de amor para tu novio en diez minutos" },
         {

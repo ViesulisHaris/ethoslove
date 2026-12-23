@@ -1,0 +1,209 @@
+{
+  "slug": "love-quotes-for-him",
+  "keyword": "love quotes for him",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 8,
+            "usable": 8,
+            "trust": 10
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Lead should give a quote at once; the short section had only three, mostly long, quotes; the deep section had one; '+ more than yesterday' read as a typo; the 'written by women' claim was too sweeping; the Davies table row mislabelled."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error: the romantic section says the four quotes \"were written by women about men\" and that they come from novels, a poem and the Bible. Song of Solomon 3:4 is spoken by a woman, but nobody knows who wrote it, and tradition credits Solomon. The Spanish has the same error (\"las escribieron mujeres sobre hombres\"). Fix 1 below clears it."
+          ],
+          "summary": "Fix the Song of Solomon authorship claim and the Jane Eyre description; 'most of' the quotes are in a woman's voice; soften the Pooh claims to what Quote Investigator found; cut the unsupported 'outlived most of his'; fix the heart example; one clumsy Spanish repetition."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 7,
+            "search": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: 'The most romantic quotes for him were written by women about men' introduces Song of Solomon 3:4, which was not demonstrably written by a woman (it is traditionally attributed to Solomon). The woman is the speaker."
+          ],
+          "summary": "Same authorship fix; too few short and deep quotes against lists of 50 to 240; answer the 'make him smile' questions; link the long-distance quotes post; title with the words searchers use (romantic, short, deep)."
+        }
+      ],
+      "applied": [
+        "Lead opens with the Brontë quote",
+        "Romantic intro: 'spoken by a woman about a man', 'you belong to each other' (EN/ES)",
+        "'most of the ones below'",
+        "Takeaway and QI wording limited to what Quote Investigator found",
+        "Cut 'her line outlived most of his'; added the necklace line to the English so both languages match",
+        "Heart example now 'More than yesterday, less than tomorrow'",
+        "Davies table row: 'what he means to you'",
+        "Short section: added Reader I married him, I love you / I know, Song of Solomon 2:16, Knightley; reworded intro",
+        "Deep section: added Song of Solomon 8:7 and George Eliot's Adam Bede with a line on using it; reworded intro; Ginsburg 'something close to it'",
+        "Link to long-distance-relationship-quotes",
+        "New FAQ: what to text him to make him smile; crave answer no longer uses the Harry line",
+        "Title 'Love quotes for him: romantic, short and deep'; description names boyfriend or husband",
+        "Price line: {price:single} for one or {price:pick3} for three; Spanish 'con un «como dice el dicho»'; Paper Hearts note reworded in Spanish"
+      ],
+      "rejected": [
+        "Arwen line (search) and Middlemarch line (search): Arwen not verified; the Middlemarch line is Dorothea defending Lydgate, not about a partner, so it would mislead",
+        "Elizabeth Barrett Browning Sonnet 43 and Shakespeare Sonnet 116 (reader, search): already quoted in love-poems-for-him and valentines posts; replaced with other verified deep quotes",
+        "Caption row change (search polish): kept Elizabeth Bennet's line, since the post explains it"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made. One fix: 'and the shortest come first' is false (Elizabeth Bennet's line comes after longer ones). Polish: say who Jane is under the Elizabeth Bennet line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made correctly in both languages; new quotes verified. Fixes: mark the cut in the Adam Bede quote (the sentence goes on and is a question); the false 'shortest come first'; 'redundancy' is British, use 'the lost job'. Polish: RAE full stop after closing guillemets; chapter number for Adam Bede."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made. Fixes: answer the PAA 'What is a seductive quote for him?' with a quote (Song of Solomon 1:2); the false 'shortest come first'; mark the cut in the Adam Bede quote."
+        }
+      ],
+      "applied": [
+        "Cut 'and the shortest come first' (EN/ES)",
+        "Adam Bede quote ends with an ellipsis, Spanish '…?'",
+        "'the redundancy' -> 'the lost job'",
+        "Seductive quote (Song of Solomon 1:2 KJV / RVR1960) added to the crave FAQ answer, which already sits next to the question",
+        "Elizabeth Bennet cite says Jane is her sister (reader polish)",
+        "Spanish: full stop after closing guillemets throughout (editor polish)"
+      ],
+      "rejected": [
+        "New separate FAQ entry for the seductive question (search): folded into the 'crave' answer instead, since the playbook caps the FAQ at five and the post already holds six; the question is answered with a quote either way",
+        "Adam Bede chapter number (editor polish): the chapter couldn't be confirmed from the text on hand, so the cite stays book and year"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats a long quote list because it gives sourced quotes, says which suits a card, text or caption, corrects two misattributions, and shows how to add your own line, so the reader could send something tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error in the Spanish only, missed in rounds 1 and 2. In the ES section «Cómo elegir…», the line \"Y una frase escrita por una mujer sobre un hombre, como casi todas las de abajo\" says that almost every quote below was written by a woman about a man. That isn't true. Nobody knows who wrote the four Song of Solomon verses, and tradition credits Solomon (the round 1 dealbreaker). The Princess Bride line is by William Goldman. The Knightley and Harry lines are said by a man about a woman. Only about half of the 14 quotes fit. The English says something different and true: \"a quote said in a woman's voice about a man, like most of the ones below\". Fix 1 clears it."
+          ],
+          "summary": "Round 2 fixes all correct. Spanish 'escrita por una mujer... como casi todas' must match the English ('dicha por', 'la mayoría'); the crave answer's 'with when you'll see him' is hard to parse (and its Spanish copy reads translated); 'the Song of Solomon' needs no article. Polish: 'un despido' over 'un trabajo perdido'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results because every quote comes with a checkable source, two common misattributions are corrected, and it shows how to add your own line, so what you send is usable and not one of a hundred unsourced lines."
+        }
+      ],
+      "applied": [
+        "ES: 'una frase dicha por una mujer sobre un hombre, como la mayoría de las de abajo'",
+        "Crave answer: 'try Song of Solomon 1:2', 'and tell him when you'll see him' / 'y dile cuándo os vais a ver'",
+        "ES polish: 'un despido'"
+      ],
+      "rejected": [],
+      "polish_not_taken": [
+        "Reader: name the speakers in the Pooh exchange",
+        "Search: an invented funny line; 'message' for 'text' in the smile question"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a long unsourced quote list, it gives quotes with their sources, says which suits a card, text or caption, and shows how to add your own line, so the reader could send one tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round 3 fixes made correctly in both languages; every quote, cite, date, template claim, token and link checks out. Better than the top results because each quote carries its real source and the two famous misattributions are corrected with evidence."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the top results, mostly lists of 45 to 250 quotes, with a short set of sourced quotes, two misattributions corrected and a method for adding your own line; answers every People Also Ask question and doesn't compete with quotes-about-love."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_taken": [
+        "Reader: name the speakers in the Pooh exchange",
+        "Editor: ES necklace detail, 'pantalla de bloqueo', 'la frase que todo el mundo conoce'",
+        "Search: a sourced funny line; 'What message can I send him' wording"
+      ]
+    }
+  ]
+}

@@ -37,7 +37,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Then add one sentence that only you could write. The quote sets the tone; your line is what they reread. Our [Valentine's Day quotes](/blog/valentines-day-quotes) show the three-line formula with examples, and [reasons why I love you](/blog/reasons-why-i-love-you) is full of the specific kind of line that goes underneath.",
+          text: "Then add one sentence that only you could write. The quote sets the tone; your line is what they reread. Our [Valentine's Day quotes](/blog/valentines-day-quotes) show the three-line formula with examples, and [reasons why I love you](/blog/reasons-why-i-love-you) is full of the specific kind of line that goes underneath. Writing to a boyfriend or husband? Our [love quotes for him](/blog/love-quotes-for-him) are picked to sound right from you to him.",
         },
         { type: "h2", text: "Quotes about new love" },
         {
@@ -285,7 +285,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Luego añade una frase que solo podrías escribir tú. La cita pone el tono; tu línea es la que se relee. Nuestras [frases de San Valentín](/blog/valentines-day-quotes) explican la fórmula de tres líneas con ejemplos, y en [razones por las que te quiero](/blog/reasons-why-i-love-you) tienes el tipo de línea concreta que va debajo.",
+          text: "Luego añade una frase que solo podrías escribir tú. La cita pone el tono; tu línea es la que se relee. Nuestras [frases de San Valentín](/blog/valentines-day-quotes) explican la fórmula de tres líneas con ejemplos, y en [razones por las que te quiero](/blog/reasons-why-i-love-you) tienes el tipo de línea concreta que va debajo. ¿Escribes a tu novio o a tu marido? Nuestras [frases de amor para tu novio](/blog/love-quotes-for-him) están elegidas para que suenen bien de ti a él.",
         },
         { type: "h2", text: "Frases de amor para un amor nuevo" },
         {
