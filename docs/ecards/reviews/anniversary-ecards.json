@@ -1,127 +1,183 @@
 {
   "slug": "anniversary-ecards",
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "rounds": [
     {
-      "fact": 8,
+      "fact": 10,
       "searcher": 10,
       "reader": 8,
       "fixes": [
-        "New FAQ 'what to say instead of happy anniversary': its sample lines are longer than any card's short field (rose 44, moon 48, album 40, tags 48), so they go in the letter's first line or are cut down to fit; same for the wishes answer",
-        "Lead: the picnic brings things out 'most with a tag' (photos and the closing note carry none, picnic/spread.ts)",
-        "Echoes of the sibling pages reworded: the send FAQ, the app FAQ (ES question and 'no account and no password'), the lead's opening sentence, the payment sentences in the lead and FAQ 1 (kept as a one-time payment, as the shop sells it), 'Text it before bed' in the schedule section",
-        "ES hero 'hasta la mañana del aniversario'; ES lead's tacked-on keyword cut; 'Go by what she likes'; the P.S. line made plain; ES section 1 'por qué todavía sale cuando habláis'",
-        "Searcher's polish: 'the one free card on this page' in the free-online answer; 'a couple you are friends with' in the wishes samples"
+        "Free note: 'with a song if you like' (music is optional) in the lead and FAQ 1; 'pick a song if you like' in the free-online FAQ",
+        "Hero sentence reworded away from new-year (ES word for word) and the 'send it as a link' pattern of the siblings",
+        "Virtual section: the video-call sentence no longer echoes funny-valentines ('so you hear the laugh')",
+        "Lead paragraph 1 ending, the app FAQ answer and the 'Pick one of the six' FAQ opening reworded away from christmas, valentines, birthday, new-year and funny-valentines",
+        "ES distance FAQ: 'allí' no longer twice; ES Vinyl 'impresa en el libreto'; ES Award 'el motivo del premio'"
       ]
     },
     {
       "fact": 8,
       "searcher": 10,
-      "reader": 8,
+      "reader": 9,
       "fixes": [
-        "App FAQ: 'no password' was false when a sender sets one (lock-screen.tsx); now 'no app to install and no account to make' / 'sin instalar nada ni crear ninguna cuenta' (templates.guide.faqOpenA)",
-        "Paper Moon figures 'slide' toward each other (manifest), not walk; picnic 'each thing carries a tag'",
-        "Lead openings rewritten away from the funny-valentines shape; payment sentences in the lead and FAQ 1 away from the new-year and valentines wording, keeping 'one-time payment, no subscription' and adding reuse next year (PRODUCTS.single 'one template, forever')",
-        "Wife FAQ: 'a grand gesture', 'If you would rather just tell her', ES 'Si tenéis una canción'; ES 'Manda el enlace', 'la cena a la que iréis', ES app question; parents' sample addressed to both, 'todo el mundo' instead of 'todos'; free-online answer without the aside"
+        "Hero: a paid card stays shut only when scheduled, until the hour the sender picks (gift.ts:422, extras.tsx); now 'schedule a paid card and it stays shut until the hour you pick on the day' / 'si es de pago y la programas, no se abre hasta la hora que elijas'",
+        "Lead and digital-card FAQ: 'add photos and a song where the card takes them' echoed the birthday page; reworded in both languages",
+        "'comes around' (American English); ES app question '¿Tu pareja necesita una app…?' (read as usted) and 'su móvil o su ordenador'"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Hero trimmed to the 30-word budget (spread-budget test) before this round",
+        "Lead paragraph 1: the words clause moved after the list of scenes (the colon pointed the list at 'the words'), and the ES repeat 'las palabras … son tuyas' twice removed",
+        "ES app FAQ answer no longer shares 'se abre en el navegador de su móvil' with the valentines page"
       ]
     },
     {
       "fact": 9,
       "searcher": 10,
-      "reader": 9,
-      "fixes": [
-        "Lead: 'every word in them is yours' was too absolute (The Award's intro default, the rose's fallback line, the picnic's filler tags); now 'the words that matter in them are yours', and the opening no longer echoes the funny-valentines 'nobody else could have' sentence",
-        "Lead, free note off: names only The Letter ('in full, with your photos') instead of {free:names}, which would add Constellations, not on this page, just before 'the other five'",
-        "Virtual-card FAQ: the scheduling steps shortened to 'schedule a paid card to open in their morning' (the steps are in the section and the on-the-day FAQ)",
-        "ES lead 'Prueba la tarjeta' (Pruébala had no noun)"
-      ]
-    },
-    {
-      "fact": 7,
-      "searcher": 10,
       "reader": 8,
       "fixes": [
-        "Lead: the picnic's 'most with a tag' is false with three tags and six photos (picnic/spread.ts, schema labels 3-8, manifest photos 0-6); now 'brings out the things you tag, one at a time' / 'las cosas que etiquetas'",
-        "Rose line 'you still pour mine first' / 'aún me sirves a mí primero' ('me calientas' reads wrong in Spanish)",
-        "The Letter's body and the on-the-day FAQ reworded away from the new-year, valentines and funny-valentines wording ('a note no longer than 500 characters', 'a library track underneath', 'fechada el día', 'Open it early and it shows how long is left')"
+        "ES app answer 'Le basta con tocar el enlace' was false with a password (LockScreen, g/[shortId]/page.tsx:61-68) or a schedule; EN and ES app answers now say the card is a web page behind the link, seen in the browser with no account or download, which also moves them off the birthday and funny-valentines wording",
+        "Free-online FAQ: the three steps no longer echo the new-year text FAQ ('the card plays straight from the link', 'Put a sentence of your own in the email as well')",
+        "Picnic lead wording ('the things you tag') kept: the reader's alternative 'each with a tag' is false for the photos, which come out untagged"
       ]
     },
     {
-      "fact": 6,
+      "fact": 10,
       "searcher": 10,
       "reader": 9,
       "fixes": [
-        "held: not 10/10/10 within five rounds. Applied to the draft: The Letter's and Vinyl's music is optional (music schema optional, a new gift starts with none) and a sender's own uploaded file plays underneath too, so both bodies say 'a library track or your own file' if added (vinyl/Template.tsx backgroundMusic)",
-        "Picnic photos 'come out mixed in with' the tagged things: with 3 tags and 3-6 photos the last photo follows the last tag (picnic/spread.ts sequence); 'three at least' for one tag a year (labels min 3)",
-        "The Award: 'any photos you add' (photos min 0); PDF FAQ 'can play music'",
-        "Reader: the scheduling section's countdown sentence echoed the birthday page, now 'until that hour, the link only shows the time left'; ES Vinyl no longer repeats The Letter's 'espera al final a que la toquen'"
+        "held: not 10/10/10 within five rounds. Applied to the draft: EN app answer 'any browser, on a phone or a computer' ('the browser on their phone' is on funny-valentines and valentines); ES app answer 'una página web a la que lleva el enlace' ('detrás del enlace' read translated); ES free-email answer 'la tarjeta se abre desde el propio enlace' (new-year has 'se reproduce en su navegador' next to the same attachment point)"
       ]
     }
   ],
-  "earlier": {
-    "date": "2026-12-18",
-    "rounds": [
-      {
-        "fact": 7,
-        "searcher": 8,
-        "reader": 7,
-        "fixes": [
-          "'free note' sentences without a token put in {note:} (section 2, two FAQs), true with the note off",
-          "Vinyl: a real song does not play on the platter; lead and body say so, and the 'song for every year' claim became one song",
-          "FAQ 'are these free' with the note off no longer names Constellations, which the page does not list",
-          "Picnic heading and lead no longer say every tap is a note (photos come out too)",
-          "the award is read before the letter, not first",
-          "FAQs added or reworded in the searchers' words: how to create a digital anniversary card, can I send a virtual anniversary card, anniversary wishes, free printable card for my wife (no PDF), how to celebrate an anniversary virtually (section heading); 'happy anniversary ecards' in the description; Spanish title leads with Felicitaciones de aniversario, h1 with Tarjetas; a friend-couple example in the Spanish wishes",
-          "rose line no longer echoes the valentines page; free note reworded away from it; award line made natural; idea bodies for Paper Moon and The Award end on advice; 'Paper Moon is made for this' cut; 'apartments', 'separados' and 'cada uno' replaced; filler line cut; reason given for text over email; hero line rewritten"
-        ]
-      },
-      {
-        "fact": 8,
-        "searcher": 9,
-        "reader": 8,
-        "fixes": [
-          "The Letter body: a library song plays under the letter, a real song waits at the end for a tap (template-guides.ts, the-letter FAQ)",
-          "lead: the record spins when they drop the needle (a real song does not play on the platter); photos and a song 'where the card takes them' (Vinyl needs a photo); Spanish lead no longer says every tap brings a tagged thing",
-          "create-a-digital-card FAQ names each card's own short field instead of 'your line', and the note or letter by token",
-          "virtual section gives things to do together on the call; 'wedding anniversary' and a friends' sample in the wishes FAQ; Spanish lead says 'felicitar el aniversario'",
-          "section 1 no longer repeats the ideas' advice; section headings and two FAQ phrases worded away from sibling pages; parents' sample plainer; Spanish award advice unambiguous, 'baja la aguja', filler mail line cut"
-        ]
-      },
-      {
-        "fact": 9,
-        "searcher": 9,
-        "reader": 8,
-        "fixes": [
-          "create-card FAQ: the rose's line is over the window, so 'a line for the rose or the moon'",
-          "The Award: the first tap starts the drum roll",
-          "Spanish description: 'un disco en un tocadiscos' (a real song does not play on the platter)",
-          "wishes question in the PAA's words: 'What are some good ecards for anniversary wishes?'",
-          "Spanish printable FAQ: the partner in the question, a plain opening",
-          "The Letter's advice no longer repeats section 1; rose line and picnic tag moved away from the funny-valentines fries and the new-year couch; 'takeout' made neutral; Spanish FAQ order matches the English; three small wording fixes"
-        ]
-      },
-      {
-        "fact": 9,
-        "searcher": 9,
-        "reader": 8,
-        "fixes": [
-          "The Letter's music worded as one or the other (a gift has one song); its advice matches its sample (the plan, down to the day)",
-          "wishes answer: 'the card’s short words', not 'the line' (only the rose and the moon have one); rose brief adds touching the rose",
-          "three questions in the PAA's exact words (how can I create a digital anniversary card, my anniversary with no money, free printable card in PDF for my wife)",
-          "rose line, picnic tag and friends' sample moved off sibling pages (hum, backwards, the remote); award line now a habit they would deny; rose heading no longer says candlelight lifts the glass; one kitchen, not two; picnic advice fits the eight-tag limit; two Spanish wordings smoothed"
-        ]
-      },
-      {
-        "fact": 9,
-        "searcher": 10,
-        "reader": 8,
-        "fixes": [
-          "held: not 10/10/10 within five rounds. Applied to the draft: The Letter's words 'appear' in handwriting (a sender can switch the message style to fade, words.tsx), and its body and brief reworded away from the Christmas page",
-          "section 1 heading 'One memory, told properly'; award heading names the habit, line 'Twelve Years of Just Resting My Eyes'; Spanish rose line says who warms the mug; one Saturday, not two; the dog line replaced; Spanish FAQ 1 word order; Spanish printable question in searchers' words"
-        ]
-      }
-    ],
-    "held": "2026-12-18: 9/10/8 after five rounds; draft in docs/ecards/drafts/anniversary-ecards.md"
-  },
-  "held": "2026-12-21: 6/10/9 after five more rounds; draft in docs/ecards/drafts/anniversary-ecards.md"
+  "earlier": [
+    {
+      "date": "2026-12-21",
+      "rounds": [
+        {
+          "fact": 8,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "New FAQ 'what to say instead of happy anniversary': its sample lines are longer than any card's short field (rose 44, moon 48, album 40, tags 48), so they go in the letter's first line or are cut down to fit; same for the wishes answer",
+            "Lead: the picnic brings things out 'most with a tag' (photos and the closing note carry none, picnic/spread.ts)",
+            "Echoes of the sibling pages reworded: the send FAQ, the app FAQ (ES question and 'no account and no password'), the lead's opening sentence, the payment sentences in the lead and FAQ 1 (kept as a one-time payment, as the shop sells it), 'Text it before bed' in the schedule section",
+            "ES hero 'hasta la mañana del aniversario'; ES lead's tacked-on keyword cut; 'Go by what she likes'; the P.S. line made plain; ES section 1 'por qué todavía sale cuando habláis'",
+            "Searcher's polish: 'the one free card on this page' in the free-online answer; 'a couple you are friends with' in the wishes samples"
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "App FAQ: 'no password' was false when a sender sets one (lock-screen.tsx); now 'no app to install and no account to make' / 'sin instalar nada ni crear ninguna cuenta' (templates.guide.faqOpenA)",
+            "Paper Moon figures 'slide' toward each other (manifest), not walk; picnic 'each thing carries a tag'",
+            "Lead openings rewritten away from the funny-valentines shape; payment sentences in the lead and FAQ 1 away from the new-year and valentines wording, keeping 'one-time payment, no subscription' and adding reuse next year (PRODUCTS.single 'one template, forever')",
+            "Wife FAQ: 'a grand gesture', 'If you would rather just tell her', ES 'Si tenéis una canción'; ES 'Manda el enlace', 'la cena a la que iréis', ES app question; parents' sample addressed to both, 'todo el mundo' instead of 'todos'; free-online answer without the aside"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Lead: 'every word in them is yours' was too absolute (The Award's intro default, the rose's fallback line, the picnic's filler tags); now 'the words that matter in them are yours', and the opening no longer echoes the funny-valentines 'nobody else could have' sentence",
+            "Lead, free note off: names only The Letter ('in full, with your photos') instead of {free:names}, which would add Constellations, not on this page, just before 'the other five'",
+            "Virtual-card FAQ: the scheduling steps shortened to 'schedule a paid card to open in their morning' (the steps are in the section and the on-the-day FAQ)",
+            "ES lead 'Prueba la tarjeta' (Pruébala had no noun)"
+          ]
+        },
+        {
+          "fact": 7,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "Lead: the picnic's 'most with a tag' is false with three tags and six photos (picnic/spread.ts, schema labels 3-8, manifest photos 0-6); now 'brings out the things you tag, one at a time' / 'las cosas que etiquetas'",
+            "Rose line 'you still pour mine first' / 'aún me sirves a mí primero' ('me calientas' reads wrong in Spanish)",
+            "The Letter's body and the on-the-day FAQ reworded away from the new-year, valentines and funny-valentines wording ('a note no longer than 500 characters', 'a library track underneath', 'fechada el día', 'Open it early and it shows how long is left')"
+          ]
+        },
+        {
+          "fact": 6,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "held: not 10/10/10 within five rounds. Applied to the draft: The Letter's and Vinyl's music is optional (music schema optional, a new gift starts with none) and a sender's own uploaded file plays underneath too, so both bodies say 'a library track or your own file' if added (vinyl/Template.tsx backgroundMusic)",
+            "Picnic photos 'come out mixed in with' the tagged things: with 3 tags and 3-6 photos the last photo follows the last tag (picnic/spread.ts sequence); 'three at least' for one tag a year (labels min 3)",
+            "The Award: 'any photos you add' (photos min 0); PDF FAQ 'can play music'",
+            "Reader: the scheduling section's countdown sentence echoed the birthday page, now 'until that hour, the link only shows the time left'; ES Vinyl no longer repeats The Letter's 'espera al final a que la toquen'"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "rounds": [
+        {
+          "fact": 7,
+          "searcher": 8,
+          "reader": 7,
+          "fixes": [
+            "'free note' sentences without a token put in {note:} (section 2, two FAQs), true with the note off",
+            "Vinyl: a real song does not play on the platter; lead and body say so, and the 'song for every year' claim became one song",
+            "FAQ 'are these free' with the note off no longer names Constellations, which the page does not list",
+            "Picnic heading and lead no longer say every tap is a note (photos come out too)",
+            "the award is read before the letter, not first",
+            "FAQs added or reworded in the searchers' words: how to create a digital anniversary card, can I send a virtual anniversary card, anniversary wishes, free printable card for my wife (no PDF), how to celebrate an anniversary virtually (section heading); 'happy anniversary ecards' in the description; Spanish title leads with Felicitaciones de aniversario, h1 with Tarjetas; a friend-couple example in the Spanish wishes",
+            "rose line no longer echoes the valentines page; free note reworded away from it; award line made natural; idea bodies for Paper Moon and The Award end on advice; 'Paper Moon is made for this' cut; 'apartments', 'separados' and 'cada uno' replaced; filler line cut; reason given for text over email; hero line rewritten"
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "The Letter body: a library song plays under the letter, a real song waits at the end for a tap (template-guides.ts, the-letter FAQ)",
+            "lead: the record spins when they drop the needle (a real song does not play on the platter); photos and a song 'where the card takes them' (Vinyl needs a photo); Spanish lead no longer says every tap brings a tagged thing",
+            "create-a-digital-card FAQ names each card's own short field instead of 'your line', and the note or letter by token",
+            "virtual section gives things to do together on the call; 'wedding anniversary' and a friends' sample in the wishes FAQ; Spanish lead says 'felicitar el aniversario'",
+            "section 1 no longer repeats the ideas' advice; section headings and two FAQ phrases worded away from sibling pages; parents' sample plainer; Spanish award advice unambiguous, 'baja la aguja', filler mail line cut"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "create-card FAQ: the rose's line is over the window, so 'a line for the rose or the moon'",
+            "The Award: the first tap starts the drum roll",
+            "Spanish description: 'un disco en un tocadiscos' (a real song does not play on the platter)",
+            "wishes question in the PAA's words: 'What are some good ecards for anniversary wishes?'",
+            "Spanish printable FAQ: the partner in the question, a plain opening",
+            "The Letter's advice no longer repeats section 1; rose line and picnic tag moved away from the funny-valentines fries and the new-year couch; 'takeout' made neutral; Spanish FAQ order matches the English; three small wording fixes"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "The Letter's music worded as one or the other (a gift has one song); its advice matches its sample (the plan, down to the day)",
+            "wishes answer: 'the card’s short words', not 'the line' (only the rose and the moon have one); rose brief adds touching the rose",
+            "three questions in the PAA's exact words (how can I create a digital anniversary card, my anniversary with no money, free printable card in PDF for my wife)",
+            "rose line, picnic tag and friends' sample moved off sibling pages (hum, backwards, the remote); award line now a habit they would deny; rose heading no longer says candlelight lifts the glass; one kitchen, not two; picnic advice fits the eight-tag limit; two Spanish wordings smoothed"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "held: not 10/10/10 within five rounds. Applied to the draft: The Letter's words 'appear' in handwriting (a sender can switch the message style to fade, words.tsx), and its body and brief reworded away from the Christmas page",
+            "section 1 heading 'One memory, told properly'; award heading names the habit, line 'Twelve Years of Just Resting My Eyes'; Spanish rose line says who warms the mug; one Saturday, not two; the dog line replaced; Spanish FAQ 1 word order; Spanish printable question in searchers' words"
+          ]
+        }
+      ],
+      "held": "2026-12-18: 9/10/8 after five rounds; draft in docs/ecards/drafts/anniversary-ecards.md"
+    }
+  ]
 }

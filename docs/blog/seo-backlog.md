@@ -224,6 +224,16 @@ only then moves the "Updated" date: the date changes when the words are better, 
     for your girlfriend" / "carta de San Valentín para mi novia"); its title, H1 and lead already say the phrase. Re-read
     at the 24 Dec rank check. Next on this item: `/occasions/valentines` ("virtual valentine" 16 on 21 Dec, 2,900 a
     month) from posts outside the Valentine set, then `/digital-cards` once the test knows it.
+  - 2026-12-23: `/occasions/valentines` ("virtual valentine" 16 on 21 Dec; 2,900 a month, KD 12; "virtual valentines" 2,900,
+    "virtual valentine card" 720). Few posts outside the Valentine set mention the 14th in their first third, and those that
+    do are mostly the Christmas twins, touched 11 to 15 Dec. Linked from qr-code-gift-ideas' treasure-hunt idea (about 28%;
+    "virtual valentine" / "regalo digital de San Valentín"). The page's H1 is "Virtual valentines and digital gifts", so
+    nothing for a person. Also tried valentine-for-best-friend (a Valentine post, 5,400 a month, linking neither
+    `/occasions/valentines` nor `/gifts/valentines-ecards`): all three reviewers said a sentence in its first section sends
+    a friend reader to a couples page before any message, and asked for it in the gift paragraph at about 55%, past the
+    first third. Left unchanged. **For the owner:** allow these two links lower in that one post, or leave it. Next on
+    this item: `/occasions/valentines` from the Christmas twins once 14 days have passed (christmas-proposal-ideas from
+    25 Dec, christmas-message-for-boyfriend from 26 Dec), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

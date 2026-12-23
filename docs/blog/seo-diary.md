@@ -3,6 +3,29 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-23: /occasions/valentines linked from qr-code-gift-ideas with "virtual valentine"
+- **Page:** /occasions/valentines (link from /blog/qr-code-gift-ideas, both languages)
+- **Why:** A Wednesday, so no weekly job (the newest ranks section is 21 Dec). No comparison post is 60 days old (the
+  oldest check is 16 Nov). First open backlog item, "push the pages that sit just off page one", named
+  `/occasions/valentines` next: "virtual valentine" was 16 on US mobile on 21 Dec. Measured today (US): "virtual
+  valentine" and "virtual valentines" 2,900 a month each (KD 12), "virtual valentine card" 720 (KD 19). Search Console
+  (28 days to 21 Dec, brand left out) shows the page barely seen yet (a handful of "digital / electronic valentines gifts"
+  impressions at 13 to 43), so links are the nudge. Few posts outside the Valentine set mention the 14th in their first
+  third, and most of those are Christmas posts this routine touched 11 to 15 Dec. qr-code-gift-ideas (published 18 Dec,
+  never touched by this routine) ends its treasure-hunt idea on the 14th at about 28% of the post.
+- **What changed:** "On the 14th, that code can open a virtual valentine: a letter under a wax seal, a bouquet or a sky
+  of your photos" (Spanish "regalo digital de San Valentín"). `updated` left as it was (links only). The page's H1 already
+  says "Virtual valentines", so nothing for a person. Also tried valentine-for-best-friend (5,400 a month; it links
+  neither the occasion page nor the valentine ecards): all three reviewers said a sentence in its first section sends a
+  friend reader to a couples page before any message, and wanted it at about 55%, past the owner's first-third rule. I
+  undid it and left the choice to the owner in the backlog.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/qr-code-gift-ideas-2026-12-23.json`). Round 1: "the
+  last code" read as if there were several codes. Blog tests, lint, type check and the build pass; the full tests
+  had two image checks time out at 5 s under load, and both pass on their own.
+- **Cost:** $0.01 (one keyword overview); balance $7.25
+- **Check on:** 2027-01-08 whether "virtual valentine" moves from 16 toward page one (rank checks) and
+  /occasions/valentines starts getting impressions for it. Search Console, the 14 days before against the latest 14.
+
 ## 2026-12-22: valentines-letter-to-girlfriend linked from the Valentine card and messages posts with the searched words
 - **Page:** /blog/valentines-letter-to-girlfriend (links from /blog/what-to-write-in-a-valentines-card and
   /blog/valentines-day-messages-for-her)

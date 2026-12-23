@@ -1,6 +1,6 @@
-# Draft: /gifts/anniversary-ecards (held 2026-12-18 and again 2026-12-21, not published)
+# Draft: /gifts/anniversary-ecards (held 2026-12-18, 2026-12-21 and 2026-12-23, not published)
 
-Panel-reviewed over ten rounds in two runs (docs/ecards/reviews/anniversary-ecards.json). 18 Dec: 7/8/7, 8/9/8, 9/9/8, 9/9/8, 9/10/8. 21 Dec: 8/10/8, 8/10/8, 9/10/9, 7/10/8, 6/10/9. The searcher gave 10 in all five rounds of 21 Dec. The block below has every fix the fifth round of 21 Dec asked for: The Letter's and Vinyl's music written as optional (no music is the default, and an uploaded file of the sender's own plays underneath too); the picnic's photos "come out mixed in with" the tagged things (the last photo can come after the last tag); The Award's photos "any you add" (min 0); "three at least" for tags; "can play music"; the scheduling countdown sentence worded away from the birthday page. With the page in the index and the queue entry marked done it passes every ecard test and the type check. Copy the block into `src/content/ecards/pages/anniversary-ecards.ts`, set `added` to the day it goes out, add `import { page as anniversaryEcards } from "./pages/anniversary-ecards";` and `anniversaryEcards` at the end of `PAGES` in `src/content/ecards/index.ts`, mark the queue entry done, run the checks and a fresh panel.
+Panel-reviewed over fifteen rounds in three runs (docs/ecards/reviews/anniversary-ecards.json). 18 Dec: 7/8/7, 8/9/8, 9/9/8, 9/9/8, 9/10/8. 21 Dec: 8/10/8, 8/10/8, 9/10/9, 7/10/8, 6/10/9. 23 Dec: 10/10/8, 8/10/9, 10/10/9, 9/10/8, 10/10/9. On 23 Dec the searcher gave 10 in all five rounds and the fact-checker 10 in rounds 1, 3 and 5; the fifth reader asked for three wording changes, all applied below: the EN app answer "any browser, on a phone or a computer" ("the browser on their phone" is on two sibling pages), the ES app answer "una página web a la que lleva el enlace", and ES "la tarjeta se abre desde el propio enlace" (new-year has "se reproduce"). With the page in the index (the round-5 text) it passed every ecard test, the type check, lint, `npm run test` (6,627 passed) and the build (both languages, in the sitemap). Copy the block into `src/content/ecards/pages/anniversary-ecards.ts`, set `added` to the day it goes out, add `import { page as anniversaryEcards } from "./pages/anniversary-ecards";` and `anniversaryEcards` at the end of `PAGES` in `src/content/ecards/index.ts`, mark the queue entry done, run the checks and a fresh panel.
 
 ```ts
 import type { EcardPage } from "../types";
@@ -18,14 +18,14 @@ export const page: EcardPage = {
     label: "Anniversary ecards",
     hero: {
       line: "For the date you both still count from.",
-      sentence: "Make it on your phone in an evening and send it as a link; a paid card can wait, locked, until the morning of the day.",
+      sentence: "Put it together on your phone in an evening; schedule a paid card and it stays shut until the hour you pick on the day.",
     },
     ideasTitle: "Six for the two of you",
     craft: "Words for the date itself",
     film: "rose-dome",
     lead: [
-      "An anniversary card should hold something that happened only to the two of you. These six are short scenes your partner taps through on their phone, and the words that matter in them are yours: a candle to light and a rose under glass, a record that spins when they drop the needle, a picnic basket that brings out the things you tag, one at a time. You write the lines, add photos and a song where the card takes them, and send one link by text or email.",
-      "{note:One is free: The Letter, as a short note of up to 500 characters with a song.|One is free: The Letter, in full, with your photos.} Any of the other five is a one-time payment when you publish, with no subscription to cancel later, and the design stays yours for good, ready for next year’s card too. Try it with your own words and photos before you pay, and the person you send it to pays nothing to open it.",
+      "An anniversary card should hold something that happened only to the two of you. These six are short scenes your partner taps through on their phone: a candle to light and a rose under glass, a record that spins when they drop the needle, a picnic basket that brings out the things you tag, one at a time. The words that matter in them are yours, and so are the photos and the song if the card has room for them; the whole card travels as one link, in a text or an email.",
+      "{note:One is free: The Letter, as a short note of up to 500 characters, with a song if you like.|One is free: The Letter, in full, with your photos.} Any of the other five is a one-time payment when you publish, with no subscription to cancel later, and the design stays yours for good, ready for next year’s card too. Try it with your own words and photos before you pay, and the person you send it to pays nothing to open it.",
     ],
     ideas: [
       {
@@ -79,20 +79,20 @@ export const page: EcardPage = {
       },
       {
         heading: "How to celebrate an anniversary virtually",
-        body: "When you are apart, schedule a paid card for the hour you would have sat down to dinner where they are, then video-call when they open it, so you hear the reaction. Have the same dinner delivered to both doors, play the song from the card at the same moment, or watch the film from your first date together on the call. Put a plan in the P.S.: the dinner you will have when you land, with the date.",
+        body: "When you are apart, schedule a paid card for the hour you would have sat down to dinner where they are, then call on video as that hour comes around and watch their face while they tap through it. Have the same dinner delivered to both doors, play the song from the card at the same moment, or watch the film from your first date together on the call. Put a plan in the P.S.: the dinner you will have when you land, with the date.",
       },
     ],
     faq: [
       {
         q: "Are these anniversary ecards free?",
-        a: "{note:One is: The Letter, as a short note of up to 500 characters with a song and a small “Made with Ethos” footer.|One is: The Letter, in full, with your photos and a small “Made with Ethos” footer.} Each of the other five is a one-time payment with no subscription, and you can use the design again next year without paying twice.",
+        a: "{note:One is: The Letter, as a short note of up to 500 characters, with a song if you like and a small “Made with Ethos” footer.|One is: The Letter, in full, with your photos and a small “Made with Ethos” footer.} Each of the other five is a one-time payment with no subscription, and you can use the design again next year without paying twice.",
       },
-      { q: "Can I create an anniversary card online for free?", a: "Yes. Open The Letter, put both names on it and {note:write a note of up to 500 characters, then pick a song|write your letter and add at least one photo}. Publish, and you get a link to send by text or email, at no cost." },
-      { q: "How can I create a digital anniversary card?", a: "Pick one of the six, put both names on it and write {note:your note or letter|your letter}, plus the short words the card asks for: a line for the rose or the moon, an album title, the picnic tags or the award. Add photos and a song where the card takes them. Play it through on your phone, then publish and send the link. {note:The Letter as a short note|The Letter} costs nothing; each of the others is a one-time payment." },
-      { q: "Where can I send free anniversary ecards online?", a: "Here: {note:the free note|the free Letter} gives you a link that goes into any email or text. Nothing is attached; it plays in their browser when they tap the link. Write a sentence of your own around the link too, so it does not read like a notification." },
+      { q: "Can I create an anniversary card online for free?", a: "Yes. Open The Letter, put both names on it and {note:write a note of up to 500 characters, then pick a song if you like|write your letter and add at least one photo}. Publish, and you get a link to send by text or email, at no cost." },
+      { q: "How can I create a digital anniversary card?", a: "Choose a card, put both names on it and write {note:your note or letter|your letter}, plus the short words the card asks for: a line for the rose or the moon, an album title, the picnic tags or the award. Add photos and a song wherever there is a place for them. Play it through on your phone, then publish and send the link. {note:The Letter as a short note|The Letter} costs nothing; each of the others is a one-time payment." },
+      { q: "Where can I send free anniversary ecards online?", a: "Here: {note:the free note|the free Letter} gives you a link that goes into any email or text. Nothing is attached: the card plays straight from the link. Put a sentence of your own in the email as well, or it may read like a notification." },
       { q: "How do I send an anniversary ecard?", a: "Publishing gives you the link. Text it, email it, or put it in the chat you two use. For a surprise, print the QR card from the dashboard and leave it by the coffee machine; scanning it opens the same card." },
       { q: "Can it arrive on the day of our anniversary?", a: "Yes, with a paid card: in the editor, open Extras, turn on Schedule the reveal and set the date and hour in their time zone. Open it early and it shows how long is left. {note:The free note|The free Letter} opens as soon as they tap it, so send it that morning." },
-      { q: "Does my husband or wife need an app to open it?", a: "No. It opens in the browser of a phone or a computer, with no app to install and no account to make." },
+      { q: "Does my husband or wife need an app to open it?", a: "No. The card is a web page behind the link, so any browser, on a phone or a computer, shows it, and they never make an account or download anything." },
       { q: "Can I send a virtual anniversary card?", a: "Yes, as a link, and it reaches any country the same way. Send {note:the free note|the free Letter} when you know they are awake, or schedule a paid card to open in their morning. Paper Moon, where the two of you slide toward each other until you hold hands, suits a date spent apart." },
       { q: "What are some good anniversary ecards to send to my wife?", a: "Go by what she likes; the same works for a husband. If she loves a grand gesture: the rose under glass. If she teases you more than she flatters you: the award. If the two of you have a song: the record. For a list of small reasons: the picnic. If you would rather just tell her: The Letter{note:, free as a short note|, free}." },
       { q: "What are some good ecards for anniversary wishes?", a: "Any of the six works if it carries one memory and one plan; the wish goes in the letter, and a shorter version in the card’s short words. For a first anniversary: “A year ago you laughed at my umbrella. Same café on Sunday, my turn to pay.” For a tenth: “Ten years, three addresses, one couch you still won’t let me sit on properly. I’d sign up for ten more.” For your parents’ wedding anniversary: “Thirty-five years, and you two still bring each other coffee in bed. We noticed.” For a couple you are friends with: “Five years and you still argue about how to load the dishwasher. I’m bringing the wine this time.”" },
@@ -114,14 +114,14 @@ export const page: EcardPage = {
     label: "Tarjetas de aniversario virtuales",
     hero: {
       line: "Para la fecha desde la que seguís contando.",
-      sentence: "Se hace en el móvil en una tarde y se manda en un enlace; una tarjeta de pago puede esperar cerrada hasta la mañana del aniversario.",
+      sentence: "Una tarjeta así se prepara en el móvil en una tarde; si es de pago y la programas, no se abre hasta la hora que elijas del día del aniversario.",
     },
     ideasTitle: "Seis para vosotros dos",
     craft: "Palabras para la fecha",
     film: "rose-dome",
     lead: [
-      "Una tarjeta de aniversario debería guardar algo que solo os ha pasado a vosotros dos. Estas seis son escenas cortas que tu pareja va tocando en el móvil, y las palabras que importan son tuyas: una vela que encender y una rosa bajo cristal, un disco que gira al bajar la aguja, una cesta de pícnic de la que van saliendo, de una en una, las cosas que etiquetas. Escribes las frases, añades fotos y una canción donde la tarjeta las admita y mandas un enlace por mensaje o por correo.",
-      "{note:Una es gratis: La carta, como nota corta de hasta 500 caracteres con una canción.|Una es gratis: La carta, entera, con tus fotos.} Cualquiera de las otras cinco es un pago único al publicar, sin suscripción que cancelar después, y el diseño sigue siendo tuyo para siempre, también para la tarjeta del año que viene. Prueba la tarjeta con tus palabras y tus fotos antes de pagar, y a quien la recibe abrirla no le cuesta nada.",
+      "Una tarjeta de aniversario debería guardar algo que solo os ha pasado a vosotros dos. Estas seis son escenas cortas que tu pareja va tocando en el móvil: una vela que encender y una rosa bajo cristal, un disco que gira al bajar la aguja, una cesta de pícnic de la que van saliendo, de una en una, las cosas que etiquetas. Las palabras que importan son tuyas, y también las fotos y la canción si la tarjeta tiene sitio para ellas; toda la tarjeta viaja en un enlace, por mensaje o por correo.",
+      "{note:Una es gratis: La carta, como nota corta de hasta 500 caracteres, con una canción si quieres.|Una es gratis: La carta, entera, con tus fotos.} Cualquiera de las otras cinco es un pago único al publicar, sin suscripción que cancelar después, y el diseño sigue siendo tuyo para siempre, también para la tarjeta del año que viene. Prueba la tarjeta con tus palabras y tus fotos antes de pagar, y a quien la recibe abrirla no le cuesta nada.",
     ],
     ideas: [
       {
@@ -147,7 +147,7 @@ export const page: EcardPage = {
       {
         template: "vinyl",
         heading: "Un disco grabado para vosotros dos",
-        body: "Un disco en una estantería con vuestros nombres encima. Un toque baja la aguja y el disco gira, al ritmo de una canción de la biblioteca o de tu propio archivo si añades uno; si eliges una canción de verdad, gira en silencio y guarda la canción para el final, donde suena con un toque. Debajo hay una caja con tus fotos como portadas de discos, de una a doce, con tus pies de foto, y tu carta va impresa en las notas del libreto. Ponle al disco un título que solo entendáis vosotros, con hasta 40 caracteres.",
+        body: "Un disco en una estantería con vuestros nombres encima. Un toque baja la aguja y el disco gira, al ritmo de una canción de la biblioteca o de tu propio archivo si añades uno; si eliges una canción de verdad, gira en silencio y guarda la canción para el final, donde suena con un toque. Debajo hay una caja con tus fotos como portadas de discos, de una a doce, con tus pies de foto, y tu carta va impresa en el libreto. Ponle al disco un título que solo entendáis vosotros, con hasta 40 caracteres.",
         line: { field: "album", where: "Título del disco", text: "Bailes en la cocina, de 2019 a hoy" },
       },
       {
@@ -160,7 +160,7 @@ export const page: EcardPage = {
         template: "the-award",
         heading: "Un trofeo por la costumbre que jura no tener",
         brief: "Un redoble, un trofeo de oro y una placa con polvo que se frota para leerla.",
-        body: "En un escenario a oscuras un toque trae el redoble y el platillo, un foco ilumina un trofeo de oro y luego se toca la placa de latón: la vista se acerca y se frota el polvo con el dedo para leer por qué es el premio, con hasta 64 caracteres. El público aplaude, aparece su nombre y llega tu discurso, con las fotos que añadas como los mejores momentos. Dale el premio por una costumbre real que nunca reconocería.",
+        body: "En un escenario a oscuras un toque trae el redoble y el platillo, un foco ilumina un trofeo de oro y luego se toca la placa de latón: la vista se acerca y se frota el polvo con el dedo para leer el motivo del premio, con hasta 64 caracteres. El público aplaude, aparece su nombre y llega tu discurso, con las fotos que añadas como los mejores momentos. Dale el premio por una costumbre real que nunca reconocería.",
         line: { field: "award", where: "Por qué es el premio", text: "Doce años «solo descansando la vista»" },
       },
     ],
@@ -175,21 +175,21 @@ export const page: EcardPage = {
       },
       {
         heading: "Cómo celebrar un aniversario a distancia",
-        body: "Si estáis lejos, programa una tarjeta de pago para la hora en que os habríais sentado a cenar donde está, y haced una videollamada cuando la abra para oír la reacción. Pedid la misma cena a domicilio, cada casa la suya, poned a la vez la canción de la tarjeta o ved en la llamada la película de vuestra primera cita. Pon un plan en la posdata: la cena a la que iréis cuando aterrices, con la fecha.",
+        body: "Si estáis lejos, programa una tarjeta de pago para la hora en que os habríais sentado a cenar donde está, y llamad por vídeo a esa hora: le verás la cara mientras la abre. Pedid la misma cena a domicilio, cada casa la suya, poned a la vez la canción de la tarjeta o ved en la llamada la película de vuestra primera cita. Pon un plan en la posdata: la cena a la que iréis cuando aterrices, con la fecha.",
       },
     ],
     faq: [
       {
         q: "¿Son gratis estas tarjetas de aniversario?",
-        a: "{note:Una sí: La carta, como nota corta de hasta 500 caracteres con una canción y un pequeño pie «Hecho con Ethos».|Una sí: La carta, entera, con tus fotos y un pequeño pie «Hecho con Ethos».} Cada una de las otras cinco es un pago único, sin suscripción, y puedes volver a usar el diseño el año que viene sin pagar otra vez.",
+        a: "{note:Una sí: La carta, como nota corta de hasta 500 caracteres, con una canción si quieres y un pequeño pie «Hecho con Ethos».|Una sí: La carta, entera, con tus fotos y un pequeño pie «Hecho con Ethos».} Cada una de las otras cinco es un pago único, sin suscripción, y puedes volver a usar el diseño el año que viene sin pagar otra vez.",
       },
-      { q: "¿Puedo hacer una tarjeta de aniversario online gratis?", a: "Sí. Abre La carta, pon los dos nombres y {note:escribe una nota de hasta 500 caracteres y elige una canción|escribe tu carta y añade al menos una foto}. Publica y tendrás un enlace para mandar por mensaje o por correo, sin pagar nada." },
-      { q: "¿Cómo se hace una tarjeta de aniversario digital?", a: "Elige una de las seis, pon los dos nombres y escribe {note:tu nota o tu carta|tu carta}, más las palabras cortas que pida la tarjeta: la frase de la rosa o de la luna, el título del disco, las etiquetas del pícnic o el premio. Añade fotos y una canción donde la tarjeta las admita. Mírala entera en el móvil, publica y manda el enlace. {note:La carta como nota corta|La carta} no cuesta nada; cada una de las demás es un pago único." },
-      { q: "¿Dónde mando gratis una felicitación de aniversario por correo?", a: "{note:La nota gratis|La carta gratis} te da un enlace que se pega en cualquier correo. No va nada adjunto: se abre en su navegador al tocar el enlace. Escribe también una frase en el propio correo, para que no parezca una notificación." },
+      { q: "¿Puedo hacer una tarjeta de aniversario online gratis?", a: "Sí. Abre La carta, pon los dos nombres y {note:escribe una nota de hasta 500 caracteres y, si quieres, elige una canción|escribe tu carta y añade al menos una foto}. Publica y tendrás un enlace para mandar por mensaje o por correo, sin pagar nada." },
+      { q: "¿Cómo se hace una tarjeta de aniversario digital?", a: "Escoge una tarjeta, pon los dos nombres y escribe {note:tu nota o tu carta|tu carta}, más las palabras cortas que pida la tarjeta: la frase de la rosa o de la luna, el título del disco, las etiquetas del pícnic o el premio. Añade fotos y una canción allí donde haya hueco. Mírala entera en el móvil, publica y manda el enlace. {note:La carta como nota corta|La carta} no cuesta nada; cada una de las demás es un pago único." },
+      { q: "¿Dónde mando gratis una felicitación de aniversario por correo?", a: "{note:La nota gratis|La carta gratis} te da un enlace que se pega en cualquier correo. No va nada adjunto: la tarjeta se abre desde el propio enlace. Añade una frase tuya en el correo; sin ella, puede parecer una notificación." },
       { q: "¿Cómo se manda una tarjeta de aniversario virtual?", a: "Al publicarla tienes el enlace: mándalo por mensaje, por correo o por el chat que usáis. Si quieres que sea una sorpresa, imprime la tarjeta QR desde el panel y déjala junto a la cafetera; al escanearla se abre la misma tarjeta." },
       { q: "¿Puede llegar justo el día del aniversario?", a: "Sí, con una tarjeta de pago: en el editor, abre Extras, activa «Programar la apertura» y fija el día y la hora en su zona horaria. Si se abre antes, enseña cuánto falta. {note:La nota gratis|La carta gratis} se abre en cuanto la tocan, así que mándala esa misma mañana." },
-      { q: "¿Necesita una app para abrirla?", a: "No. El enlace abre la tarjeta en el navegador que ya tenga, en el móvil o en el ordenador, sin instalar nada ni crear ninguna cuenta." },
-      { q: "¿Puedo mandar una tarjeta virtual de aniversario si vivimos lejos?", a: "Sí, y el enlace llega igual a cualquier país. Manda {note:la nota gratis|la carta gratis} cuando sepas que ya es de día allí o programa una tarjeta de pago para que se abra por la mañana allí. Luna de papel, donde os vais acercando hasta daros la mano, va bien para una fecha a distancia." },
+      { q: "¿Tu pareja necesita una app para abrirla?", a: "No. La tarjeta es una página web a la que lleva el enlace: la ve en el móvil o en el ordenador, sin descargar nada ni hacerse una cuenta." },
+      { q: "¿Puedo mandar una tarjeta virtual de aniversario si vivimos lejos?", a: "Sí, y el enlace llega igual a cualquier país. Manda {note:la nota gratis|la carta gratis} cuando sepas que allí ya es de día, o programa una tarjeta de pago para que se abra cuando se levante. Luna de papel, donde os vais acercando hasta daros la mano, va bien para una fecha a distancia." },
       { q: "¿Qué tarjeta de aniversario elijo para mi pareja?", a: "Según la persona. A quien le gustan los grandes gestos: la rosa bajo cristal. A quien se ríe de ti más de lo que te piropea: el premio. Si tenéis una canción: el disco. Para una lista de pequeñas razones: el pícnic. Si prefieres decírselo sin más: La carta{note:, gratis como nota corta|, gratis}." },
       { q: "¿Cómo felicitar un aniversario por escrito?", a: "Con un recuerdo y un plan. Para el primero: «Hace un año te reíste de mi paraguas. El domingo, mismo café, y esta vez pago yo». Para el décimo: «Diez años, tres casas y un sofá del que me sigues echando. Firmo diez más». Para el aniversario de boda de tus padres: «Treinta y cinco años y seguís llevándoos el café a la cama. Nos hemos fijado». Para una pareja amiga: «Cinco años y todavía discutís cómo se carga el lavavajillas. Esta vez el vino lo llevo yo»." },
       { q: "¿Qué decir en vez de feliz aniversario a una pareja?", a: "Algo que les hayas visto seguir haciendo. «Veinte años de tortitas los domingos, y todavía os repartís la última». «Seguís siendo la pareja con la que todo el mundo quiere sentarse en una boda». «Me enseñasteis que una discusión puede acabar con alguien haciendo tostadas». Ponlo en la primera línea de la carta, o recórtalo para que quepa en las palabras cortas de la tarjeta." },
