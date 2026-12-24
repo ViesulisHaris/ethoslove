@@ -6924,3 +6924,20 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-24T04:52Z | serp/google/organic/live/regular | 0.008 | seo: rank check |
 | 2026-12-24T04:52Z | serp/google/organic/live/regular | 0.008 | seo: rank check |
 | 2026-12-24T04:52Z | dataforseo_labs/google/ranked_keywords/live | 0.036 | seo: rank check |
+| 2026-12-24T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: virtual-kiss |
+| 2026-12-24T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: virtual-kiss |
+| 2026-12-24T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-kiss |
+| 2026-12-24T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-kiss |
+| 2026-12-24T06:21Z | serp/google/organic/live/advanced | 0.004 | blog: virtual-kiss |
+| 2026-12-24T06:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:21Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:22Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:22Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:23Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:23Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:24Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:24Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:29Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T06:29Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |

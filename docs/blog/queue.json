@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "virtual-kiss",
-  "keyword": "virtual kiss",
-  "keyword_es": "beso virtual",
-  "occasion": "long-distance",
-  "templates": [
-   "xoxo",
-   "text-thread",
-   "the-letter"
-  ],
-  "angle": "Ways to send a virtual kiss to a partner far away, from a one-line text to a gift sealed with a lipstick kiss (XOXO does exactly this), with lines to send.",
-  "volume": 480,
-  "volume_es": 50,
-  "difficulty": 2
- },
- {
   "slug": "maid-of-honor-speech",
   "keyword": "maid of honor speech",
   "keyword_es": "discurso de dama de honor",

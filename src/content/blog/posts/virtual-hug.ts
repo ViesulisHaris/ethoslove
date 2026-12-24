@@ -142,7 +142,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Typed hugs still work too. Old chat habits, like the word hugs between two asterisks or in double parentheses, ((hugs)), read as a hug to anyone who grew up online, and XOXO is hugs and kisses, with the O as the hug.",
+          text: "Typed hugs still work too. Old chat habits, like the word hugs between two asterisks or in double parentheses, ((hugs)), read as a hug to anyone who grew up online, and XOXO is hugs and kisses, with the O as the hug. The X is the kiss, and our guide to the [virtual kiss](/blog/virtual-kiss) has lines for that half.",
         },
         { type: "h2", text: "What the hug emojis mean" },
         {
@@ -341,7 +341,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Los abrazos escritos también funcionan. Costumbres de chat de siempre, como la palabra abrazo entre dos asteriscos o entre dobles paréntesis, ((abrazo)), se leen como un abrazo para cualquiera que se haya criado en internet, y en inglés XOXO son besos y abrazos: la O es el abrazo.",
+          text: "Los abrazos escritos también funcionan. Costumbres de chat de siempre, como la palabra abrazo entre dos asteriscos o entre dobles paréntesis, ((abrazo)), se leen como un abrazo para cualquiera que se haya criado en internet, y en inglés XOXO son besos y abrazos: la O es el abrazo. La X es el beso, y nuestra guía del [beso virtual](/blog/virtual-kiss) tiene frases para esa mitad.",
         },
         { type: "h2", text: "Qué significan los emojis de abrazo" },
         {

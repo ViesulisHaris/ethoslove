@@ -1,0 +1,158 @@
+{
+  "slug": "virtual-kiss",
+  "keyword": "virtual kiss",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 6
+          },
+          "overall": 6,
+          "dealbreakers": [
+            "Factual error: 'the most common virtual kiss of all is older than the telephone'. The only evidence given is the 1878 novel, and the telephone was patented in 1876.",
+            "Factual error: 'at least 150 years'. 1878 to 2026 is 148 years.",
+            "Wrong product claim: 'Three of ours suit a kiss. Each is a one-time {price:single} unlock'. One of the three, The Letter, is the free template (tier: \"free\" in its manifest), and its paid extras are priced at {price:extras}. The next sentence also says it goes out free."
+          ],
+          "summary": "Asked to drop the telephone line, fix 'at least 150 years', correct The Letter's price, fix the broken :* markup, reword the SoftBank/Unicode line and drop the unsourced 'most people' in the cuddle section."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 6,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: “at least 150 years” / “al menos 150 años”. The earliest OED example is 1878, which is 148 years before 2026.",
+            "Factual error: “older than the telephone” / “más antiguo que el teléfono”. Bell patented the telephone in 1876, and the earliest attested x-kiss is 1878.",
+            "Claim about Ethos the files don't support: “Each is a one-time {price:single} unlock” also covers The Letter. The Letter is tier \"free\" (src/templates/the-letter/manifest.ts), and a free template is sold as “extras” at {price:extras}, never as “single” (src/lib/pricing/products.ts, templateProduct: `if (tier === \"free\") return \"extras\"`)."
+          ],
+          "summary": "Same two date errors and The Letter's price in both languages; Spanish 'beso soplado' is a calque of 'blown kiss' (use 'lanzar un beso'); polish on 'entre pareja', an unsourced trend line and US/UK wording."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error on price: 'Three of ours suit a kiss. Each is a one-time {price:single} unlock' includes The Letter. It is tier \"free\" (src/templates/the-letter/manifest.ts), and its paid version, scheduling included, sells at {price:extras} (templateProduct in src/lib/pricing/products.ts: $8.99 against $11.99 for single). The Spanish line has the same error."
+          ],
+          "summary": "Fix The Letter's price; answer the long-distance kissing device question (AI overview and the Spanish People also ask); cover kiss GIFs and stickers, which rank for both queries; drop the unsourced 'most people'."
+        }
+      ],
+      "applied": [
+        "'at least 150 years' became 'since at least 1878' (both languages)",
+        "Removed the 'older than the telephone' sentence (both languages)",
+        "Price paragraph: XOXO and Text Thread at {price:single}; The Letter's photos and scheduling with 'Make it special' at {price:extras}, inside the note token (both languages)",
+        "Fixed the :* list item markup (both languages)",
+        "SoftBank line now says older than emoji in Unicode (both languages)",
+        "'Most people cuddle' became 'The easiest version' (both languages)",
+        "Added a line on kiss GIFs and stickers (both languages)",
+        "Added a FAQ on long-distance kissing devices, sourced to IEEE Spectrum on the Kissenger; unlinked the second Emojipedia link to stay within five external links",
+        "Spanish: 'beso soplado' became 'beso lanzado' throughout; 'Entre pareja' became 'En pareja'; dropped 'cada vez se ve más'",
+        "Polish: 'backorder' to 'on their way', 'cross' to 'annoyed', 'a card in the post' to 'a card they open at home'"
+      ],
+      "rejected": [
+        "Reader's Unicode fix ('ten years before Unicode added it in 2010'): the 2010 date isn't in the source read; reworded to what Emojipedia says instead"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All six round 1 fixes confirmed. One fix: the Kissenger line read as one shared gadget; say each person has their own unit."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes confirmed and every claim verified. Fixes: 'the o as a hug came later still' isn't in the source (say less is known); Spanish 'cualquiera que creció' needs the subjunctive. Polish on the Spanish restock joke, the 'xxx and up' item missing from the Spanish, and a vague 'un cumpleaños lejos'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes confirmed in both languages. One fix: the Kissenger line should say each person has their own unit and that it's not a product to buy (both languages). Polish: link good night messages for him too."
+        }
+      ],
+      "applied": [
+        "Kissenger FAQ: 'a research device', each person slots an iPhone into their own unit (both languages)",
+        "'the o as a hug came later still' became 'even less is known about how the o became a hug' (both languages)",
+        "Spanish: 'cualquiera que haya crecido'",
+        "Polish taken to head off fixes: Spanish 'El resto va de camino' to match the English; added the 'xxx o más' item to the Spanish list; 'un cumpleaños que te vas a perder'; linked good night messages for him alongside for her (both languages)"
+      ],
+      "rejected": [
+        "Search's 'a prototype' wording: the IEEE Spectrum article doesn't use the word; 'a research device' says the same and is supported"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives lines sorted by moment, says where the kiss lands, tells you what to answer when asked, and explains the emojis and the x with sources, so a reader could send something tonight without ever opening a template."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2 fixes confirmed; every claim checked against the code and the sources read, the {note} sentence is true both ways, and the Spanish reads as written in Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "E-card, GIF, stock-art and song pages hand the searcher a picture, while this page says what a virtual kiss is, how to send one six ways, what to write and answer, and what the emojis and the x mean, answering every relevant People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'It needs no words' wording; 'tap the plus button and scroll down'; Text Thread note wording",
+        "Editor: 'en plan tierno'; 'Donde toque, cae un beso'; Spanish table 'una tarjeta que abre en casa'; colon inside the bold on the xxx item",
+        "Search: description 'why x stands for a kiss'; recheck Digital Touch's place on current iOS at the next refresh (support.apple.com unreachable from here)"
+      ]
+    }
+  ]
+}
