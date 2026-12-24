@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "best-man-speech",
-  "keyword": "best man speech",
-  "keyword_es": "discurso de padrino de boda",
-  "occasion": "wedding",
-  "templates": [
-   "the-toast",
-   "the-award",
-   "front-page"
-  ],
-  "angle": "A best man speech that's funny without embarrassing anyone: a timed structure, how to pick the one story, jokes that work for the grandparents too, and the toast line.",
-  "volume": 6600,
-  "volume_es": 20,
-  "difficulty": 14
- },
- {
   "slug": "wedding-wishes",
   "keyword": "wedding wishes",
   "keyword_es": "felicitaciones de boda",

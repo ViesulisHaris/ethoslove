@@ -1,0 +1,197 @@
+{
+  "slug": "best-man-speech",
+  "keyword": "best man speech",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 7,
+            "trust": 9
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: the best friend example is billed as \"about 500 words\" and \"around four minutes\", but the English speech is 385 words (quote blocks counted with a script), which is about three minutes at the post's own 125-150 words a minute."
+          ],
+          "summary": "Asked to correct the best-friend speech's length (385 words, about three minutes), make the length table say 400 to 600, stop the section samples repeating the full speech (the late-for-everything story, the keep-it-short joke, the risotto story, the toast line), give the brother example a part-4 line about the couple and fix its word count, and name the two templates instead of 'Both of these'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 6,
+            "voice": 8,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: the best-friend sample speech is called 'about 500 words, which takes around four minutes' (ES: 'unas 500 palabras ... unos cuatro minutos'), but the five quote blocks (lines 172-188) total 385 words in English and 396 in Spanish. That is about three minutes at the post's own 125-150 words a minute.",
+            "Unsupported claim: 'The title is older than the speech.' (ES: 'y es más antiguo que el discurso'). Merriam-Webster gives only the term's first known use (circa 1782). No source given dates the best man speech, so the comparison is invented."
+          ],
+          "summary": "Asked to fix both sample word counts in both languages, drop the unsupported 'older than the speech', present 125-150 words a minute as Lumen's advice rather than a measured rate, drop the unsourced American speech order, replace US-only 'gas station', name the templates in 'Both of these', and fix the Spanish 'cocinaba tostadas, y dos veces'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 7,
+            "search": 8
+          },
+          "overall": 7,
+          "dealbreakers": [],
+          "summary": "Asked for a fill-in best man speech template (1,300 searches a month) with the title and description to match, a list of prompts for finding stories (People also ask: what to talk about), more joke shapes and 'funny best man speech' in the heading, a line on how far ahead to start writing, and naming the templates in 'Both of these'."
+        }
+      ],
+      "applied": [
+        "Best-friend speech now described as about 400 words, about three minutes, nearer four with laughs (both languages); brother example label matches its count (EN 240, ES 230)",
+        "Section samples no longer repeat the full speech: new walking-route story for tease-then-turn, new same-day-reply story for the partner, a different first toast line; the keep-it-short joke replaced by three fill-in joke shapes",
+        "Brother example gets a part-4 line about what the couple do for each other",
+        "Length table row now 400 to 600 words",
+        "'The title is older than the speech' replaced; Merriam-Webster date kept",
+        "125-150 words a minute now stated as advice, as Lumen gives it",
+        "Unsourced American speech order replaced with 'Elsewhere the order is up to the couple'",
+        "'Gas station' replaced with 'on the way'; Spanish toast line and 'se queda' polished",
+        "New section 'A best man speech template to fill in' with five bracketed lines (both languages); title and description now mention the template",
+        "Story-finding prompts list and a line on starting two or three weeks ahead added",
+        "Funny heading now 'How to write a funny best man speech without embarrassing anyone'",
+        "'Both of these' now 'The two templates below'; opening-lines sentence and best-friend gifts line polished",
+        "Template placeholders written in parentheses, because square brackets are link mark-up in a post"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed every round-1 fix. Asked for one more: the template stops at about two minutes, so say how to stretch it to the four the post recommends (a 200-word story, more on the partner and the couple)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed every round-1 fix and recounted both samples. Asked to replace the uncheckable 'further than most people guess' with 'more than two centuries old', to give the Spanish the same sourced British speech order as the English instead of new unsourced lines, and to fix the ambiguous Spanish 'Rellena,'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the current results by putting a timed five-part plan, a fill-in template, clean joke shapes, borrowable openers and toasts, and two complete speeches on one page that answers every People Also Ask question."
+        }
+      ],
+      "applied": [
+        "Template paragraph now says it fills to a minute and a half to two minutes and how to reach four (both languages; reader's fix with the editor's timing polish)",
+        "'The title goes back further than most people guess' now 'The title is more than two centuries old'",
+        "Spanish speech-order paragraph now gives the sourced traditional British order, as the English does",
+        "Spanish 'Rellena,' now 'Ya rellenada,'",
+        "Polish taken to head off fixes: 'parentheses' not 'brackets', 'tus detalles', US spelling 'recognizes', and 'usually' softened to 'can' in the kitchen-timing line (both languages)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed the round-2 fix was made but found it still short: following it gives about 400 words, about three minutes. Asked for the four-minute line to give every part's word count from the parts table."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed all round-2 fixes and polish. Asked, on the same arithmetic as the reader, for the four-minute line to send each part to the table's word counts, in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It puts a timed five-part plan, a fill-in template, opening lines, clean jokes with a test for cutting them, two complete original speeches and the exact toast wording on one page, which the current results don't combine, without overlapping the maid of honor guide."
+        }
+      ],
+      "applied": [
+        "Four-minute line now gives every part's word count from the parts table: 60, 200, 110, 90 and 40 words (both languages)",
+        "Polish taken to head off fixes: the two templates named in the text without the doubled 'each', 'tus detalles' in the Spanish joke-shapes line, and 'That's how I knew she was the one' in the walking-route sample (both languages)"
+      ],
+      "rejected": [
+        "Search polish 'Short best man speech for a brother' heading: not needed; the reviewer scored 10 and the heading change is new text for the next panel to clear"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One phone page answers length and structure in the first paragraph, then gives a timed five-part plan, a fill-in template that says honestly how short it runs as written, tease-then-turn jokes and two complete speeches with toast lines to adapt tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every number checks out against the sources and the code, the voice is specific and warm with nothing that could sit in another post, and the Spanish is the same post in natural Spanish from Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It puts a timed five-part plan with word counts, a fill-in template, opening lines, a test for cutting jokes, two complete sample speeches and the toast wording on one page, which no current result combines."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'Nothing from the internet' could read 'No stock jokes'",
+        "Search: 'may he never be on time for anything except Emma'; 'Short best man speech for a brother' heading",
+        "Editor: ES takeaway 'Lleva el discurso en tarjetas numeradas'"
+      ]
+    }
+  ]
+}

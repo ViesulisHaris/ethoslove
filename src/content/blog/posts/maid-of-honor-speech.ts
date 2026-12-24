@@ -44,7 +44,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "When does the maid of honor give her speech? At most weddings the speeches come at the reception, around the meal, and the order changes from one wedding to the next: some couples put the parents first, some the best man. Ask for the running order, and find out who speaks just before you.",
+          text: "When does the maid of honor give her speech? At most weddings the speeches come at the reception, around the meal, and the order changes from one wedding to the next: some couples put the parents first, some the best man. Ask for the running order, and find out who speaks just before you. If the best man is speaking too, compare notes so you don't tell the same story: he has his own [best man speech](/blog/best-man-speech) guide.",
         },
         { type: "h2", text: "How to write a maid of honor speech: the five parts" },
         {
@@ -330,7 +330,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Cuándo te toca hablar? En la mayoría de las bodas los discursos llegan en el banquete, alrededor de la comida, y el orden cambia de una boda a otra: hay parejas que ponen primero a los padres y otras al padrino. Pide el orden de los discursos y entérate de quién habla justo antes que tú.",
+          text: "¿Cuándo te toca hablar? En la mayoría de las bodas los discursos llegan en el banquete, alrededor de la comida, y el orden cambia de una boda a otra: hay parejas que ponen primero a los padres y otras al padrino. Pide el orden de los discursos y entérate de quién habla justo antes que tú. Si el amigo o el hermano del novio también va a hablar, poneos de acuerdo para no contar la misma anécdota: él tiene su propio [discurso de boda para un amigo](/blog/best-man-speech).",
         },
         { type: "h2", text: "Cómo escribir un discurso de boda: las cinco partes" },
         {
