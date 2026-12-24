@@ -3,6 +3,42 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-24: happy-birthday-cousin's Spanish title and description say "prima o primo" and the 29 lines
+- **Page:** /es/blog/happy-birthday-cousin
+- **Why:** First run of a Thursday: the rank check and AI answers ran (below). No comparison post is 60 days old (the
+  oldest check is 16 Nov). The first open backlog item, "push the pages that sit just off page one", waits for its named
+  pages (the Christmas twins linking `/occasions/valentines` from 25 and 26 Dec, `/digital-cards` on the test), and no
+  page at 11 to 20 with real searches is free to touch (deep-questions and sentimental-gifts were refreshed 16 and 19
+  Dec, birthday-letter-to-best-friend 21 Dec). So the data list, item 1, seen but not clicked: Search Console (28 days
+  to 22 Dec, brand left out) gives /es/blog/happy-birthday-cousin 1,332 impressions at 7.6 with 6 clicks (0.45%):
+  "feliz cumpleaños prima" 263 at 7.4, "feliz cumpleaños primo frases" 50 at 8.5, "mensaje de cumpleaños para una
+  prima" 38 at 8.9; Venezuela, the US, Mexico and Peru ahead of Spain. Measured today: Mexico "feliz cumpleaños prima"
+  and "feliz cumpleaños primo" 22,200 a month each, KD 0 ("... frases" 1,900 each); Spain 3,600 each. Mexico's mobile
+  page one is images, Pinterest boards and numbered lists ("62 frases...", "77 bonitas frases...", "Feliz Cumpleaños
+  Prima Dios Te Bendiga"); People also ask: "¿Qué palabras bonitas puedo decirle a mi prima?". The old title named
+  only "prima" up front and promised no lines. Published 16 Dec and never touched by this routine.
+- **What changed:** Spanish title "Feliz cumpleaños, prima o primo: 29 frases bonitas" (the exact count: 17 quoted
+  lines, 6 funny, 6 short) and a description naming the kinds (bonitas, emotivas, graciosas, cortas para redes, con
+  bendición, by how close you are); the Spanish lead now ends "Si es para un primo, cambia el género: casi todas valen
+  igual" (reader fix); one h2 says "Frases bonitas y emotivas". `updated` today (every h2 already opens with a 40 to 60
+  word answer). The English is unchanged (140 impressions at 6.2).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/happy-birthday-cousin-2026-12-24.json`). Round 1: the
+  page promised lines for a primo while most are written to a woman. Left for a later refresh: one or two more primo
+  lines, a "Dios te bendiga" blessing, the etymology paragraph before the first lines. Blog tests, lint and type check
+  pass; the full tests and the build (`next build --webpack` with `NODE_USE_ENV_PROXY=1`) pass.
+- **Rank check:** 478 phrases, saved as it ran (seo-ranks.md): top 10 for 24 of 467 with results, top 30 for 74 (17 Dec:
+  10 and 16 of 423). "virtual valentine" 9 for /occasions/valentines (16 on 21 Dec), "virtual christmas gift" 8, the
+  Spanish gifft.me and LovePaper comparisons at 1. Out: "virtual flowers for girlfriend" (1), "notas de amor para mi
+  novio" (5), "carta de navidad para mi novio" (6). "feliz cumpleaños prima" is not in Spain's top 30: its impressions
+  come from Latin America.
+- **AI answers:** of the ten buyer questions, 3 cite a page of ours, 3 name Ethos, 1 names it first (17 Dec: 1, 1, 0):
+  the anniversary answer lists Ethos first among gift websites from /occasions/anniversary, the boyfriend-birthday
+  answer links /gifts/for-boyfriend twice, gifft.me alternatives still 7th. Two Christmas roundups to link-prospects.md.
+- **Cost:** $3.86 (rank check $3.76, AI answers $0.06, this change $0.04); balance $3.17
+- **Check on:** 2027-01-08 whether /es/blog/happy-birthday-cousin's click rate rises from 0.45% at about 7.6 (Search
+  Console, the 14 days before against the latest 14). If not, test "frases bonitas y graciosas" without the number
+  (search reviewer).
+
 ## 2026-12-23: monthiversary-ideas linked from three anniversary and gift posts ("monthiversary", "cumplemes")
 - **Page:** /blog/monthiversary-ideas (links from /blog/anniversary-letter-to-boyfriend,
   /blog/first-anniversary-ideas-for-boyfriend and /blog/sentimental-gifts-for-boyfriend, both languages)

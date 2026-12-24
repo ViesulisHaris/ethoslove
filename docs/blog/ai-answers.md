@@ -15,6 +15,44 @@ link prospect (`docs/blog/link-prospects.md`).
 - `what is tryethos` (United States 2840, `en`; added 6 Dec 2026: does ChatGPT know what Ethos is?)
 - `what is tryethos.io used for and who is it for` (United States 2840, `en`; added 6 Dec 2026)
 
+## 2026-12-24
+
+ChatGPT with web search, the ten questions as a US user and the five "Also ask" questions in their own country and
+language ($0.06). Brands read from the answers' text and links. **Of the ten: 3 cite a page of ours, 3 name Ethos
+(by name or a link to tryethos.io), 1 names it first** (17 Dec: 1, 1 and 0); "Also ask": Ethos named only in the two
+"what is" questions.
+
+| Question | Ethos named? | Brands named | Pages cited |
+|---|---|---|---|
+| best digital gift for a long distance boyfriend | no | none: generic ideas, Cameo | ourgiftverse.com, kittymessages.com, cameo.com |
+| how to send a digital love letter | no | Letters by Heart, Think of You, Canva, Dear Together, LetterHugs, Garden Letters | the six makers' pages |
+| digital gift ideas for an anniversary | **yes, 1st** in its table of websites (Ethos, PartnerPresents, The Moon Knows, Seeing Words, Based on Us, Once Upon Us) | the six | **tryethos.io/occasions/anniversary**, partnerpresents.com, mapcraft.art, seeingwords.love's guide, basedonus.com's last-minute post, onceuponus.co |
+| best sites to make a digital gift | no | Sendly, CherryWish, Canva, VidDay, American Greetings, Doro | the six makers' home pages |
+| how to make a digital bouquet for my girlfriend | no | four bouquet makers | pocketgreeting.com, virtualbouquetmaker.com, mydayflower.com, bouquetlink.com |
+| personalized digital gift for my girlfriend | no | Surprisely, Counting Loves, PartnerPresents, SongCrumb, Lovelet | the makers' pages |
+| what can I send my boyfriend online for his birthday | **link only**: "A digital love letter" and "100 reasons why I love you" link /gifts/for-boyfriend, unnamed | Etsy listings, Print Chapters | three Etsy listings, printchapters.com, **tryethos.io/gifts/for-boyfriend** |
+| last minute digital christmas gift for my girlfriend | no | ClassPass, MasterClass, StubHub, Anthropologie, Criterion Channel, an Etsy "Christmas Memory Museum" | the brands' pages, nj.com's "25 digital Christmas gifts", Yahoo Shopping, Popular Science |
+| website to make a love letter with photos and music | no | Hey Love Letters, Letter4U, Emocia, Play With Bae, 2luv | the five makers' pages |
+| best alternatives to gifft.me | **yes, 7th** | AIskyla, Surprises.Gift, 2luv, GiftFeels, GiftsQR, QLovy, Ethos | the makers' home pages, **tryethos.io**, **/blog/gifft-me-alternatives** |
+| what website do people on tiktok use ... (US) | no | Dear You, Letter4U, Hey Love Letters, Emocia | the makers' pages |
+| página para hacer una carta digital para mi novio (Mexico) | no | Letters by Heart, Digital Letter, Canva, Gifft.me, Evently | the makers' Spanish pages |
+| site para fazer carta digital para namorado (Brazil) | no | LovePaper, Lovefy, LovePanda, Amor em Carta, Share Love Letters, LoveCode | the makers' pages |
+| what is tryethos (US) | **yes** | Ethos | tryethos.io, /about, tryethos.app |
+| what is tryethos.io used for and who is it for (US) | **yes** | Ethos | tryethos.io, /legal/privacy, w3techs, viesearch.com, scamadviser, gridinsoft |
+
+**What ChatGPT says Ethos is.** "What is tryethos": a site for personalised, interactive digital gifts (letters,
+bouquets, scrapbooks, birthday cards, games for couples) sent as a link or QR code and opened in the browser with no
+app; free to start, premium gifts $11.99 once, the short letter free, no subscription; SIA MIGLAI, Latvia, "relatively
+new"; it also warns of an unrelated journaling app at tryethos.app. "Used for and who for": a digital gifting
+platform, "not a cryptocurrency or financial platform", for couples, partners, families and friends, "more than 60
+animated templates". Both match the About page.
+
+**What changed:** two buyer answers cite our site pages for the first time in weeks: the anniversary answer puts Ethos
+first among the websites to make a gift (from /occasions/anniversary, "Interactive love letters, scrapbooks, music
+boxes, Free–$11.99"), and the boyfriend-birthday answer links /gifts/for-boyfriend twice without naming us. Ethos
+holds 7th for gifft.me alternatives. The Christmas answer cites three roundups of digital gifts (nj.com, Popular
+Science, Yahoo) that are subscriptions and vouchers: nj.com's and Popular Science's go to `link-prospects.md`.
+
 ## 2026-12-17
 
 ChatGPT with web search, the ten questions as a US user and the five "Also ask" questions in their own country

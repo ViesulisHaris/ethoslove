@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "happy-birthday-cousin",
   published: "2026-12-16",
+  updated: "2026-12-24",
   occasion: "birthday",
   templates: ["party-animals", "front-page", "popup-card"],
   content: {
@@ -205,10 +206,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Feliz cumpleaños, prima: frases para cada prima o primo",
-      description: "Frases de feliz cumpleaños para tu prima o tu primo según cómo sea: con la que creciste, la que es casi tu hermana, la que ves en las bodas. Graciosas y cortas.",
+      title: "Feliz cumpleaños, prima o primo: 29 frases bonitas",
+      description: "29 frases de feliz cumpleaños para tu prima o tu primo: bonitas, emotivas, graciosas, cortas para redes y con bendición, según lo cerca que estéis.",
       keyword: "feliz cumpleaños prima",
-      lead: "La mejor felicitación de cumpleaños para una prima nombra un recuerdo que solo compartís tú y ella: el verano en casa de los abuelos, la mesa de los niños, el secreto que guardasteis. «Feliz cumpleaños a la única persona que sabe quién rompió de verdad el enanito del jardín» gana a cualquier lista. Abajo: frases para la prima con la que creciste, la que es casi tu hermana, la que apenas ves, y también graciosas, cortas y bendiciones, para primas y primos.",
+      lead: "La mejor felicitación de cumpleaños para una prima nombra un recuerdo que solo compartís tú y ella: el verano en casa de los abuelos, la mesa de los niños, el secreto que guardasteis. «Feliz cumpleaños a la única persona que sabe quién rompió de verdad el enanito del jardín» gana a cualquier lista. Abajo: frases para la prima con la que creciste, la que es casi tu hermana o la que apenas ves, y graciosas, cortas y bendiciones. Si es para un primo, cambia el género: casi todas valen igual.",
       takeaways: [
         "Empieza por un recuerdo compartido. Con los primos casi siempre es un sitio: una casa, una cocina, un viaje largo en coche.",
         "Ajusta la frase a lo cerca que estáis. A una prima que ves dos veces al año, algo cálido y corto, no un discurso.",
@@ -264,7 +265,7 @@ export const post: BlogPost = {
           type: "p",
           text: "Que no te preocupe que sea poco. Cuando los psicólogos Amit Kumar y Nicholas Epley pidieron a varias personas que escribieran cartas de agradecimiento, quienes escribían subestimaron lo contentos y sorprendidos que se iban a sentir los lectores, y les preocupaban las palabras más que a quienes las recibían, según contó la [Universidad de Chicago](https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation). Un mensaje de cumpleaños es más pequeño que una carta, pero la lección sirve: una nota corta y sencilla de una prima de la que casi nunca sabes llega mejor de lo que crees.",
         },
-        { type: "h2", text: "Frases bonitas de cumpleaños para una prima" },
+        { type: "h2", text: "Frases bonitas y emotivas de cumpleaños para una prima" },
         {
           type: "p",
           text: "Una felicitación bonita para una prima dice en voz alta algo que la familia da por hecho: que estuvo ahí. En el entierro difícil, en la boda, al teléfono la noche en que todo salió mal. Nombra el momento, dale las gracias y para. Cuanto más corta, más llega.",

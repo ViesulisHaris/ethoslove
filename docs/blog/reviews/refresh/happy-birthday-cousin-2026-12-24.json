@@ -1,0 +1,35 @@
+{
+  "slug": "happy-birthday-cousin",
+  "keyword": "happy birthday cousin",
+  "change": "Seen but not clicked (Search Console, 28 days to 22 Dec, brand left out): /es/blog/happy-birthday-cousin 1,332 impressions at 7.6 with 6 clicks (0.45%); \"feliz cumpleaños prima\" 263 at 7.4 (22,200 a month in Mexico, 3,600 in Spain, KD 0; \"feliz cumpleaños primo\" the same). New Spanish title \"Feliz cumpleaños, prima o primo: 29 frases bonitas\" and description naming the 29 lines and their kinds; a primo note at the end of the Spanish lead; one Spanish h2 now says \"bonitas y emotivas\". updated 2026-12-24 (every h2 already opens with a 40 to 60 word answer).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "The title and description promise lines for a prima or a primo, but most lines are written to a woman: tell a primo searcher at the top how to use them. Counted 29 and found every promise in the description on the page. Polish: \"emotivas\" in a heading, \"primo o prima\" in the primo heading, drop the etymology paragraph." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "\"29\" is exact (17 quoted lines, 6 funny, 6 short; the English has the same 29) and each promise in the description has its section; templates, scheduling and links check against the code. Polish: \"Frases bonitas y emotivas\" heading, a gender line in the primo section, \"Crecisteis juntas\" in the table." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The title opens with the head query, adds the equally searched primo, and gives an honest count; the page sorts lines by how close you are, with a table of what to write and how to send it, where rivals offer a bigger pile. Polish: test a title without the number if clicks don't move; \"emotivas\" heading; \"Dios te bendiga\" wording; more primo lines later." }
+      ],
+      "applied": [
+        "ES lead ends: \"... la que es casi tu hermana o la que apenas ves, y graciosas, cortas y bendiciones. Si es para un primo, cambia el género: casi todas valen igual.\" (reader fix; \"también\" dropped to stay within the 90-word lead limit).",
+        "ES h2 \"Frases bonitas y emotivas de cumpleaños para una prima\" (polish from all three: it makes the description's \"emotivas\" visible)."
+      ],
+      "rejected": [
+        "Polish: drop the etymology paragraph, \"primo o prima\" heading, \"Crecisteis juntas\", \"Dios te bendiga\" and more primo lines: outside today's title-and-description change; left for a later refresh (noted in the diary)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Last round's fix is in, natural and at the top where a primo searcher sees it; the title names both searches and the 29 lines are there, sorted by the cousin you actually have, with what to write, how long and how to send it, rather than a bulk list to scroll." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Checked all 29 lines: neutral, male already, or right for a primo once the gender is swapped, except the eyeliner line under \"Para una prima\", so \"casi todas\" is honest; the new h2 is closer to the English; the two languages still match section for section." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both round-1 edits handled well; the title opens with the exact head query and names primo in 51 characters, the description is honest, and lines sorted by closeness with a send-it table beat the 60 to 150-line lists on page one." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (editor): put \"también\" back in the lead: it would take the lead past the 90-word limit.",
+        "Polish (search): test \"frases bonitas y graciosas\" without the number if the click rate hasn't moved by the check date; noted in the diary."
+      ]
+    }
+  ]
+}
