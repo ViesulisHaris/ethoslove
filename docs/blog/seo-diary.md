@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-24 (second run): happy-heavenly-birthday's Spanish title says "29 frases para mamá, papá…"
+- **Page:** /es/blog/happy-heavenly-birthday
+- **Why:** Second run of a Thursday; the weekly jobs ran this morning. No comparison post is 60 days old. The first open
+  backlog item waits for its named pages (the Christmas twins from 25 and 26 Dec, `/digital-cards` on the test), and the
+  pages at 11 to 20 with real searches were all touched since 16 Dec. So the data list, item 1, seen but not clicked:
+  Search Console (28 days to 22 Dec, brand left out) gives /es/blog/happy-heavenly-birthday 470 impressions at 9.1 with
+  1 click (0.2%); "feliz cumpleaños hasta el cielo" 187 at 9.2, no clicks; Mexico 129, Venezuela 62, the US 61, Spain
+  43. Measured today (Mexico, all KD 0): the keyword 2,900 a month, "...papá" 1,000, "...mamá" 720, "...hermano" 320,
+  "...abuela" 260. Mexico's mobile page one: images, Pinterest boards, two YouTube songs and lists promising "46
+  mensajes" and "160 mensajes"; ours 9th as "mensajes para recordar". People also ask: "¿Cómo decirle feliz cumpleaños
+  a una persona que está en el cielo?". Never touched by this routine.
+- **What changed:** Spanish title "Feliz cumpleaños hasta el cielo: 29 frases para mamá, papá…" (the exact count of lines
+  to the person who died, the same 29 in English); a description naming who they are for and "qué decirle a quien está
+  de duelo"; the count in the lead; the other-relatives h2 now "Feliz cumpleaños hasta el cielo para un hermano, una
+  abuela, tu pareja y más"; FAQ 3 asks the People-also-ask question. `updated` left as it was (not every h2 has its 40
+  to 60 word opening yet). The English is unchanged.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/happy-heavenly-birthday-2026-12-24.json`). Round 1: the
+  title said all 29 were for a parent (15 are), "y qué decir" hung loose, the relatives h2 lacked the searched phrase.
+  Left for a later refresh: "felicidades hasta el cielo" and "hoy el cielo está de cumpleaños" on the page, the h2
+  openings. Blog tests, lint, type check and the full tests pass; `next build --webpack` (with `NODE_USE_ENV_PROXY=1`)
+  passes and prerenders the new title.
+- **Cost:** $0.02 (two top 10s, one keyword overview); balance $3.01
+- **Check on:** 2027-01-08 whether /es/blog/happy-heavenly-birthday's click rate rises from 0.2% at about 9 (Search
+  Console, the 14 days before against the latest 14). If not, try a title without the number (search reviewer: rivals
+  promise 46 and 160).
+
 ## 2026-12-24: happy-birthday-cousin's Spanish title and description say "prima o primo" and the 29 lines
 - **Page:** /es/blog/happy-birthday-cousin
 - **Why:** First run of a Thursday: the rank check and AI answers ran (below). No comparison post is 60 days old (the

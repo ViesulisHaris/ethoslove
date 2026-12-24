@@ -6969,3 +6969,6 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-24T14:21Z | on_page/content_parsing/live | 0.00015 | blog: best-man-speech |
 | 2026-12-24T14:21Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: best-man-speech |
 | 2026-12-24T14:22Z | serp/google/organic/live/advanced | 0.004 | blog: best-man-speech |
+| 2026-12-24T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-heavenly-birthday |
+| 2026-12-24T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-heavenly-birthday |
+| 2026-12-24T16:43Z | dataforseo_labs/google/keyword_overview/live | 0.01308 | seo: happy-heavenly-birthday |

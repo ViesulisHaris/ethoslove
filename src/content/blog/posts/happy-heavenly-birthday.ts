@@ -231,10 +231,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Feliz cumpleaños hasta el cielo: mensajes para recordar",
-      description: "Mensajes de feliz cumpleaños hasta el cielo para tu madre, tu padre, un abuelo, un hermano, tu pareja o un hijo: frases cortas, mensajes largos e ideas.",
+      title: "Feliz cumpleaños hasta el cielo: 29 frases para mamá, papá…",
+      description: "29 frases de feliz cumpleaños hasta el cielo para mamá, papá, un abuelo, un hermano, tu pareja o un hijo: cortas y largas, y qué decirle a quien está de duelo.",
       keyword: "feliz cumpleaños hasta el cielo",
-      lead: "Para desear feliz cumpleaños hasta el cielo, di su nombre, los años que habría cumplido y algo que recuerdes: «Feliz cumpleaños hasta el cielo, mamá. Hoy cumplirías 68. He hecho tu bizcocho de limón y se ha hundido en el medio, como siempre le pasaba al tuyo». Aquí tienes mensajes cortos para publicar, otros más largos para una madre, un padre, un abuelo, un hermano, tu pareja, un amigo o un hijo, palabras para cuando «el cielo» no encaja y formas tranquilas de vivir el día.",
+      lead: "Para desear feliz cumpleaños hasta el cielo, di su nombre, los años que habría cumplido y algo que recuerdes: «Feliz cumpleaños hasta el cielo, mamá. Hoy cumplirías 68. He hecho tu bizcocho de limón y se ha hundido en el medio, como siempre le pasaba al tuyo». Aquí tienes 29 mensajes, cortos para publicar y largos para leer, dirigidos a una madre, un padre, un abuelo, un hermano, tu pareja, un amigo o un hijo; también palabras para cuando «el cielo» no encaja y formas tranquilas de vivir el día.",
       takeaways: [
         "Di su nombre, los años que cumpliría hoy y un recuerdo real. Eso dice más que cualquier frase hecha.",
         "«Feliz cumpleaños hasta el cielo» encaja si creía en el cielo. Si no, prueba «feliz cumpleaños, estés donde estés», o solo su nombre y la edad.",
@@ -335,7 +335,7 @@ export const post: BlogPost = {
           type: "p",
           text: "Nuestra [carta a tu padre de su hija](/blog/letter-to-dad-from-daughter) tiene una parte sobre cómo escribir a un padre que ha muerto, con una estructura que puedes repetir cada año.",
         },
-        { type: "h2", text: "Para un abuelo, un hermano, tu pareja, un amigo, un hijo o tus suegros" },
+        { type: "h2", text: "Feliz cumpleaños hasta el cielo para un hermano, una abuela, tu pareja y más" },
         {
           type: "list",
           items: [
@@ -437,8 +437,8 @@ export const post: BlogPost = {
           a: "El más concreto: su nombre, los años que cumpliría, un recuerdo real y lo que echas de menos. «Feliz cumpleaños hasta el cielo, mamá. Hoy cumplirías 70. Sigo comprando la tarta que te gustaba, esa que nadie más en esta familia quiere ni probar». Una frase que solo reconozca tu familia dice más que cualquier cita.",
         },
         {
-          q: "¿Cómo se felicita el cumpleaños a alguien que ha fallecido?",
-          a: "Háblale como lo habrías hecho: di su nombre, los años que cumpliría hoy y un recuerdo real, y luego lo que echas de menos. «Feliz cumpleaños, papá. Setenta y uno. Fui a la entrevista con tu reloj y me han cogido». Puedes publicarlo, decirlo en el cementerio o escribirlo y guardarlo.",
+          q: "¿Cómo decirle feliz cumpleaños a una persona que está en el cielo?",
+          a: "A un ser querido que ha fallecido, háblale como lo habrías hecho en vida: di su nombre, los años que cumpliría hoy y un recuerdo real, y luego lo que echas de menos. «Feliz cumpleaños, papá. Setenta y uno. Fui a la entrevista con tu reloj y me han cogido». Puedes publicarlo, decirlo en el cementerio o escribirlo y guardarlo.",
         },
         {
           q: "¿Qué le digo a mi madre en el cielo el día de su cumpleaños?",

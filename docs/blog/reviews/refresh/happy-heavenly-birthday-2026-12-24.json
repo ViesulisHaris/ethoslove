@@ -1,0 +1,38 @@
+{
+  "slug": "happy-heavenly-birthday",
+  "keyword": "happy heavenly birthday",
+  "change": "Seen but not clicked (Search Console, 28 days to 22 Dec, brand left out): /es/blog/happy-heavenly-birthday 470 impressions at 9.1 with 1 click (0.2%); \"feliz cumpleaños hasta el cielo\" 187 at 9.2, no clicks (2,900 a month in Mexico, KD 0; \"...papá\" 1,000, \"...mamá\" 720, \"...hermano\" 320, \"...abuela\" 260). Mexico's mobile page one: images, Pinterest, YouTube songs and lists promising \"46 mensajes\" and \"160 mensajes\"; ours 9th as \"mensajes para recordar\". New Spanish title \"Feliz cumpleaños hasta el cielo: 29 frases para mamá, papá…\" (the exact count of lines to the person who died, the same 29 in English), a description naming who they are for and the section for someone grieving, the count in the lead, the other-relatives h2 with the searched phrase, and FAQ 3 in People-also-ask wording. updated left as it was (not every h2 has its 40 to 60 word opening yet).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Counted 29 lines to the person who died (10 short, 6 for a mother, 6 for a father, 6 for other relatives, 1 long), so the title is honest; the lead answers with a line to send tonight, and lines built on everyday memories sorted by who died beat greeting-card verses. Polish: the keepsake note's \"la frase del billete y la palabra arrancada\" is unclear before opening the template." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Verified 29 exactly in both languages, the templates against their manifests and schemas, and the links. Fix: the description's \"y qué decir\" hangs off a list of kinds of lines; name the section for someone grieving. Polish: \"para mamá, papá…\" since only 15 lines are for a parent; \"dirigidos a\" in the lead; the older \"contado a ella\"; the count in the English lead." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 8 }, "overall": 8, "dealbreakers": [], "summary": "Title says all 29 are for mamá and papá and hides hermano and abuela; the description's \"y qué decir\" reads cut off; the h2 for other relatives carries none of the searched phrase. Polish: an abuela line, \"fallecido\" in FAQ 3's answer. Noted: 29 is smaller than rivals' 46 and 160; try a title without a number if clicks don't move." }
+      ],
+      "applied": [
+        "ES title \"Feliz cumpleaños hasta el cielo: 29 frases para mamá, papá…\" (59 chars; the editor's variant of the search fix, more natural than \"29 frases, mamá, papá y más\").",
+        "ES description ends \"…tu pareja o un hijo, cortas y largas, y qué decirle a quien está de duelo.\" (editor and search fix, 159 chars).",
+        "ES h2 \"Feliz cumpleaños hasta el cielo para un hermano, una abuela, tu pareja y más\" (search fix, with \"una abuela\", the searched form).",
+        "ES lead \"dirigidos a una madre\" (editor polish).",
+        "ES FAQ 3 answer starts \"A un ser querido que ha fallecido, háblale…\" (search polish)."
+      ],
+      "rejected": [
+        "Polish (search): an extra abuela line: it would change the count to 30 across title, description and lead.",
+        "Polish (editor, reader): the older \"contado a ella\" and keepsake-note lines, and the count in the English lead: outside this change; left for a later refresh."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every edit reads naturally and every promise holds; each message has a real, swappable detail, and the post also covers what to do that day and what to say to a grieving friend, so it is more than a list of stock phrases." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All fixes made correctly; the count still holds at 29; title 59, description 159, lead 90 words; the new h2 is natural Spain Spanish and covers the same six entries as the English; updated correctly left alone." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "All three fixes in; it beats the message lists because its 29 lines carry real memories, are split by relationship, and come with what to say when \"cielo\" doesn't fit, what to tell a grieving friend, a graveside structure and ways to spend the day." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish (search): \"felicidades hasta el cielo\" and \"hoy el cielo está de cumpleaños\" in the first section; polish (reader): \"te dé\" in the yaya line, the keepsake note; polish (editor): h2 order. Final-round polish goes in the record, not the post."
+      ]
+    }
+  ]
+}
