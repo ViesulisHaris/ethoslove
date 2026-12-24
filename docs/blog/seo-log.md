@@ -6941,3 +6941,17 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-24T06:24Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
 | 2026-12-24T06:29Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
 | 2026-12-24T06:29Z | on_page/content_parsing/live | 0.00015 | blog: virtual-kiss |
+| 2026-12-24T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: maid-of-honor-speech |
+| 2026-12-24T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: maid-of-honor-speech |
+| 2026-12-24T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | serp/google/organic/live/advanced | 0.004 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | serp/google/organic/live/advanced | 0.004 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | serp/google/organic/live/advanced | 0.004 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:21Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:22Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:22Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:22Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |
+| 2026-12-24T10:33Z | on_page/content_parsing/live | 0.00015 | blog: maid-of-honor-speech |

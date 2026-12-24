@@ -1,0 +1,150 @@
+{
+  "slug": "maid-of-honor-speech",
+  "keyword": "maid of honor speech",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 8,
+            "trust": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to lengthen the sample speech to about 380 words so it matches the promised three minutes and the five parts (thank the hosts, a fuller story, more on the partner, a clear wish), to clear up whether the couple raises a glass, to drop the advice to have the gift open as the speeches start, and to put The Letter card's speech-and-photos promise inside the free-note token."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to make the five-part times add up to three minutes, to match Emily Post on what the couple does during a toast, to quote Lumen exactly (average US rate, not 'ordinary conversation'), to drop 'for decades', to replace US-only 'seventh grade' with an age, and to fix two 'si' + conditional errors, 'Sabe de memoria' and a person switch in the Spanish Toast card."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a full sister speech example with its own heading (1,900 searches a month and a People also ask question), 'example' in the best-friend heading, a line on when the maid of honor speaks, a line that a matron of honor is covered too (5,400 searches), and an FAQ answer to 'What is the best maid of honor speech ever given?'."
+        }
+      ],
+      "applied": [
+        "Sample best-friend speech lengthened to about 380 words with a thank-you to the hosts, a fuller story, more on the partner and a clear wish; its intro now says about three minutes",
+        "Five-part table times changed to 20/80/45/20/15 seconds so they add up to three minutes (both languages)",
+        "The couple's part in a toast now matches Emily Post: they stay seated, smile or nod, and can raise a glass once it's over",
+        "Lumen sentence now quotes the average US speaking rate and the 125-150 advice exactly; 'for decades' removed",
+        "'Seventh grade' replaced with 'at twelve' everywhere in English",
+        "Scheduling line now suggests opening the morning after or on the first anniversary, not during the speeches",
+        "The Letter card's speech-and-photos promise now sits inside the {note:} token in both languages",
+        "New section with a full sister speech example (about 200 words), both languages",
+        "Best-friend example heading now 'Maid of honor speech example for a best friend'",
+        "Added a paragraph on when the maid of honor speaks, and a line that a matron of honor is covered",
+        "Added the FAQ 'What is the best maid of honor speech ever given?' (both languages)",
+        "Spanish: fixed 'si' + conditional twice, 'Sabe de memoria', the person switch in the Toast card, and took the editor's polish (recuerde, intenta que, entre 125 y 150, son un pago único, para la que necesites, pagan la boda)",
+        "Polish taken: US spelling throughout (practice, memorize, afterward), 'can lock', 'A speech often isn't written down anywhere else', hosts line no longer assumes who pays"
+      ],
+      "rejected": [
+        "Search reviewer's 'often after the parents and near the best man's' for when the maid of honor speaks: the sources disagree on the order, so the post says the order varies and to ask for the running order",
+        "Matron of honor line not added to the Spanish: Spanish has no maid/matron distinction (the search reviewer agreed)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers length and structure in the first paragraph, then gives a timed five-part table and two complete speeches (best friend and sister) with lines to borrow tonight, where the generic guides give only tips. All nine round-1 fixes checked and correct; polish only (an ambiguous 'too short', 'an hour outside town' vs forty minutes, 'someone else is hosting', 'your photos of the two of you')."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All eight round-1 fixes checked and correct. Asked for three Spanish fixes: 'Ojalá la dejes' can be heard as 'I hope you leave her', 'Déjate' alone reads as 'let yourself go', and 'va a entre 125 y 150' / 'unas 375 a 450' read as translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A timed, word-counted five-part structure plus two complete, specific sample speeches (best friend and sister) whose stories pay off in the toast, in one short page; every People also ask question is answered. All five round-1 fixes checked; polish only (mention the sister example in the description and lead, a fill-in version of the five parts, a line for a reader who dislikes the partner)."
+        }
+      ],
+      "applied": [
+        "ES: 'Ojalá la dejes' -> 'Déjala que lo haga'",
+        "ES: 'Déjate' -> 'Déjate cuidar'",
+        "ES: speaking-rate sentences reworded ('entre 375 y 450', 'se suele hablar a un ritmo de entre 125 y 150')",
+        "Polish taken to head off fixes: ES 'Si hay que explicarlas, no son' (agreement) and 'con una cera morada'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a timed five-part plan and two complete speeches with specific, borrowable details to adapt and print tonight, where a generic list of tips leaves you facing a blank page. Polish only, the same four small wording points as round 2."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every number, source line and product claim checks out against the code and the cited pages, and the post gives timed parts, full sample speeches whose word counts match what it says, and sourced etiquette in two natural languages, which the generic top results don't. Round-2 Spanish fixes checked and natural."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives timed parts, two whole speeches that read as one person's real memories, and delivery advice on one page, without a long pile of generic samples; every People also ask question is answered. Polish only: a fill-in version of the five parts, mention both samples in the lead and description, a line for a reader who dislikes the partner, a funny line or two."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_recorded": [
+        "Reader: 'the maid of honor's speech was too short'; 'an hour outside town' vs forty minutes; 'someone other than the couple is hosting'; 'photos of the two of you'",
+        "Editor: ES 'siempre que la necesites'; ES 'patatas' for pretzels",
+        "Search: a fill-in version of the five parts; name both sample speeches in the lead and description; a line for a reader who dislikes the partner; a labelled funny line or two"
+      ]
+    }
+  ]
+}

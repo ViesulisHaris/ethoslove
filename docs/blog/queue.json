@@ -16,20 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "maid-of-honor-speech",
-  "keyword": "maid of honor speech",
-  "keyword_es": "discurso de dama de honor",
-  "occasion": "wedding",
-  "templates": [
-   "the-toast",
-   "the-letter",
-   "our-timeline"
-  ],
-  "angle": "A maid of honor speech in a structure you can fill in tonight: length in minutes, the opening, one story, the turn to the couple and the toast, with sample lines and what to leave out. Shows The Toast for a guest who can't be there.",
-  "volume": 5400,
-  "difficulty": 0
- },
- {
   "slug": "best-man-speech",
   "keyword": "best man speech",
   "keyword_es": "discurso de padrino de boda",

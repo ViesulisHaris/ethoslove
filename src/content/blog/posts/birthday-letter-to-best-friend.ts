@@ -64,7 +64,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Pick one memory, one moment they showed up, one thing about them now. Leave the rest for next year's letter.",
+          text: "Pick one memory, one moment they showed up, one thing about them now. Leave the rest for next year's letter. The same digging works if you're writing a [maid of honor speech](/blog/maid-of-honor-speech) for her wedding: the story the whole speech hangs on is usually in the same places.",
         },
         { type: "h2", text: "How long a birthday letter to a best friend should be" },
         {
@@ -305,7 +305,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Elige un recuerdo, un momento en que estuvo ahí y una cosa de quién es ahora. El resto, para la carta del año que viene.",
+          text: "Elige un recuerdo, un momento en que estuvo ahí y una cosa de quién es ahora. El resto, para la carta del año que viene. La misma búsqueda sirve si te toca escribir un [discurso para su boda](/blog/maid-of-honor-speech): la anécdota sobre la que se sostiene todo el discurso suele estar en esos mismos sitios.",
         },
         { type: "h2", text: "Cuánto debe ocupar una carta de cumpleaños para tu mejor amiga" },
         {
