@@ -262,7 +262,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "The [wedding page](/occasions/wedding) has more ideas for the day, and if she's your best friend, our [digital gifts for your best friend](/gifts/for-best-friend) cover the rest of the year.",
+          text: "The [wedding page](/occasions/wedding) has more ideas for the day, and if she's your best friend, our [digital gifts for your best friend](/gifts/for-best-friend) cover the rest of the year. For the card that goes with the gift, our [wedding wishes](/blog/wedding-wishes) have lines by relationship and a three-line formula.",
         },
       ],
       faq: [
@@ -548,7 +548,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "En la [página de bodas](/occasions/wedding) tienes más ideas para el día, y si es tu mejor amiga, nuestros [regalos digitales para tu mejor amiga](/gifts/for-best-friend) cubren el resto del año.",
+          text: "En la [página de bodas](/occasions/wedding) tienes más ideas para el día, y si es tu mejor amiga, nuestros [regalos digitales para tu mejor amiga](/gifts/for-best-friend) cubren el resto del año. Para la tarjeta que acompaña al regalo, nuestras [felicitaciones de boda](/blog/wedding-wishes) tienen frases según vuestra relación y una fórmula de tres frases.",
         },
       ],
       faq: [

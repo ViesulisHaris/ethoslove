@@ -319,7 +319,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "The [wedding page](/occasions/wedding) has more ideas for the day, and if the groom is your best friend, our [digital gifts for your best friend](/gifts/for-best-friend) have ideas for his birthday too.",
+          text: "The [wedding page](/occasions/wedding) has more ideas for the day, and if the groom is your best friend, our [digital gifts for your best friend](/gifts/for-best-friend) have ideas for his birthday too. For the card, our [wedding wishes](/blog/wedding-wishes) have short, funny and family lines to borrow.",
         },
       ],
       faq: [
@@ -658,7 +658,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "En la [página de bodas](/occasions/wedding) tienes más ideas para el día, y si el novio es tu mejor amigo, nuestros [regalos digitales para tu mejor amigo](/gifts/for-best-friend) tienen ideas también para su cumpleaños.",
+          text: "En la [página de bodas](/occasions/wedding) tienes más ideas para el día, y si el novio es tu mejor amigo, nuestros [regalos digitales para tu mejor amigo](/gifts/for-best-friend) tienen ideas también para su cumpleaños. Para la tarjeta, nuestras [felicitaciones de boda](/blog/wedding-wishes) tienen frases cortas, graciosas y familiares para tomar prestadas.",
         },
       ],
       faq: [

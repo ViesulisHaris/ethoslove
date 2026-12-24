@@ -1,0 +1,95 @@
+{
+  "slug": "wedding-wishes",
+  "keyword": "wedding wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a note that the short lines saying “today” or thanking them for having you suit a card written on the day, since most cards are written beforehand."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Every product and source claim verified. Asked for four Spanish fixes (a conditional after «si», a calque, «supe que era lo vuestro», «suficientes» agreement) and a clearer English sentence about bringing the card to the reception."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a formal wedding wishes section (a standard category on ranking pages), 'formal' in the lead and description, and a takeaway that separates card timing from the three-month gift rule."
+        }
+      ],
+      "applied": [
+        "Added the note on “today” lines after the short wishes (EN and ES).",
+        "Added a Formal wedding wishes section in both languages, and 'formal' to the lead and description.",
+        "Rewrote the timing takeaway: bring or send the card around the day, the gift within three months.",
+        "Applied the four Spanish fixes and the English card-box sentence.",
+        "Polish taken: 'Send' for 'Post', cash or bank transfer for check, Our Timeline linked, scheduled gift 'opens', Our Timeline's ending line is editable, the first heading uses 'what to write in a wedding card', several small Spanish phrasing fixes, money in the Spanish description."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The three-line formula, worked through with Priya and Sam, lets the reader write their own wish in five minutes instead of copying a stock line from a long list."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made correctly; every product, template, scheduling and source claim checks out, and the Spanish adapts rather than translates. Better than the top results because it teaches how to write the wish as well as listing lines, with sourced timing."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the long list pages by showing how to write your own wish (formula, worked example, money wording, sign-offs) as well as giving lines by relationship and tone, and it answers every People also ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: present tense in the second formal line; widen the note on “today” lines to cards opened on or after the day.",
+        "Editor: 'Send any gift within three months'; 'so it can open'; mention the cash registry route; fuller Spanish description; an usted line.",
+        "Search: a 'unique wedding wishes' h3; a belated line in the can't-make-it section."
+      ]
+    }
+  ]
+}

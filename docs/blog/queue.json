@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "wedding-wishes",
-  "keyword": "wedding wishes",
-  "keyword_es": "felicitaciones de boda",
-  "occasion": "wedding",
-  "templates": [
-   "our-timeline",
-   "the-toast",
-   "the-letter"
-  ],
-  "angle": "Wedding wishes for the card, by how well you know the couple (sibling, best friend, colleague, plus-one) and by tone. Picked by its Spanish keyword (880, KD 0), where the results are lists and AI-tool blogs.",
-  "volume": 14800,
-  "volume_es": 880,
-  "difficulty": 17
- },
- {
   "slug": "engagement-wishes",
   "keyword": "engagement wishes",
   "keyword_es": "felicitaciones de compromiso",
