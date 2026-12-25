@@ -230,7 +230,7 @@ export const post: BlogPost = {
         },
         {
           q: "How do I make my boyfriend feel special with a birthday message?",
-          a: "Name one thing only you have noticed about him and say what it means to you, in two sentences, sent at midnight or first thing: \"I love that you read the last page of a book first and think nobody knows. Happy birthday.\" Save the longer words for the card. Our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend) has more lines like it, and our [midnight birthday surprise ideas](/blog/midnight-birthday-surprise-ideas) cover what to say when the clock turns.",
+          a: "Name one thing only you have noticed about him and say what it means to you, in two sentences, sent at midnight or first thing: \"I love that you read the last page of a book first and think nobody knows. Happy birthday.\" Save the longer words for the card. Our [cute things to say to your boyfriend](/blog/cute-things-to-say-to-your-boyfriend) has more lines like it, and our [midnight birthday surprise ideas](/blog/midnight-birthday-surprise-ideas) cover what to say when the clock turns. For the texts through the rest of his day, from the first one to the last before bed, see our [birthday wishes for your boyfriend](/blog/birthday-wishes-for-boyfriend).",
         },
       ],
     },
@@ -457,7 +457,7 @@ export const post: BlogPost = {
         },
         {
           q: "¿Cómo hago que mi novio se sienta especial con un mensaje de cumpleaños?",
-          a: "Dile una cosa en la que solo te has fijado tú y lo que significa para ti, en dos frases, a medianoche o a primera hora: «Me encanta que leas primero la última página de los libros y creas que nadie lo sabe. Feliz cumpleaños». Guarda lo largo para la tarjeta. Nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend) tienen más frases así, y nuestras ideas de [sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) cuentan qué decirle cuando dan las doce.",
+          a: "Dile una cosa en la que solo te has fijado tú y lo que significa para ti, en dos frases, a medianoche o a primera hora: «Me encanta que leas primero la última página de los libros y creas que nadie lo sabe. Feliz cumpleaños». Guarda lo largo para la tarjeta. Nuestras [cosas bonitas para decirle a tu novio](/blog/cute-things-to-say-to-your-boyfriend) tienen más frases así, y nuestras ideas de [sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) cuentan qué decirle cuando dan las doce. Para los mensajes del resto del día, del primero al último antes de dormir, mira nuestras [felicitaciones de cumpleaños para tu novio](/blog/birthday-wishes-for-boyfriend).",
         },
       ],
     },

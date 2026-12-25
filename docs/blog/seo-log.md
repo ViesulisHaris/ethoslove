@@ -7040,3 +7040,14 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-25T16:44Z | serp/google/organic/live/advanced | 0.006 | seo: /templates/bouquet |
 | 2026-12-25T16:45Z | serp/google/organic/live/advanced | 0.004 | seo: /templates/bouquet hosts |
 | 2026-12-25T16:45Z | serp/google/organic/live/advanced | 0.004 | seo: /templates/bouquet hosts |
+| 2026-12-25T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |

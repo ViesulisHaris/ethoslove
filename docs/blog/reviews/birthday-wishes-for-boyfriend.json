@@ -1,0 +1,150 @@
+{
+  "slug": "birthday-wishes-for-boyfriend",
+  "keyword": "birthday wishes for boyfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Midnight text isn't 'at the top' in the morning (later messages sit above it): reword the timing advice and takeaway in both languages; untangle the missed-bus line; soften 'research saying it won't' to 'you're probably overestimating that'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "A claim about the product that the code doesn't support. The post says the short wishes fit Party Animals (body: \"so you can hide up to ten of these in one gift\"; card: \"the short wishes above fit\"). In src/templates/party-animals/schema.ts each shout is z.string().trim().max(40). Two English lines are over 40 characters: \"Happy birthday to my favourite person. Not close.\" (49) and \"Coffee's on. The birthday starts when you're ready.\" (51). Four Spanish lines are over: «Feliz cumpleaños a mi persona favorita. Sin competencia» (55), «Me alegro de que existas. Y más de que seas mío» (47), «Una vuelta más al sol, el mismo buen hombre» (43) and «El café está hecho. El cumpleaños empieza cuando quieras» (56). The list also has nine items, so \"up to ten of these\" doesn't add up."
+          ],
+          "summary": "Party Animals shouts are capped at 40 characters and the short list had nine items with six lines over the cap; Spanish: 'me enseñó a que me gustaran', 'mi persona favorita con la que perder', tense clash in the haircut joke, 'cuando la toca'. Polish: Booth attribution, marquee replaces the name when set, 'te está tratando', 'sé el primer mensaje'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "No paragraph-length message although ranking pages and a People-also-ask variant ('text paragraph') want one: add a long birthday message section; the timing table's 'one from the section above' points at the long-distance section, not the crying wishes. Polish: avoid repeating the card post's '23 days' line, add a caption line."
+        }
+      ],
+      "applied": [
+        "Midnight paragraph and takeaway reworded in both languages: sent at 12:00 it is the first message of his birthday whether he reads it then or on waking; schedule it for his alarm if a buzz would wake him",
+        "Missed-bus line rewritten (EN, ES)",
+        "Research sentence now says the worry is probably overestimated; Kumar & Epley credited as 'reported by the University of Chicago', 'of Chicago Booth'",
+        "New section 'A long birthday message for your boyfriend' with a paragraph to borrow, both languages",
+        "Timing-table pointer now names the long message and the crying wishes",
+        "Short list rewritten so every line is 40 characters or fewer and there are ten (added 'Thirty, and still my favourite face'); Party Animals sentence and card say all ten fit at 40 characters each",
+        "Spanish: 'disfrutar del mar', 'la persona con la que más me gusta perder una discusión', 'Me dijo: “un corte de pelo”', 'cuando lo toca', '¿Qué tal va el cumpleaños?', midnight sentence no longer 'sé el primer mensaje'",
+        "Polish taken: 'Nineteen days' (avoid the card post's 23), 'that place you keep sending me photos of' word order, 'Exhibit A: my favourite day with you this year', Birthday Cinema card says the marquee shows his name or your own line and the age sets the candles"
+      ],
+      "rejected": [
+        "Search polish: retitle to 'sweet to funny': kept the moment-of-day title, which is the post's angle against list-style titles",
+        "Editor polish: 'lo tranquila y segura que me siento contigo': keeps the Spanish gender-neutral for the writer, so 'la calma que me das' stays"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a list of generic wishes by taking the reader through his actual day, with a send time, wishes matched to how long you've been together, and specific lines you'd really send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'Change the number in the one about thirty' can push a shout past 40 characters with a long age word: tell readers to write the age in figures (EN, ES); ES 'eres al primero que busco' -> 'el primero al que busco'; ES 'para la semana que vaya' misplaced at the end of the long-distance line."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The long message offers 'a plan for tonight' and dinner, but the post says to send the longest message before bed: make the plan for the two of you and the weekend (EN, ES)."
+        }
+      ],
+      "applied": [
+        "Party Animals age advice: write another age in figures ('27, and still my favourite face'), EN and ES",
+        "ES: 'Entre donde entre, eres el primero al que busco con la mirada'; long-distance line reordered ('para la semana que vaya' moved forward)",
+        "Long message: 'a plan for the two of you' and 'This weekend I'm cooking, and I'm doing the dishes too' (EN, ES)",
+        "Polish taken to head off fixes: The Letter card says the free note fits any of the wishes to make him cry (the long sample is over 500 characters); romantic line that repeated happy-birthday-mom replaced; the digital-gift sentence says it unlocks at a time you choose, midnight included"
+      ],
+      "rejected": [
+        "Reader polish 'All of these are under eight words': left as 'Most', which is true and keeps the sentence unchanged",
+        "Search polish 'add flirty lines': new text, not needed for the searched groups"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Gives lines you could send tonight, sorted by stage and time of day, with a plan from the midnight text to the last one before bed; the product shows up only where it helps."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product claim checks out against the code (all short wishes fit the 40-character shout, the crying wishes fit the 500-character free note), both studies are cited without overclaiming, and the Spanish reads as native."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The ranking pages are long lists grouped by tone; this gives sendable wishes for each hour of his day and each stage of the relationship, how to write your own, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'planning since October' -> 'for weeks'; 'likely to be the first message'; 'Exhibit A' line for January birthdays",
+        "Editor: 'Él sopla al móvil' in the ES Birthday Cinema card; 'In a study by' for Flynn & Adams; ES 'En todo lo bueno de este año estabas tú'",
+        "Search: swap a few sample lines that echo other posts; optional flirty lines"
+      ]
+    }
+  ]
+}
