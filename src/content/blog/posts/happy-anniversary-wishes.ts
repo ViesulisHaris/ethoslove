@@ -81,7 +81,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For a full card, our guide to [what to write in an anniversary card](/blog/what-to-write-in-an-anniversary-card) has a three-part formula and longer lines. If you're picking something to go with it, our page of [digital gifts for your husband](/gifts/for-husband) and the one for [your wife](/gifts/for-wife) have ideas that hold a message like these. If you'd rather open with a line from a poem, our [anniversary quotes](/blog/anniversary-quotes) each come with their real source.",
+          text: "For a full card, our guide to [what to write in an anniversary card](/blog/what-to-write-in-an-anniversary-card) has a three-part formula and longer lines. If you're picking something to go with it, our page of [digital gifts for your husband](/gifts/for-husband) and the one for [your wife](/gifts/for-wife) have ideas that hold a message like these. If you'd rather open with a line from a poem, our [anniversary quotes](/blog/anniversary-quotes) each come with their real source. Writing only to him? Our [happy anniversary messages for your husband](/blog/happy-anniversary-to-my-husband) go year by year, with lines for after a hard one.",
         },
         { type: "h2", text: "Happy anniversary wishes for your boyfriend or girlfriend" },
         {
@@ -305,7 +305,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para una tarjeta entera, nuestra guía de [qué escribir en una tarjeta de aniversario](/blog/what-to-write-in-an-anniversary-card) tiene una fórmula de tres partes y frases más largas. Si buscas algo que acompañe al mensaje, nuestra página de [regalos digitales para tu marido](/gifts/for-husband) y la de [tu mujer](/gifts/for-wife) tienen ideas donde cabe una felicitación como estas. Si prefieres empezar con un verso, nuestras [frases de aniversario](/blog/anniversary-quotes) llevan cada una su fuente real.",
+          text: "Para una tarjeta entera, nuestra guía de [qué escribir en una tarjeta de aniversario](/blog/what-to-write-in-an-anniversary-card) tiene una fórmula de tres partes y frases más largas. Si buscas algo que acompañe al mensaje, nuestra página de [regalos digitales para tu marido](/gifts/for-husband) y la de [tu mujer](/gifts/for-wife) tienen ideas donde cabe una felicitación como estas. Si prefieres empezar con un verso, nuestras [frases de aniversario](/blog/anniversary-quotes) llevan cada una su fuente real. ¿Le escribes solo a él? Nuestros [mensajes de feliz aniversario para tu esposo](/blog/happy-anniversary-to-my-husband) van año por año, con frases para después de un año difícil.",
         },
         { type: "h2", text: "Felicitaciones de aniversario para tu novio o tu novia" },
         {

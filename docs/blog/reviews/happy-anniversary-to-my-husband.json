@@ -1,0 +1,182 @@
+{
+  "slug": "happy-anniversary-to-my-husband",
+  "keyword": "happy anniversary to my husband",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the unclear 'two different calendars' time-apart line to be rewritten so it could be sent. Polish: a 2nd to 4th row in the by-year table, a less odd 'already ordered your usual' line."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Spanish: Merriam-Webster credited with a claim about the Spanish word; 'una terapeuta' assumed a gender; 'año justo', 'Bueno, eso', a calque in the FAQ and 'años casados' fixed. English: 'shop-bought' is British; two short lines echoed the linked love-letter-to-husband post. Polish: Our Timeline's ending and countdown are optional, US/UK words, echoes of the parents post, the older post's link text."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Title promised 'every year' while the table skips years; no heading used 'wishes' (the 3,600-a-month variant); the time-apart line was unclear in both languages. Polish: a 2nd to 4th row."
+        }
+      ],
+      "applied": [
+        "Title to 'Happy anniversary to my husband: messages by year'; short section heading uses 'wishes'",
+        "Time-apart line now 'in two different time zones' (es: 'husos horarios')",
+        "Spanish etymology line no longer attributes the Spanish word to Merriam-Webster; Gottman article line no longer assumes the therapist's gender; 'año de apretarse el cinturón', 'Menos eso', FAQ calque and 'años de casados' fixed",
+        "'shop-bought' to 'a card you bought'; the Tuesday-in-the-rain and doors lines replaced with new ones",
+        "Polish taken: 2nd to 4th row in both tables; Our Timeline 'can end on'; '3 a.m. feeds', 'navigator'; new shortcut and ice lines to avoid echoing the parents post; cut the generic opener of the by-year section; 'Table's at eight' line; Spanish 'lo mucho que has cargado tú' and 'Si la mandas gratis'; older post's link text no longer promises a line for every milestone year"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fix confirmed. Vinyl note implied a song from search plays on the record; Template.tsx shows only a library track or an uploaded file plays on the platter, and a searched song waits at the end as a preview."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All nine round-one fixes confirmed. Three Spanish calques to fix ('se notaría distinto / se nota como nosotros', 'ajusta la extensión a dónde', 'El gracias es lo que hace el trabajo'). Polish: more Spanish calques, 'coming back round', the grandmother's-soup motif repeats other posts."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fixes confirmed. The by-year table jumped from 25th to 40th, so a 30th anniversary had no row. Polish: link the anniversary quotes post, mention religious wishes in the linked post, clearer toast line."
+        }
+      ],
+      "applied": [
+        "Vinyl note (en, es): the record spins; to have the song play on it, upload an MP3 or M4A; a song from search waits at the end as a 30-second preview; 'Paid once' with the prices link",
+        "By-year row '25th to 35th' (es 'Del 25.º al 35.º')",
+        "Spanish: three calques fixed; polish taken ('durante ese tiempo', 'el lado de la cama', 'un buen comienzo', 'cotidianas', 'concluyeron')",
+        "'coming back around'; the grandmother's-soup quote replaced with a new line (braids, Saturdays) in both languages, and the line after it now says 'a small habit'",
+        "Polish taken: link to anniversary-quotes, 'religious ones included' for happy-anniversary-wishes, the toast line reworded"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-two Vinyl fix confirmed against the code. The by-year table skipped years 6-9, 11-14, 21-24 and 36-39; the text said 'three things' but the numbered list showed four."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It's the only page for this search that gives a ready line for every milestone year and for each kind of hard year (illness, loss, money trouble, arguing, time apart), and it backs its one piece of advice with a cited Gottman source instead of a list of interchangeable greeting-card wishes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-two fix confirmed. The by-year table still left gaps (6-9, 11-14, 21-24, 36-39) in both languages."
+        }
+      ],
+      "applied": [
+        "By-year rows now 5th to 9th, 10th to 14th, 15th to 24th, 25th to 39th (and the same in Spanish)",
+        "The 'his name' list item folded into the paragraph above, so the numbered list has the three things the text promises (en and es)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the usual list-of-wishes page because it shows how to write your own line, then gives sendable ones by year and for a hard year, which is what I'd forward to a friend."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of a padded list of generic wishes, it gives a three-part method with specific example lines for every milestone-year range and for each kind of hard year (illness, loss, money, arguing, distance), each built on a concrete detail a reader can swap for their own."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because, beyond their lists of messages sorted by tone, it shows how to build your own line, how long to make it for a text, card, letter or post, what to mention in each year, and what to write after a hard one, with all the on-topic People-also-ask questions answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: 'Our third anniversary, and we're in two different time zones'; 'one dog who always loved you more than he loved me'",
+        "editor: es 'Chínchale'; 'habits' instead of 'routines' in the 5th to 9th row; es Vinyl 'para escucharla'",
+        "search: a sample line for a 50th anniversary"
+      ]
+    }
+  ]
+}

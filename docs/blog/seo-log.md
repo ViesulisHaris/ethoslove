@@ -7020,3 +7020,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-25T10:30Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-quotes review |
 | 2026-12-25T10:31Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-quotes review |
 | 2026-12-25T10:36Z | on_page/content_parsing/live | 0.00015 | blog: anniversary-quotes review |
+| 2026-12-25T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | dataforseo_labs/google/keyword_ideas/live | 0.0192 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |
+| 2026-12-25T14:21Z | on_page/content_parsing/live | 0.00015 | blog: happy-anniversary-to-my-husband |

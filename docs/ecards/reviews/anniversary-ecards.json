@@ -1,55 +1,57 @@
 {
   "slug": "anniversary-ecards",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "rounds": [
     {
       "fact": 10,
-      "searcher": 10,
+      "searcher": 8,
       "reader": 8,
       "fixes": [
-        "Free note: 'with a song if you like' (music is optional) in the lead and FAQ 1; 'pick a song if you like' in the free-online FAQ",
-        "Hero sentence reworded away from new-year (ES word for word) and the 'send it as a link' pattern of the siblings",
-        "Virtual section: the video-call sentence no longer echoes funny-valentines ('so you hear the laugh')",
-        "Lead paragraph 1 ending, the app FAQ answer and the 'Pick one of the six' FAQ opening reworded away from christmas, valentines, birthday, new-year and funny-valentines",
-        "ES distance FAQ: 'allí' no longer twice; ES Vinyl 'impresa en el libreto'; ES Award 'el motivo del premio'"
+        "Searcher: the hero now says which card is free ({note:} token), since the lead renders low on the page; new FAQ \"What are some good ecards for a couple?\" (People also ask: good ecards for couples), EN and ES, with Paper Moon and the picnic; the EN description starts \"Anniversary ecards\" (also under the 160-character limit)",
+        "Reader: payment, app, send, schedule and free-email sentences reworded off the sibling pages (valentines, funny-valentines, new-year, birthday, christmas), each new wording checked again for six-word runs shared with any sibling; ES lead calque \"las cosas que etiquetas\" -> \"las cosas a las que pones etiqueta\"",
+        "Fact-checker (nit): \"the link only shows the time left\" -> \"shows only a countdown\" (the waiting screen also shows the name and date)",
+        "gift-guides test: \"single payment each\" reads as per gift; now \"one payment for the template\""
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 9,
+      "reader": 7,
+      "fixes": [
+        "Searcher: the hero says what the free card is (a sealed note of up to 500 characters, or a sealed letter with photos with the note off); The Award is labelled the funny one in its heading and in the wife answer (\"Funny Anniversary Ecards\" ranks); the free-online FAQ question adds \"or by email\"",
+        "Reader: the lead run-on split (\"is paid once, at publishing, and no subscription follows; the design stays yours\"); ES section 2 agreement (\"Mándalo\" after \"Una de pago\" -> \"Envía el enlace\") and the stray contrastive \"sí\"; ES hero \"hasta el día y la hora que elijas\"; section 2 and the send answers reworded off new-year, birthday, valentines and funny-valentines (\"hold off until breakfast\", \"brings up a countdown and nothing else\", \"wherever the two of you talk most\", \"vuestro chat de siempre\"); the free answer opens \"Just one\"",
+        "Fact-checker (nit): the ES app answer also names a tablet, as the EN one does",
+        "Heading word limit (nine): the award heading is now \"The funny one: a trophy for what they deny\""
       ]
     },
     {
       "fact": 8,
-      "searcher": 10,
-      "reader": 9,
-      "fixes": [
-        "Hero: a paid card stays shut only when scheduled, until the hour the sender picks (gift.ts:422, extras.tsx); now 'schedule a paid card and it stays shut until the hour you pick on the day' / 'si es de pago y la programas, no se abre hasta la hora que elijas'",
-        "Lead and digital-card FAQ: 'add photos and a song where the card takes them' echoed the birthday page; reworded in both languages",
-        "'comes around' (American English); ES app question '¿Tu pareja necesita una app…?' (read as usted) and 'su móvil o su ordenador'"
-      ]
-    },
-    {
-      "fact": 10,
-      "searcher": 10,
-      "reader": 9,
-      "fixes": [
-        "Hero trimmed to the 30-word budget (spread-budget test) before this round",
-        "Lead paragraph 1: the words clause moved after the list of scenes (the colon pointed the list at 'the words'), and the ES repeat 'las palabras … son tuyas' twice removed",
-        "ES app FAQ answer no longer shares 'se abre en el navegador de su móvil' with the valentines page"
-      ]
-    },
-    {
-      "fact": 9,
-      "searcher": 10,
+      "searcher": 9,
       "reader": 8,
       "fixes": [
-        "ES app answer 'Le basta con tocar el enlace' was false with a password (LockScreen, g/[shortId]/page.tsx:61-68) or a schedule; EN and ES app answers now say the card is a web page behind the link, seen in the browser with no account or download, which also moves them off the birthday and funny-valentines wording",
-        "Free-online FAQ: the three steps no longer echo the new-year text FAQ ('the card plays straight from the link', 'Put a sentence of your own in the email as well')",
-        "Picnic lead wording ('the things you tag') kept: the reader's alternative 'each with a tag' is false for the photos, which come out untagged"
+        "Fact-checker (dealbreaker): the locked scheduled link was said to show only a countdown; scheduled-screen.tsx also shows the sender name and when it opens. Now: \"the link shows your name, when it opens and a countdown, but none of the card\" / \"el enlace enseña tu nombre, cuándo se abre y una cuenta atrás, pero nada de la tarjeta\"",
+        "Searcher: the hero says the other five are paid once (\"The Letter … is free; the other five are paid once and can stay shut until the hour you pick\" / \"las otras cinco son de pago único\"); the send question adds \"online\"",
+        "Reader (8.5): section 2 \"set the date, the hour they usually wake up and their time zone\" (was clumsy); the wife answer keeps the list pattern (\"…: the award, the funny one\"), EN and ES; ES couple answer no longer repeats \"los dos\" (\"mandada al chat que comparten\"); ES letter \"espera al final a que le den al play\""
       ]
     },
     {
       "fact": 10,
+      "searcher": 9,
+      "reader": 9,
+      "fixes": [
+        "Searcher: the People-also-ask \"which is the best eCard company\" answered without naming any: new FAQ \"What should I look for in an ecard site?\" / \"¿Qué miro al elegir una web de tarjetas virtuales?\" (really free or a trial, account or app to open it, a set hour in their time zone, pay once or monthly; then what this site does, with Schedule the reveal under Extras, as the Extras test asks); the EN description shortened",
+        "Reader: \"sign off with every name in the family\"; ES section 2 no longer repeats the heading verb or \"enlace\" (\"Si es de pago, la tarjeta se queda cerrada hasta el desayuno\", \"hasta esa hora, enseña tu nombre\"); ES description ends \"Hay una gratis\" (valentines ends \"Una es gratis\")",
+        "Fact-checker (nit): the free idea heading is neutral in both setups: \"The free one: sealed in wax for the date\" / \"La gratis: sellada con lacre para la fecha\""
+      ]
+    },
+    {
+      "fact": 6,
       "searcher": 10,
       "reader": 9,
       "fixes": [
-        "held: not 10/10/10 within five rounds. Applied to the draft: EN app answer 'any browser, on a phone or a computer' ('the browser on their phone' is on funny-valentines and valentines); ES app answer 'una página web a la que lleva el enlace' ('detrás del enlace' read translated); ES free-email answer 'la tarjeta se abre desde el propio enlace' (new-year has 'se reproduce en su navegador' next to the same attachment point)"
+        "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) \"the whole Letter costs nothing\" is false with the note off, since video, voice and photos past ten are extras (publish.ts:121-126, en.json:4339); now \"The Letter, with up to ten photos, costs nothing\", and \"in full, with your photos\" -> \"with up to ten photos\" in the lead and the first FAQ, EN and ES; scheduling sentences say \"can\" (\"a paid card can open at a set hour\", \"pueden abrirse a la hora que fijes\", \"puede quedarse cerrada\"); the free heading \"a letter sealed in wax\" (the old one read as sealed until the date)",
+        "Reader: semicolons in the ecard-site FAQ, EN and ES (\"abrirla\" had no antecedent); ES section 2 \"la hora a la que suele despertarse\" (\"desayuno\" twice)",
+        "Searcher: 10, optional polish not applied"
       ]
     }
   ],
@@ -178,6 +180,61 @@
         }
       ],
       "held": "2026-12-18: 9/10/8 after five rounds; draft in docs/ecards/drafts/anniversary-ecards.md"
+    },
+    {
+      "date": "2026-12-23",
+      "rounds": [
+        {
+          "fact": 10,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "Free note: 'with a song if you like' (music is optional) in the lead and FAQ 1; 'pick a song if you like' in the free-online FAQ",
+            "Hero sentence reworded away from new-year (ES word for word) and the 'send it as a link' pattern of the siblings",
+            "Virtual section: the video-call sentence no longer echoes funny-valentines ('so you hear the laugh')",
+            "Lead paragraph 1 ending, the app FAQ answer and the 'Pick one of the six' FAQ opening reworded away from christmas, valentines, birthday, new-year and funny-valentines",
+            "ES distance FAQ: 'allí' no longer twice; ES Vinyl 'impresa en el libreto'; ES Award 'el motivo del premio'"
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Hero: a paid card stays shut only when scheduled, until the hour the sender picks (gift.ts:422, extras.tsx); now 'schedule a paid card and it stays shut until the hour you pick on the day' / 'si es de pago y la programas, no se abre hasta la hora que elijas'",
+            "Lead and digital-card FAQ: 'add photos and a song where the card takes them' echoed the birthday page; reworded in both languages",
+            "'comes around' (American English); ES app question '¿Tu pareja necesita una app…?' (read as usted) and 'su móvil o su ordenador'"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Hero trimmed to the 30-word budget (spread-budget test) before this round",
+            "Lead paragraph 1: the words clause moved after the list of scenes (the colon pointed the list at 'the words'), and the ES repeat 'las palabras … son tuyas' twice removed",
+            "ES app FAQ answer no longer shares 'se abre en el navegador de su móvil' with the valentines page"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 10,
+          "reader": 8,
+          "fixes": [
+            "ES app answer 'Le basta con tocar el enlace' was false with a password (LockScreen, g/[shortId]/page.tsx:61-68) or a schedule; EN and ES app answers now say the card is a web page behind the link, seen in the browser with no account or download, which also moves them off the birthday and funny-valentines wording",
+            "Free-online FAQ: the three steps no longer echo the new-year text FAQ ('the card plays straight from the link', 'Put a sentence of your own in the email as well')",
+            "Picnic lead wording ('the things you tag') kept: the reader's alternative 'each with a tag' is false for the photos, which come out untagged"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "held: not 10/10/10 within five rounds. Applied to the draft: EN app answer 'any browser, on a phone or a computer' ('the browser on their phone' is on funny-valentines and valentines); ES app answer 'una página web a la que lleva el enlace' ('detrás del enlace' read translated); ES free-email answer 'la tarjeta se abre desde el propio enlace' (new-year has 'se reproduce en su navegador' next to the same attachment point)"
+          ]
+        }
+      ]
     }
   ]
 }
