@@ -3,7 +3,7 @@ import { Caveat, Caveat_Brush, DM_Serif_Display, Fraunces, Homemade_Apple, JetBr
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { CLIENT_NAMESPACES } from "@/i18n/client-namespaces";
 import { pickMessages } from "@/i18n/messages-subset";
 import { SITE } from "@/config/site";
@@ -138,10 +138,15 @@ export function generateStaticParams() {
   return CHARGED_CURRENCIES.flatMap((currency) => routing.locales.map((locale) => ({ currency, locale })));
 }
 
+/** Anything with a dot in it skips the proxy (src/proxy.ts): /.well-known/assetlinks.json comes here as a currency and a language. */
+const isOurs = (currency: string, locale: string): locale is Locale => hasLocale(routing.locales, locale) && (CHARGED_CURRENCIES as string[]).includes(currency);
+
 export async function generateMetadata({
   params,
 }: Omit<LayoutProps<"/[currency]/[locale]">, "children">): Promise<Metadata> {
-  const { locale } = await params;
+  const { currency, locale } = await params;
+  // Asked before any page's own title and description, which can't be written in a language that isn't one.
+  if (!isOurs(currency, locale)) notFound();
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
     metadataBase: new URL(SITE.url),
@@ -183,7 +188,7 @@ export const viewport: Viewport = {
 
 export default async function RootLayout({ children, params }: LayoutProps<"/[currency]/[locale]">) {
   const { currency, locale } = await params;
-  if (!hasLocale(routing.locales, locale) || !(CHARGED_CURRENCIES as string[]).includes(currency)) notFound();
+  if (!isOurs(currency, locale)) notFound();
   setRequestLocale(locale);
   // Only the few namespaces every page's client components read; each route group and page adds
   // its own below (src/i18n/client-namespaces.ts). Left to default, this sent the whole catalogue.
