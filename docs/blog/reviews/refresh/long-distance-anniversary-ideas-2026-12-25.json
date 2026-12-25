@@ -1,0 +1,134 @@
+{
+  "slug": "long-distance-anniversary-ideas",
+  "keyword": "long distance anniversary ideas",
+  "change": "Push the pages that sit just off page one (seo-backlog): one sentence in the \"Left it too late to send anything?\" paragraph linking /templates/bouquet (\"digital bouquet you build stem by stem\" / \"ramo de flores virtual que montas tallo a tallo\"; Spain mobile 10 for \"ramo de flores virtual\" on 25 Dec, People also ask \"¿Cómo mandar flores a distancia?\"; Search Console 10.3 for that phrase, 12.0 for \"ramo virtual\"), at 28% of the post, both languages. updated left as it was: not every h2 has its 40 to 60 word opening yet (seo-backlog.md, \"How to link\").",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The link sits naturally in the late-sender paragraph. Fix: someone ordering on the day may be past their midnight, so \"at their midnight\" misleads; and nothing says the bouquet and scheduling are paid. Polish: \"twenty-nine hours\" holds only for the five-hour example."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code (stem by stem; premium with scheduling in a chosen time zone; the link resolves); the product is mentioned exactly twice in the text, VOICE.md's limit; the Spanish reads as Spain's. Polish: \"allí\" twice in the Spanish sentence."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix: \"at their midnight instead\" can mislead a reader ordering on the day; say \"at whatever time you choose\", and drop \"cuando allí den las doce\", which can read as noon. Polish for later: a line for monthly anniversaries, a title with a hook."
+        }
+      ],
+      "applied": [
+        "EN \"can open on their phone at their midnight instead.\" → \"(premium, paid once) can be on their phone today instead, set to open at the hour you choose.\"; ES \"puede abrirse en su móvil cuando allí den las doce.\" → \"(premium, se paga una vez) puede estar hoy mismo en su móvil, programado para abrirse a la hora que elijas.\" (reader and search fixes; also removes the second \"allí\")."
+      ],
+      "rejected": [
+        "Polish \"twenty-nine hours\", a monthly-anniversary line and a new title: outside today's change, left for a later refresh."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The fix is right: it says the bouquet is paid, can arrive today and opens at the sender's hour; the whole-day plan with a real timetable and three messages beats a list of ideas. Polish: \"twenty-nine hours\" holds only five hours apart."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The sentence is now true for someone ordering on the day and the Spanish reads as Spain's. Fix: VOICE.md, \"Never type a fact that the code holds\": write \"paid once\" for one template as {free:bouquet} and drop the typed \"premium\", as other posts naming Bouquet do."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The fix is made in both languages and the link text follows naturally from the florist line; the timed plan for the day is what beats page one's numbered lists. Polish for later: a monthly-anniversary line, a title naming the plan."
+        }
+      ],
+      "applied": [
+        "EN \"(premium, paid once)\" → \"({free:bouquet})\"; ES \"(premium, se paga una vez)\" → \"({free:bouquet})\" (fills as \"paid once\" / \"de pago único\" today, src/content/blog/fill.ts)."
+      ],
+      "rejected": [
+        "Polish (\"twenty-nine hours\", a monthly line, a new title): outside today's change, left for the refresh that moves `updated`."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The rendered sentence (\"(paid once)\", set to open at the hour you choose) reads naturally, says it costs money and appears where a late sender needs it; the whole-day plan with a timetable and messages beats page one's idea lists. Polish: \"twenty-nine hours\" holds only five hours apart."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "{free:bouquet} renders \"paid once\" / \"de pago único\" (Bouquet is premium), both read naturally and can't go stale; every claim checks against the code, two product mentions in the text, Spain's Spanish throughout. Noted the same typed \"(premium)\" in last-minute-valentines-gifts."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new sentence follows from the florist line and answers Spain's \"¿Cómo mandar flores a distancia?\"; the timed New York and Lisbon plan is what beats page one's numbered lists. Polish for later: a monthly line, a title naming the plan, \"twenty-nine hours\", \"five time zones\" vs \"cinco horas\"."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish from the final round: not applied after the final round, as RUBRIC.md says; left for the refresh that moves `updated`."
+      ]
+    }
+  ]
+}

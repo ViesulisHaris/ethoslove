@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "last-minute-valentines-gifts",
   published: "2026-12-08",
-  updated: "2026-12-11",
+  updated: "2026-12-25",
   occasion: "valentines",
   templates: ["xoxo", "scratch-card", "the-letter"],
   content: {
@@ -37,7 +37,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "This year the 14th is a Sunday, and plenty of deliveries don't run on Sundays, so read \"arrives by Valentine's Day\" as \"arrives by Friday\", which leaves Saturday if it's late. Same-day delivery can still save you, but check the shop's order cut-off and whether it delivers at the weekend before you pay. If it's down to hours, a [virtual valentine](/occasions/valentines) or a [valentine ecard](/gifts/valentines-ecards) is made on your phone and opens on theirs, and our [last-minute gifts page](/gifts/last-minute) has eight you can send today.",
+          text: "This year the 14th is a Sunday, and plenty of deliveries don't run on Sundays, so read \"arrives by Valentine's Day\" as \"arrives by Friday\", which leaves Saturday if it's late. Same-day delivery can still save you, but check the shop's order cut-off and whether it delivers at the weekend before you pay. If it's down to hours, a [virtual valentine](/occasions/valentines), a [valentine ecard](/gifts/valentines-ecards) or a [digital bouquet you build stem by stem](/templates/bouquet) ({free:bouquet}) is made on your phone and opens on theirs, and our [last-minute gifts page](/gifts/last-minute) has eight you can send today.",
         },
         { type: "h2", text: "A few days left: last-minute gifts to buy" },
         {
@@ -231,7 +231,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Este año el 14 cae en domingo, y muchas entregas no se hacen en domingo, así que lee «llega antes de San Valentín» como «llega como tarde el viernes», y si se retrasa te queda el sábado. La entrega en el mismo día aún puede salvarte, pero antes de pagar mira la hora límite para pedir y si la tienda entrega en fin de semana. Si ya vas con las horas contadas, un [regalo de San Valentín digital](/occasions/valentines) o una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) se hace desde tu móvil y se abre en el suyo, y en nuestra [página de regalos de última hora](/gifts/last-minute) tienes ocho para enviar hoy.",
+          text: "Este año el 14 cae en domingo, y muchas entregas no se hacen en domingo, así que lee «llega antes de San Valentín» como «llega como tarde el viernes», y si se retrasa te queda el sábado. La entrega en el mismo día aún puede salvarte, pero antes de pagar mira la hora límite para pedir y si la tienda entrega en fin de semana. Si ya vas con las horas contadas, un [regalo de San Valentín digital](/occasions/valentines), una [tarjeta de San Valentín virtual](/gifts/valentines-ecards) o un [ramo de flores virtual que montas tallo a tallo](/templates/bouquet) ({free:bouquet}) se hace desde tu móvil y se abre en el suyo, y en nuestra [página de regalos de última hora](/gifts/last-minute) tienes ocho para enviar hoy.",
         },
         { type: "h2", text: "Quedan unos días: regalos de última hora para comprar" },
         {
