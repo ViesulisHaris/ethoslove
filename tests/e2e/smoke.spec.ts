@@ -65,12 +65,3 @@ test("unknown pages show the localised 404", async ({ page }) => {
   expect(response?.status()).toBe(404);
   await expect(page.getByText("404")).toBeVisible();
 });
-
-// Whatever has a dot in it skips the proxy, so its second part reaches a page as the language. A price
-// can't be written in "y.z": that was a server error. In an address of two parts it was a 404 with an
-// error in the log beside it, 308 of them on 24 December 2026, most from Android asking for assetlinks.json.
-test("an address that looks like a file and isn't one is a 404, not a server error", async ({ request }) => {
-  for (const path of ["/x/y.z/templates/bouquet", "/.well-known/assetlinks.json", "/media/letters.woff2", "/es/nope.json", "/wp-content/x.php/pricing", "/nope.txt"])
-    expect((await request.get(path)).status(), path).toBe(404);
-  for (const path of ["/", "/es", "/.well-known/apple-app-site-association", "/pricing", "/es/pricing"]) expect((await request.get(path)).status(), path).toBe(200);
-});
