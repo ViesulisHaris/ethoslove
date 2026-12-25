@@ -24,7 +24,10 @@ import { useEditor } from "@/lib/editor/store";
 import { stuckUploads, type StuckUpload } from "@/lib/editor/failed-uploads";
 import { refusedPart, type NamedPart } from "@/lib/gift/unfinished-parts";
 import { LIMITS } from "@/config/site";
-import { getEntitlement, publishGift, reportPublishBlock } from "@/app/actions/gift";
+import { getEntitlement, reportPublishBlock } from "@/app/actions/gift";
+import { sendGift } from "@/lib/editor/send-gift";
+import { refusalOf } from "@/lib/gift/publish-refusals";
+import { BRAND } from "@/config/brand";
 import { getIdeaHint } from "@/app/actions/monthly-idea";
 import type { IdeaHint, IdeaMode } from "@/lib/lifecycle/monthly-idea";
 import { useEtsyMode } from "./etsy-claim";
@@ -420,16 +423,7 @@ export function PublishSheet({
     setError(null);
     setRefusedFields([]);
     setRefusedPartName(null);
-    const giftId = await state.ensureRemote();
-    if (!giftId) {
-      setBusy(false);
-      setError("no_gift");
-      return;
-    }
-    await state.uploadPending();
-    const result = await publishGift({
-      giftId,
-      data: useEditor.getState().serializedForServer(),
+    const result = await sendGift({
       removeWatermark: state.removeWatermark,
       password: state.password || undefined,
       schedule:
@@ -442,6 +436,9 @@ export function PublishSheet({
       ...(needsTerms && termsOn ? { acceptFreeTerms: true } : {}),
     });
     setBusy(false);
+    // Files that went with a draft that was gone and aren't on this device: the checklist now names
+    // them, each with its way out, and Publish waits for it.
+    if (!result.ok && result.error === "files_missing") return;
     // The gift ready went meanwhile (used in another tab, or refunded): the pay panel, as today.
     if (!result.ok && useGift && result.error === "payment_required") {
       setPayInstead(true);
@@ -464,6 +461,9 @@ export function PublishSheet({
       const refused = result.error === "invalid_data" ? (result.problems ?? []).filter((path) => path.startsWith("fields.")) : [];
       setRefusedFields([...new Set(refused.map((path) => path.split(".")[1]).filter(Boolean))]);
       setRefusedPartName(result.error === "invalid_data" ? refusedPart(result.problems) : null);
+      // Not covered after all (refunded, or another account signed in since the sheet opened): ask
+      // again, and the pay panel takes the place of the button and of this answer.
+      if (result.error === "payment_required") void getEntitlement(slug).then(setFetchedEntitlement);
       return;
     }
     // Notes left out of a group card because they were taken back since this editor last looked: out of its copy too.
@@ -494,7 +494,7 @@ export function PublishSheet({
     if (inApp) {
       const sent = useEditor.getState();
       tell("published", {
-        giftId,
+        giftId: result.giftId,
         shortId: result.data.shortId,
         url: `${window.location.origin}${SITE.giftPath}/${result.data.shortId}`,
         status: result.data.status,
@@ -893,13 +893,13 @@ export function PublishSheet({
                 {t(replyRefused === "reply_used" ? "freeReplyUsed" : "freeReplyInvalid")}
               </Notice>
             ) : null}
-            {error ? (
-              <Notice tone="warn" className="mt-6">
+            {error && !(error === "payment_required" && decision && !decision.ok) ? (
+              <Notice tone="warn" className="mt-6" data-testid="publish-refused">
                 {refusedFields.length
                   ? t("errorFields", { fields: refusedFields.map(fieldLabel).join(", ") })
                   : refusedPartName
                     ? t("errorPart", { part: t(`parts.${refusedPartName}`) })
-                    : t("error", { error })}
+                    : t(`refused.${refusalOf(error, { out: state.status !== "draft" })}`, { email: BRAND.supportEmail })}
               </Notice>
             ) : null}
 

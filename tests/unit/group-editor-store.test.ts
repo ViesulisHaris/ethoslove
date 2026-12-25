@@ -15,10 +15,12 @@ import { manifest } from "@/templates/_group-reference/manifest";
 const saved = vi.hoisted(() => ({ drafts: [] as unknown[] }));
 const signAssetUrls = vi.fn(async (paths: string[]) => ({ ok: true as const, data: Object.fromEntries(paths.map((p) => [p, `https://signed.test/${p}?token=abc`])) }));
 const saveDraft = vi.fn(async (input: { data: unknown }) => (saved.drafts.push(input.data), { ok: true as const, data: { savedAt: "now" } }));
-vi.mock("@/app/actions/gift", () => ({ ensureDraft: vi.fn(async () => ({ ok: true, data: { giftId: GIFT, shortId: "abc234def" } })), saveDraft, signAssetUrls }));
+const ensureDraft = vi.fn(async () => ({ ok: true, data: { giftId: GIFT, shortId: "abc234def" } }));
+vi.mock("@/app/actions/gift", () => ({ ensureDraft, saveDraft, signAssetUrls }));
 
 const { useEditor } = await import("@/lib/editor/store");
 const { draftKey, serializeForLocal, localRefs } = await import("@/lib/editor/persistence");
+const { stuckUploads } = await import("@/lib/editor/failed-uploads");
 
 const GIFT = "6f1c2a3b-4d5e-4f60-8a7b-9c0d1e2f3a4b";
 const path = (key: string) => `gifts/${GIFT}/c${key}.webp`;
@@ -135,6 +137,39 @@ describe("the card's own list", () => {
     useEditor.getState().removeContribution("key0000001");
     expect(notes().map((item) => item.key)).toEqual(["key0000002", "key0000003"]);
     expect(useEditor.getState().assets.ckey0000001).toBeUndefined();
+  });
+});
+
+describe("a card whose draft row is gone (tests/unit/publish-lost-draft.test.ts)", () => {
+  const FRESH = "7a2d3b4c-5e6f-4071-9b8c-0d1e2f3a4b5c";
+  const lost = () => stuckUploads(useEditor.getState().data, useEditor.getState().assets);
+
+  it("carries on with every note, and names the photos that went with the row until they are taken off", async () => {
+    await open({ ...blank, contributions: [withPhoto(1), note(2), withPhoto(3)] });
+    saveDraft.mockResolvedValueOnce({ ok: false, error: "not_found" } as never);
+    ensureDraft.mockResolvedValueOnce({ ok: true, data: { giftId: FRESH, shortId: "new234def" } });
+
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    expect(useEditor.getState().giftId).toBe(FRESH);
+    expect(notes().map((item) => [item.name, item.note])).toEqual([["Guest 1", "Note 1"], ["Guest 2", "Note 2"], ["Guest 3", "Note 3"]]);
+    expect(lost()).toEqual([{ group: "photos", count: 2, title: undefined, reason: "missing", retryable: false }]);
+    // Nothing still points into a folder this account can't use, which would be refused at every save.
+    expect(JSON.stringify(toServer())).not.toContain(GIFT);
+
+    await useEditor.getState().dropStuckUploads("photos");
+    expect(lost()).toEqual([]);
+    expect(notes()).toEqual([note(1), note(2), note(3)]);
+  });
+
+  it("keeps the photos when the row was only published from somewhere else: this account still has them", async () => {
+    await open({ ...blank, contributions: [withPhoto(1)] });
+    saveDraft.mockResolvedValueOnce({ ok: false, error: "not_draft" } as never);
+    ensureDraft.mockResolvedValueOnce({ ok: true, data: { giftId: FRESH, shortId: "new234def" } });
+
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    expect(useEditor.getState().giftId).toBe(FRESH);
+    expect(lost()).toEqual([]);
+    expect(toServer().contributions).toEqual([withPhoto(1)]);
   });
 });
 

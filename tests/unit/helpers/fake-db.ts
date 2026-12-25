@@ -36,6 +36,7 @@ const UNIQUE: Record<string, string[][]> = {
 };
 
 const DEFAULTS: Record<string, Row> = {
+  gifts: { status: "draft", is_premium: false, watermark: true, password_hash: null, unlock_at: null, timezone: null, locale: "en", published_at: null },
   purchases: { status: "pending", template_slugs: [], currency: "usd", creator_code: null, ref: null, discount_amount: null, kind: null, terms_consent: null, terms_consent_at: null, store: null, store_product_id: null, store_transaction_id: null, store_environment: null, stripe_invoice_id: null, membership_id: null },
   template_unlocks: { purchase_id: null },
   gift_credits: { spent_slug: null, spent_at: null, revoked_at: null },

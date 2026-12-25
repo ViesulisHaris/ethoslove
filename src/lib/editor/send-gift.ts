@@ -1,0 +1,56 @@
+"use client";
+
+import { publishGift } from "@/app/actions/gift";
+import { stuckUploads } from "./failed-uploads";
+import { useEditor } from "./store";
+
+/** What the send screen decides besides the gift itself (components/editor/publish-sheet.tsx). */
+export type SendOptions = {
+  removeWatermark: boolean;
+  password?: string;
+  schedule?: { unlockAt: string; timezone: string };
+  replyToken?: string;
+  useGift?: true;
+  quiet?: true;
+  acceptFreeTerms?: true;
+};
+
+type Published = Awaited<ReturnType<typeof publishGift>>;
+/** What the server answered, with the id the gift went out under; or why it was never asked. */
+export type SendResult = (Extract<Published, { ok: true }> & { giftId: string }) | Extract<Published, { ok: false }>;
+
+/**
+ * Publishes the gift open in the editor, its files first.
+ *
+ * The draft row this device remembers can be gone by then: deleted in My gifts, tidied away, or made
+ * under another account this browser was signed in to. A draft then moves to a fresh row, once, the
+ * way the autosave moves one (syncNow), and goes out from there with everything that was asked for
+ * the first time. Until 25 Dec 2026 only an edit set that off: a buyer who came back from paying and
+ * pressed Publish was refused ten times in 1 h 46 min.
+ *
+ * A gift that is already out never moves. Its recipient holds the link to it, and a copy would be a
+ * second gift.
+ */
+export async function sendGift(options: SendOptions): Promise<SendResult> {
+  const editor = useEditor.getState;
+  const publish = async (giftId: string): Promise<SendResult> => {
+    // A request that never gets an answer throws; at the button that is a refusal like any other.
+    const result = await publishGift({ giftId, data: editor().serializedForServer(), ...options }).catch(() => ({ ok: false as const, error: "unreachable" }));
+    return result.ok ? { ...result, giftId } : result;
+  };
+
+  const giftId = await editor().ensureRemote();
+  if (!giftId) return { ok: false, error: "no_gift" };
+  await editor().uploadPending();
+  const answer = await publish(giftId);
+  if (answer.ok || answer.error !== "not_found" || editor().status !== "draft") return answer;
+
+  await editor().syncNow();
+  // The same row when the save found it after all; the one the autosave is making when it got there first.
+  const fresh = await editor().ensureRemote();
+  if (!fresh || fresh === giftId) return answer;
+  await editor().uploadPending();
+  // Files that went with the old row and aren't on this device: the checklist says which, and what to do.
+  if (stuckUploads(editor().data, editor().assets).length > 0) return { ok: false, error: "files_missing" };
+  return publish(fresh);
+}

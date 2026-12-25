@@ -56,6 +56,18 @@ async function requireContext(): Promise<Ctx> {
 }
 
 /**
+ * Why a gift's own row was not read. PostgREST answers a single row that isn't there with PGRST116:
+ * the gift was deleted, or belongs to another account (row-level security shows neither). Any other
+ * error is the database not answering, which says nothing about the gift. The editor moves a draft
+ * that is gone to a fresh row (lib/editor/store.ts), so a hiccup must never read as one.
+ */
+function unreadGift(error: { code?: string; message: string } | null): "not_found" | "unavailable" {
+  if (!error || error.code === "PGRST116") return "not_found";
+  console.error(`[gift] row not read: ${error.code ?? "no code"} ${error.message}`);
+  return "unavailable";
+}
+
+/**
  * Owners can only write drafts themselves (RLS, migration 0007). What recipients see, a publish or
  * an edit to a live gift, is written with the service role once the publish rules have passed, so
  * without SUPABASE_SERVICE_ROLE_KEY those writes are refused up front rather than by the database.
@@ -224,13 +236,13 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
   }
   if (!loose) return { ok: false, error: "invalid_data" };
 
-  const { data: row } = await ctx.supabase
+  const { data: row, error: rowError } = await ctx.supabase
     .from("gifts")
     .select("status, template_slug, unlock_at, password_hash, watermark, free_tier:data->>freeTier, held_photos:data->photos, stored_extra:data->>holidayExtra")
     .eq("id", input.data.giftId)
     .eq("user_id", ctx.user.id)
     .single();
-  if (!row) return { ok: false, error: "not_found" };
+  if (!row) return { ok: false, error: unreadGift(rowError) };
   // An old copy of a draft left on a phone must never land on a gift that went live since.
   if (input.data.expectDraft && row.status !== "draft") return { ok: false, error: "not_draft" };
   // A gift that is out is read by its recipient: it keeps both names, as it always had to.
@@ -344,7 +356,7 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
     .eq("id", input.data.giftId)
     .eq("user_id", ctx.user.id)
     .single();
-  if (giftError || !gift) return { ok: false, error: "not_found" };
+  if (giftError || !gift) return { ok: false, error: unreadGift(giftError) };
 
   const manifest = getManifest(gift.template_slug);
   const fieldsSchema = await loadFieldsSchema(gift.template_slug);

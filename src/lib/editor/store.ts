@@ -21,7 +21,7 @@ import type { AssetRecord, EditorDraft, SaveState, ScheduleSettings } from "./ty
 import { deleteBlob, getBlob, putBlob } from "./blob-store";
 import { UploadError, timeoutFor, uploadBlob } from "./upload";
 import { uploadTypeFor } from "./media-types";
-import { LASTING_FAILURES, groupOf, isVideoItself, reasonOf, stuckUploads, type FailedGroup } from "./failed-uploads";
+import { LASTING_FAILURES, groupOf, isVideoItself, noteAssetId, reasonOf, stuckUploads, type FailedGroup } from "./failed-uploads";
 import { processImageFile, transformImage } from "./image";
 import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftScope, serializeForLocal, writeLocalDraft } from "./persistence";
 import { completeGiftData } from "./complete-data";
@@ -193,9 +193,6 @@ function placeInBatch(photos: GiftPhoto[], photo: GiftPhoto, batch: string[], in
   return next;
 }
 
-/** A contribution's photo is one of the gift's stored files; its record in `assets` is named for the note's key. */
-const noteAssetId = (key: string) => `c${key}`;
-
 /**
  * A stored gift's contribution photos, made showable: each one that is still a Storage path gets a
  * record in `assets` (so saving writes the path back, never the signed address) and a signed address
@@ -343,8 +340,12 @@ export const useEditor = create<EditorState>((set, get) => {
   // The publish sheet, the autosave and a retry can all ask for a draft row at once; one row answers all of them.
   let ensuring: Promise<string | null> | null = null;
 
-  /** Leave a draft row that no longer takes this draft, keeping every file this device can send again. */
-  const detachFromGift = (oldGiftId: string) => {
+  /**
+   * Leave a draft row that no longer takes this draft, keeping every file this device can send again.
+   * `gone`: the row isn't there for this account at all (deleted, tidied away, another account's), and
+   * its folder is out of reach with it, so the files this device has no copy of are lost (markLost).
+   */
+  const detachFromGift = (oldGiftId: string, { gone }: { gone: boolean }) => {
     const folder = `gifts/${oldGiftId}/`;
     const assets = { ...get().assets };
     for (const a of Object.values(assets)) {
@@ -352,8 +353,40 @@ export const useEditor = create<EditorState>((set, get) => {
     }
     const { slug } = get();
     set({ giftId: null, shortId: null, assets });
+    if (gone) markLost(folder);
     if (sessionKey === draftScope(slug, oldGiftId)) sessionKey = pageKey ?? slug;
     persistLocal();
+  };
+
+  /**
+   * Every part of the gift still stored in `folder` becomes a file this device can no longer read:
+   * the checklist names it, with the way out it has always had (take it out, add it again; see
+   * stuckUploads). Left pointing in there it would be refused at every save and every publish, with
+   * nothing on screen to act on. A clip's still frame just goes: the clip plays without one.
+   */
+  const markLost = (folder: string) => {
+    const saved = get().serializedForServer();
+    const data = { ...get().data };
+    const assets = { ...get().assets };
+    const inside = (url: string | undefined) => Boolean(url?.startsWith(folder));
+    const fileId = (path: string) => path.slice(folder.length).split(".")[0];
+    const lost = (id: string, kind: AssetRecord["kind"]) => {
+      assets[id] = { id, kind, local: false, status: "error", error: "missing_blob", progress: 0 };
+      return `idb:${id}`;
+    };
+    data.photos = data.photos.map((p, i) => (inside(saved.photos[i].url) ? { ...p, url: lost(p.id, "photo") } : p));
+    if (data.music?.source === "upload" && saved.music && inside(saved.music.url)) data.music = { ...data.music, url: lost(data.music.trackId ?? fileId(saved.music.url), "audio") };
+    if (data.voiceNote && saved.voiceNote && inside(saved.voiceNote.url)) data.voiceNote = { ...data.voiceNote, url: lost(fileId(saved.voiceNote.url), "audio") };
+    if (data.video && saved.video) {
+      if (inside(saved.video.url)) data.video = { url: lost(fileId(saved.video.url), "video") };
+      else if (inside(saved.video.poster)) data.video = { ...data.video, poster: undefined };
+    }
+    if (data.contributions) {
+      data.contributions = data.contributions.map((item, i) =>
+        item.photo && inside(saved.contributions?.[i].photo?.url) ? { ...item, photo: { ...item.photo, url: lost(noteAssetId(item.key), "photo") } } : item,
+      );
+    }
+    set({ data, assets });
   };
 
   /**
@@ -416,6 +449,9 @@ export const useEditor = create<EditorState>((set, get) => {
       }
     }
     fail(failure);
+    // Storage takes a file only into a gift this account has. When that row is gone it refuses every
+    // try, until a save finds out and moves the draft (syncNow), which sends the files again.
+    if (failure === "unauthorized") persistRemote();
   };
 
   return {
@@ -1124,7 +1160,11 @@ export const useEditor = create<EditorState>((set, get) => {
         else if (item.group === "voice") get().clearVoiceNote();
         else if (item.group === "video") get().clearVideo();
         // Photos go one by one: the ones already in Storage stay in the gift.
-        else for (const photo of get().data.photos.filter((p) => isLocalRef(p.url) && !get().assets[p.id]?.storagePath)) await get().removePhoto(photo.id);
+        else {
+          for (const photo of get().data.photos.filter((p) => isLocalRef(p.url) && !get().assets[p.id]?.storagePath)) await get().removePhoto(photo.id);
+          // Off a group card's note, whose words stay.
+          for (const note of get().data.contributions ?? []) if (note.photo && isLocalRef(note.photo.url)) get().updateContribution(note.key, { photo: null });
+        }
       }
     },
 
@@ -1138,7 +1178,7 @@ export const useEditor = create<EditorState>((set, get) => {
       if (!result.ok && (result.error === "not_found" || result.error === "not_draft") && get().status === "draft" && get().giftId === giftId) {
         // The row this device remembered is gone (tidied away after a week, deleted, another account
         // signed in) or was published from somewhere else: carry on in a fresh draft, never over it.
-        detachFromGift(giftId);
+        detachFromGift(giftId, { gone: result.error === "not_found" });
         const fresh = await get().ensureRemote();
         if (fresh) result = await unreached(() => saveDraft({ giftId: fresh, data: get().serializedForServer(), expectDraft: true }));
       }

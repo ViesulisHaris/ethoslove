@@ -529,7 +529,14 @@
       "publishScheduled": "Programarlo",
       "publishing": "Publicando…",
       "notConfigured": "Para publicar hace falta Supabase. Añade las claves a .env.local y reinicia.",
-      "error": "No se pudo publicar: {error}",
+      "refused": {
+        "again": "Esta vez no se ha podido enviar. Tu regalo está guardado en este dispositivo, así que inténtalo de nuevo en un minuto. Si vuelve a pasar, escribe a {email} y lo resolvemos.",
+        "connection": "Se cortó la conexión. Comprueba tu internet y vuelve a intentarlo.",
+        "signedOut": "Se ha cerrado tu sesión. Recarga esta página e inicia sesión de nuevo. Tu regalo está guardado en este dispositivo.",
+        "gone": "Este regalo no está en la cuenta con la que has iniciado sesión, así que no se puede cambiar desde aquí. Se eliminó o se envió con otro correo.",
+        "files": "Uno de sus archivos ya no se puede usar: una foto, la canción o el vídeo. Quítalo, vuelve a añadirlo y envía el regalo.",
+        "unfinished": "Queda algo sin terminar. Revisa la lista de arriba y vuelve a intentarlo."
+      },
       "errorFields": "Aún no se puede enviar. Revisa esto primero: {fields}.",
       "errorPart": "Aún no se puede enviar. Revisa {part}, o quítalo, y vuelve a intentarlo.",
       "parts": {

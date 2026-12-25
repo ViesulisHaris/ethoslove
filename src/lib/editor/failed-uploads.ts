@@ -31,6 +31,9 @@ export type StuckUpload = Omit<FailedUpload, "reason"> & { reason: StuckReason }
 
 const ORDER: FailedGroup[] = ["song", "video", "voice", "photos"];
 
+/** A contribution's photo is one of the gift's stored files; its record in `assets` is named for the note's key. */
+export const noteAssetId = (key: string) => `c${key}`;
+
 /** Failures a retry can't change: only a different file, or the same file added again, fixes these. */
 export const LASTING_FAILURES: ReadonlySet<string> = new Set(["unsupported_type", "too_big", "unreadable", "missing_blob", "processing_failed"]);
 
@@ -126,5 +129,7 @@ export function stuckUploads(data: GiftData, assets: Record<string, AssetRecord>
   if (data.video && isLocalRef(data.video.url)) add("video", assetIdFor(data.video.url, assets));
   if (data.voiceNote && isLocalRef(data.voiceNote.url)) add("voice", assetIdFor(data.voiceNote.url, assets));
   for (const photo of data.photos) if (isLocalRef(photo.url)) add("photos", photo.id);
+  // Never sent from here, so only one that went with a lost draft row is ever local (store.ts markLost).
+  for (const item of data.contributions ?? []) if (item.photo && isLocalRef(item.photo.url)) add("photos", noteAssetId(item.key));
   return ORDER.flatMap((group) => groups.get(group) ?? []);
 }

@@ -529,7 +529,14 @@
       "publishScheduled": "Schedule it",
       "publishing": "Publishing…",
       "notConfigured": "Publishing needs Supabase. Add the keys to .env.local and restart.",
-      "error": "Publishing failed: {error}",
+      "refused": {
+        "again": "It didn’t go out this time. Your gift is saved on this device, so try again in a minute. If it happens again, write to {email} and we’ll sort it out.",
+        "connection": "The connection dropped. Check your internet, then try again.",
+        "signedOut": "You’re signed out. Reload this page and sign in again. Your gift is saved on this device.",
+        "gone": "This gift isn’t in the account you’re signed in to, so it can’t be changed from here. It was deleted, or it was sent with another email.",
+        "files": "One of its files can’t be used any more: a photo, the song or the video. Take it out, add it again, then send.",
+        "unfinished": "Something in it isn’t finished yet. Check the list above, then try again."
+      },
       "errorFields": "It can’t go yet. Check these first: {fields}.",
       "errorPart": "It can’t go yet. Check {part}, or take it out, then try again.",
       "parts": {
