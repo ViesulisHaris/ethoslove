@@ -183,6 +183,8 @@ export function TourRoot({ room, pathname }: { room: TourRoom; pathname: string 
                 "glass-petal relative inline-flex h-9 items-center gap-1.5 rounded-full pr-3.5 pl-2.5 text-[13px] font-semibold text-forest transition-[opacity,translate] duration-200 after:absolute after:-inset-1.5 after:rounded-full hover:text-rose-deep motion-reduce:transition-none",
                 // Tucked away, not removed: a keyboard can still reach it, and focus comes back to it after a replay.
                 tucked && "pointer-events-none -translate-y-1 opacity-0 focus:pointer-events-auto focus:translate-y-0 focus:opacity-100",
+                // The same on a phone while the editor has something to say right here (editor/top-bar.tsx).
+                "max-md:[html[data-bar-note]_&]:not-focus:pointer-events-none max-md:[html[data-bar-note]_&]:not-focus:opacity-0",
               )}
             >
               <CircleQuestionMark aria-hidden="true" className="size-4 text-rose-deep" />

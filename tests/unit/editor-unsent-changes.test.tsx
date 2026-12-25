@@ -398,6 +398,14 @@ describe("the bar at the top of the editor", () => {
     expect(en.editor.unsent).not.toBe(es.editor.unsent);
   });
 
+  it("isn't covered by the tour's button, which floats in that corner of a phone: the button gives way", () => {
+    expect(bar({ unsent: true })).toContain('setAttribute("data-bar-note"');
+    for (const without of [bar(), bar({ unsent: true, view: "preview" })]) expect(without).not.toContain("data-bar-note");
+    const button = readFileSync("src/components/tour/tour-root.tsx", "utf8");
+    expect(button).toContain("max-md:[html[data-bar-note]_&]:not-focus:pointer-events-none");
+    expect(button).toContain("max-md:[html[data-bar-note]_&]:not-focus:opacity-0");
+  });
+
   it("leaves a phone's full-screen preview alone", () => {
     expect(times(bar({ unsent: true, view: "preview" }), en.editor.unsent)).toBe(1);
   });

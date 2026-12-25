@@ -7,6 +7,7 @@ import type { SaveState } from "@/lib/editor/types";
 import { Button } from "@/components/ui/button";
 import { LogoMark } from "@/components/shared/logo";
 import { cn } from "@/lib/utils";
+import { DocumentMark } from "@/components/shared/document-mark";
 import { closeInApp } from "@/lib/app/bridge";
 
 export function TopBar({
@@ -96,12 +97,16 @@ export function TopBar({
         </Button>
       </div>
       {/* A phone's bar has no room for how the saving goes, but this they have to know. It hangs under
-          the bar, over the form, so nothing moves under their thumb when it comes or goes. */}
+          the bar, over the form, so nothing moves under their thumb when it comes or goes. The tour's
+          button floats in that corner: it gives way for as long as the page is marked (tour/tour-root.tsx). */}
       {unsent && view === "edit" ? (
-        <p role="status" className="absolute inset-x-0 top-full flex items-center gap-2 border-b border-border bg-paper px-4 py-2 text-[13px] leading-snug text-ink md:hidden">
-          <TriangleAlert aria-hidden="true" className="size-4 shrink-0 text-coral" />
-          {t("unsent")}
-        </p>
+        <>
+          <DocumentMark on="html" name="data-bar-note" />
+          <p role="status" className="absolute inset-x-0 top-full flex items-center gap-2 border-b border-border bg-paper px-4 py-2 text-[13px] leading-snug text-ink md:hidden">
+            <TriangleAlert aria-hidden="true" className="size-4 shrink-0 text-coral" />
+            {t("unsent")}
+          </p>
+        </>
       ) : null}
     </header>
   );
