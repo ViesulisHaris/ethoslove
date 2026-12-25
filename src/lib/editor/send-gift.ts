@@ -30,10 +30,16 @@ export type SendResult = (Extract<Published, { ok: true }> & { giftId: string })
  *
  * A gift that is already out never moves. Its recipient holds the link to it, and a copy would be a
  * second gift.
+ *
+ * Files can take a minute to go up, and the sender may have closed the screen and opened another gift
+ * by then. That one was never sent, so nothing goes out.
  */
 export async function sendGift(options: SendOptions): Promise<SendResult> {
   const editor = useEditor.getState;
+  const { openedAs } = editor();
+  const left = () => editor().openedAs !== openedAs;
   const publish = async (giftId: string): Promise<SendResult> => {
+    if (left()) return { ok: false, error: "left" };
     // A request that never gets an answer throws; at the button that is a refusal like any other.
     const result = await publishGift({ giftId, data: editor().serializedForServer(), ...options }).catch(() => ({ ok: false as const, error: "unreachable" }));
     return result.ok ? { ...result, giftId } : result;
@@ -43,9 +49,10 @@ export async function sendGift(options: SendOptions): Promise<SendResult> {
   if (!giftId) return { ok: false, error: "no_gift" };
   await editor().uploadPending();
   const answer = await publish(giftId);
-  if (answer.ok || answer.error !== "not_found" || editor().status !== "draft") return answer;
+  if (answer.ok || answer.error !== "not_found" || left() || editor().status !== "draft") return answer;
 
   await editor().syncNow();
+  if (left()) return answer;
   // The same row when the save found it after all; the one the autosave is making when it got there first.
   const fresh = await editor().ensureRemote();
   if (!fresh || fresh === giftId) return answer;

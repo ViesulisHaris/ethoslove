@@ -263,11 +263,15 @@ export function replyTokenFrom(value: string | null | undefined): string | undef
 }
 
 /**
- * Where the editor picks up after signing in or paying: publishing, and still a free reply when it
- * was one, because the token is read from this URL and a sign-in reloads the page.
+ * Where the editor picks up after signing in or paying: publishing, with the draft it was opened on.
+ * A reply keeps a draft of its own, and is opened as one from this address (opensAsReply,
+ * lib/editor/reply-seed.ts): by its token while that makes it free, or by `true` when it is paid for
+ * like any other gift. Without either, the template's own draft opens, which can be a gift for
+ * someone else, and publishes by itself.
  */
-export function resumePath(slug: string, replyToken?: string): string {
-  return `/create/${slug}?resume=publish${replyToken ? `&reply=${encodeURIComponent(replyToken)}` : ""}`;
+export function resumePath(slug: string, reply?: string | boolean): string {
+  const as = typeof reply === "string" && reply ? `&reply=${encodeURIComponent(reply)}` : reply ? "&ref=reply" : "";
+  return `/create/${slug}?resume=publish${as}`;
 }
 
 /**

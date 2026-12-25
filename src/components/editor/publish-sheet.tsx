@@ -25,6 +25,7 @@ import { stuckUploads, type StuckUpload } from "@/lib/editor/failed-uploads";
 import { refusedPart, type NamedPart } from "@/lib/gift/unfinished-parts";
 import { LIMITS } from "@/config/site";
 import { getEntitlement, reportPublishBlock } from "@/app/actions/gift";
+import { opensAsReply } from "@/lib/editor/reply-seed";
 import { sendGift } from "@/lib/editor/send-gift";
 import { refusalOf } from "@/lib/gift/publish-refusals";
 import { BRAND } from "@/config/brand";
@@ -541,7 +542,7 @@ export function PublishSheet({
     }
   };
 
-  const next = resumePath(slug, freeReply ? replyToken : undefined);
+  const next = resumePath(slug, freeReply ? replyToken : opensAsReply(search.toString()));
   // Anything that would need an unlock at publish time, shown before sign-in as a price hint.
   const wouldNeedPayment =
     (manifest.tier === "premium" && !freeReply && !campaign) ||

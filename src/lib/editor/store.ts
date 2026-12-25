@@ -27,6 +27,7 @@ import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftSc
 import { completeGiftData } from "./complete-data";
 import { askedArm, pickFreeTier } from "./free-tier-split";
 import { NOTE_TEMPLATES, noteForEveryone } from "@/lib/gift/free-tier";
+import { giftStoragePaths } from "@/lib/gift/storage-paths";
 import { MUSIC_TEXT_MAX, MUSIC_URL_MAX, clipText } from "@/lib/gift/music-limits";
 import { freeTestEvent, track } from "@/lib/analytics/track";
 
@@ -67,6 +68,12 @@ export type EditorState = {
   dirty: boolean;
   /** True for a draft begun in this page load: nothing of it was on this device or the server when the editor opened. */
   fresh: boolean;
+  /**
+   * The local-draft key this gift was opened under. The store outlives the page, so work that waits on
+   * the network for one gift (a row being made, files going up) reads here whether that gift is still
+   * the one open, before it writes or sends anything.
+   */
+  openedAs: string | null;
 
   init: (args: {
     slug: string;
@@ -132,11 +139,14 @@ export type EditorState = {
   /** Write a local save still waiting on its debounce now (the page is going away). */
   flushLocal: () => void;
   /**
-   * From now on this gift is also the one /create/<slug> opens on this device, so signing in to
-   * another account there finds it: one opened in My gifts is opened by its id, which the other
-   * account can't read. False, and nothing changes, when another gift is on that page.
+   * Would signing in to another account find this gift again? One opened in My gifts is opened by its
+   * id, which the other account can't read, so it would have to become the gift /create/<slug> opens
+   * on this device: no when another gift is on that page. Only a question. Nothing moves until
+   * `keepOnPage`, or a new gift started on that page would open this one instead.
    */
-  keepOnPage: () => Promise<boolean>;
+  canKeepOnPage: () => Promise<boolean>;
+  /** Makes it that gift, as they leave to sign in. False, and nothing changes, when another gift got there first. */
+  keepOnPage: () => boolean;
   serializedForServer: () => GiftData;
   markPublished: (shortId: string, status: "live" | "scheduled") => void;
 };
@@ -343,54 +353,93 @@ export const useEditor = create<EditorState>((set, get) => {
   const setAsset = (id: string, patch: Partial<AssetRecord>) =>
     set((st) => (st.assets[id] ? { assets: { ...st.assets, [id]: { ...st.assets[id], ...patch } } } : {}));
 
-  // The publish sheet, the autosave and a retry can all ask for a draft row at once; one row answers all of them.
-  let ensuring: Promise<string | null> | null = null;
+  // The publish sheet, the autosave and a retry can all ask for a draft row at once; one row answers
+  // all of them, for the gift they asked about: the files go up before it answers, and another gift
+  // opened meanwhile gets a row of its own.
+  let ensuring: { openedAs: string | null; row: Promise<string | null> } | null = null;
+
+  /** Nothing else waits under `key` on this device: it is empty, or holds this very gift. */
+  const isFree = (key: string, giftId: string | null) => {
+    const there = readLocalDraft(key, get().slug);
+    return !there || there.giftId === giftId;
+  };
 
   /**
    * Leave a draft row that no longer takes this draft, keeping every file this device can send again.
    * `gone`: the row isn't there for this account at all (deleted, tidied away, another account's), and
-   * its folder is out of reach with it, so the files this device has no copy of are lost (markLost).
+   * its folder is out of reach with it (leaveFolder).
    */
-  const detachFromGift = (oldGiftId: string, { gone }: { gone: boolean }) => {
+  const detachFromGift = async (oldGiftId: string, { gone }: { gone: boolean }) => {
+    const { slug, openedAs } = get();
+    const held = gone ? await copiesHere() : new Map<string, Blob>();
+    // The autosave and Publish can both get here, and another gift can be open by now: once is enough.
+    if (get().openedAs !== openedAs || get().giftId !== oldGiftId) return;
     const folder = `gifts/${oldGiftId}/`;
     const assets = { ...get().assets };
     for (const a of Object.values(assets)) {
-      if (a.local && a.storagePath?.startsWith(folder)) assets[a.id] = { ...a, storagePath: undefined, status: "local", progress: 0, error: undefined };
+      if (a.local && a.storagePath && (gone || a.storagePath.startsWith(folder))) assets[a.id] = { ...a, storagePath: undefined, status: "local", progress: 0, error: undefined };
     }
-    const { slug } = get();
     set({ giftId: null, shortId: null, assets });
-    if (gone) markLost(folder);
-    if (sessionKey === draftScope(slug, oldGiftId)) sessionKey = pageKey ?? slug;
+    if (gone) leaveFolder(folder, held);
+    // On the template's page from now on, where a reload finds it. Never over another gift waiting there.
+    const page = pageKey ?? slug;
+    if (sessionKey === draftScope(slug, oldGiftId) && isFree(page, oldGiftId)) sessionKey = page;
     persistLocal();
   };
 
+  /** A stored file is named after the id this device keeps its own copy under. */
+  const fileId = (path: string) => path.split("/").pop()!.split(".")[0];
+
+  /** This device's own copies of the gift's stored files, by path. A gift opened in My gifts shows Storage's, and may have been made here. */
+  const copiesHere = async () => {
+    const held = new Map<string, Blob>();
+    await Promise.all(
+      giftStoragePaths(get().serializedForServer()).map(async (path) => {
+        const blob = await getBlob(fileId(path));
+        if (blob) held.set(path, blob);
+      }),
+    );
+    return held;
+  };
+
   /**
-   * Every part of the gift still stored in `folder` becomes a file this device can no longer read:
-   * the checklist names it, with the way out it has always had (take it out, add it again; see
-   * stuckUploads). Left pointing in there it would be refused at every save and every publish, with
-   * nothing on screen to act on. A clip's still frame just goes: the clip plays without one.
+   * Every part of the gift this device has a copy of is shown from that copy, and goes up again. One
+   * it hasn't, still stored in `folder`, becomes a file it can no longer read: the checklist names it,
+   * with the way out it has always had (take it out, add it again; see stuckUploads). Left pointing in
+   * there it would be refused at every save and every publish, with nothing on screen to act on. A
+   * clip's still frame just goes: the clip plays without one.
    */
-  const markLost = (folder: string) => {
+  const leaveFolder = (folder: string, held: Map<string, Blob>) => {
     const saved = get().serializedForServer();
     const data = { ...get().data };
     const assets = { ...get().assets };
-    const inside = (url: string | undefined) => Boolean(url?.startsWith(folder));
-    const fileId = (path: string) => path.slice(folder.length).split(".")[0];
-    const lost = (id: string, kind: AssetRecord["kind"]) => {
-      assets[id] = { id, kind, local: false, status: "error", error: "missing_blob", progress: 0 };
-      return `idb:${id}`;
+    const leaves = (path: string | undefined): path is string => Boolean(path && (held.has(path) || path.startsWith(folder)));
+    const from = (path: string, id: string, kind: AssetRecord["kind"]) => {
+      const blob = held.get(path);
+      if (!blob) {
+        assets[id] = { id, kind, local: false, status: "error", error: "missing_blob", progress: 0 };
+        return `idb:${id}`;
+      }
+      const objectUrl = URL.createObjectURL(blob);
+      assets[id] = { id, kind, local: true, objectUrl, mime: blob.type, bytes: blob.size, status: "local", progress: 0 };
+      return objectUrl;
     };
-    data.photos = data.photos.map((p, i) => (inside(saved.photos[i].url) ? { ...p, url: lost(p.id, "photo") } : p));
-    if (data.music?.source === "upload" && saved.music && inside(saved.music.url)) data.music = { ...data.music, url: lost(data.music.trackId ?? fileId(saved.music.url), "audio") };
-    if (data.voiceNote && saved.voiceNote && inside(saved.voiceNote.url)) data.voiceNote = { ...data.voiceNote, url: lost(fileId(saved.voiceNote.url), "audio") };
+    data.photos = data.photos.map((p, i) => {
+      const path = saved.photos[i].url;
+      return leaves(path) ? { ...p, url: from(path, p.id, "photo") } : p;
+    });
+    if (data.music?.source === "upload" && leaves(saved.music?.url)) data.music = { ...data.music, url: from(saved.music.url, data.music.trackId ?? fileId(saved.music.url), "audio") };
+    if (data.voiceNote && leaves(saved.voiceNote?.url)) data.voiceNote = { ...data.voiceNote, url: from(saved.voiceNote.url, fileId(saved.voiceNote.url), "audio") };
     if (data.video && saved.video) {
-      if (inside(saved.video.url)) data.video = { url: lost(fileId(saved.video.url), "video") };
-      else if (inside(saved.video.poster)) data.video = { ...data.video, poster: undefined };
+      const { url, poster } = saved.video;
+      const frame = !leaves(poster) ? data.video.poster : held.has(poster) ? from(poster, fileId(poster), "photo") : undefined;
+      data.video = { url: leaves(url) ? from(url, fileId(url), "video") : data.video.url, poster: frame };
     }
     if (data.contributions) {
-      data.contributions = data.contributions.map((item, i) =>
-        item.photo && inside(saved.contributions?.[i].photo?.url) ? { ...item, photo: { ...item.photo, url: lost(noteAssetId(item.key), "photo") } } : item,
-      );
+      data.contributions = data.contributions.map((item, i) => {
+        const path = saved.contributions?.[i].photo?.url;
+        return item.photo && leaves(path) ? { ...item, photo: { ...item.photo, url: from(path, noteAssetId(item.key), "photo") } } : item;
+      });
     }
     set({ data, assets });
   };
@@ -479,12 +528,14 @@ export const useEditor = create<EditorState>((set, get) => {
     savedAt: null,
     dirty: false,
     fresh: false,
+    openedAs: null,
 
     async init({ slug, manifest, initial, authed, userId, remote, reply = false }) {
       // The gift this editor had open is saved under its own key before the key moves on.
       flushLocal();
       pageKey = remote ? null : pageScope(slug, reply);
-      sessionKey = pageKey ?? draftScope(slug, remote?.id ?? null);
+      const openedAs = pageKey ?? draftScope(slug, remote?.id ?? null);
+      sessionKey = openedAs;
       const timezone = defaultTimezone();
       let data = initial;
       let assets: Record<string, AssetRecord> = {};
@@ -655,6 +706,7 @@ export const useEditor = create<EditorState>((set, get) => {
         save: authed && giftId ? "saved" : local ? "offline" : "idle",
         dirty: false,
         fresh: !remote && !local,
+        openedAs,
       });
       if (authed && giftId) void get().uploadPending();
     },
@@ -1087,14 +1139,18 @@ export const useEditor = create<EditorState>((set, get) => {
     async ensureRemote() {
       const s = get();
       if (!s.authed) return null;
+      // First, because the row has its id well before its files are up, and Publish needs both.
+      if (ensuring?.openedAs === s.openedAs) return ensuring.row;
       if (s.giftId) return s.giftId;
-      ensuring ??= (async () => {
+      const row: Promise<string | null> = (async () => {
         const result = await unreached(() =>
           ensureDraft({
             templateSlug: s.slug,
             locale: s.data.locale as GiftLocale,
           }),
         );
+        // Another gift is open by now: this row was not made for it.
+        if (get().openedAs !== s.openedAs) return null;
         if (!result.ok) {
           set({ save: "error" });
           return null;
@@ -1104,9 +1160,10 @@ export const useEditor = create<EditorState>((set, get) => {
         await get().uploadPending();
         return result.data.giftId;
       })().finally(() => {
-        ensuring = null;
+        if (ensuring?.row === row) ensuring = null;
       });
-      return ensuring;
+      ensuring = { openedAs: s.openedAs, row };
+      return row;
     },
 
     async uploadPending() {
@@ -1184,10 +1241,12 @@ export const useEditor = create<EditorState>((set, get) => {
       if (!result.ok && (result.error === "not_found" || result.error === "not_draft") && get().status === "draft" && get().giftId === giftId) {
         // The row this device remembered is gone (tidied away after a week, deleted, another account
         // signed in) or was published from somewhere else: carry on in a fresh draft, never over it.
-        detachFromGift(giftId, { gone: result.error === "not_found" });
+        await detachFromGift(giftId, { gone: result.error === "not_found" });
         const fresh = await get().ensureRemote();
-        if (fresh) result = await unreached(() => saveDraft({ giftId: fresh, data: get().serializedForServer(), expectDraft: true }));
+        // Its files went up first, and another gift can be open by now, whose words are not for this row.
+        if (fresh && get().openedAs === s.openedAs) result = await unreached(() => saveDraft({ giftId: fresh, data: get().serializedForServer(), expectDraft: true }));
       }
+      if (get().openedAs !== s.openedAs) return false;
       set({
         save: result.ok ? "saved" : "error",
         savedAt: Date.now(),
@@ -1198,15 +1257,20 @@ export const useEditor = create<EditorState>((set, get) => {
 
     flushLocal,
 
-    async keepOnPage() {
+    async canKeepOnPage() {
       if (pageKey) return true;
-      const { slug, giftId } = get();
-      const there = readLocalDraft(slug);
-      if (there && there.giftId !== giftId) return false;
+      const { slug, giftId, openedAs } = get();
+      if (!isFree(slug, giftId)) return false;
       // Its files are shown from Storage, where the other account can't read them. The ones this
       // device has are its own to send again from there (detachFromGift).
       for (const a of Object.values(get().assets)) if (!a.local && (await getBlob(a.id))) setAsset(a.id, { local: true });
-      if (get().slug !== slug || get().giftId !== giftId) return false;
+      return get().openedAs === openedAs;
+    },
+
+    keepOnPage() {
+      if (pageKey) return true;
+      const { slug, giftId } = get();
+      if (!isFree(slug, giftId)) return false;
       pageKey = sessionKey = slug;
       saveLocal();
       return true;
