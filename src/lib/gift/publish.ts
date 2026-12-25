@@ -46,18 +46,34 @@ export function decidePublish(
   const problems = readinessProblems(manifest, data, options.fieldsSchema);
   if (problems.length > 0) return { ok: false, reason: "not_ready", problems };
 
-  // A group card (a gift carrying what other people added, on a template made for it) needs the
-  // group unlock, which nothing else stands in for: not the template's own unlock, not Everything, not
-  // a free reply or a campaign. `needs` tells the publish sheet to show the group card's own price.
-  if (manifest.features.group && (data.contributions?.length ?? 0) > 0 && !entitlement.group) return { ok: false, reason: "payment_required", needs: "group" };
-
-  const premiumTemplate = manifest.tier === "premium" && !options.freeReply && !options.campaign;
-  const needsUnlock =
-    premiumTemplate || options.removeWatermark || options.schedule || options.password || premiumExtras(data, { note: noteRules(manifest, data), photosOwned: entitlement.photos }).length > 0;
-
-  if (needsUnlock && !entitlement.unlocked) return { ok: false, reason: "payment_required" };
+  const left = leftToPay(manifest, data, entitlement, options);
+  // `needs` tells the publish sheet to show the group card's own price.
+  if (left === "group") return { ok: false, reason: "payment_required", needs: "group" };
+  if (left) return { ok: false, reason: "payment_required" };
 
   return { ok: true, watermark: !entitlement.unlocked, isPremium: manifest.tier === "premium" };
+}
+
+/**
+ * What a gift still costs an account with this entitlement, finished or not: the template's unlock,
+ * the group card's own, or nothing. decidePublish asks it of the account that sends; the send screen
+ * also asks it of another account this browser has paid with (components/editor/paid-elsewhere.tsx).
+ */
+export function leftToPay(
+  manifest: TemplateManifest,
+  data: GiftData,
+  entitlement: Entitlement,
+  options: { removeWatermark: boolean; schedule: boolean; password: boolean; freeReply?: boolean; campaign?: boolean },
+): "unlock" | "group" | null {
+  // A group card (a gift carrying what other people added, on a template made for it) needs the
+  // group unlock, which nothing else stands in for: not the template's own unlock, not Everything, not
+  // a free reply or a campaign.
+  if (manifest.features.group && (data.contributions?.length ?? 0) > 0 && !entitlement.group) return "group";
+  if (entitlement.unlocked) return null;
+  const premiumTemplate = manifest.tier === "premium" && !options.freeReply && !options.campaign;
+  const paid =
+    premiumTemplate || options.removeWatermark || options.schedule || options.password || premiumExtras(data, { note: noteRules(manifest, data), photosOwned: entitlement.photos }).length > 0;
+  return paid ? "unlock" : null;
 }
 
 /**

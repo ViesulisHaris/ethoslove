@@ -14,7 +14,7 @@ import { purchaseOutcome, safeReturnPath } from "@/components/pricing/offers";
 import { BackToGift, SignInWhileHere, UpgradeAfterPurchase } from "@/components/pricing/upgrade-after-purchase";
 import { membershipSuccess, readStartedMembership, type StartedRead } from "@/components/membership/success";
 import { isFresh, settledSession, upgradeAfterCheckout, type UpgradeAfter } from "@/lib/commerce/after-checkout";
-import { AutoContinue, GiftCardCode, RefreshWhileArriving, TrackPurchase } from "./after-payment";
+import { AutoContinue, GiftCardCode, RefreshWhileArriving, RememberPaid, TrackPurchase } from "./after-payment";
 import { CONTINUE_AFTER_MS } from "./continue-timing";
 import { PairSuccessButtons } from "./pair-success";
 import { HoldAdPurchase } from "@/components/shared/ad-pixels";
@@ -206,6 +206,7 @@ export default async function CheckoutSuccessPage({
   return (
     <div className="container-narrow flex flex-col items-center py-24 text-center">
       {paid && sold && typeof session_id === "string" ? <TrackPurchase sessionId={session_id} product={sold.product} bump={sold.bump} /> : null}
+      {paid && sold ? <RememberPaid purchaseId={sold.purchaseId} /> : null}
       {paid && adPurchase ? <HoldAdPurchase purchase={adPurchase} /> : null}
       {membership ? (
         // The membership's own colours (docs/MEMBERSHIP.md 4.1): a starlight check on the dusk.

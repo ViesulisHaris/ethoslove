@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { decidePublish, fieldMustHaves, fieldProblems, liveEditNeedsUnlock, mayUseGiftReady, premiumExtras, readinessProblems } from "@/lib/gift/publish";
+import { decidePublish, fieldMustHaves, fieldProblems, leftToPay, liveEditNeedsUnlock, mayUseGiftReady, premiumExtras, readinessProblems } from "@/lib/gift/publish";
 import { manifest as letter } from "@/templates/the-letter/manifest";
 import { fieldsSchema as letterSchema } from "@/templates/the-letter/schema";
 import { fieldsSchema as cookieSchema } from "@/templates/fortune-cookie/schema";
@@ -92,6 +92,43 @@ describe("publish rules", () => {
     expect(readinessProblems(letter, { ...base, message: "  " })).toContain("message");
     expect(readinessProblems(letter, { ...base, photos: [] })).toContain("photosMin");
     expect(decidePublish(letter, { ...base, photos: [] }, { unlocked: true }, none)).toMatchObject({ ok: false, reason: "not_ready" });
+  });
+});
+
+// The send screen says "You've already paid for this one" of another account (components/editor/
+// paid-elsewhere.tsx) only when this gift would cost nothing more there.
+describe("what a gift still costs an account", () => {
+  const note: GiftData = { ...base, freeTier: "note" };
+  const unfinished: GiftData = { ...base, recipientName: "", senderName: "" };
+
+  it("is nothing once the template is theirs, even while the gift is unfinished", () => {
+    expect(leftToPay(premium, base, { unlocked: true }, none)).toBeNull();
+    expect(leftToPay(premium, unfinished, { unlocked: true }, { removeWatermark: true, schedule: true, password: true })).toBeNull();
+    expect(leftToPay(premium, unfinished, { unlocked: false }, none)).toBe("unlock");
+  });
+
+  it("is nothing for a note whose photos were paid for, unless something else in it is paid too", () => {
+    expect(leftToPay(letter, note, { unlocked: false }, none)).toBe("unlock");
+    expect(leftToPay(letter, note, { unlocked: false, photos: true }, none)).toBeNull();
+    expect(leftToPay(letter, note, { unlocked: false, photos: true }, { ...none, schedule: true })).toBe("unlock");
+    expect(leftToPay(letter, { ...note, video: { url: "gifts/g1/v.webm" } }, { unlocked: false, photos: true }, none)).toBe("unlock");
+  });
+
+  it("is the group card's own price for a card that carries notes, whatever else they hold", () => {
+    const card = { ...premium, features: { ...premium.features, group: { min: 1, max: 25, noteMax: 140, photos: true } } } as unknown as typeof letter;
+    const withNotes: GiftData = { ...base, contributions: [{ key: "k1", name: "Ana", note: "Hi" }] };
+    expect(leftToPay(card, withNotes, { unlocked: true, photos: true }, none)).toBe("group");
+    expect(leftToPay(card, withNotes, { unlocked: true, group: true }, none)).toBeNull();
+    // The same card before anybody has written on it is a gift like any other.
+    expect(leftToPay(card, base, { unlocked: true }, none)).toBeNull();
+  });
+
+  it("is what decidePublish asks for, once the gift is finished", () => {
+    for (const entitlement of [{ unlocked: false }, { unlocked: true }, { unlocked: false, photos: true }])
+      for (const manifest of [letter, premium])
+        for (const data of [base, note])
+          for (const options of [none, { ...none, password: true }])
+            expect(decidePublish(manifest, data, entitlement, options).ok).toBe(leftToPay(manifest, data, entitlement, options) === null);
   });
 });
 

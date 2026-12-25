@@ -131,6 +131,12 @@ export type EditorState = {
   syncNow: () => Promise<boolean>;
   /** Write a local save still waiting on its debounce now (the page is going away). */
   flushLocal: () => void;
+  /**
+   * From now on this gift is also the one /create/<slug> opens on this device, so signing in to
+   * another account there finds it: one opened in My gifts is opened by its id, which the other
+   * account can't read. False, and nothing changes, when another gift is on that page.
+   */
+  keepOnPage: () => Promise<boolean>;
   serializedForServer: () => GiftData;
   markPublished: (shortId: string, status: "live" | "scheduled") => void;
 };
@@ -1191,6 +1197,20 @@ export const useEditor = create<EditorState>((set, get) => {
     },
 
     flushLocal,
+
+    async keepOnPage() {
+      if (pageKey) return true;
+      const { slug, giftId } = get();
+      const there = readLocalDraft(slug);
+      if (there && there.giftId !== giftId) return false;
+      // Its files are shown from Storage, where the other account can't read them. The ones this
+      // device has are its own to send again from there (detachFromGift).
+      for (const a of Object.values(get().assets)) if (!a.local && (await getBlob(a.id))) setAsset(a.id, { local: true });
+      if (get().slug !== slug || get().giftId !== giftId) return false;
+      pageKey = sessionKey = slug;
+      saveLocal();
+      return true;
+    },
 
     serializedForServer() {
       const s = get();

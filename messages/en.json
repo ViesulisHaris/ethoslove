@@ -529,6 +529,11 @@
       "publishScheduled": "Schedule it",
       "publishing": "Publishing…",
       "notConfigured": "Publishing needs Supabase. Add the keys to .env.local and restart.",
+      "elsewhere": {
+        "title": "You’ve already paid for this one.",
+        "detail": "It’s on the account for <who>{email}</who>. Sign in with that email to send it. There’s nothing more to pay.",
+        "signIn": "Sign in with that email"
+      },
       "refused": {
         "again": "It didn’t go out this time. Your gift is saved on this device, so try again in a minute. If it happens again, write to {email} and we’ll sort it out.",
         "connection": "The connection dropped. Check your internet, then try again.",

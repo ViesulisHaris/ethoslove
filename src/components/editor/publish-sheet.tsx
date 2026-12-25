@@ -9,7 +9,7 @@ import type { TemplateManifest, TemplateModule } from "@/templates/types";
 import type { ShownReaction } from "@/lib/proof/numbers";
 import { freeTestEvent, track } from "@/lib/analytics/track";
 import { countRecipientGiftSent } from "@/lib/attribution/recipient-loop";
-import { decidePublish, fieldMustHaves, fieldProblems, readinessProblems, premiumExtras, withOldGiftRule, type FieldProblem } from "@/lib/gift/publish";
+import { decidePublish, fieldMustHaves, fieldProblems, leftToPay, readinessProblems, premiumExtras, withOldGiftRule, type FieldProblem } from "@/lib/gift/publish";
 import { FREE_NOTE_MAX_CHARS, NOTE_PHOTOS_MAX, NOTE_TEMPLATES, noteCanBeFree, noteLength, noteRules, oldFreeGiftAddsPhotos, sellsNotePhotos } from "@/lib/gift/free-tier";
 import { FreeNoteOption } from "./free-note-option";
 import { pickPaySheet, type PayArm } from "@/lib/editor/pay-sheet-split";
@@ -54,6 +54,7 @@ import { EmailMeGift } from "./email-me-gift";
 import { GroupPayPanel } from "./group-pay-panel";
 import type { HolidayExtra } from "@/lib/lifecycle/holiday-extras";
 import { AlreadyPaid, openingOf } from "./already-paid";
+import { PaidElsewhereNotice, usePaidElsewhere } from "./paid-elsewhere";
 import { ShareScreen, type ShareScreenPair } from "./share-screen";
 import { fetchEntitlements } from "@/components/pricing/entitlements";
 import { fetchSavedReminders } from "./pair-used";
@@ -555,6 +556,13 @@ export function PublishSheet({
   // Whether group cards are on or off: the server asks for the group card's own unlock either way.
   const groupDraft = Boolean(manifest.features.group && (serialized?.contributions?.length ?? 0) > 0);
   const guestCanPay = guestPaysOnSheet({ wouldNeedPayment, paymentsEnabled, groupDraft });
+  // Paid for in this browser with another address (./paid-elsewhere): said above the pay panel, and
+  // only when this gift would cost nothing more on that account. A gift that is out stays where it is.
+  const elsewhere = usePaidElsewhere(slug, state.userId, state.hydrated && state.status === "draft" && supabaseConfigured && paymentsEnabled && !quiet && wouldNeedPayment);
+  const paidElsewhere =
+    elsewhere && serialized && leftToPay(manifest, serialized, { unlocked: elsewhere.unlocked, photos: true }, { ...options, freeReply }) === null ? (
+      <PaidElsewhereNotice email={elsewhere.email} next={next} />
+    ) : null;
   // Which of a group card's own parts this screen draws: none of them while group cards are off.
   const groupShown = groupOnSheet({ groupEnabled, groupDraft, needsGroup });
   // A gift ready (two more gifts) sends this one with nothing to pay, in place of the pay panel; never
@@ -775,28 +783,31 @@ export function PublishSheet({
               </section>
             ) : null}
             {!state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? (
-              <Paywall
-                manifest={manifest}
-                currency={currency}
-                locale={locale}
-                guest
-                features={premiumBenefits}
-                reaction={reaction}
-                returnTo={next}
-                freeReply={freeReply}
-                upgrade={null}
-                blocked={guestProblems.length > 0}
-                onSignInInstead={() => setShowSignIn(true)}
-                note={noteOffer}
-                letterArm={letterArm}
-                one={oneOffer}
-                payArm={payArm}
-                compare={compareOffer}
-                keepArm={keepArm}
-                keepRow={keepRow}
-                ownedRows={ownedRows}
-                ideaWhere={!quiet && (ideaMode === "all" || ideaMode === "buyers")}
-              />
+              <>
+                {paidElsewhere}
+                <Paywall
+                  manifest={manifest}
+                  currency={currency}
+                  locale={locale}
+                  guest
+                  features={premiumBenefits}
+                  reaction={reaction}
+                  returnTo={next}
+                  freeReply={freeReply}
+                  upgrade={null}
+                  blocked={guestProblems.length > 0}
+                  onSignInInstead={() => setShowSignIn(true)}
+                  note={noteOffer}
+                  letterArm={letterArm}
+                  one={oneOffer}
+                  payArm={payArm}
+                  compare={compareOffer}
+                  keepArm={keepArm}
+                  keepRow={keepRow}
+                  ownedRows={ownedRows}
+                  ideaWhere={!quiet && (ideaMode === "all" || ideaMode === "buyers")}
+                />
+              </>
             ) : null}
             {noteOffer && noteFree && !state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? (
               <FreeNoteOption photos={noteOffer.photos} chars={noteLetter} max={FREE_NOTE_MAX_CHARS} others={noteOthers} busy={strippingNote} onShorten={shortenNote} onSendFree={sendAsNote} onAsk={askedToSendFree} keep={keepStep} />
@@ -844,29 +855,32 @@ export function PublishSheet({
               />
             ) : state.authed && decision && !decision.ok && decision.reason === "payment_required" ? (
               paymentsEnabled || inApp ? (
-                <Paywall
-                  manifest={manifest}
-                  currency={currency}
-                  locale={locale}
-                  guest={false}
-                  features={premiumBenefits}
-                  reaction={reaction}
-                  returnTo={next}
-                  freeReply={freeReply}
-                  upgrade={upgrade}
-                  blocked={false}
-                  ownedElsewhere={ownedElsewhere}
-                  onAppUnlock={unlockInApp}
-                  note={noteOffer}
-                  letterArm={letterArm}
-                  one={oneOffer}
-                  payArm={payArm}
-                  compare={compareOffer}
-                  keepArm={keepArm}
-                  keepRow={keepRow}
-                  ownedRows={ownedRows}
-                  ideaWhere={!quiet && (ideaMode === "all" || ideaMode === "buyers")}
-                />
+                <>
+                  {paidElsewhere}
+                  <Paywall
+                    manifest={manifest}
+                    currency={currency}
+                    locale={locale}
+                    guest={false}
+                    features={premiumBenefits}
+                    reaction={reaction}
+                    returnTo={next}
+                    freeReply={freeReply}
+                    upgrade={upgrade}
+                    blocked={false}
+                    ownedElsewhere={ownedElsewhere}
+                    onAppUnlock={unlockInApp}
+                    note={noteOffer}
+                    letterArm={letterArm}
+                    one={oneOffer}
+                    payArm={payArm}
+                    compare={compareOffer}
+                    keepArm={keepArm}
+                    keepRow={keepRow}
+                    ownedRows={ownedRows}
+                    ideaWhere={!quiet && (ideaMode === "all" || ideaMode === "buyers")}
+                  />
+                </>
               ) : (
                 <Notice tone="info" className="mt-7">
                   {t("paymentSoon")}

@@ -7,6 +7,7 @@ import { useTranslations } from "next-intl";
 import { track } from "@/lib/analytics/track";
 import { takePayClick } from "@/lib/editor/pay-sheet-split";
 import { takeLetterClick } from "@/lib/editor/keep-split";
+import { rememberPaidHere } from "@/lib/editor/paid-here";
 import { upgradeStarting } from "@/components/pricing/upgrade-after-purchase";
 // Long enough for "Unlocked." to be read, and for the analytics script to send the purchase before
 // the page goes; short enough that the gift is still the next thing they see.
@@ -41,6 +42,12 @@ export function TrackPurchase({ sessionId, product, bump }: { sessionId: string;
     const letter = takeLetterClick();
     if (letter) track(letter === "keep" ? "letter_paid_keep" : "letter_paid_plain", { product });
   }, [sessionId, product, bump]);
+  return null;
+}
+
+/** This browser made this payment, whoever is signed in after it: the send screen knows by its number (lib/editor/paid-here.ts). */
+export function RememberPaid({ purchaseId }: { purchaseId: string }) {
+  useEffect(() => rememberPaidHere(purchaseId), [purchaseId]);
   return null;
 }
 

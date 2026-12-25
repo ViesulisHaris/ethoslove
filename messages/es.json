@@ -529,6 +529,11 @@
       "publishScheduled": "Programarlo",
       "publishing": "Publicando…",
       "notConfigured": "Para publicar hace falta Supabase. Añade las claves a .env.local y reinicia.",
+      "elsewhere": {
+        "title": "Este ya lo has pagado.",
+        "detail": "Está en la cuenta de <who>{email}</who>. Inicia sesión con ese correo para enviarlo. No tienes que pagar nada más.",
+        "signIn": "Iniciar sesión con ese correo"
+      },
       "refused": {
         "again": "Esta vez no se ha podido enviar. Tu regalo está guardado en este dispositivo, así que inténtalo de nuevo en un minuto. Si vuelve a pasar, escribe a {email} y lo resolvemos.",
         "connection": "Se cortó la conexión. Comprueba tu internet y vuelve a intentarlo.",

@@ -167,6 +167,61 @@ async function openOnThisPhone({ sent = PHOTOS } = {}) {
   expect(useEditor.getState()).toMatchObject({ giftId: OLD, status: "draft" });
 }
 
+/** The same gift opened from My gifts, by the account its row is on, this phone's own copy of it included. */
+async function openFromMyGifts() {
+  fake.tables.gifts = [draftRow({ user_id: OTHER.id })];
+  world.user = OTHER;
+  const copy: EditorDraft = { version: 1, slug: SLUG, data: gift, giftId: OLD, shortId: "old234ab", status: "draft", schedule: { enabled: false, timezone: "UTC" }, password: "", removeWatermark: false, updatedAt: Date.now(), uploaded: Object.fromEntries(PHOTOS.map((id) => [id, oldFile(id)])) };
+  kept.set(`ethos:draft:${SLUG}:${OLD}`, JSON.stringify(copy));
+  const remote = { id: OLD, shortId: "old234ab", status: "draft" as const, data: rows()[0].data as GiftData, unlockAt: null, timezone: null, hasPassword: false };
+  await useEditor.getState().init({ slug: SLUG, manifest, initial: { ...gift, photos: [] }, authed: true, userId: OTHER.id, remote });
+}
+
+/** Signed in as the account that paid, back on the template's own page: what the send screen's "Sign in with that email" leads to. */
+async function signInAsBuyer() {
+  world.user = BUYER;
+  await useEditor.getState().init({ slug: SLUG, manifest, initial: { ...gift, photos: [] }, authed: true, userId: BUYER.id });
+}
+
+describe("signing in to the account that paid, from a gift opened in My gifts", () => {
+  it("brings the gift along as it is on the screen, and it goes out from there", async () => {
+    await openFromMyGifts();
+    expect(await useEditor.getState().keepOnPage()).toBe(true);
+    // Whatever is changed after that comes too.
+    useEditor.getState().patch({ message: "Every Sunday, for good." });
+
+    await signInAsBuyer();
+    expect(useEditor.getState().data).toMatchObject({ recipientName: "Leo", message: "Every Sunday, for good." });
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true, data: { status: "live" } });
+    expect(rows().map((row) => [row.user_id, row.status])).toEqual([[OTHER.id, "draft"], [BUYER.id, "live"]]);
+    expect(rows()[1].data).toMatchObject({ message: "Every Sunday, for good." });
+    expect(photosOf(rows()[1])).toEqual(PHOTOS.map((id) => `gifts/${rows()[1].id}/${id}.webp`));
+  });
+
+  it("never takes the place of another gift this phone has on that page", async () => {
+    await openOnThisPhone();
+    useEditor.setState({ giftId: null });
+    useEditor.getState().patch({ recipientName: "Somebody else" });
+    useEditor.getState().flushLocal();
+    const another = kept.get(`ethos:draft:${SLUG}`);
+
+    await openFromMyGifts();
+    expect(await useEditor.getState().keepOnPage()).toBe(false);
+    useEditor.getState().patch({ message: "Not for that page." });
+    useEditor.getState().flushLocal();
+    expect(kept.get(`ethos:draft:${SLUG}`)).toBe(another);
+  });
+
+  it("has nothing to do for a gift that is on its own page already, a reply's included", async () => {
+    await openOnThisPhone();
+    const before = [...kept.keys()].sort();
+    expect(await useEditor.getState().keepOnPage()).toBe(true);
+    await useEditor.getState().init({ slug: SLUG, manifest, initial: gift, authed: true, userId: BUYER.id, reply: true });
+    expect(await useEditor.getState().keepOnPage()).toBe(true);
+    expect([...kept.keys()].sort()).toEqual(before);
+  });
+});
+
 describe("publishing a gift whose draft row is gone", () => {
   it("goes out by itself in a fresh draft when the old one was deleted in My gifts, its files sent again", async () => {
     await openOnThisPhone();
