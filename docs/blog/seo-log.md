@@ -6990,3 +6990,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
+| 2026-12-25T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-proposal-ideas → /occasions/valentines |
+| 2026-12-25T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-proposal-ideas → /occasions/valentines |

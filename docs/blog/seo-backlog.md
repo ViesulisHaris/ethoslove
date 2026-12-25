@@ -241,6 +241,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     title, H1 and lead already say the phrase. Not in the US mobile top 30 today: re-read at the 24 Dec rank check. Next
     on this item: `/occasions/valentines` from christmas-proposal-ideas (25 Dec) and christmas-message-for-boyfriend (26
     Dec), then `/digital-cards` once the test knows it.
+  - 2026-12-25: `/occasions/valentines` now linked from christmas-proposal-ideas' first tip ("virtual valentine" /
+    "regalo digital de San Valentín", for readers apart on the 14th). For a later refresh of that post (search
+    reviewer): a counted title and the PAA "What is the best way to propose at Christmas?". Next on this item:
+    `/occasions/valentines` from christmas-message-for-boyfriend (26 Dec), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
