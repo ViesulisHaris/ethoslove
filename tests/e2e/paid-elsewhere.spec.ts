@@ -100,7 +100,7 @@ test.describe("a phone that has already paid for this template with another emai
     await phone(page, [PAID], { body: theirs });
     const { sheet } = await openSheet(page, { reply: true });
     const signIn = sheet.getByTestId("paid-elsewhere").getByRole("link", { name: "Sign in with that email" });
-    await expect(signIn).toHaveAttribute("href", `/login?next=${encodeURIComponent("/create/bouquet?resume=publish&ref=reply")}`);
+    await expect(signIn).toHaveAttribute("href", `/login?next=${encodeURIComponent("/create/bouquet?resume=publish&reply=1")}`);
   });
 
   test("says so when they come back from paying with the browser's own Back button", async ({ page }) => {

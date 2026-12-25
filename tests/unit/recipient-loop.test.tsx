@@ -11,6 +11,7 @@ import { STARTED_NOTE, askStartedWithin7, countRecipientEditorOpened, countRecip
 import { REF_PATTERN } from "@/lib/attribution/ref";
 import { REPLY_REF, replyEditorHref } from "@/lib/editor/reply-seed";
 import { ReactionSent } from "@/components/gift/reaction-sheet";
+import { resumePath } from "@/components/pricing/offers";
 import nextConfig from "../../next.config";
 
 /**
@@ -111,6 +112,11 @@ describe("recipient_editor_opened", () => {
 });
 
 describe("recipient_gift_sent", () => {
+  it("does not count a reply that comes back from being paid for, as docs/marketing/LOOP-KPI.md says", () => {
+    countRecipientGiftSent(search(resumePath("bouquet", true).split("?")[1]), "bouquet", true);
+    expect(counted).toEqual([]);
+  });
+
   it("counts the door, the template and whether the gift holds anything paid", () => {
     countRecipientGiftSent(search("ref=watermark"), "the-letter", false);
     countRecipientGiftSent(search("ref=g"), "bouquet", true);

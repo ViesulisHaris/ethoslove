@@ -1,6 +1,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import Stripe from "stripe";
+import { resumePath } from "@/components/pricing/offers";
 import { planCheckout, type CheckoutContext, type CheckoutPlan, type CheckoutRequest } from "@/lib/commerce/plan";
+import { opensAsReply } from "@/lib/editor/reply-seed";
 import { CHECKOUT_BRANDING, RETURN_PATH, TAX_CODE, consentSentence, consentText, metadataRef, oneTapSessionParams, sessionParams, withdrawalNotice, type SessionOptions } from "@/lib/stripe/line-items";
 import { createCheckoutSession, isTermsOfServiceError, resetPromotionsMemo, withoutTermsConsent } from "@/lib/stripe/create-session";
 
@@ -130,6 +132,11 @@ describe("the Checkout Session", () => {
     expect(params.cancel_url).toBe("https://ethos.test/create/vinyl");
     // The link they came through comes back with a cancel, so trying again is still credited to it.
     expect(sessionParams(plan({ product: "single", templateSlugs: ["vinyl"] }), { ...options, ref: "watermark", returnTo: "/create/vinyl?resume=publish" }).cancel_url).toBe("https://ethos.test/create/vinyl?resume=publish&ref=watermark");
+    // So does a creator's code typed on a reply (it travels as a ref), next to what makes it a reply:
+    // a cancel used to come back at the full price, or to another gift.
+    const reply = new URL(sessionParams(plan({ product: "single", templateSlugs: ["vinyl"] }), { ...options, ref: "c-maya", returnTo: resumePath("vinyl", true) }).cancel_url!);
+    expect(reply.searchParams.get("ref")).toBe("c-maya");
+    expect(opensAsReply(reply.search)).toBe(true);
     // Never a gift's short id, which opens that gift.
     expect(sessionParams(plan({ product: "single", templateSlugs: ["vinyl"] }), { ...options, ref: "abc23def4" }).cancel_url).toBe("https://ethos.test/create/vinyl");
   });

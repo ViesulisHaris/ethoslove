@@ -268,9 +268,12 @@ export function replyTokenFrom(value: string | null | undefined): string | undef
  * lib/editor/reply-seed.ts): by its token while that makes it free, or by `true` when it is paid for
  * like any other gift. Without either, the template's own draft opens, which can be a gift for
  * someone else, and publishes by itself.
+ *
+ * Never `ref=reply`: a cancelled payment puts the buyer's own ref there (returnUrls,
+ * lib/stripe/line-items.ts), a creator's code included, and docs/marketing/LOOP-KPI.md counts by it.
  */
 export function resumePath(slug: string, reply?: string | boolean): string {
-  const as = typeof reply === "string" && reply ? `&reply=${encodeURIComponent(reply)}` : reply ? "&ref=reply" : "";
+  const as = typeof reply === "string" && reply ? `&reply=${encodeURIComponent(reply)}` : reply ? "&reply=1" : "";
   return `/create/${slug}?resume=publish${as}`;
 }
 

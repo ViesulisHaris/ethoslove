@@ -29,6 +29,10 @@ const world = vi.hoisted(() => ({
   /** A slow line: no file is up before this is over. */
   slow: null as Promise<void> | null,
   uploading: 0,
+  /** The server's answers, and the reading of this phone's own copies, held back the same way. */
+  answering: null as Promise<void> | null,
+  reading: null as Promise<void> | null,
+  reads: 0,
 }));
 vi.mock("server-only", () => ({}));
 vi.mock("next/server", async (original) => ({ ...(await original<typeof import("next/server")>()), after: () => {} }));
@@ -42,10 +46,22 @@ vi.mock("@supabase/ssr", () => ({ createBrowserClient: () => ({ auth: { getSessi
 vi.mock("@/lib/auth/get-user", () => ({
   getCurrentUser: async () => {
     if (world.offline) throw new TypeError("Failed to fetch");
+    await world.answering;
     return world.user;
   },
 }));
 vi.mock("@/lib/email/notify", () => ({ notifyPublished: async () => {}, sendGroupSigned: async () => true }));
+vi.mock("@/lib/editor/blob-store", async (original) => {
+  const real = await original<typeof import("@/lib/editor/blob-store")>();
+  return {
+    ...real,
+    getBlob: async (id: string) => {
+      world.reads += 1;
+      await world.reading;
+      return real.getBlob(id);
+    },
+  };
+});
 vi.mock("@/lib/editor/upload", async (original) => {
   const real = await original<typeof import("@/lib/editor/upload")>();
   return {
@@ -127,6 +143,9 @@ beforeEach(async () => {
   world.passwords = [];
   world.slow = null;
   world.uploading = 0;
+  world.answering = null;
+  world.reading = null;
+  world.reads = 0;
   world.client = {
     from: (table: string) => fake.db.from(table as never),
     rpc: async (name: string, args: Record<string, unknown>) => {
@@ -263,6 +282,38 @@ describe("signing in to the account that paid, from a gift opened in My gifts", 
     expect(useEditor.getState().keepOnPage()).toBe(false);
     useEditor.getState().flushLocal();
     expect(kept.get(`ethos:draft:${SLUG}`)).toBe(another);
+  });
+
+  it("nor of one never saved to an account, when this one's own draft is gone and no new one could be made", async () => {
+    await openFromMyGifts();
+    const another = anotherGiftOnThePage();
+    fake.tables.gifts = [];
+    fake.failNext("gifts", "insert");
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    expect(useEditor.getState().giftId).toBeNull();
+
+    // Neither has a row now, which does not make them the same gift.
+    expect(await useEditor.getState().canKeepOnPage()).toBe(false);
+    expect(useEditor.getState().keepOnPage()).toBe(false);
+    useEditor.getState().flushLocal();
+    expect(kept.get(`ethos:draft:${SLUG}`)).toBe(another);
+  });
+
+  it("still comes along when its own draft is gone and no new one could be made: it is on that page by then", async () => {
+    await openFromMyGifts();
+    fake.tables.gifts = [];
+    fake.failNext("gifts", "insert");
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    expect(useEditor.getState().giftId).toBeNull();
+    // The copy this phone keeps, written a third of a second later.
+    useEditor.getState().flushLocal();
+    expect(JSON.parse(kept.get(`ethos:draft:${SLUG}`)!)).toMatchObject({ giftId: null, data: { recipientName: "Leo" } });
+    expect(await useEditor.getState().canKeepOnPage()).toBe(true);
+    expect(useEditor.getState().keepOnPage()).toBe(true);
+
+    await signInAsBuyer();
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    expect(rows().map((row) => [row.user_id, row.status, (row.data as GiftData).recipientName])).toEqual([[BUYER.id, "live", "Leo"]]);
   });
 
   it("moves nothing until they go to sign in: a new gift on the template's page still starts empty", async () => {
@@ -569,6 +620,68 @@ describe("publishing a gift whose draft row is gone", () => {
       const own = rows().find((row) => row.id === useEditor.getState().giftId)!;
       expect((own.data as GiftData).recipientName).toBe("Not ready yet");
       expect(recipients().filter(([, name]) => name === "Not ready yet")).toHaveLength(1);
+    });
+
+    /** A gift just started on the template's page: both photos picked, no row yet. */
+    async function startNewGift() {
+      const draft = JSON.parse(anotherGiftOnThePage()!) as EditorDraft;
+      kept.set(`ethos:draft:${SLUG}`, JSON.stringify({ ...draft, data: gift }));
+      fake.tables.gifts = [nextRow()];
+      await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: BUYER.id });
+      expect(useEditor.getState()).toMatchObject({ giftId: null, data: { recipientName: "Leo" } });
+    }
+    const held = () => {
+      let release!: () => void;
+      return { until: new Promise<void>((done) => (release = done)), release };
+    };
+    /** The gift open now is the next one, whole, and nobody else's row holds its words. */
+    const nextIsUntouched = () => {
+      expect(useEditor.getState()).toMatchObject({ giftId: NEXT, shortId: "nxt234ab", status: "draft", data: { recipientName: "Not ready yet", message: "Still thinking." } });
+      expect(recipients().filter(([, name]) => name === "Not ready yet")).toHaveLength(1);
+      expect(rows().find((row) => row.id === NEXT)!.data).toMatchObject({ recipientName: "Not ready yet" });
+    };
+
+    it("saves none of its words in the row the autosave has just made for the first one", async () => {
+      await startNewGift();
+      const line = held();
+      world.slow = line.until;
+      const saving = useEditor.getState().syncNow();
+      await vi.waitFor(() => expect(world.uploading).toBeGreaterThan(0));
+      await openRow(nextRow());
+      line.release();
+
+      expect(await saving).toBe(false);
+      nextIsUntouched();
+      // The first one is still on its page, every word of it.
+      expect(JSON.parse(kept.get(`ethos:draft:${SLUG}`)!).data).toMatchObject({ recipientName: "Leo", message: gift.message });
+    });
+
+    it("keeps its own row when the first one's is made late", async () => {
+      await startNewGift();
+      const line = held();
+      world.answering = line.until;
+      const saving = useEditor.getState().syncNow();
+      await openRow(nextRow());
+      line.release();
+
+      expect(await saving).toBe(false);
+      nextIsUntouched();
+    });
+
+    it("keeps its own row when the first one is still looking up its files to leave a draft that is gone", async () => {
+      await openOnThisPhone();
+      await deleteGift(OLD);
+      fake.tables.gifts = [nextRow()];
+      const line = held();
+      world.reads = 0;
+      world.reading = line.until;
+      const saving = useEditor.getState().syncNow();
+      await vi.waitFor(() => expect(world.reads).toBeGreaterThan(0));
+      await openRow(nextRow());
+      line.release();
+
+      expect(await saving).toBe(false);
+      nextIsUntouched();
     });
 
     it("marks only the gift that went out as sent: the one open now keeps its draft", async () => {

@@ -302,7 +302,7 @@ describe("links the paywall builds", () => {
 
   it("comes back to a reply that is paid for as the reply, not as another gift waiting on the template's page", () => {
     const next = resumePath("bouquet", true);
-    expect(next).toBe("/create/bouquet?resume=publish&ref=reply");
+    expect(next).toBe("/create/bouquet?resume=publish&reply=1");
     const back = new URL(next, "https://tryethos.io");
     // The editor opens the reply's own draft from this address, and nothing in it makes the reply free.
     expect(opensAsReply(back.search)).toBe(true);

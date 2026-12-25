@@ -357,10 +357,10 @@ export const useEditor = create<EditorState>((set, get) => {
   // all of them, for the gift they asked about: another gift opened meanwhile gets a row of its own.
   let ensuring: { openedAs: string | null; row: Promise<string | null> } | null = null;
 
-  /** Nothing else waits under `key` on this device: it is empty, or holds this very gift. */
+  /** Nothing else waits under `key` on this device: it is empty, or holds this very gift. Two without a row are two gifts. */
   const isFree = (key: string, giftId: string | null) => {
     const there = readLocalDraft(key, get().slug);
-    return !there || there.giftId === giftId;
+    return !there || (giftId !== null && there.giftId === giftId);
   };
 
   /**
@@ -382,7 +382,7 @@ export const useEditor = create<EditorState>((set, get) => {
     if (gone) leaveFolder(folder, held);
     // On the template's page from now on, where a reload finds it. Never over another gift waiting there.
     const page = pageKey ?? slug;
-    if (sessionKey === draftScope(slug, oldGiftId) && isFree(page, oldGiftId)) sessionKey = page;
+    if (sessionKey === draftScope(slug, oldGiftId) && isFree(page, oldGiftId)) pageKey = sessionKey = page;
     persistLocal();
   };
 
@@ -1245,7 +1245,8 @@ export const useEditor = create<EditorState>((set, get) => {
       const s = get();
       if (!s.authed || !s.hydrated) return false;
       const giftId = s.giftId ?? (await get().ensureRemote());
-      if (!giftId) return false;
+      // A row just made waits for its first files, and another gift can be open by the time they are up.
+      if (!giftId || get().openedAs !== s.openedAs) return false;
       set({ save: "saving" });
       let result = await unreached(() => saveDraft({ giftId, data: get().serializedForServer(), expectDraft: get().status === "draft" }));
       if (!result.ok && (result.error === "not_found" || result.error === "not_draft") && get().status === "draft" && get().giftId === giftId) {
