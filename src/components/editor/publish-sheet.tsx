@@ -506,6 +506,8 @@ export function PublishSheet({
       pair: loaded ? { ...loaded, afterPayment, left: usedLeft } : null,
     });
     if (result.data.usedGift) track("gift_ready_used", { template: slug, left: Math.max(0, (entitlement?.giftsReady ?? 1) - 1) });
+    // It paid for the template, which is theirs from here on: sent again, this gift asks for no other.
+    if (result.data.usedGift) setFetchedEntitlement((had) => had && { ...had, unlocked: true, giftsReady: Math.max(0, had.giftsReady - 1) });
     // A recipient's own gift going out, the first time it does: the end of the loop a gift starts
     // (lib/attribution/recipient.ts). `state` is this render's, so it still says what the gift was
     // before the line above: a draft. The last word says whether the gift holds something that

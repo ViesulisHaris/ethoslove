@@ -366,6 +366,10 @@ describe("the send screen", () => {
     expect(sheet).toMatch(/if \(open !== wasOpen\) \{\s*setWasOpen\(open\);\s*if \(open && published && somethingToSend\(state\)\) setPublished\(null\);\s*\}/);
   });
 
+  it("knows a gift ready it has just used has made the template theirs, so the second send never offers another", () => {
+    expect(sheet).toContain("if (result.data.usedGift) setFetchedEntitlement((had) => had && { ...had, unlocked: true, giftsReady: Math.max(0, had.giftsReady - 1) });");
+  });
+
   it("writes down what the gift went out with as it was at the press, and that a paid one has no footer", () => {
     expect(sheet).toMatch(/const \{ schedule, password, removeWatermark \} = state;\s*const result = await sendGift\(/);
     expect(sheet).toContain("const footer = decision?.ok === true && decision.watermark && !result.data.usedGift;");
