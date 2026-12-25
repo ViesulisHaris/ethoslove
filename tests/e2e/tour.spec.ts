@@ -138,6 +138,20 @@ test.describe("the Dates tour", () => {
     await expect(tour).toBeHidden();
   });
 
+  test("the replay button leaves nothing behind when it tucks away: what is under it can be tapped", async ({ page }) => {
+    await page.goto("/games");
+    const button = page.getByRole("button", { name: "How it works" });
+    await expect(button).toBeVisible();
+    const box = (await button.boundingBox())!;
+    const inTheWay = () => page.evaluate(([x, y]) => Boolean(document.elementFromPoint(x, y)?.closest("[data-tour-ui]")), [box.x + box.width / 2, box.y + box.height / 2]);
+    await expect.poll(inTheWay).toBe(true);
+    await page.evaluate(() => window.scrollTo(0, 400));
+    await expect(button).toHaveCSS("opacity", "0");
+    expect(await inTheWay()).toBe(false);
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await expect.poll(inTheWay).toBe(true);
+  });
+
   test("stays off pages without a tour", async ({ page }) => {
     await asAPerson(page);
     await page.goto("/pricing");
