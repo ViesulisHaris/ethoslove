@@ -69,6 +69,7 @@ const { default: CreatePage } = await import("@/app/[currency]/[locale]/(editor)
 const { GET: finish } = await import("@/app/api/checkout/finish/route");
 const { signToken } = await import("@/lib/lifecycle/links");
 const { listPaidUnsent } = await import("@/lib/gift/dashboard");
+const { isPublished, supabasePublishReminderStore } = await import("@/lib/commerce/publish-reminders");
 
 const SLUG = "bouquet";
 const BUYER = { id: "11111111-1111-4111-8111-111111111111", email: "mia@example.test", app_metadata: {} };
@@ -172,9 +173,10 @@ describe("the editor's page, at the address a payment comes back to", () => {
   });
 
   it("doesn't call a sent gift changed because its recipient opened it", async () => {
-    // The clean-up after the first opening marks the row, and every edit takes the mark off again.
-    fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), storage_pruned_at: ago(3), updated_at: ago(3) })];
-    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(60) });
+    // Sent an hour ago, put right on the laptop half an hour ago, and opened just now: the clean-up after
+    // that marks the row with when its sender last changed it, and every edit takes the mark off again.
+    fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), storage_pruned_at: ago(30), updated_at: ago(3) })];
+    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(30) });
     fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), storage_pruned_at: null, updated_at: ago(3) })];
     expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(3) });
     // A draft again after a refund keeps an old mark, which says nothing about its edits.
@@ -342,6 +344,21 @@ describe('"Publish my gift" in the "One step left" email', () => {
 });
 
 describe("the gift paid for and not sent, in My gifts", () => {
+  it("is there, and the email goes, when an older gift of that template was only opened by its recipient since", async () => {
+    const reminded = async () => !isPublished({ userId: BUYER.id, slug: SLUG, createdAt: Date.parse(ago(15)) }, await supabasePublishReminderStore(world.client as never, null).publishedSince([BUYER.id], Date.parse(ago(300))));
+    const older = (over: Record<string, unknown>) => (fake.tables.gifts = [giftRow(), giftRow({ id: GONE, status: "live", published_at: ago(3 * 1440), ...over })]);
+    older({ storage_pruned_at: ago(3 * 1440), updated_at: ago(5) });
+    expect(await listPaidUnsent(BUYER.id)).toEqual([{ slug: SLUG, href: waiting }]);
+    expect(await reminded()).toBe(true);
+
+    // Changed by its sender since: what was paid for may be in it already. So it stays, opened or not.
+    for (const changed of [{ storage_pruned_at: null, updated_at: ago(5) }, { storage_pruned_at: ago(5), updated_at: ago(2) }]) {
+      older(changed);
+      expect(await listPaidUnsent(BUYER.id)).toEqual([]);
+      expect(await reminded()).toBe(false);
+    }
+  });
+
   it("leads to the gift that was paid for: one from My gifts, a reply, or the one on the template's page", async () => {
     expect(await listPaidUnsent(BUYER.id)).toEqual([{ slug: SLUG, href: waiting }]);
     stripeHas(checkout(resumePath(SLUG, true)));

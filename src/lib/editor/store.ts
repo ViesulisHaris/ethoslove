@@ -23,7 +23,7 @@ import { UploadError, timeoutFor, uploadBlob } from "./upload";
 import { uploadTypeFor } from "./media-types";
 import { LASTING_FAILURES, groupOf, isVideoItself, noteAssetId, reasonOf, stuckUploads, type FailedGroup } from "./failed-uploads";
 import { processImageFile, transformImage } from "./image";
-import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftScope, serializeForLocal, writeLocalDraft } from "./persistence";
+import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftScope, serializeForLocal, withRefs, writeLocalDraft } from "./persistence";
 import { completeGiftData } from "./complete-data";
 import { askedArm, pickFreeTier } from "./free-tier-split";
 import { NOTE_TEMPLATES, noteForEveryone } from "@/lib/gift/free-tier";
@@ -616,11 +616,10 @@ export const useEditor = create<EditorState>((set, get) => {
         const behind = Math.max(0, Date.parse(remote.readAt ?? "") - Date.now()) || 0;
         const changedElsewhere = left !== null && Date.parse(remote.updatedAt ?? "") > left.updatedAt + behind + OWN_SAVE_MS;
         const here = changedElsewhere ? null : left;
-        // What went up from here and its row doesn't list yet, like a photo being paid for on a gift
-        // that is out: asked for with the rest. One without an address has been cleared away since (the
-        // daily sweep, after a day): it goes up again from here, or is named as missing.
-        const sentUp = Object.entries(here?.uploaded ?? {}).filter(([, path]) => !paths.includes(path));
-        const asked = [...paths, ...sentUp.map(([, path]) => path)];
+        // What went up from here is asked for with the rest: the row doesn't list a photo that is still
+        // being paid for on a gift that is out.
+        const sentUp = Object.entries(here?.uploaded ?? {});
+        const asked = [...new Set([...paths, ...sentUp.map(([, path]) => path)])];
         const signed = asked.length
           ? await signAssetUrls(asked).catch(() => ({ ok: false as const, error: "unreachable" }))
           : { ok: true as const, data: {} as Record<string, string> };
@@ -702,9 +701,17 @@ export const useEditor = create<EditorState>((set, get) => {
         // a sent gift's row refuses an edit until it is paid for. The words are the row's all the same
         // once another device has changed it.
         if (here) {
-          for (const [id, path] of sentUp)
-            if (map[path]) assets[id] = { id, kind: "photo", local: false, storagePath: path, status: "uploaded", progress: 1, objectUrl: map[path] };
-          const rehydrated = await rehydrate(signed.ok ? { ...here, uploaded: {} } : here, assets, { nameMissing: true });
+          // One without an address, which the row doesn't list either, has been cleared away since (the
+          // daily sweep, after a day): it goes up again from here, or is named as missing.
+          const uploaded = { ...here.uploaded };
+          const swept: Record<string, string> = {};
+          for (const [id, path] of sentUp) {
+            if (signed.ok && !map[path] && !paths.includes(path)) {
+              delete uploaded[id];
+              swept[id] = swept[path] = `idb:${id}`;
+            } else assets[id] = { id, kind: assets[id]?.kind ?? "photo", local: false, storagePath: path, status: "uploaded", progress: 1, objectUrl: map[path] };
+          }
+          const rehydrated = await rehydrate({ ...here, data: withRefs(here.data, swept, swept), uploaded }, assets, { nameMissing: true });
           data = shown(rehydrated.data);
           assets = rehydrated.assets;
           keptHere = true;
@@ -1448,13 +1455,12 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
       if (b) blobs.set(id, b);
     }),
   );
-  // Where files already went: the remote row's own paths, and this device's record of its uploads.
-  const uploaded: Record<string, string> = { ...(local.uploaded ?? {}) };
-  for (const a of Object.values(existing)) if (a.storagePath) uploaded[a.id] = a.storagePath;
   /** This device's copy while it has one (a working preview, nothing sent twice), else the stored file. */
   const place = (id: string, kind: AssetRecord["kind"]): string | undefined => {
     const blob = blobs.get(id);
-    const stored = uploaded[id];
+    // Whether the copy here is up already only this device's own record can say: the row's file of that
+    // name can be the photo as it was before a crop.
+    const stored = local.uploaded?.[id] ?? (blob ? undefined : existing[id]?.storagePath);
     if (!blob) {
       if (!stored) return nameMissing ? `idb:${id}` : undefined;
       // With the address it is shown by: a save finds a clip and its still frame by it (refsByUrl).
@@ -1525,7 +1531,9 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
   let video = local.data.video;
   if (video) {
     const url = resolve(video.url, "video");
-    video = url ? { url, poster: resolve(video.poster, "photo") } : undefined;
+    const poster = resolve(video.poster, "photo");
+    // A still frame that is nowhere any more just goes: the clip plays without one, and no list could name it.
+    video = url ? { url, poster: poster?.startsWith("idb:") ? undefined : poster } : undefined;
     if (video && isStoragePath(video.url)) {
       const id = video.url.split("/").pop()!.split(".")[0];
       assets[id] = {

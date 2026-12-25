@@ -1,6 +1,7 @@
 import "server-only";
 
 import type Stripe from "stripe";
+import { lastChange } from "@/lib/gift/last-change";
 import { rateLimit } from "@/lib/rate-limit";
 import type { Db } from "./db";
 
@@ -132,10 +133,10 @@ export function supabasePublishReminderStore(admin: Db, stripe: Stripe | null): 
       );
     },
     async publishedSince(userIds, since) {
-      const { data, error } = await admin.from("gifts").select("user_id, template_slug, updated_at").in("user_id", userIds).in("status", ["live", "scheduled"]).gte("updated_at", iso(since));
+      const { data, error } = await admin.from("gifts").select("user_id, template_slug, status, updated_at, storage_pruned_at").in("user_id", userIds).in("status", ["live", "scheduled"]).gte("updated_at", iso(since));
       // Unknown means published: no reminder beats one to somebody whose gift is already out.
       if (error) throw new Error(`gifts query failed: ${error.message}`);
-      return (data ?? []).map((g) => ({ userId: g.user_id, slug: g.template_slug, savedAt: Date.parse(g.updated_at) }));
+      return (data ?? []).map((g) => ({ userId: g.user_id, slug: g.template_slug, savedAt: Date.parse(lastChange(g)) }));
     },
     async paidAt(candidate) {
       // An Etsy order is claimed in the editor at Publish, and a guest's purchase is written at the payment.

@@ -15,6 +15,7 @@ import { GroupUnavailableError, forgetGroupPhotos, keysOutOfCard, markGroupSent 
 import { sendSignedGiftEmails } from "@/lib/group/signed-email";
 import { GIFTS_BUCKET, giftIdOfStoragePath, storageObjectKey } from "@/lib/gift/assets";
 import { deleteGiftStorage } from "@/lib/gift/storage-cleanup";
+import { lastChange } from "@/lib/gift/last-change";
 import { giftStoragePaths } from "@/lib/gift/storage-paths";
 import { mediaUrlsAllowed } from "@/lib/gift/media-urls";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
@@ -591,14 +592,11 @@ export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id
   if (!ctx.ok) return { ok: false, error: ctx.error };
   const { data, error } = await ctx.supabase
     .from("gifts")
-    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash, updated_at, published_at, storage_pruned_at")
+    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash, updated_at, storage_pruned_at")
     .eq("id", giftId)
     .eq("user_id", ctx.user.id)
     .single();
   if (error || !data) return { ok: false, error: "not_found" };
-  // The clean-up after a sent gift is opened marks its row, which moves `updated_at` too. Every edit
-  // takes the mark off, so a marked gift was last changed by its sender when it was sent, or soon after.
-  const markedSince = data.status !== "draft" && data.storage_pruned_at ? data.published_at : null;
   return {
     ok: true,
     data: {
@@ -610,7 +608,7 @@ export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id
       unlockAt: data.unlock_at,
       timezone: data.timezone,
       hasPassword: Boolean(data.password_hash),
-      updatedAt: markedSince ?? data.updated_at,
+      updatedAt: lastChange(data),
       readAt: new Date().toISOString(),
     },
   };

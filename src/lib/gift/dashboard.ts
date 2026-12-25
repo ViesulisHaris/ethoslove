@@ -3,6 +3,7 @@ import "server-only";
 import type { GiftData } from "@/lib/gift/schema";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
 import { GIFTS_BUCKET, REACTIONS_BUCKET, isStoragePath, storageObjectKey } from "./assets";
+import { lastChange } from "./last-change";
 import type { Tables } from "@/lib/supabase/types";
 import { UNSENT_DAYS, unsentPurchases } from "@/lib/commerce/unsent";
 import { wayBackToGift } from "@/lib/commerce/way-back";
@@ -112,10 +113,10 @@ export async function listPaidUnsent(userId: string): Promise<{ slug: string; hr
   const since = new Date(Date.now() - UNSENT_DAYS * 86_400_000).toISOString();
   const [{ data: purchases }, { data: sent }] = await Promise.all([
     supabase.from("purchases").select("template_slugs, created_at, store, stripe_session_id").eq("user_id", userId).eq("status", "paid").eq("product", "single").gte("created_at", since),
-    supabase.from("gifts").select("template_slug, updated_at").eq("user_id", userId).in("status", ["live", "scheduled"]),
+    supabase.from("gifts").select("template_slug, status, updated_at, storage_pruned_at").eq("user_id", userId).in("status", ["live", "scheduled"]),
   ]);
   return Promise.all(
-    unsentPurchases(purchases ?? [], sent ?? []).map(async (purchase) => ({
+    unsentPurchases(purchases ?? [], (sent ?? []).map((gift) => ({ ...gift, updated_at: lastChange(gift) }))).map(async (purchase) => ({
       slug: purchase.template_slugs[0],
       href: await wayBackToGift(supabase, { ...purchase, user_id: userId }),
     })),

@@ -33,26 +33,27 @@ export function localRefs(assets: Record<string, AssetRecord>) {
   return { byId, byUrl, uploaded };
 }
 
-/** Replace object URLs with persistent refs so the draft survives reloads. */
-export function serializeForLocal(draft: EditorDraft, assetRefs: Record<string, string | undefined>, byUrl: Record<string, string | undefined> = {}): string {
-  const data: GiftData = {
-    ...draft.data,
-    photos: draft.data.photos.map((p) => ({ ...p, url: assetRefs[p.id] ?? p.url })),
-    music:
-      draft.data.music && draft.data.music.source === "upload"
-        ? { ...draft.data.music, url: assetRefs[draft.data.music.trackId ?? ""] ?? draft.data.music.url }
-        : draft.data.music,
-    video: draft.data.video
-      ? { url: byUrl[draft.data.video.url] ?? draft.data.video.url, poster: draft.data.video.poster ? (byUrl[draft.data.video.poster] ?? draft.data.video.poster) : undefined }
+/** `data` with its files pointing where `byId` says, or, for those known only by what they point at now, `byUrl`. */
+export function withRefs(data: GiftData, byId: Record<string, string | undefined>, byUrl: Record<string, string | undefined> = {}): GiftData {
+  return {
+    ...data,
+    photos: data.photos.map((p) => ({ ...p, url: byId[p.id] ?? p.url })),
+    music: data.music && data.music.source === "upload" ? { ...data.music, url: byId[data.music.trackId ?? ""] ?? data.music.url } : data.music,
+    video: data.video
+      ? { url: byUrl[data.video.url] ?? data.video.url, poster: data.video.poster ? (byUrl[data.video.poster] ?? data.video.poster) : undefined }
       : undefined,
     // Saved as its object URL, a voice message didn't survive a reload.
-    voiceNote: draft.data.voiceNote ? { ...draft.data.voiceNote, url: byUrl[draft.data.voiceNote.url] ?? draft.data.voiceNote.url } : undefined,
+    voiceNote: data.voiceNote ? { ...data.voiceNote, url: byUrl[data.voiceNote.url] ?? data.voiceNote.url } : undefined,
     // A group card's notes: each photo is one of the gift's stored files, kept as its path ("c<key>" is its asset).
-    ...(draft.data.contributions
-      ? { contributions: draft.data.contributions.map((item) => (item.photo ? { ...item, photo: { ...item.photo, url: assetRefs[`c${item.key}`] ?? byUrl[item.photo.url] ?? item.photo.url } } : item)) }
+    ...(data.contributions
+      ? { contributions: data.contributions.map((item) => (item.photo ? { ...item, photo: { ...item.photo, url: byId[`c${item.key}`] ?? byUrl[item.photo.url] ?? item.photo.url } } : item)) }
       : {}),
   };
-  return JSON.stringify({ ...draft, data });
+}
+
+/** Replace object URLs with persistent refs so the draft survives reloads. */
+export function serializeForLocal(draft: EditorDraft, assetRefs: Record<string, string | undefined>, byUrl: Record<string, string | undefined> = {}): string {
+  return JSON.stringify({ ...draft, data: withRefs(draft.data, assetRefs, byUrl) });
 }
 
 /** The draft saved under `key`, when it is one of template `slug` (the key itself, by default). */

@@ -80,7 +80,7 @@ vi.mock("@/lib/editor/upload", async (original) => {
   };
 });
 
-const { deleteGift, loadGiftForEdit } = await import("@/app/actions/gift");
+const { deleteGift, loadGiftForEdit, saveDraft } = await import("@/app/actions/gift");
 const { deleteBlob, getBlob, putBlob } = await import("@/lib/editor/blob-store");
 const { stuckUploads } = await import("@/lib/editor/failed-uploads");
 const { goesOutByItself } = await import("@/lib/editor/back-from-paying");
@@ -533,6 +533,13 @@ describe("coming back from paying", () => {
     await openById(OLD);
   }
 
+  /** Its recipient opens it, `later` ms from now: the clean-up marks the row, and the database says that the row changed then. */
+  async function recipientOpens(later = 0) {
+    await pruneOpenedGiftStorage(OLD);
+    expect(rows()[0].storage_pruned_at).toBeTruthy();
+    rows()[0].updated_at = new Date(Date.now() + later).toISOString();
+  }
+
   it("does so for a clip its row doesn't list yet, however many times the gift is opened before it is sent", async () => {
     await openSentGift();
     await pickClip("clip000003");
@@ -597,6 +604,78 @@ describe("coming back from paying", () => {
     await deleteBlob("photo00006");
   });
 
+  it("names such a file on a later visit too, when this browser keeps no files: it never sends a gift without them", async () => {
+    await openSentGift();
+    await pickPhoto("photo00009");
+    await pickClip("clip000004");
+    await useEditor.getState().uploadPending();
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    useEditor.getState().flushLocal();
+    for (const id of ["photo00009", "clip000004", "clip000004p"]) await deleteBlob(id);
+    // The first payment is cancelled. The gift is as it was, shown from Storage.
+    await comeBackFromPaying();
+    useEditor.getState().saveHere();
+    expect(stuck()).toEqual([]);
+
+    // The second goes through, after the daily sweep.
+    for (const file of ["photo00009.webp", "clip000004.mp4", "clip000004p.webp"]) expect(world.stored.delete(`gifts/${OLD}/${file}`)).toBe(true);
+    covered();
+    await comeBackFromPaying();
+    expect(stuck().map(({ group, reason }) => [group, reason])).toEqual([["video", "missing"], ["photos", "missing"]]);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: false });
+    expect(photosOf(rows()[0])).toEqual(PHOTOS.map(oldFile));
+  });
+
+  it("sends a crop that was still on its way up when they left, not the photo as it was", async () => {
+    await openSentGift();
+    const [id] = PHOTOS;
+    const crop = new Blob(["the crop"], { type: "image/webp" });
+    await putBlob(id, crop);
+    // As editPhoto leaves it: the same photo, on this device alone until it is up.
+    const objectUrl = URL.createObjectURL(crop);
+    useEditor.setState((s) => ({ assets: { ...s.assets, [id]: { ...s.assets[id], objectUrl, local: true, storagePath: undefined, status: "local" } } }));
+    useEditor.getState().patch({ photos: useEditor.getState().data.photos.map((p) => (p.id === id ? { ...p, url: objectUrl } : p)) });
+    covered();
+
+    world.putAt.clear();
+    await comeBackFromPaying();
+    await vi.waitFor(() => expect(stuck()).toEqual([]));
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    // The crop alone: the other photo is where it was.
+    expect([...world.putAt.keys()]).toEqual([oldFile(id)]);
+  });
+
+  it("lets a clip go out without its still frame when nobody has that, and finds one that did go up", async () => {
+    await openFromMyGifts();
+    await pickClip("clip000005");
+    // Left before the frame was up, in a browser that keeps no files.
+    useEditor.setState((s) => ({ assets: { ...s.assets, clip000005: { ...s.assets.clip000005, status: "uploaded", storagePath: `gifts/${OLD}/clip000005.mp4` } } }));
+    world.stored.add(`gifts/${OLD}/clip000005.mp4`);
+    useEditor.getState().flushLocal();
+    for (const id of ["clip000005", "clip000005p"]) await deleteBlob(id);
+    covered();
+    await comeBackFromPaying();
+    expect(stuck()).toEqual([]);
+    expect(useEditor.getState().serializedForServer().video).toEqual({ url: `gifts/${OLD}/clip000005.mp4` });
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+
+    // The other way round: the frame went up, the clip didn't, and only the clip is still on this device.
+    await openFromMyGifts();
+    await pickClip("clip000006");
+    const video = { url: `gifts/${OLD}/clip000006.mp4`, poster: `gifts/${OLD}/clip000006p.webp` };
+    useEditor.setState((s) => ({ assets: { ...s.assets, clip000006p: { ...s.assets.clip000006p, status: "uploaded", storagePath: video.poster } } }));
+    world.stored.add(video.poster);
+    useEditor.getState().flushLocal();
+    rows()[0].data = { ...(rows()[0].data as GiftData), video: { url: "idb:clip000006", poster: video.poster } };
+    await deleteBlob("clip000006p");
+    covered();
+    await comeBackFromPaying();
+    await vi.waitFor(() => expect(stuck()).toEqual([]));
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    expect((rows()[0].data as GiftData).video).toEqual(video);
+    await deleteBlob("clip000006");
+  });
+
   it("opens the gift all the same when the line drops while it asks for its files' addresses", async () => {
     await openSentGift();
     await pickPhoto("photo00008");
@@ -618,17 +697,47 @@ describe("coming back from paying", () => {
     useEditor.getState().patch({ message: "One more thing." });
     useEditor.getState().setRemoveWatermark(true);
     expect(await useEditor.getState().syncNow()).toBe(false);
-    // The clean-up marks the row, ten minutes later, and the row says it changed then.
-    const opened = new Date(Date.now() + 600_000).toISOString();
-    Object.assign(rows()[0], { storage_pruned_at: opened, updated_at: opened });
+    await recipientOpens(600_000);
     covered();
     await comeBackFromPaying();
     expect(useEditor.getState()).toMatchObject({ removeWatermark: true, data: { message: "One more thing." } });
 
     // Sent again from the laptop, it has changed: its words are the row's.
-    Object.assign(rows()[0], { data: { ...(rows()[0].data as GiftData), message: "Sent again from the laptop." }, published_at: opened, updated_at: opened, storage_pruned_at: null });
+    const sent = new Date(Date.now() + 600_000).toISOString();
+    Object.assign(rows()[0], { data: { ...(rows()[0].data as GiftData), message: "Sent again from the laptop." }, published_at: sent, updated_at: sent, storage_pruned_at: null });
     await comeBackFromPaying();
     expect(useEditor.getState().data.message).toBe("Sent again from the laptop.");
+  });
+
+  it("never puts this device's older copy over what was changed on another one, once the recipient has opened that", async () => {
+    // Made on this phone and sent, with a mistake in it and both photos.
+    await openFromMyGifts();
+    covered();
+    await comeBackFromPaying();
+    useEditor.getState().patch({ message: "Sent from the phone, with a mistake." });
+    const sent = await sendGift({ removeWatermark: false });
+    if (!sent.ok) throw new Error(sent.error);
+    useEditor.getState().markPublished(sent.data.shortId, sent.data.status);
+    useEditor.getState().flushLocal();
+    fake.tables.gift_views = [{ id: "v1", gift_id: OLD }];
+
+    // Put right on the laptop days later, one photo taken out. A sent gift saves by itself: it isn't sent again.
+    const right = { ...(rows()[0].data as GiftData), message: "Put right on the laptop.", photos: (rows()[0].data as GiftData).photos.slice(0, 1) };
+    expect(await saveDraft({ giftId: OLD, data: right, expectDraft: false })).toMatchObject({ ok: true });
+    rows()[0].updated_at = new Date(Date.now() + 4 * 86_400_000).toISOString();
+    world.stored.delete(oldFile(PHOTOS[1]));
+    await recipientOpens(5 * 86_400_000);
+
+    // Something else is bought on the laptop, and the card in My gifts tapped on the phone.
+    waiting.clear();
+    await openById(OLD, { back: true });
+    expect(useEditor.getState()).toMatchObject({ keptHere: false, data: { message: "Put right on the laptop." } });
+    // Nothing is pressed, and the editor saves by itself.
+    await vi.waitFor(() => expect(stuck()).toEqual([]));
+    letTheEditorSave();
+    await vi.waitFor(() => expect(useEditor.getState().save).not.toBe("saving"));
+    expect(rows()[0].data).toMatchObject({ message: "Put right on the laptop.", photos: [{ url: oldFile(PHOTOS[0]) }] });
+    expect(photosOf(rows()[0])).toHaveLength(1);
   });
 
   it("goes by the server's clock: a phone running ten minutes slow still knows its own gift", async () => {

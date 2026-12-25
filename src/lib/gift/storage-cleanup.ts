@@ -110,7 +110,7 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
 
   const { data: gift, error } = await admin
     .from("gifts")
-    .select("id, status, data, storage_pruned_at")
+    .select("id, status, data, updated_at, storage_pruned_at")
     .eq("id", giftId)
     .maybeSingle();
   if (error) return { deleted: 0, kept: 0, errors: [error.message] };
@@ -136,13 +136,15 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
   if (removeErrors.length) return { deleted: 0, kept: keep.size, errors: removeErrors };
 
   // Marked as done once nothing is left waiting: until then a later opening, or the daily job, looks again.
+  // The mark is when its sender last changed it (last-change.ts), and only if that is still so: an edit
+  // made meanwhile keeps its own time, and is looked at the next time round.
   const waiting = leftovers.length - stale.length;
   if (waiting === 0)
     await admin
       .from("gifts")
-      .update({ storage_pruned_at: new Date().toISOString() })
+      .update({ storage_pruned_at: gift.updated_at })
       .eq("id", giftId)
-      .is("storage_pruned_at", null);
+      .eq("updated_at", gift.updated_at);
 
   return { deleted: stale.length, kept: keep.size + waiting, errors: [] };
 }
