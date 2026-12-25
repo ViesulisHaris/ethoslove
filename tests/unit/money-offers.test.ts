@@ -36,6 +36,7 @@ import {
 } from "@/components/pricing/offers";
 import { parseEntitlements, parseMembership } from "@/components/pricing/entitlements";
 import { membershipErrorKey } from "@/components/membership/actions";
+import { opensAsReply } from "@/lib/editor/reply-seed";
 import { decidePublish } from "@/lib/gift/publish";
 import type { GiftData } from "@/lib/gift/schema";
 import { manifest as letter } from "@/templates/the-letter/manifest";
@@ -297,6 +298,19 @@ describe("links the paywall builds", () => {
     const back = new URL(resumePath("bouquet", token), "https://tryethos.io");
     expect(replyTokenFrom(back.searchParams.get("reply"))).toBe(token);
     expect(safeReturnPath(resumePath("bouquet", token), "/dashboard")).toBe(`/create/bouquet?resume=publish&reply=${token}`);
+  });
+
+  it("comes back to a reply that is paid for as the reply, not as another gift waiting on the template's page", () => {
+    const next = resumePath("bouquet", true);
+    expect(next).toBe("/create/bouquet?resume=publish&ref=reply");
+    const back = new URL(next, "https://tryethos.io");
+    // The editor opens the reply's own draft from this address, and nothing in it makes the reply free.
+    expect(opensAsReply(back.search)).toBe(true);
+    expect(replyTokenFrom(back.searchParams.get("reply"))).toBeUndefined();
+    expect(safeReturnPath(next, "/dashboard")).toBe(next);
+    // Every other gift opens as itself.
+    for (const none of [false, undefined, ""]) expect(resumePath("bouquet", none)).toBe("/create/bouquet?resume=publish");
+    expect(opensAsReply(new URL(resumePath("bouquet"), "https://tryethos.io").search)).toBe(false);
   });
 
   it("opens the pick-three picker with this template chosen and the way back", () => {

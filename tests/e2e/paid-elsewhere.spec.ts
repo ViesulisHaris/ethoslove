@@ -33,9 +33,9 @@ const words = {
   es: { theirName: "Su nombre", yourName: "Tu nombre", message: "Mensaje", publish: "Publicar" },
 };
 
-async function openSheet(page: Page, { locale = "en", template = "bouquet", photos = 0 }: { locale?: "en" | "es"; template?: string; photos?: number } = {}) {
+async function openSheet(page: Page, { locale = "en", template = "bouquet", photos = 0, reply = false }: { locale?: "en" | "es"; template?: string; photos?: number; reply?: boolean } = {}) {
   const w = words[locale];
-  await page.goto(`${locale === "es" ? "/es" : ""}/create/${template}`);
+  await page.goto(`${locale === "es" ? "/es" : ""}/create/${template}${reply ? "?ref=reply" : ""}`);
   await expect(page.getByLabel(w.theirName)).toBeVisible({ timeout: 30_000 });
   const skip = page.getByRole("button", { name: /Skip/ });
   if (await skip.count()) await skip.first().click().catch(() => {});
@@ -94,6 +94,13 @@ test.describe("a phone that has already paid for this template with another emai
     await expect(notice).toContainText("Está en la cuenta de m•••@gmail.com.");
     await expect(notice.getByRole("link", { name: "Iniciar sesión con ese correo" })).toHaveAttribute("href", `/es/login?next=${encodeURIComponent("/create/bouquet?resume=publish")}`);
     await shot(page, "paid-elsewhere-es");
+  });
+
+  test("brings a reply back as the reply: the template's own page can hold a gift for someone else", async ({ page }) => {
+    await phone(page, [PAID], { body: theirs });
+    const { sheet } = await openSheet(page, { reply: true });
+    const signIn = sheet.getByTestId("paid-elsewhere").getByRole("link", { name: "Sign in with that email" });
+    await expect(signIn).toHaveAttribute("href", `/login?next=${encodeURIComponent("/create/bouquet?resume=publish&ref=reply")}`);
   });
 
   test("says so when they come back from paying with the browser's own Back button", async ({ page }) => {

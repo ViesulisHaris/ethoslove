@@ -77,6 +77,8 @@ describe("a gift that didn't go out", () => {
     expect(sheet).toContain("await sendGift(");
     expect(sheet).not.toMatch(/\bpublishGift\b/);
     expect(sheet).toContain("refusalOf(error");
+    // Files this phone can't send again are the checklist's to name, each with its way out: no sentence over it.
+    expect(sheet).toMatch(/if \(!result\.ok && result\.error === "files_missing"\) return;\n[\s\S]*setError\(result\.error\)/);
     for (const messages of [en, es]) expect(JSON.stringify(messages.editor.publishSheet)).not.toContain("{error}");
   });
 });

@@ -270,6 +270,21 @@ describe("the words and the places", () => {
     expect(source("src/app/[currency]/[locale]/(marketing)/checkout/success/page.tsx")).toMatch(/\{paid && sold \? <RememberPaid purchaseId=\{sold\.purchaseId\} \/> : null\}/);
   });
 
+  // Read from the source: the send screen needs a browser, and tests/unit has none.
+  it("only asks whether the gift can come along, and brings it on the tap (publish-lost-draft.test.ts)", () => {
+    const [asks, notice] = source("src/components/editor/paid-elsewhere.tsx").split("export function PaidElsewhereNotice");
+    expect(asks).toContain("await useEditor.getState().canKeepOnPage()");
+    expect(asks).not.toContain(".keepOnPage()");
+    expect(notice).toMatch(/const leave = [\s\S]*?\.keepOnPage\(\)[\s\S]*?preventDefault\(\)/);
+    expect(notice).toContain("onClick={leave} onAuxClick={leave}");
+  });
+
+  it("is said only of a gift that account sends for nothing more, and leads back to that gift, a reply's included", () => {
+    const sheet = source("src/components/editor/publish-sheet.tsx");
+    expect(sheet).toMatch(/elsewhere && serialized && leftToPay\([^;]*?\) === null \? \(\s*<PaidElsewhereNotice email=\{elsewhere\.email\} next=\{next\} \/>/);
+    expect(sheet).toContain("const next = resumePath(slug, freeReply ? replyToken : opensAsReply(search.toString()));");
+  });
+
   it("is in the privacy policy's list of what the browser keeps", () => {
     const docs = legalDocs(false).privacy;
     const text = (locale: "en" | "es") => docs[locale].sections.flatMap((s) => s.paragraphs).join("\n");

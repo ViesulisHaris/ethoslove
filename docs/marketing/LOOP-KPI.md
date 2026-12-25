@@ -165,15 +165,16 @@ What the number cannot say:
     button both bring the buyer back through the checkout's success page, a whole page load, and
     the editor they return to (`/create/<slug>?resume=publish`) carries no tag.
 
-  One case survives: a free reply to a paid gift, because its token stays in the address. So what
-  the event really counts is free gifts sent by someone already signed in (or who typed the code),
-  free replies, and gifts whose maker already owned what the gift holds. `paid = true` is therefore
-  almost only that last group: people who paid nothing this time. Do not read it as buyers.
-- **To make ratio 3 count payers and guests, the tag has to ride on the address they come back
-  to.** `resumePath()` in `src/components/pricing/offers.ts` already carries the free reply's token
-  that way and `editorVia()` reads the address first, so it is a small change, but it touches the
-  checkout's return path and the sign-in cookie (`auth_next`). That is the owner's call and was not
-  built.
+  One kind of gift survives: a reply. A free one keeps its token in the address, and since 25 Dec
+  2026 one that is paid for comes back with `&ref=reply`, because without it the editor opened the
+  template's own draft instead of the reply. So what the event really counts is free gifts sent by
+  someone already signed in (or who typed the code), replies, and gifts whose maker already owned
+  what the gift holds. `paid = true` with `via = reply` can therefore be a buyer from that day on;
+  with the other two it is almost only that last group, people who paid nothing this time.
+- **To make ratio 3 count the other payers and guests, the tag has to ride on the address they come
+  back to.** `resumePath()` in `src/components/pricing/offers.ts` carries a reply that way and
+  `editorVia()` reads the address first, so it is a small change, but it touches the checkout's
+  return path and the sign-in cookie (`auth_next`). That is the owner's call and was not built.
 - **Demos are left out on purpose.** A demo also shows the badge; a tap there is a visitor, not a
   recipient. It fires no `watermark_clicked`, and its link opens `/made-with-ethos` with no `?ref=`,
   so the editors and gifts that follow it are not counted as a recipient's either
