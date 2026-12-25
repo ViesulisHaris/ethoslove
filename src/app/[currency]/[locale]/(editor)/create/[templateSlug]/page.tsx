@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import { ideaMode } from "@/lib/lifecycle/monthly-idea";
 import { Suspense } from "react";
+import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { GiftData, GiftLocale } from "@/lib/gift/schema";
 import { isConfigured } from "@/lib/env";
+import { redirect } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/get-user";
 import { getManifest } from "@/templates/manifests";
 import { loadGiftForEdit } from "@/app/actions/gift";
 import { EditorShell } from "@/components/editor/editor-shell";
+import { resumePath, sendScreenPath } from "@/components/pricing/offers";
 import type { RemoteGift } from "@/lib/editor/store";
 import { shownReactions } from "@/lib/proof/proof";
 import { AdTemplateView } from "@/components/shared/ad-pixels";
@@ -24,7 +27,7 @@ export async function generateMetadata({ params }: Omit<PageProps<"/[currency]/[
 
 export default async function CreatePage({ params, searchParams }: PageProps<"/[currency]/[locale]/create/[templateSlug]">) {
   const { locale, templateSlug } = await params;
-  const { gift, group } = await searchParams;
+  const { gift, group, resume } = await searchParams;
   const manifest = getManifest(templateSlug);
   if (!manifest) notFound();
   setRequestLocale(locale);
@@ -44,8 +47,17 @@ export default async function CreatePage({ params, searchParams }: PageProps<"/[
         unlockAt: result.data.unlockAt,
         timezone: result.data.timezone,
         hasPassword: result.data.hasPassword,
+        updatedAt: result.data.updatedAt,
       };
     }
+  }
+  // Back from paying for a gift that can't be opened here: signed out, they sign in and come back to
+  // it; gone, or another account's, they see their gifts. Never the template's own page: whatever gift
+  // it holds, for somebody else, would open and go out in its place. Not while Next only draws this
+  // page again for an action of its own (publishing): a gift whose draft was gone has just gone out.
+  if (isConfigured.supabase && !remote && typeof gift === "string" && (resume === "publish" || resume === "open") && !(await headers()).has("next-action")) {
+    const next = resume === "open" ? sendScreenPath(templateSlug, gift) : resumePath(templateSlug, undefined, gift);
+    redirect({ href: user ? "/dashboard" : { pathname: "/login", query: { next } }, locale });
   }
 
   // Group cards are off until GROUP_GIFTS_ENABLED and a gallery template made for them. Under

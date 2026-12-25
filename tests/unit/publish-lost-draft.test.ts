@@ -11,6 +11,7 @@
  * that gift, and refuses it otherwise, as Storage's policy does.
  */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import type { RemoteGift } from "@/lib/editor/store";
 import type { EditorDraft } from "@/lib/editor/types";
 import type { GiftData } from "@/lib/gift/schema";
 import { demoData } from "@/templates/bouquet/demo-data";
@@ -76,13 +77,13 @@ vi.mock("@/lib/editor/upload", async (original) => {
   };
 });
 
-const { deleteGift } = await import("@/app/actions/gift");
+const { deleteGift, loadGiftForEdit } = await import("@/app/actions/gift");
 const { deleteBlob, getBlob, putBlob } = await import("@/lib/editor/blob-store");
 const { stuckUploads } = await import("@/lib/editor/failed-uploads");
 const { opensAsReply } = await import("@/lib/editor/reply-seed");
-const { useEditor } = await import("@/lib/editor/store");
+const { holdsGift, useEditor } = await import("@/lib/editor/store");
 const { sendGift } = await import("@/lib/editor/send-gift");
-const { resumePath } = await import("@/components/pricing/offers");
+const { resumePath, resumedGift } = await import("@/components/pricing/offers");
 
 const SLUG = "bouquet";
 const BUYER = { id: "11111111-1111-4111-8111-111111111111", email: "mia@example.test", app_metadata: {} };
@@ -220,6 +221,32 @@ async function signInAsBuyer(next = resumePath(SLUG)) {
   world.user = BUYER;
   const { search } = new URL(next, "https://tryethos.io");
   await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: BUYER.id, reply: opensAsReply(search) });
+}
+
+/** A gift opened by its id, as the editor's page does it: from My gifts, or at the address a payment comes back to (`back`). */
+async function openById(id: string, { back = false } = {}) {
+  const loaded = await loadGiftForEdit(id);
+  if (!loaded.ok) throw new Error(loaded.error);
+  const remote = structuredClone(loaded.data) as RemoteGift;
+  await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: world.user!.id, remote, back });
+}
+
+/** Back in the same account at the address a payment leads to: the gift it names, or the one on the template's page. */
+async function comeBackFromPaying() {
+  useEditor.getState().flushLocal();
+  const { gift: id } = resumedGift(resumePath(SLUG, undefined, useEditor.getState().comesBackBy()))!;
+  if (id) return openById(id, { back: true });
+  await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: world.user!.id, back: true });
+}
+
+/** A photo just picked on this phone, as the picker leaves it: shown, and not sent anywhere yet. */
+async function pickPhoto(id: string) {
+  const blob = new Blob([id], { type: "image/webp" });
+  await putBlob(id, blob);
+  const { data, assets, patch } = useEditor.getState();
+  const objectUrl = URL.createObjectURL(blob);
+  useEditor.setState({ assets: { ...assets, [id]: { id, kind: "photo", local: true, objectUrl, status: "local", progress: 0 } } });
+  patch({ photos: [...data.photos, { ...photo(id), url: objectUrl }] });
 }
 
 /** Another gift for someone else on the template's own page, never saved to an account: this phone has the only copy. */
@@ -373,6 +400,224 @@ describe("signing in to the account that paid, from a gift opened in My gifts", 
     expect(mine.status).toBe("live");
     expect(photosOf(mine)).toEqual(PHOTOS.map((id) => at(id, "webp")));
     expect(mine.data).toMatchObject({ music: { url: at(FILES.song, "mp3") }, video: { url: at(FILES.clip, "mp4"), poster: at(FILES.frame, "webp") }, voiceNote: { url: at(FILES.voice, "webm"), duration: 4 } });
+  });
+});
+
+/**
+ * Paying takes the sender to Stripe and back, and the page is loaded again. Until 25 Dec 2026 the way
+ * back named only the template, so a gift opened in My gifts or from an email was left behind there:
+ * the template's own page opened, empty, or with another gift that then went out by itself.
+ */
+describe("coming back from paying", () => {
+  const covered = () => fake.tables.template_unlocks.push({ id: "u2", user_id: OTHER.id, template_slug: SLUG, purchase_id: null });
+
+  it("opens the gift from My gifts again, with its last words, and leaves another gift on the template's page alone", async () => {
+    await openFromMyGifts();
+    const grandmas = anotherGiftOnThePage();
+    useEditor.getState().patch({ message: "Changed just before paying." });
+    covered();
+
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ giftId: OLD, data: { recipientName: "Leo", message: "Changed just before paying." } });
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true, giftId: OLD });
+    expect(rows().map((row) => [row.id, row.status, (row.data as GiftData).message])).toEqual([[OLD, "live", "Changed just before paying."]]);
+    expect(kept.get(`ethos:draft:${SLUG}`)).toBe(grandmas);
+  });
+
+  it("sends it as it was paid for: on its date, with its password and without the footer", async () => {
+    await openFromMyGifts();
+    const schedule = { enabled: true, unlockAt: new Date(Date.now() + 86_400_000).toISOString(), timezone: "Europe/Riga" };
+    useEditor.getState().setSchedule(schedule);
+    useEditor.getState().setPassword("marmalade");
+    useEditor.getState().setRemoveWatermark(true);
+    // The account's copy of a draft holds none of the three.
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    covered();
+
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ schedule, password: "marmalade", removeWatermark: true, keptHere: true });
+  });
+
+  it("brings back a photo that was still on its way up when they left, and sends it", async () => {
+    const third = "photo00003";
+    await openFromMyGifts();
+    let up!: () => void;
+    world.slow = new Promise<void>((done) => (up = done));
+    await pickPhoto(third);
+    // Leaving the page drops the upload: what is saved to the account names a file that never came.
+    void useEditor.getState().uploadPending();
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    expect(photosOf(rows()[0])).toEqual([...PHOTOS.map(oldFile), `idb:${third}`]);
+    world.slow = null;
+    covered();
+
+    await comeBackFromPaying();
+    await vi.waitFor(() => expect(stuck()).toEqual([]));
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    expect(photosOf(rows()[0])).toEqual([...PHOTOS, third].map(oldFile));
+    up();
+    await deleteBlob(third);
+  });
+
+  it("names a photo that never went up and is gone from this phone, instead of sending the gift without it", async () => {
+    await openFromMyGifts();
+    await pickPhoto("photo00004");
+    covered();
+    useEditor.getState().flushLocal();
+    await deleteBlob("photo00004");
+
+    await comeBackFromPaying();
+    expect(stuck()).toEqual([{ group: "photos", count: 1, title: undefined, reason: "missing", retryable: false }]);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: false });
+    expect(rows()[0].status).toBe("draft");
+  });
+
+  it("shows the files this phone has no copy of, and saves them where they are", async () => {
+    for (const id of PHOTOS) await deleteBlob(id);
+    fake.tables.gifts = [draftRow({ data: withEveryFile() })];
+    await openRow(rows()[0]);
+    useEditor.getState().patch({ message: "From the laptop." });
+
+    await comeBackFromPaying();
+    const { data, serializedForServer } = useEditor.getState();
+    expect(data.message).toBe("From the laptop.");
+    for (const url of [...data.photos.map((p) => p.url), data.music?.url, data.video?.url, data.video?.poster]) expect(url).toMatch(/^https:\/\/files\.example\/.+\?token=1$/);
+    const { photos, music, video, voiceNote } = withEveryFile();
+    expect(serializedForServer()).toMatchObject({ photos: photos.map(({ url }) => ({ url })), music: { url: music!.url }, video, voiceNote });
+  });
+
+  it("keeps an edit to a sent gift that its row refuses until it is paid for", async () => {
+    fake.tables.gifts = [draftRow({ user_id: OTHER.id, status: "live", published_at: "2026-12-24T20:10:00.000Z" })];
+    world.user = OTHER;
+    await openById(OLD);
+    useEditor.getState().patch({ message: "One more thing." });
+    useEditor.getState().setRemoveWatermark(true);
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    expect((rows()[0].data as GiftData).message).toBe(gift.message);
+    covered();
+
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ giftId: OLD, status: "live", removeWatermark: true, data: { message: "One more thing." } });
+  });
+
+  it("takes the words from the account when they were changed on another device meanwhile, and the date chosen here all the same", async () => {
+    await openFromMyGifts();
+    useEditor.getState().setSchedule({ enabled: true, unlockAt: "2027-02-14T08:00:00.000Z", timezone: "Europe/Riga" });
+    useEditor.getState().flushLocal();
+    Object.assign(rows()[0], { data: { ...(rows()[0].data as GiftData), message: "Written again on the laptop." }, updated_at: new Date(Date.now() + 600_000).toISOString() });
+
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ data: { message: "Written again on the laptop." }, schedule: { enabled: true, unlockAt: "2027-02-14T08:00:00.000Z" } });
+    // Another date or a password may have been chosen there, which its row doesn't say: it waits for the button.
+    expect(useEditor.getState().keptHere).toBe(false);
+
+    // This device's own save lands on the row a moment after its copy here: nobody changed anything.
+    useEditor.getState().patch({ message: "Typed here again." });
+    useEditor.getState().flushLocal();
+    rows()[0].updated_at = new Date(Date.now() + 5_000).toISOString();
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ keptHere: true, data: { message: "Typed here again." } });
+  });
+
+  it("never opens a gift with another one's copy, nor with a draft's once it has gone out", async () => {
+    await openFromMyGifts();
+    useEditor.getState().patch({ message: "Still a draft here." });
+    useEditor.getState().flushLocal();
+    const draftHere = kept.get(`ethos:draft:${SLUG}:${OLD}`)!;
+    // Published from the laptop while this phone was at the checkout.
+    Object.assign(rows()[0], { status: "live", published_at: new Date().toISOString() });
+    await openById(OLD, { back: true });
+    expect(useEditor.getState()).toMatchObject({ status: "live", keptHere: false, data: { message: gift.message } });
+
+    // A draft that moved to a fresh row leaves its words under the name of the one it was opened by.
+    rows()[0].status = "draft";
+    kept.set(`ethos:draft:${SLUG}:${OLD}`, JSON.stringify({ ...JSON.parse(draftHere), giftId: "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb" }));
+    await openById(OLD, { back: true });
+    expect(useEditor.getState()).toMatchObject({ keptHere: false, data: { message: gift.message } });
+  });
+
+  it("finds what was on the send screen when they left, not what was chosen another time and never sent", async () => {
+    await openFromMyGifts();
+    useEditor.getState().setPassword("last week's");
+    useEditor.getState().flushLocal();
+
+    // Opened again in My gifts, the gift is read from the account, as ever: no password on the screen.
+    await openById(OLD);
+    expect(useEditor.getState().password).toBe("");
+    useEditor.getState().saveHere();
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ password: "", keptHere: true });
+  });
+
+  it("says so when this device has no copy of it: what was chosen for it can't be known", async () => {
+    await openFromMyGifts();
+    kept.clear();
+    await openById(OLD, { back: true });
+    expect(useEditor.getState()).toMatchObject({ keptHere: false, giftId: OLD, data: { recipientName: "Leo" } });
+  });
+
+  it("finds a gift made on the template's own page there, as before", async () => {
+    await openOnThisPhone();
+    expect(useEditor.getState().comesBackBy()).toBeNull();
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ giftId: OLD, keptHere: true, data: { recipientName: "Leo" } });
+    // Its row can be gone by then, and this phone's copy still goes out: naming the row would lose it.
+    fake.tables.gifts = [];
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true, data: { status: "live" } });
+  });
+
+  it("leaves a reply to its own address, which already says it is one", async () => {
+    await useEditor.getState().init({ slug: SLUG, manifest, initial: gift, authed: true, userId: BUYER.id, reply: true });
+    expect(await useEditor.getState().ensureRemote()).toBeTruthy();
+    expect(useEditor.getState().comesBackBy()).toBeNull();
+  });
+
+  it("follows a gift from My gifts to the fresh draft it moved to when its own was gone", async () => {
+    await openFromMyGifts();
+    const grandmas = anotherGiftOnThePage();
+    fake.tables.gifts = [];
+    useEditor.getState().patch({ message: "Typed after it was deleted." });
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    const [fresh] = rows();
+    expect(fresh.id).not.toBe(OLD);
+    covered();
+
+    await comeBackFromPaying();
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true, giftId: fresh.id });
+    expect(rows().map((row) => [row.status, (row.data as GiftData).message])).toEqual([["live", "Typed after it was deleted."]]);
+    expect(kept.get(`ethos:draft:${SLUG}`)).toBe(grandmas);
+  });
+
+  it("goes back to the page when the gift was moved there to sign in with the account that paid", async () => {
+    await openFromMyGifts();
+    expect(await useEditor.getState().canKeepOnPage()).toBe(true);
+    expect(useEditor.getState().keepOnPage()).toBe(true);
+    expect(useEditor.getState().comesBackBy()).toBeNull();
+  });
+
+  it("opens a sent gift again to pay for more on it: its copy has left the template's page", async () => {
+    await openOnThisPhone();
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    useEditor.getState().markPublished("old234ab", "live");
+    expect(useEditor.getState().comesBackBy()).toBe(OLD);
+  });
+
+  it("keeps the form on the screen while a gift from My gifts moves to a fresh draft", async () => {
+    await openFromMyGifts();
+    expect(holdsGift(useEditor.getState(), SLUG, OLD)).toBe(true);
+    fake.tables.gifts = [];
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    expect(useEditor.getState().giftId).not.toBe(OLD);
+    // The editor draws the form only while the store holds the gift it opened.
+    expect(holdsGift(useEditor.getState(), SLUG, OLD)).toBe(true);
+    // Never another gift's: one of another template, or another id of this one.
+    expect(holdsGift(useEditor.getState(), "the-letter", null)).toBe(false);
+    expect(holdsGift(useEditor.getState(), SLUG, "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb")).toBe(false);
+  });
+
+  it("nor takes it away from a gift made on the template's page, whose address names it once it is out", async () => {
+    await openOnThisPhone();
+    expect(holdsGift(useEditor.getState(), SLUG, OLD)).toBe(true);
   });
 });
 

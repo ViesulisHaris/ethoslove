@@ -29,6 +29,7 @@ import {
   purchaseOutcome,
   redeemErrorKey,
   replyTokenFrom,
+  resumedGift,
   resumePath,
   secondOffered,
   safeReturnPath,
@@ -311,6 +312,33 @@ describe("links the paywall builds", () => {
     // Every other gift opens as itself.
     for (const none of [false, undefined, ""]) expect(resumePath("bouquet", none)).toBe("/create/bouquet?resume=publish");
     expect(opensAsReply(new URL(resumePath("bouquet"), "https://tryethos.io").search)).toBe(false);
+  });
+
+  it("comes back to a gift opened by its id as that gift, not as the one the template's page opens", () => {
+    const id = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";
+    const next = resumePath("bouquet", undefined, id);
+    expect(next).toBe(`/create/bouquet?resume=publish&gift=${id}`);
+    // The way through checkout and the success page leaves it whole.
+    expect(safeReturnPath(next, "/dashboard")).toBe(next);
+    expect(opensAsReply(new URL(next, "https://tryethos.io").search)).toBe(false);
+    // A gift on the template's own page is found there, and its address stays as it was.
+    for (const none of [null, undefined, ""]) expect(resumePath("bouquet", undefined, none)).toBe("/create/bouquet?resume=publish");
+  });
+
+  it("reads back which gift an address leads to, a reply's and one opened by its id included, and nothing from any other page", () => {
+    const id = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";
+    const token = "AQ" + "x".repeat(118);
+    for (const [reply, gift] of [[undefined, undefined], [undefined, id], [true, undefined], [token, undefined], [token, id]] as const) {
+      const path = resumePath("bouquet", reply, gift);
+      expect(resumedGift(path)).toEqual({ slug: "bouquet", reply, gift });
+    }
+    // A Spanish page's address, and a cancelled payment's, which carries the buyer's ref.
+    expect(resumedGift(`/es/create/bouquet?resume=publish&gift=${id}&ref=c-maya`)).toEqual({ slug: "bouquet", reply: undefined, gift: id });
+    for (const other of [null, undefined, "", "/dashboard", "/create/bouquet", `/create/bouquet?gift=${id}`, "/pricing?template=bouquet&resume=publish", "https://evil.example/create/bouquet?resume=publish", "//evil.example/create/bouquet?resume=publish"]) {
+      expect(resumedGift(other)).toBeNull();
+    }
+    // Not an id: the address is read as naming no gift.
+    expect(resumedGift("/create/bouquet?resume=publish&gift=../../x")).toEqual({ slug: "bouquet", reply: undefined, gift: undefined });
   });
 
   it("opens the pick-three picker with this template chosen and the way back", () => {

@@ -14,8 +14,8 @@ const CHECKOUT_SLACK_MS = 3_600_000;
 export type PaidSingle = { template_slugs: string[]; created_at: string; store: string | null };
 export type SentGift = { template_slug: string; updated_at: string };
 
-export function unsentTemplates(purchases: PaidSingle[], sent: SentGift[], now = Date.now()): string[] {
-  const out: string[] = [];
+export function unsentPurchases<P extends PaidSingle>(purchases: P[], sent: SentGift[], now = Date.now()): P[] {
+  const out: P[] = [];
   const seen = new Set<string>();
   for (const purchase of [...purchases].sort((a, b) => b.created_at.localeCompare(a.created_at))) {
     const slug = purchase.template_slugs[0];
@@ -25,7 +25,7 @@ export function unsentTemplates(purchases: PaidSingle[], sent: SentGift[], now =
     seen.add(slug);
     if (now - began > UNSENT_DAYS * 86_400_000) continue;
     if (sent.some((g) => g.template_slug === slug && Date.parse(g.updated_at) >= began - CHECKOUT_SLACK_MS)) continue;
-    out.push(slug);
+    out.push(purchase);
   }
   return out;
 }

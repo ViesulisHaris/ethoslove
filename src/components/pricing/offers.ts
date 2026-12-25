@@ -266,15 +266,37 @@ export function replyTokenFrom(value: string | null | undefined): string | undef
  * Where the editor picks up after signing in or paying: publishing, with the draft it was opened on.
  * A reply keeps a draft of its own, and is opened as one from this address (opensAsReply,
  * lib/editor/reply-seed.ts): by its token while that makes it free, or by `true` when it is paid for
- * like any other gift. Without either, the template's own draft opens, which can be a gift for
- * someone else, and publishes by itself.
+ * like any other gift. A gift opened by its id, in My gifts or from an email, is named by `gift`
+ * (comesBackBy, lib/editor/store.ts). Without any of them the template's own draft opens, which can
+ * be a gift for someone else, and publishes by itself.
  *
  * Never `ref=reply`: a cancelled payment puts the buyer's own ref there (returnUrls,
  * lib/stripe/line-items.ts), a creator's code included, and docs/marketing/LOOP-KPI.md counts by it.
  */
-export function resumePath(slug: string, reply?: string | boolean): string {
+export function resumePath(slug: string, reply?: string | boolean, gift?: string | null): string {
   const as = typeof reply === "string" && reply ? `&reply=${encodeURIComponent(reply)}` : reply ? "&reply=1" : "";
-  return `/create/${slug}?resume=publish${as}`;
+  return `/create/${slug}?resume=publish${as}${gift ? `&gift=${encodeURIComponent(gift)}` : ""}`;
+}
+
+/**
+ * The send screen of a gift opened by its id, from an email or from My gifts: it waits for its button.
+ * The date and the password chosen for a draft are kept only on the device it was paid on, and this
+ * address may be opened on another.
+ */
+export function sendScreenPath(slug: string, gift: string): string {
+  return `/create/${slug}?resume=open&gift=${encodeURIComponent(gift)}`;
+}
+
+const GIFT_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/** Which gift an address made by resumePath leads to, in either language; null for any other page. */
+export function resumedGift(path: string | null | undefined): { slug: string; reply?: string | true; gift?: string } | null {
+  const [, slug, query] = /^(?:\/es)?\/create\/([a-z0-9-]+)\?([^#]*)/.exec(path ?? "") ?? [];
+  const search = new URLSearchParams(query);
+  if (!slug || search.get("resume") !== "publish") return null;
+  const reply = search.get("reply");
+  const gift = search.get("gift");
+  return { slug, reply: replyTokenFrom(reply) ?? (reply === "1" ? true : undefined), gift: gift && GIFT_ID.test(gift) ? gift : undefined };
 }
 
 /**

@@ -74,6 +74,11 @@ export type EditorState = {
    * the one open, before it writes or sends anything.
    */
   openedAs: string | null;
+  /**
+   * The gift is as this device left it, so what was chosen for it (the date, the password, the footer)
+   * is known. Not so for one read from its row, nor when another device has changed it since.
+   */
+  keptHere: boolean;
 
   init: (args: {
     slug: string;
@@ -84,6 +89,8 @@ export type EditorState = {
     remote?: RemoteGift | null;
     /** Opened as a reply ("Send one back"): it keeps its own draft, apart from the template's page. */
     reply?: boolean;
+    /** Back from paying or signing in: a gift opened by its id is then as it was left on this device. */
+    back?: boolean;
   }) => Promise<void>;
   setAuth: (authed: boolean, userId: string | null) => void;
   patch: (p: Partial<GiftData>) => void;
@@ -147,6 +154,19 @@ export type EditorState = {
   canKeepOnPage: () => Promise<boolean>;
   /** Makes it that gift, as they leave to sign in. False, and nothing changes, when another gift got there first. */
   keepOnPage: () => boolean;
+  /**
+   * The id this gift has to be opened by again when its sender comes back from paying or signing in:
+   * one opened in My gifts or from an email, or one already sent, isn't the gift the template's page
+   * opens. Null for the gift that page does open, which is found there by itself, and without its row
+   * when that is gone.
+   */
+  comesBackBy: () => string | null;
+  /**
+   * Writes this device's copy of a gift opened by its id as it stands on the screen, changed or not.
+   * That is what the way back from paying opens (`back`), and it must never find an older one there,
+   * with a password from another day.
+   */
+  saveHere: () => void;
   serializedForServer: () => GiftData;
   markPublished: (shortId: string, status: "live" | "scheduled") => void;
 };
@@ -159,7 +179,12 @@ export type RemoteGift = {
   unlockAt: string | null;
   timezone: string | null;
   hasPassword: boolean;
+  /** When the row last changed, by the server's clock. */
+  updatedAt?: string;
 };
+
+/** This device's own save reaches the row within this long of its copy here: any later, somebody else changed it. */
+const OWN_SAVE_MS = 2 * 60_000;
 
 let localTimer: number | undefined;
 let remoteTimer: number | undefined;
@@ -541,8 +566,9 @@ export const useEditor = create<EditorState>((set, get) => {
     dirty: false,
     fresh: false,
     openedAs: null,
+    keptHere: true,
 
-    async init({ slug, manifest, initial, authed, userId, remote, reply = false }) {
+    async init({ slug, manifest, initial, authed, userId, remote, reply = false, back = false }) {
       // The gift this editor had open is saved under its own key before the key moves on.
       flushLocal();
       pageKey = remote ? null : pageScope(slug, reply);
@@ -557,16 +583,18 @@ export const useEditor = create<EditorState>((set, get) => {
       let schedule: ScheduleSettings = { enabled: false, timezone };
       let password = "";
       let removeWatermark = false;
+      let keptHere = !remote;
 
       // Both made whole first: a draft's row is empty until its first save, and a draft this browser
       // kept from an older version can miss pieces (see completeGiftData).
-      const saved = pageKey ? readLocalDraft(pageKey, slug) : readLocalDraft(draftScope(slug, giftId));
+      // A gift opened by its id is read from its row, and from this device's copy only on the way back
+      // from paying (below).
+      const saved = pageKey || back ? readLocalDraft(openedAs, slug) : null;
       const local = saved ? { ...saved, data: completeGiftData(initial, saved.data) } : null;
 
       if (remote) {
         // Editing something already in the database: storage paths need signed URLs for preview.
         const stored = completeGiftData(initial, remote.data);
-        data = stored;
         const paths = [
           ...stored.photos.map((p) => p.url).filter(isStoragePath),
           ...(stored.music?.source === "upload" && isStoragePath(stored.music.url)
@@ -583,22 +611,23 @@ export const useEditor = create<EditorState>((set, get) => {
           ? await signAssetUrls(paths)
           : { ok: true as const, data: {} as Record<string, string> };
         const map = signed.ok ? signed.data : {};
-        data = {
-          ...data,
-          photos: data.photos.map((p) => ({ ...p, url: map[p.url] ?? p.url })),
+        const shown = (gift: GiftData): GiftData => ({
+          ...gift,
+          photos: gift.photos.map((p) => ({ ...p, url: map[p.url] ?? p.url })),
           music:
-            data.music && data.music.source === "upload"
-              ? { ...data.music, url: map[data.music.url] ?? data.music.url }
-              : data.music,
-          video: data.video
+            gift.music && gift.music.source === "upload"
+              ? { ...gift.music, url: map[gift.music.url] ?? gift.music.url }
+              : gift.music,
+          video: gift.video
             ? {
-                url: map[data.video.url] ?? data.video.url,
-                poster: data.video.poster
-                  ? (map[data.video.poster] ?? data.video.poster)
+                url: map[gift.video.url] ?? gift.video.url,
+                poster: gift.video.poster
+                  ? (map[gift.video.poster] ?? gift.video.poster)
                   : undefined,
               }
             : undefined,
-        };
+        });
+        data = shown(stored);
         if (stored.video && isStoragePath(stored.video.url)) {
           const vid = stored.video.url.split("/").pop()!.split(".")[0];
           assets[vid] = {
@@ -654,14 +683,24 @@ export const useEditor = create<EditorState>((set, get) => {
             timezone: remote.timezone ?? timezone,
           };
         removeWatermark = !stored.watermark;
-        // A newer local draft for the same gift wins (the user kept editing offline).
-        if (local && local.updatedAt > Date.now() - 1000 * 60 * 60 * 24 * 7) {
-          const rehydrated = await rehydrate(local, assets);
-          data = rehydrated.data;
-          assets = rehydrated.assets;
-          schedule = local.schedule;
-          password = local.password;
-          removeWatermark = local.removeWatermark;
+        // Back from paying, the gift is as it was left here. A draft's row never holds the date, the
+        // password or the footer chosen for it, a file still on its way up is on this device alone, and
+        // a sent gift's row refuses an edit until it is paid for. The words are the row's all the same
+        // once another device has changed it. Never a copy of another gift, which a draft that moved to
+        // a fresh row leaves under this name, nor a draft's copy of a gift that has gone out since.
+        if (local && local.giftId === remote.id && local.status === remote.status) {
+          const changedElsewhere = Date.parse(remote.updatedAt ?? "") > local.updatedAt + OWN_SAVE_MS;
+          if (!changedElsewhere) {
+            const rehydrated = await rehydrate(local, assets, { nameMissing: true });
+            data = shown(rehydrated.data);
+            assets = rehydrated.assets;
+          }
+          if (!changedElsewhere || status === "draft") {
+            schedule = local.schedule;
+            password = local.password;
+            removeWatermark = local.removeWatermark;
+          }
+          keptHere = !changedElsewhere;
         }
       } else if (local) {
         const rehydrated = await rehydrate(local, {});
@@ -719,6 +758,7 @@ export const useEditor = create<EditorState>((set, get) => {
         dirty: false,
         fresh: !remote && !local,
         openedAs,
+        keptHere,
       });
       if (authed && giftId) void get().uploadPending();
     },
@@ -1287,6 +1327,16 @@ export const useEditor = create<EditorState>((set, get) => {
       return true;
     },
 
+    saveHere() {
+      if (pageKey) return;
+      window.clearTimeout(localTimer);
+      saveLocal();
+    },
+
+    comesBackBy() {
+      return pageKey && sessionKey === pageKey ? null : get().giftId;
+    },
+
     serializedForServer() {
       const s = get();
       if (!s.data) return s.data;
@@ -1338,6 +1388,15 @@ export const useEditor = create<EditorState>((set, get) => {
   };
 });
 
+/**
+ * Whether the store holds the gift this page is for (`opened`: its id, when the address names it). Its
+ * row alone doesn't say: a gift whose draft is gone moves to a fresh row under the sender's hands, and
+ * the form, which is drawn only while this holds, used to vanish then.
+ */
+export function holdsGift(s: Pick<EditorState, "hydrated" | "slug" | "giftId" | "openedAs">, slug: string, opened: string | null): boolean {
+  return s.hydrated && s.slug === slug && (!opened || s.giftId === opened || s.openedAs === draftScope(slug, opened));
+}
+
 /** A few bytes are enough to tell whether the browser can still read a stored file. */
 async function readable(blob: Blob): Promise<boolean> {
   if (blob.size === 0) return false;
@@ -1363,8 +1422,11 @@ export function pageScope(slug: string, reply: boolean): string {
   return reply ? replyDraftScope(slug) : slug;
 }
 
-/** Turn a stored draft (idb refs) back into previewable object URLs. Drops photos whose blob is gone. */
-async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecord>) {
+/**
+ * Turn a stored draft (idb refs) back into previewable object URLs. A file whose blob is gone is
+ * dropped, or with `nameMissing` left pointing at it, so the checklist names it (stuckUploads).
+ */
+async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecord>, { nameMissing = false } = {}) {
   const assets: Record<string, AssetRecord> = { ...existing };
   const ids = localAssetIds(local.data);
   const blobs = new Map<string, Blob>();
@@ -1382,7 +1444,7 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
     const blob = blobs.get(id);
     const stored = uploaded[id];
     if (!blob) {
-      if (!stored) return undefined;
+      if (!stored) return nameMissing ? `idb:${id}` : undefined;
       assets[id] = { id, kind, local: false, storagePath: stored, status: "uploaded", progress: 1 };
       return stored;
     }
@@ -1454,6 +1516,8 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
     if (video && isStoragePath(video.url)) {
       const id = video.url.split("/").pop()!.split(".")[0];
       assets[id] = {
+        // The signed address its row is shown by: a save finds the file by it (refsByUrl).
+        ...existing[id],
         id,
         kind: "video",
         local: false,

@@ -281,8 +281,9 @@ describe("the words and the places", () => {
 
   it("is said only of a gift that account sends for nothing more, and leads back to that gift, a reply's included", () => {
     const sheet = source("src/components/editor/publish-sheet.tsx");
-    expect(sheet).toMatch(/elsewhere && serialized && leftToPay\([^;]*?\) === null \? \(\s*<PaidElsewhereNotice email=\{elsewhere\.email\} next=\{next\} \/>/);
-    expect(sheet).toContain("const next = resumePath(slug, freeReply ? replyToken : opensAsReply(search.toString()));");
+    // Never by the gift's id, whose draft the other account can't open: the tap takes the gift along to that page.
+    expect(sheet).toMatch(/elsewhere && serialized && leftToPay\([^;]*?\) === null \? \([^<]*<PaidElsewhereNotice email=\{elsewhere\.email\} next=\{resumePath\(slug, asReply\)\} \/>/);
+    expect(sheet).toContain("const asReply = freeReply ? replyToken : opensAsReply(search.toString());");
   });
 
   it("is in the privacy policy's list of what the browser keeps", () => {

@@ -29,10 +29,10 @@ export function editorVia(search: Search, remembered: string | undefined = curre
 
 /**
  * The editor opened for a recipient. Not counted again when the same gift comes back from signing
- * in or paying (`?resume=publish`): that is the gift already counted, on its way out.
+ * in or paying (`?resume=`): that is the gift already counted, on its way out.
  */
 export function countRecipientEditorOpened(search: Search, template: string): void {
-  if (search.get("resume") === "publish") return;
+  if (search.get("resume")) return;
   const via = editorVia(search);
   if (via) track("recipient_editor_opened", { via, template });
 }
@@ -69,7 +69,7 @@ function noteStarted(): void {
 
 /** Whether a start made now would be counted, and through which door. */
 function startDoor(search: Search): RecipientVia | null {
-  if (isInApp() || search.get("resume") === "publish" || startedThisVisit()) return null;
+  if (isInApp() || search.get("resume") || startedThisVisit()) return null;
   return editorVia(search);
 }
 

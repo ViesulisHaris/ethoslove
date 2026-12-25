@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { NotConnected } from "@/components/app/not-connected";
 import { GiftCard } from "@/components/dashboard/gift-card";
 import { UnsentGift } from "@/components/dashboard/unsent-gift";
+import { resumePath } from "@/components/pricing/offers";
 import { GiftsReady } from "@/components/dashboard/gifts-ready";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
 import { readyGifts } from "@/lib/commerce/gift-credits";
@@ -54,7 +55,7 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
   const preview = query.unsent;
   const readyPreview = Number(typeof query.ready === "string" ? query.ready : NaN);
   const strip = Number.isInteger(readyPreview) && readyPreview > 0 ? { count: readyPreview, days: nextDays(await visitorToday(), [], null) } : ready;
-  const unsent = typeof preview === "string" && preview ? [preview] : paidUnsent;
+  const unsent = typeof preview === "string" && preview ? [{ slug: preview, href: resumePath(preview) }] : paidUnsent;
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-16 sm:px-6 sm:pt-10 sm:pb-20">
@@ -75,8 +76,8 @@ export default async function DashboardPage({ params, searchParams }: PageProps<
       {/* Paid for, not sent yet: first, and in place of "you haven't made a gift yet". */}
       {unsent.length > 0 ? (
         <div className="mt-10 grid gap-4">
-          {unsent.map((slug) => (
-            <UnsentGift key={slug} slug={slug} />
+          {unsent.map((gift) => (
+            <UnsentGift key={gift.slug} {...gift} />
           ))}
         </div>
       ) : null}

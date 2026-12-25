@@ -26,6 +26,7 @@ import { refusedPart, type NamedPart } from "@/lib/gift/unfinished-parts";
 import { LIMITS } from "@/config/site";
 import { getEntitlement, reportPublishBlock } from "@/app/actions/gift";
 import { opensAsReply } from "@/lib/editor/reply-seed";
+import { goesOutByItself } from "@/lib/editor/back-from-paying";
 import { sendGift } from "@/lib/editor/send-gift";
 import { refusalOf } from "@/lib/gift/publish-refusals";
 import { BRAND } from "@/config/brand";
@@ -70,6 +71,7 @@ export function PublishSheet({
   supabaseConfigured,
   paymentsEnabled,
   resume = false,
+  onSent,
   reaction = null,
   groupEnabled = false,
   ideaMode = "off",
@@ -83,6 +85,8 @@ export function PublishSheet({
   supabaseConfigured: boolean;
   /** Back from checkout with ?resume=publish: publish as soon as everything is in place. */
   resume?: boolean;
+  /** The gift is out, under this id. */
+  onSent: (giftId: string) => void;
   paymentsEnabled: boolean;
   /** A real reaction (approved, its writer agreed: lib/proof) the pay panel may open with. */
   reaction?: ShownReaction | null;
@@ -193,6 +197,12 @@ export function PublishSheet({
     if (letterArm) track(freeTestEvent(slug, "sheet", letterArm), { guest: !state.authed });
     if (payArm) track(payArm === "one" ? "pay_sheet_one" : "pay_sheet_classic", { template: slug, guest: !state.authed });
   }, [open, slug, manifest.tier, state.authed, letterArm, payArm]);
+  // What is on this screen is written down on this device before anyone can leave it to pay: the way
+  // back opens exactly that (saveHere, lib/editor/store.ts).
+  const { hydrated } = state;
+  useEffect(() => {
+    if (open && hydrated) useEditor.getState().saveHere();
+  }, [open, hydrated]);
   // The app says what this account owns changed (a purchase, a restore, a pass joined): check again.
   useNativeEvents((event) => {
     if (event.type === "entitlements" && open && state.authed) void getEntitlement(slug).then(setFetchedEntitlement);
@@ -471,6 +481,7 @@ export function PublishSheet({
     // Notes left out of a group card because they were taken back since this editor last looked: out of its copy too.
     for (const key of result.data.takenBack ?? []) useEditor.getState().removeContribution(key);
     state.markPublished(result.data.shortId, result.data.status);
+    onSent(result.giftId);
     // Two more gifts: offered only when this publish followed a payment for this very gift (back from
     // checkout, its own purchase paid in the last day, something in it paid for), drawn from what was
     // loaded while the sheet was open, or not at all.
@@ -542,7 +553,8 @@ export function PublishSheet({
     }
   };
 
-  const next = resumePath(slug, freeReply ? replyToken : opensAsReply(search.toString()));
+  const asReply = freeReply ? replyToken : opensAsReply(search.toString());
+  const next = resumePath(slug, asReply, state.comesBackBy());
   // Anything that would need an unlock at publish time, shown before sign-in as a price hint.
   const wouldNeedPayment =
     (manifest.tier === "premium" && !freeReply && !campaign) ||
@@ -562,7 +574,8 @@ export function PublishSheet({
   const elsewhere = usePaidElsewhere(slug, state.userId, state.hydrated && state.status === "draft" && supabaseConfigured && paymentsEnabled && !quiet && wouldNeedPayment);
   const paidElsewhere =
     elsewhere && serialized && leftToPay(manifest, serialized, { unlocked: elsewhere.unlocked, photos: true }, { ...options, freeReply }) === null ? (
-      <PaidElsewhereNotice email={elsewhere.email} next={next} />
+      // Never by its id, which that account can't open: signing in there takes the gift along to the template's page (keepOnPage).
+      <PaidElsewhereNotice email={elsewhere.email} next={resumePath(slug, asReply)} />
     ) : null;
   // Which of a group card's own parts this screen draws: none of them while group cards are off.
   const groupShown = groupOnSheet({ groupEnabled, groupDraft, needsGroup });
@@ -624,7 +637,7 @@ export function PublishSheet({
   // (Never past an unticked Terms box: termsMissing is declared above, with the box.)
   const canAutoPublish =
     !termsMissing &&
-    (resume || appUnlocked) &&
+    (appUnlocked || goesOutByItself({ resume, status: state.status, keptHere: state.keptHere })) &&
     open &&
     state.authed &&
     Boolean(decision?.ok) &&

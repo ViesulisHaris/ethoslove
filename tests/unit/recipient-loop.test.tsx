@@ -107,6 +107,8 @@ describe("recipient_editor_opened", () => {
   it("is not counted again when the same gift comes back from signing in or paying", () => {
     countRecipientEditorOpened(search("resume=publish&ref=reply"), "bouquet");
     countRecipientEditorOpened(search(`resume=publish&reply=${TOKEN}`), "bouquet");
+    // Nor by the "One step left" email or the card in My gifts (sendScreenPath).
+    countRecipientEditorOpened(search("resume=open&ref=reply"), "bouquet");
     expect(counted).toEqual([]);
   });
 });
@@ -289,7 +291,7 @@ describe("recipient_started", () => {
   });
 
   it("is not counted for a visitor who did not come from a gift, or for a gift coming back from sign-in or payment", async () => {
-    for (const query of ["", "ref=tt-couple", "resume=publish&ref=reply", `resume=publish&reply=${TOKEN}`]) {
+    for (const query of ["", "ref=tt-couple", "resume=publish&ref=reply", "resume=open&ref=reply", `resume=publish&reply=${TOKEN}`]) {
       const ask = answering({ within7: false });
       await countRecipientStarted(search(query), ask);
       expect(counted).toEqual([]);

@@ -9,7 +9,8 @@ import type { TemplateManifest, TemplateModule } from "@/templates/types";
 import type { ShownReaction } from "@/lib/proof/numbers";
 import { loadTemplate } from "@/templates/registry";
 import { getManifest } from "@/templates/manifests";
-import { useEditor, type RemoteGift } from "@/lib/editor/store";
+import { addressOnceSent, addressThatWaits } from "@/lib/editor/back-from-paying";
+import { holdsGift, useEditor, type RemoteGift } from "@/lib/editor/store";
 import { clearReplySeed, opensAsReply, replySeedForEditor } from "@/lib/editor/reply-seed";
 import { mergeSeedFields, seedUnwrap, takeGiftSeed } from "@/lib/editor/gift-seed";
 import { withoutUrlSeed } from "@/lib/editor/url-seed";
@@ -121,22 +122,22 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
   const [phonePreview, setPhonePreview] = useState(false);
   const [publishOpen, setPublishOpen] = useState(false);
   const [resumeDismissed, setResumeDismissed] = useState(false);
-  const resumePublish = search.get("resume") === "publish";
+  // Back from paying: "publish" sends the gift by itself, "open" shows its send screen (resumePath and
+  // sendScreenPath, components/pricing/offers.ts).
+  const back = search.get("resume");
+  const resumePublish = back === "publish";
   // A part of the form can ask for the send screen (the letter's "Keep every word" button).
   useEffect(() => {
     const openIt = () => setPublishOpen(true);
     window.addEventListener(OPEN_PUBLISH_EVENT, openIt);
     return () => window.removeEventListener(OPEN_PUBLISH_EVENT, openIt);
   }, []);
-  const hydrated = useEditor((s) => s.hydrated);
-  const storeSlug = useEditor((s) => s.slug);
-  const storeGiftId = useEditor((s) => s.giftId);
   const save = useEditor((s) => s.save);
   const authed = useEditor((s) => s.authed);
   // The store outlives the page. Arriving from another editor, it is still hydrated with that
   // gift until init() below replaces it, so this template's form would be drawn over another
   // template's data (and anything touched in that moment saved under this template's key).
-  const ready = hydrated && storeSlug === slug && (!remote || storeGiftId === remote.id);
+  const ready = useEditor((s) => holdsGift(s, slug, remote?.id ?? null));
   // A reply's swapped names wait in this tab until the reply is first changed: from then on they
   // are in its own draft, and the seed would only put them on some other gift made here later.
   const dirty = useEditor((s) => s.dirty);
@@ -362,12 +363,15 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
         // A reply keeps its own draft: a gift of this template for someone else, in another tab
         // or later in this one, is a different gift and never writes over it.
         reply: asReply,
+        back: new URLSearchParams(window.location.search).has("resume"),
       };
       reinit.current = () => useEditor.getState().init(initArgs);
       void useEditor
         .getState()
         .init(initArgs)
         .then(() => {
+          // Back from paying, but the gift isn't as this device left it: it waits for the button.
+          if (active && resumePublish && !useEditor.getState().keptHere) window.history.replaceState(null, "", addressThatWaits(window.location.href));
           // A reminder e-mail's "Open my gift" (?start=, or the cookie the gallery way round): a new
           // gift started from their last one for that person, in this browser, signed in.
           if (active && !remote && !asReply)
@@ -584,7 +588,7 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
         </div>
       </div>
       <PublishSheet
-        open={publishOpen || (resumePublish && ready && authed && !resumeDismissed)}
+        open={publishOpen || ((resumePublish || back === "open") && ready && authed && !resumeDismissed)}
         onOpenChange={(v) => {
           setPublishOpen(v);
           if (!v) setResumeDismissed(true);
@@ -595,6 +599,14 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
         supabaseConfigured={supabaseConfigured}
         paymentsEnabled={paymentsEnabled}
         resume={resumePublish}
+        onSent={(giftId) => {
+          const sent = addressOnceSent(window.location.href, giftId);
+          if (!sent) return;
+          // The address is what has held this screen open until now.
+          setPublishOpen(true);
+          // With no state of its own, so the router takes the new address on and never puts the old one back.
+          window.history.replaceState(null, "", sent);
+        }}
         reaction={reaction}
         groupEnabled={groupEnabled}
         ideaMode={ideaMode}

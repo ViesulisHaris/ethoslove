@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { unsentTemplates, type PaidSingle, type SentGift } from "@/lib/commerce/unsent";
+import { unsentPurchases, type PaidSingle, type SentGift } from "@/lib/commerce/unsent";
 
 const NOW = Date.parse("2026-11-12T22:20:00Z");
 const single = (slug: string, at: string, store: string | null = "stripe"): PaidSingle => ({ template_slugs: [slug], created_at: at, store });
 const gift = (slug: string, at: string): SentGift => ({ template_slug: slug, updated_at: at });
+const unsentTemplates = (...args: Parameters<typeof unsentPurchases>) => unsentPurchases(...args).map((purchase) => purchase.template_slugs[0]);
 
 describe("My gifts: paid for, not sent yet", () => {
   it("shows a gift paid for a few minutes ago that isn't live yet, and drops it once it is", () => {
@@ -25,6 +26,8 @@ describe("My gifts: paid for, not sent yet", () => {
   it("one card per template, newest purchase first", () => {
     const paid = [single("coquette", "2026-11-12T10:00:00Z"), single("bouquet", "2026-11-12T20:00:00Z"), single("coquette", "2026-11-12T11:00:00Z")];
     expect(unsentTemplates(paid, [], NOW)).toEqual(["bouquet", "coquette"]);
+    // The purchase itself, which knows the gift it was for.
+    expect(unsentPurchases(paid, [], NOW)).toEqual([paid[1], paid[2]]);
   });
 
   it("not for the App Store, which publishes in the app, nor after a month", () => {

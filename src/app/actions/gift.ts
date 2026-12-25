@@ -586,12 +586,12 @@ export async function reminderNameFor(reminderId: string): Promise<ActionResult<
 }
 
 /** Loads an existing gift (owner) for editing. */
-export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id: string; shortId: string; templateSlug: string; status: string; data: unknown; unlockAt: string | null; timezone: string | null; hasPassword: boolean }>> {
+export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id: string; shortId: string; templateSlug: string; status: string; data: unknown; unlockAt: string | null; timezone: string | null; hasPassword: boolean; updatedAt: string }>> {
   const ctx = await requireContext();
   if (!ctx.ok) return { ok: false, error: ctx.error };
   const { data, error } = await ctx.supabase
     .from("gifts")
-    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash")
+    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash, updated_at")
     .eq("id", giftId)
     .eq("user_id", ctx.user.id)
     .single();
@@ -607,6 +607,7 @@ export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id
       unlockAt: data.unlock_at,
       timezone: data.timezone,
       hasPassword: Boolean(data.password_hash),
+      updatedAt: data.updated_at,
     },
   };
 }

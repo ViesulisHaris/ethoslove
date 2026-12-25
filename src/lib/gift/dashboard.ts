@@ -4,7 +4,8 @@ import type { GiftData } from "@/lib/gift/schema";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
 import { GIFTS_BUCKET, REACTIONS_BUCKET, isStoragePath, storageObjectKey } from "./assets";
 import type { Tables } from "@/lib/supabase/types";
-import { UNSENT_DAYS, unsentTemplates } from "@/lib/commerce/unsent";
+import { UNSENT_DAYS, unsentPurchases } from "@/lib/commerce/unsent";
+import { wayBackToGift } from "@/lib/commerce/way-back";
 import { showsExtra, type HolidayExtra } from "@/lib/lifecycle/holiday-extras";
 
 export type DashboardGift = Tables<"gifts"> & {
@@ -104,16 +105,21 @@ export async function holidayExtraOf(
  */
 const LISTED_PURCHASES = ["paid", "refunded"] as const;
 
-/** Templates paid for and not sent yet (lib/commerce/unsent.ts), newest first: My gifts' "one step left". */
-export async function listPaidUnsent(userId: string): Promise<string[]> {
+/** Templates paid for and not sent yet (lib/commerce/unsent.ts), newest first, each with the way back to its gift: My gifts' "one step left". */
+export async function listPaidUnsent(userId: string): Promise<{ slug: string; href: string }[]> {
   const supabase = await getSupabaseServerClient();
   if (!supabase) return [];
   const since = new Date(Date.now() - UNSENT_DAYS * 86_400_000).toISOString();
   const [{ data: purchases }, { data: sent }] = await Promise.all([
-    supabase.from("purchases").select("template_slugs, created_at, store").eq("user_id", userId).eq("status", "paid").eq("product", "single").gte("created_at", since),
+    supabase.from("purchases").select("template_slugs, created_at, store, stripe_session_id").eq("user_id", userId).eq("status", "paid").eq("product", "single").gte("created_at", since),
     supabase.from("gifts").select("template_slug, updated_at").eq("user_id", userId).in("status", ["live", "scheduled"]),
   ]);
-  return unsentTemplates(purchases ?? [], sent ?? []);
+  return Promise.all(
+    unsentPurchases(purchases ?? [], sent ?? []).map(async (purchase) => ({
+      slug: purchase.template_slugs[0],
+      href: await wayBackToGift(supabase, { ...purchase, user_id: userId }),
+    })),
+  );
 }
 
 export async function listMyPurchases(userId: string) {

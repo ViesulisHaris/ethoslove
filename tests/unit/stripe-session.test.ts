@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import Stripe from "stripe";
-import { resumePath } from "@/components/pricing/offers";
+import { resumedGift, resumePath } from "@/components/pricing/offers";
 import { planCheckout, type CheckoutContext, type CheckoutPlan, type CheckoutRequest } from "@/lib/commerce/plan";
 import { opensAsReply } from "@/lib/editor/reply-seed";
 import { CHECKOUT_BRANDING, RETURN_PATH, TAX_CODE, consentSentence, consentText, metadataRef, oneTapSessionParams, sessionParams, withdrawalNotice, type SessionOptions } from "@/lib/stripe/line-items";
@@ -139,6 +139,19 @@ describe("the Checkout Session", () => {
     expect(opensAsReply(reply.search)).toBe(true);
     // Never a gift's short id, which opens that gift.
     expect(sessionParams(plan({ product: "single", templateSlugs: ["vinyl"] }), { ...options, ref: "abc23def4" }).cancel_url).toBe("https://ethos.test/create/vinyl");
+  });
+
+  it("brings a gift opened in My gifts back as itself, paid for or not: its template's page opens another gift, or none", () => {
+    const id = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";
+    const params = sessionParams(plan({ product: "single", templateSlugs: ["vinyl"] }), { ...options, ref: "c-maya", returnTo: resumePath("vinyl", undefined, id) });
+    const paid = new URL(params.success_url!);
+    expect(resumedGift(paid.searchParams.get("return"))).toMatchObject({ slug: "vinyl", gift: id });
+    const cancelled = new URL(params.cancel_url!);
+    expect(resumedGift(cancelled.pathname + cancelled.search)).toMatchObject({ slug: "vinyl", gift: id });
+    expect(cancelled.searchParams.get("ref")).toBe("c-maya");
+    // Apple Pay and Google Pay on the pay panel itself.
+    const oneTap = oneTapSessionParams(params);
+    expect(resumedGift(new URL(oneTap.return_url!).searchParams.get("return"))).toMatchObject({ slug: "vinyl", gift: id });
   });
 
   it("is headed Ethos, with the site's own icon", () => {
