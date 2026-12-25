@@ -28,6 +28,8 @@ import { getEntitlement, reportPublishBlock } from "@/app/actions/gift";
 import { opensAsReply } from "@/lib/editor/reply-seed";
 import { goesOutByItself } from "@/lib/editor/back-from-paying";
 import { sendGift } from "@/lib/editor/send-gift";
+import { passwordChoice, usesPassword } from "@/lib/editor/gift-password";
+import { somethingToSend } from "@/lib/editor/unsent-changes";
 import { refusalOf } from "@/lib/gift/publish-refusals";
 import { BRAND } from "@/config/brand";
 import { getIdeaHint } from "@/app/actions/monthly-idea";
@@ -148,6 +150,14 @@ export function PublishSheet({
     /** Two more gifts under the link, as it stood when the gift went out (never drawn later: nothing moves). */
     pair: ShareScreenPair | null;
   } | null>(null);
+  // Publish on a gift that has gone out shows its link again, unless something here isn't in it: then
+  // it is sent again, or paid for. Until 25 Dec 2026 it was the link for as long as the editor stayed
+  // open, and a password, a date or a photo added after the gift went out never reached it.
+  const [wasOpen, setWasOpen] = useState(open);
+  if (open !== wasOpen) {
+    setWasOpen(open);
+    if (open && published && somethingToSend(state)) setPublished(null);
+  }
   // "Pay for this one instead": the sender would rather keep their gift ready, or it went meanwhile.
   const [payInstead, setPayInstead] = useState(false);
 
@@ -278,7 +288,7 @@ export function PublishSheet({
   const options = {
     removeWatermark: state.removeWatermark,
     schedule: state.schedule.enabled,
-    password: state.password.length > 0,
+    password: usesPassword(state),
   };
   // Once the note is for everyone, a free gift from before it takes no new photos without the unlock
   // (the server checks the same, app/actions/gift.ts): then the sheet shows the pay panel for it.
@@ -388,7 +398,7 @@ export function PublishSheet({
       if (useEditor.getState().data.voiceNote) state.clearVoiceNote();
       if (useEditor.getState().data.unwrap) state.patch({ unwrap: undefined });
       state.setRemoveWatermark(false);
-      state.setPassword("");
+      state.removePassword();
       state.setSchedule({ enabled: false });
     } finally {
       setStrippingNote(false);
@@ -435,13 +445,12 @@ export function PublishSheet({
     setError(null);
     setRefusedFields([]);
     setRefusedPartName(null);
+    const choice = passwordChoice(state);
+    const { schedule, password, removeWatermark } = state;
     const result = await sendGift({
-      removeWatermark: state.removeWatermark,
-      password: state.password || undefined,
-      schedule:
-        state.schedule.enabled && state.schedule.unlockAt
-          ? { unlockAt: state.schedule.unlockAt, timezone: state.schedule.timezone }
-          : undefined,
+      removeWatermark,
+      ...choice,
+      schedule: schedule.enabled && schedule.unlockAt ? { unlockAt: schedule.unlockAt, timezone: schedule.timezone } : undefined,
       ...(freeReply ? { replyToken } : {}),
       ...(useGift ? { useGift: true } : {}),
       ...(quiet && ideaMode !== "off" ? { quiet: true } : {}),
@@ -480,7 +489,9 @@ export function PublishSheet({
     }
     // Notes left out of a group card because they were taken back since this editor last looked: out of its copy too.
     for (const key of result.data.takenBack ?? []) useEditor.getState().removeContribution(key);
-    state.markPublished(result.data.shortId, result.data.status);
+    // A paid gift has no footer, whatever the switch said.
+    const footer = decision?.ok === true && decision.watermark && !result.data.usedGift;
+    state.markPublished(result.data.shortId, result.data.status, { schedule, password, removeWatermark: !footer, choice: choice.password });
     onSent(result.giftId);
     // Two more gifts: offered only when this publish followed a payment for this very gift (back from
     // checkout, its own purchase paid in the last day, something in it paid for), drawn from what was

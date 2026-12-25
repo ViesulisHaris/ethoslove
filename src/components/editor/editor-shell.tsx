@@ -11,6 +11,7 @@ import { loadTemplate } from "@/templates/registry";
 import { getManifest } from "@/templates/manifests";
 import { addressOnceSent, addressThatWaits } from "@/lib/editor/back-from-paying";
 import { holdsGift, useEditor, type RemoteGift } from "@/lib/editor/store";
+import { hasUnsentChanges } from "@/lib/editor/unsent-changes";
 import { clearReplySeed, opensAsReply, replySeedForEditor } from "@/lib/editor/reply-seed";
 import { mergeSeedFields, seedUnwrap, takeGiftSeed } from "@/lib/editor/gift-seed";
 import { withoutUrlSeed } from "@/lib/editor/url-seed";
@@ -136,6 +137,7 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
     return () => window.removeEventListener(OPEN_PUBLISH_EVENT, openIt);
   }, []);
   const save = useEditor((s) => s.save);
+  const unsent = useEditor(hasUnsentChanges);
   const authed = useEditor((s) => s.authed);
   // The store outlives the page. Arriving from another editor, it is still hydrated with that
   // gift until init() below replaces it, so this template's form would be drawn over another
@@ -240,6 +242,8 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
       status: "draft",
       schedule: s.schedule,
       password: s.password,
+      hasPassword: s.hasPassword,
+      passwordOff: s.passwordOff,
       removeWatermark: s.removeWatermark,
       updatedAt: Date.now(),
     };
@@ -527,7 +531,7 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
 
   return (
     <div className="flex min-h-dvh flex-col bg-paper">
-      <TopBar templateName={templateName} save={save} view={view} onView={switchView} onPublish={() => setPublishOpen(true)} />
+      <TopBar templateName={templateName} save={save} unsent={unsent} view={view} onView={switchView} onPublish={() => setPublishOpen(true)} />
       {/*
        * A plain block on a phone, never a flex row. As a flex item the form column could not be
        * narrower than its longest unbreakable thing, capped only by its own 520px max-width — and

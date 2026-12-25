@@ -5,7 +5,7 @@
  * messages/*.json. Until 25 Dec 2026 it showed the code: a buyer read "Publishing failed: not_found"
  * ten times.
  */
-export const REFUSALS = ["again", "connection", "signedOut", "gone", "files", "unfinished"] as const;
+export const REFUSALS = ["again", "connection", "signedOut", "gone", "files", "password", "unfinished"] as const;
 export type Refusal = (typeof REFUSALS)[number];
 
 /** `out`: the gift was already out when they pressed the button (live or scheduled), not a draft. */
@@ -20,6 +20,9 @@ export function refusalOf(error: string, { out }: { out: boolean }): Refusal {
       return out ? "gone" : "again";
     case "invalid_assets":
       return "files";
+    // Never sent without it in silence: the gift was meant to keep a password it doesn't have any more.
+    case "password_gone":
+      return "password";
     case "invalid_data":
     case "invalid_input":
     case "not_ready":

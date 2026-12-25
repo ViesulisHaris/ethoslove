@@ -16,6 +16,7 @@ export function TopBar({
   onView,
   onPublish,
   publishing,
+  unsent = false,
 }: {
   templateName: string;
   save: SaveState;
@@ -23,6 +24,8 @@ export function TopBar({
   onView: (v: "edit" | "preview") => void;
   onPublish: () => void;
   publishing?: boolean;
+  /** The gift is out, and its recipient's doesn't have the last changes (lib/editor/unsent-changes.ts). */
+  unsent?: boolean;
 }) {
   const t = useTranslations("editor");
   const saveLabel: Record<SaveState, { icon: React.ReactNode; text: string; tone: string }> = {
@@ -32,7 +35,7 @@ export function TopBar({
     offline: { icon: <CloudOff className="size-3.5" />, text: t("savedLocally"), tone: "text-muted-foreground" },
     error: { icon: <TriangleAlert className="size-3.5" />, text: t("saveError"), tone: "text-destructive" },
   };
-  const s = saveLabel[save];
+  const s = unsent ? { icon: <TriangleAlert className="size-3.5 shrink-0" />, text: t("unsent"), tone: "text-ink" } : saveLabel[save];
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-paper/85 pt-[env(safe-area-inset-top)] backdrop-blur-xl">
@@ -92,6 +95,14 @@ export function TopBar({
           {t("publish")}
         </Button>
       </div>
+      {/* A phone's bar has no room for how the saving goes, but this they have to know. It hangs under
+          the bar, over the form, so nothing moves under their thumb when it comes or goes. */}
+      {unsent && view === "edit" ? (
+        <p role="status" className="absolute inset-x-0 top-full flex items-center gap-2 border-b border-border bg-paper px-4 py-2 text-[13px] leading-snug text-ink md:hidden">
+          <TriangleAlert aria-hidden="true" className="size-4 shrink-0 text-coral" />
+          {t("unsent")}
+        </p>
+      ) : null}
     </header>
   );
 }

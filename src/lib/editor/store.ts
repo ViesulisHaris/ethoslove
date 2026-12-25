@@ -57,7 +57,14 @@ export type EditorState = {
    */
   heldPhotos: string[] | null;
   schedule: ScheduleSettings;
+  /** A password typed here, for the next send. What a send says about it: passwordChoice (./gift-password). */
   password: string;
+  /** The gift has one already. Only its hash is stored, so it can be kept, changed or taken off, never shown. */
+  hasPassword: boolean;
+  /** Its sender took it off here: the next send clears it. */
+  passwordOff: boolean;
+  /** A send with one typed here broke off: that one may be on the gift by now, or not. */
+  passwordTried: boolean;
   removeWatermark: boolean;
   assets: Record<string, AssetRecord>;
   hydrated: boolean;
@@ -80,6 +87,10 @@ export type EditorState = {
    * another device has changed since: it doesn't go out by itself.
    */
   keptHere: boolean;
+  /** For a gift that is out (hasUnsentChanges, ./unsent-changes): its last save was refused, never got there or was never asked for. */
+  behind: boolean;
+  /** And what it went out with that counts only on Publish, as far as this editor knows (`removeWatermark`: it has no footer). Null for a draft. */
+  sentWith: Pick<EditorState, "schedule" | "password" | "removeWatermark"> | null;
 
   init: (args: {
     slug: string;
@@ -98,6 +109,12 @@ export type EditorState = {
   patchFields: (p: Record<string, unknown>) => void;
   setSchedule: (p: Partial<ScheduleSettings>) => void;
   setPassword: (v: string) => void;
+  /** Take off the password the gift has, or what was typed for it; and put it back before a send has. */
+  removePassword: () => void;
+  keepPassword: () => void;
+  /** The server says the gift has none any more: taken off on another device, or left behind with an old row. */
+  passwordGone: () => void;
+  passwordMayBeOn: () => void;
   setRemoveWatermark: (v: boolean) => void;
 
   addPhotos: (files: File[]) => Promise<void>;
@@ -169,7 +186,12 @@ export type EditorState = {
    */
   saveHere: () => void;
   serializedForServer: () => GiftData;
-  markPublished: (shortId: string, status: "live" | "scheduled") => void;
+  /**
+   * `sent`: what it went out with, as it stood when they pressed the button: files can take a minute to
+   * go up, and the form is theirs meanwhile. `choice`: what the send said about the password
+   * (passwordChoice), left out when that was nothing or "keep it".
+   */
+  markPublished: (shortId: string, status: "live" | "scheduled", sent?: NonNullable<EditorState["sentWith"]> & { choice?: string | null }) => void;
 };
 
 export type RemoteGift = {
@@ -329,6 +351,10 @@ export const useEditor = create<EditorState>((set, get) => {
       status: s.status,
       schedule: s.schedule,
       password: s.password,
+      hasPassword: s.hasPassword,
+      passwordOff: s.passwordOff,
+      passwordTried: s.passwordTried,
+      behind: s.status !== "draft" && (s.behind || s.dirty),
       removeWatermark: s.removeWatermark,
       updatedAt: Date.now(),
       uploaded: refs.uploaded,
@@ -370,11 +396,13 @@ export const useEditor = create<EditorState>((set, get) => {
   };
 
   const touch = () => {
-    set({ dirty: true });
+    const { authed, status } = get();
+    // Signed out, a change to a gift that is out stays on this device.
+    set({ dirty: true, ...(!authed && status !== "draft" ? { behind: true } : {}) });
     persistLocal();
     // Signed in: sync to the server. The first sync creates the draft row, which is what
     // lets uploads start — so this must run even before a giftId exists.
-    if (get().authed) persistRemote();
+    if (authed) persistRemote();
   };
 
   const setAsset = (id: string, patch: Partial<AssetRecord>) =>
@@ -558,6 +586,9 @@ export const useEditor = create<EditorState>((set, get) => {
     heldPhotos: null,
     schedule: { enabled: false, timezone: "UTC" },
     password: "",
+    hasPassword: false,
+    passwordOff: false,
+    passwordTried: false,
     removeWatermark: false,
     assets: {},
     hydrated: false,
@@ -569,6 +600,8 @@ export const useEditor = create<EditorState>((set, get) => {
     fresh: false,
     openedAs: null,
     keptHere: true,
+    behind: false,
+    sentWith: null,
 
     async init({ slug, manifest, initial, authed, userId, remote, reply = false, back = false }) {
       // The gift this editor had open is saved under its own key before the key moves on.
@@ -584,8 +617,13 @@ export const useEditor = create<EditorState>((set, get) => {
       let status: EditorState["status"] = remote?.status ?? "draft";
       let schedule: ScheduleSettings = { enabled: false, timezone };
       let password = "";
+      let hasPassword = remote?.hasPassword ?? false;
+      let passwordOff = false;
+      let passwordTried = false;
       let removeWatermark = false;
       let keptHere = !remote || !back;
+      let behind = false;
+      let sentWith: EditorState["sentWith"] = null;
 
       // Both made whole first: a draft's row is empty until its first save, and a draft this browser
       // kept from an older version can miss pieces (see completeGiftData).
@@ -613,8 +651,8 @@ export const useEditor = create<EditorState>((set, get) => {
         // moved to a fresh row leaves under this name, nor a draft's copy of a gift that has gone out since.
         const left = local && local.giftId === remote.id && local.status === remote.status ? local : null;
         // By the server's clock: this device's own may be running behind it.
-        const behind = Math.max(0, Date.parse(remote.readAt ?? "") - Date.now()) || 0;
-        const changedElsewhere = left !== null && Date.parse(remote.updatedAt ?? "") > left.updatedAt + behind + OWN_SAVE_MS;
+        const slow = Math.max(0, Date.parse(remote.readAt ?? "") - Date.now()) || 0;
+        const changedElsewhere = left !== null && Date.parse(remote.updatedAt ?? "") > left.updatedAt + slow + OWN_SAVE_MS;
         const here = changedElsewhere ? null : left;
         // What went up from here is asked for with the rest: the row doesn't list a photo that is still
         // being paid for on a gift that is out.
@@ -696,6 +734,7 @@ export const useEditor = create<EditorState>((set, get) => {
             timezone: remote.timezone ?? timezone,
           };
         removeWatermark = !stored.watermark;
+        if (status !== "draft") sentWith = { schedule, password, removeWatermark };
         // Back from paying, the gift is as it was left here. A draft's row never holds the date, the
         // password or the footer chosen for it, a file still on its way up is on this device alone, and
         // a sent gift's row refuses an edit until it is paid for. The words are the row's all the same
@@ -715,10 +754,14 @@ export const useEditor = create<EditorState>((set, get) => {
           data = shown(rehydrated.data);
           assets = rehydrated.assets;
           keptHere = true;
+          // What they left to pay for: the row refused it. A copy from before 25 Dec 2026 doesn't say.
+          behind = status !== "draft" && (here.behind ?? true);
         }
         if (left && (here || status === "draft")) {
           schedule = left.schedule;
           password = left.password;
+          passwordOff = left.passwordOff ?? false;
+          passwordTried = left.passwordTried ?? false;
           removeWatermark = left.removeWatermark;
         }
       } else if (local) {
@@ -730,6 +773,9 @@ export const useEditor = create<EditorState>((set, get) => {
         status = local.status;
         schedule = local.schedule.timezone ? local.schedule : { ...local.schedule, timezone };
         password = local.password;
+        hasPassword = local.hasPassword ?? false;
+        passwordOff = local.passwordOff ?? false;
+        passwordTried = local.passwordTried ?? false;
         removeWatermark = local.removeWatermark;
       }
 
@@ -769,6 +815,9 @@ export const useEditor = create<EditorState>((set, get) => {
         heldPhotos: remote && remote.status !== "draft" ? completeGiftData(initial, remote.data).photos.map((p) => p.url) : null,
         schedule,
         password,
+        hasPassword,
+        passwordOff,
+        passwordTried,
         removeWatermark,
         authed,
         userId,
@@ -778,6 +827,8 @@ export const useEditor = create<EditorState>((set, get) => {
         fresh: !remote && !local,
         openedAs,
         keptHere,
+        behind,
+        sentWith,
       });
       if (authed && giftId) void get().uploadPending();
     },
@@ -802,8 +853,27 @@ export const useEditor = create<EditorState>((set, get) => {
       touch();
     },
     setPassword(v) {
-      set({ password: v });
+      // An emptied box goes back to the password the gift has, also one put on from another device:
+      // taking that off is a choice of its own (removePassword). After a send that broke off, which
+      // password is on isn't known here, and empty means none.
+      set((s) => ({ password: v, passwordOff: !v.trim() && s.passwordTried }));
       touch();
+    },
+    removePassword() {
+      set({ password: "", passwordOff: true });
+      touch();
+    },
+    keepPassword() {
+      set({ passwordOff: false });
+      touch();
+    },
+    passwordGone() {
+      set({ hasPassword: false, passwordOff: false, passwordTried: false });
+      persistLocal();
+    },
+    passwordMayBeOn() {
+      set({ passwordTried: true });
+      persistLocal();
     },
     setRemoveWatermark(v) {
       set({ removeWatermark: v });
@@ -1316,12 +1386,19 @@ export const useEditor = create<EditorState>((set, get) => {
         // Its files went up first, and another gift can be open by now, whose words are not for this row.
         if (fresh && get().openedAs === s.openedAs) result = await unreached(() => saveDraft({ giftId: fresh, data: get().serializedForServer(), expectDraft: true }));
       }
+      if (!result.ok && result.error === "not_draft" && s.status === "draft" && get().status !== "draft" && get().giftId === giftId && get().openedAs === s.openedAs)
+        // It went out from here while this save waited its turn behind Publish: again, as a change to a gift that is out.
+        result = await unreached(() => saveDraft({ giftId, data: get().serializedForServer(), expectDraft: false }));
       if (get().openedAs !== s.openedAs) return false;
+      const out = get().status !== "draft";
       set({
         save: result.ok ? "saved" : "error",
         savedAt: Date.now(),
         dirty: result.ok ? false : get().dirty,
+        behind: !result.ok && out,
       });
+      // This device's copy says so too: it is what the way back from paying reads.
+      if (out) persistLocal();
       return result.ok;
     },
 
@@ -1389,7 +1466,7 @@ export const useEditor = create<EditorState>((set, get) => {
       };
     },
 
-    markPublished(shortId, status) {
+    markPublished(shortId, status, sent) {
       // The answer came after another gift was opened: that one is still a draft, and keeps its copy here.
       if (get().shortId !== shortId) return;
       const { slug, giftId } = get();
@@ -1401,7 +1478,20 @@ export const useEditor = create<EditorState>((set, get) => {
         if (readLocalDraft(replyKey, slug)?.giftId === giftId) clearLocalDraft(replyKey);
         sessionKey = draftScope(slug, giftId);
       }
-      set({ shortId, status, dirty: false, save: "saved", savedAt: Date.now() });
+      const { schedule, password, removeWatermark } = sent ?? get();
+      const choice = sent?.choice;
+      set({
+        shortId,
+        status,
+        dirty: false,
+        save: "saved",
+        savedAt: Date.now(),
+        behind: false,
+        sentWith: { schedule, password, removeWatermark },
+        // One taken off since they pressed the button is still on the gift, and still to be taken off.
+        ...(choice === undefined ? {} : { hasPassword: choice !== null, passwordOff: choice !== null && get().passwordOff }),
+        passwordTried: false,
+      });
       persistLocal();
     },
   };

@@ -314,6 +314,7 @@
     "savedLocally": "Saved on this device",
     "saveError": "Couldn’t save",
     "unsaved": "Unsaved changes",
+    "unsent": "Your last changes aren’t in the gift yet. Press Publish to send them.",
     "sections": {
       "who": {
         "n": "01",
@@ -484,6 +485,11 @@
       "password": "Password",
       "passwordHelp": "They’ll need it to open the gift. Premium.",
       "passwordPlaceholder": "Something only they’d know",
+      "passwordNew": "New password",
+      "passwordOn": "This gift has a password, and it stays on. To change it, type a new one and publish again.",
+      "passwordRemove": "Remove the password",
+      "passwordOff": "The password comes off when you publish.",
+      "passwordKeep": "Keep the password",
       "schedule": "Schedule the reveal",
       "scheduleHelp": "Lock the gift until a moment — midnight on their birthday, say. Premium.",
       "unlockAt": "Unlocks at",
@@ -540,6 +546,7 @@
         "signedOut": "You’re signed out. Reload this page and sign in again. Your gift is saved on this device.",
         "gone": "This gift isn’t in the account you’re signed in to, so it can’t be changed from here. It was deleted, or it was sent with another email.",
         "files": "One of its files can’t be used any more: a photo, the song or the video. Take it out, add it again, then send.",
+        "password": "This gift doesn’t have its password any more. Type it again under Extras, or publish without one.",
         "unfinished": "Something in it isn’t finished yet. Check the list above, then try again."
       },
       "errorFields": "It can’t go yet. Check these first: {fields}.",

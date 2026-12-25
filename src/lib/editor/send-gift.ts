@@ -7,7 +7,9 @@ import { useEditor } from "./store";
 /** What the send screen decides besides the gift itself (components/editor/publish-sheet.tsx). */
 export type SendOptions = {
   removeWatermark: boolean;
-  password?: string;
+  /** passwordChoice (./gift-password): a new password, `null` for none, or left out to leave it as it is. */
+  password?: string | null;
+  keepsPassword?: true;
   schedule?: { unlockAt: string; timezone: string };
   replyToken?: string;
   useGift?: true;
@@ -42,7 +44,14 @@ export async function sendGift(options: SendOptions): Promise<SendResult> {
     if (left()) return { ok: false, error: "left" };
     // A request that never gets an answer throws; at the button that is a refusal like any other.
     const result = await publishGift({ giftId, data: editor().serializedForServer(), ...options }).catch(() => ({ ok: false as const, error: "unreachable" }));
-    return result.ok ? { ...result, giftId } : result;
+    if (result.ok) return { ...result, giftId };
+    if (!left()) {
+      // From here on the box says there is none, so their next press sends the gift as they see it.
+      if (result.error === "password_gone") editor().passwordGone();
+      // The password goes on before the rest of the gift does, and the answer can be lost after both.
+      else if (options.password) editor().passwordMayBeOn();
+    }
+    return result;
   };
 
   const giftId = await editor().ensureRemote();

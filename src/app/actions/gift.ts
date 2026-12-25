@@ -326,7 +326,10 @@ const publishInput = z.object({
   giftId: z.uuid(),
   data: z.unknown(),
   removeWatermark: z.boolean().default(false),
-  password: z.string().max(64).optional(),
+  // Left out, or blank: the gift keeps the password it has, if it has one. Null takes it off.
+  password: z.string().max(64).nullable().optional(),
+  // Its sender was shown that the gift has a password, and left it on.
+  keepsPassword: z.boolean().optional(),
   schedule: z.object({ unlockAt: z.iso.datetime({ offset: true }), timezone: z.string().min(1) }).optional(),
   // "Send one back" from a paid premium gift: the signed token that makes this reply free.
   replyToken: z.string().max(400).optional(),
@@ -353,11 +356,16 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
 
   const { data: gift, error: giftError } = await ctx.supabase
     .from("gifts")
-    .select("id, template_slug, user_id, status, created_at, published_at, watermark, free_tier:data->>freeTier, held_photos:data->photos, stored_extra:data->>holidayExtra")
+    .select("id, template_slug, user_id, status, created_at, published_at, watermark, password_hash, free_tier:data->>freeTier, held_photos:data->photos, stored_extra:data->>holidayExtra")
     .eq("id", input.data.giftId)
     .eq("user_id", ctx.user.id)
     .single();
   if (giftError || !gift) return { ok: false, error: unreadGift(giftError) };
+
+  // Only the password's hash is stored, so the editor can't send back the one a gift has: undefined
+  // leaves that as it is (lib/editor/gift-password.ts).
+  const password = input.data.password === null ? null : input.data.password?.trim() || undefined;
+  if (input.data.keepsPassword && password === undefined && !gift.password_hash) return { ok: false, error: "password_gone" };
 
   const manifest = getManifest(gift.template_slug);
   const fieldsSchema = await loadFieldsSchema(gift.template_slug);
@@ -404,7 +412,7 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
   const rules = {
     removeWatermark: input.data.removeWatermark,
     schedule: Boolean(input.data.schedule),
-    password: Boolean(input.data.password),
+    password: password === undefined ? Boolean(gift.password_hash) : password !== null,
     freeReply: reply?.free === true,
     campaign,
   };
@@ -465,10 +473,12 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
 
   // The password goes on before the gift goes live: it only needs ownership, so it works on a draft,
   // and if the unlock disappeared in the meantime the password is refused before anything is public.
-  const { error: pwError } = await ctx.supabase.rpc("set_gift_password", { p_gift_id: gift.id, p_password: input.data.password ?? null });
-  if (pwError) {
-    if (claimed) await releaseFreeReply(writer, claimed, gift.id);
-    return { ok: false, error: pwError.message };
+  if (password !== undefined) {
+    const { error: pwError } = await ctx.supabase.rpc("set_gift_password", { p_gift_id: gift.id, p_password: password });
+    if (pwError) {
+      if (claimed) await releaseFreeReply(writer, claimed, gift.id);
+      return { ok: false, error: pwError.message };
+    }
   }
 
   const { error: updateError } = await writer

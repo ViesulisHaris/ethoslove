@@ -55,6 +55,12 @@ export function ExtrasSection({ manifest }: { manifest: TemplateManifest }) {
   const setSchedule = useEditor((s) => s.setSchedule);
   const password = useEditor((s) => s.password);
   const setPassword = useEditor((s) => s.setPassword);
+  // The gift has a password already, and nothing is typed over it: only its hash is stored, so the
+  // box can't show it and says so instead.
+  const passwordKept = useEditor((s) => s.hasPassword && !s.password.trim());
+  const passwordOff = useEditor((s) => s.passwordOff);
+  const removePassword = useEditor((s) => s.removePassword);
+  const keepPassword = useEditor((s) => s.keepPassword);
   const removeWatermark = useEditor((s) => s.removeWatermark);
   const setRemoveWatermark = useEditor((s) => s.setRemoveWatermark);
   const premium = t("premiumBadge");
@@ -143,8 +149,36 @@ export function ExtrasSection({ manifest }: { manifest: TemplateManifest }) {
         </div>
       ) : null}
 
-      <Field id="password" label={t("password")} help={t("passwordHelp")} badge={<PremiumBadge label={premium} />}>
-        <Input id="password" type="text" autoComplete="off" value={password} maxLength={64} placeholder={t("passwordPlaceholder")} onChange={(e) => setPassword(e.target.value)} className="h-11" />
+      <Field id="password" label={t("password")} help={passwordKept ? undefined : t("passwordHelp")} badge={<PremiumBadge label={premium} />}>
+        <Input
+          id="password"
+          type="text"
+          autoComplete="off"
+          // As they type it: the recipient's box puts no capital in front and curls no apostrophe.
+          autoCapitalize="none"
+          autoCorrect="off"
+          spellCheck={false}
+          aria-describedby={passwordKept ? "password-kept" : undefined}
+          value={password}
+          maxLength={64}
+          placeholder={passwordKept ? t("passwordNew") : t("passwordPlaceholder")}
+          onChange={(e) => setPassword(e.target.value)}
+          className="h-11"
+        />
+        {passwordKept ? (
+          <div>
+            <p id="password-kept" role="status" className="text-xs leading-relaxed text-muted-foreground">
+              {passwordOff ? t("passwordOff") : t("passwordOn")}
+            </p>
+            <button
+              type="button"
+              onClick={passwordOff ? keepPassword : removePassword}
+              className="inline-flex min-h-11 items-center text-sm text-ink-soft underline underline-offset-4 hover:text-ink focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              {passwordOff ? t("passwordKeep") : t("passwordRemove")}
+            </button>
+          </div>
+        ) : null}
       </Field>
 
       <div className="flex flex-col gap-4">

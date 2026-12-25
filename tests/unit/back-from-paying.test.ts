@@ -401,7 +401,7 @@ describe("the send screen", () => {
 
   it("sends by itself only what goesOutByItself says, and then changes the address once", () => {
     expect(sheet).toContain("(appUnlocked || goesOutByItself({ resume, status: state.status, keptHere: state.keptHere }))");
-    expect(sheet).toMatch(/state\.markPublished\(result\.data\.shortId, result\.data\.status\);\n\s*onSent\(result\.giftId\);/);
+    expect(sheet).toMatch(/state\.markPublished\(result\.data\.shortId, result\.data\.status, \{[^}]*\}\);\n\s*onSent\(result\.giftId\);/);
     // The sheet is held open before the address that opened it goes. Next takes a new address on only when it isn't handed its own state back.
     expect(shell).toMatch(/onSent=\{\(giftId\) => \{\s*const sent = addressOnceSent\(window\.location\.href, giftId\);\s*if \(!sent\) return;[\s\S]*?setPublishOpen\(true\);[\s\S]*?window\.history\.replaceState\(null, "", sent\);\s*\}\}/);
   });

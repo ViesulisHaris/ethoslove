@@ -33,6 +33,11 @@ export type EditorDraft = {
   status: "draft" | "scheduled" | "live";
   schedule: ScheduleSettings;
   password: string;
+  /** EditorState's own, not in a draft saved before 25 Dec 2026. */
+  hasPassword?: boolean;
+  passwordOff?: boolean;
+  passwordTried?: boolean;
+  behind?: boolean;
   removeWatermark: boolean;
   updatedAt: number;
   /** Where each file on this device already went in Storage, so reopening the draft sends nothing twice. */
