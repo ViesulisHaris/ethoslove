@@ -570,6 +570,36 @@ describe("publishing a gift whose draft row is gone", () => {
       expect((own.data as GiftData).recipientName).toBe("Not ready yet");
       expect(recipients().filter(([, name]) => name === "Not ready yet")).toHaveLength(1);
     });
+
+    it("marks only the gift that went out as sent: the one open now keeps its draft", async () => {
+      await openRow(rows()[0]);
+      const sent = useEditor.getState().shortId!;
+      const another = anotherGiftOnThePage();
+      await signInAsBuyer();
+      // The answer to the first one arrives now.
+      useEditor.getState().markPublished(sent, "live");
+      letTheEditorSave();
+      expect(useEditor.getState()).toMatchObject({ status: "draft", data: { recipientName: "Grandma" } });
+      expect(JSON.parse(kept.get(`ethos:draft:${SLUG}`)!).data).toEqual(JSON.parse(another!).data);
+    });
+  });
+
+  it("gives its row to whoever asks while its files are still going up: only sending waits for them", async () => {
+    let up!: () => void;
+    world.slow = new Promise<void>((done) => (up = done));
+    await openOnThisPhone();
+    await deleteGift(OLD);
+    const saving = useEditor.getState().syncNow();
+    await vi.waitFor(() => expect(world.uploading).toBeGreaterThan(0));
+
+    // A group card's link hangs off the row alone: it never waits for a long video.
+    const row = await Promise.race([useEditor.getState().ensureRemote(), new Promise((late) => setTimeout(late, 200, "still waiting"))]);
+    expect(row).toBe(rows()[0].id);
+    const sending = sendGift({ removeWatermark: false });
+    up();
+    expect(await sending).toMatchObject({ ok: true });
+    await saving;
+    expect(rows().map((r) => r.status)).toEqual(["live"]);
   });
 
   it("is a refusal, not an error thrown at the button, when the connection drops", async () => {

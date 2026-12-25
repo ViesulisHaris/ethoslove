@@ -354,8 +354,7 @@ export const useEditor = create<EditorState>((set, get) => {
     set((st) => (st.assets[id] ? { assets: { ...st.assets, [id]: { ...st.assets[id], ...patch } } } : {}));
 
   // The publish sheet, the autosave and a retry can all ask for a draft row at once; one row answers
-  // all of them, for the gift they asked about: the files go up before it answers, and another gift
-  // opened meanwhile gets a row of its own.
+  // all of them, for the gift they asked about: another gift opened meanwhile gets a row of its own.
   let ensuring: { openedAs: string | null; row: Promise<string | null> } | null = null;
 
   /** Nothing else waits under `key` on this device: it is empty, or holds this very gift. */
@@ -444,13 +443,26 @@ export const useEditor = create<EditorState>((set, get) => {
     set({ data, assets });
   };
 
+  /** Files on their way up, by id, whichever of the photo picker, the autosave and Publish sent them. */
+  const goingUp = new Map<string, Promise<void>>();
+
+  /** Sends a file up, once: whoever asks for it while it is on its way waits for that trip. */
+  const uploadAsset = (id: string): Promise<void> => {
+    if (get().assets[id]?.status === "uploading") return goingUp.get(id) ?? Promise.resolve();
+    const sent = sendUp(id).finally(() => {
+      if (goingUp.get(id) === sent) goingUp.delete(id);
+    });
+    goingUp.set(id, sent);
+    return sent;
+  };
+
   /**
    * Three attempts, each with its own timeout and stall detection, so a phone that loses
    * signal mid-upload ends up on "failed, retry" instead of "uploading" forever. A refusal no
    * retry can change (a type Storage won't take, a file over the limit, a file the browser can
    * no longer read) stops at the first answer, so the sender hears why straight away.
    */
-  const uploadAsset = async (id: string) => {
+  const sendUp = async (id: string) => {
     const s = get();
     const asset = s.assets[id];
     if (!asset || !s.giftId || !s.authed || !SUPABASE_CONFIGURED || asset.storagePath || asset.status === "uploading") return;
@@ -1139,9 +1151,8 @@ export const useEditor = create<EditorState>((set, get) => {
     async ensureRemote() {
       const s = get();
       if (!s.authed) return null;
-      // First, because the row has its id well before its files are up, and Publish needs both.
-      if (ensuring?.openedAs === s.openedAs) return ensuring.row;
       if (s.giftId) return s.giftId;
+      if (ensuring?.openedAs === s.openedAs) return ensuring.row;
       const row: Promise<string | null> = (async () => {
         const result = await unreached(() =>
           ensureDraft({
@@ -1169,10 +1180,9 @@ export const useEditor = create<EditorState>((set, get) => {
     async uploadPending() {
       const s = get();
       if (!s.authed || !s.giftId) return;
-      // Earlier failures get another go here too; a lost blob is the one thing a retry can't fix.
-      const queue = Object.values(s.assets).filter(
-        (a) => a.local && !a.storagePath && a.status !== "uploading" && !(a.status === "error" && LASTING_FAILURES.has(a.error ?? "")),
-      );
+      // Earlier failures get another go here too; a lost blob is the one thing a retry can't fix. The
+      // ones on their way up already are waited for: Publish needs every file there.
+      const queue = Object.values(s.assets).filter((a) => a.local && !a.storagePath && !(a.status === "error" && LASTING_FAILURES.has(a.error ?? "")));
       // Three at a time: a phone on mobile data chokes when a dozen photos go up at once.
       const worker = async () => {
         while (queue.length) await uploadAsset(queue.shift()!.id);
@@ -1310,6 +1320,8 @@ export const useEditor = create<EditorState>((set, get) => {
     },
 
     markPublished(shortId, status) {
+      // The answer came after another gift was opened: that one is still a draft, and keeps its copy here.
+      if (get().shortId !== shortId) return;
       const { slug, giftId } = get();
       if (giftId) {
         // The template's page starts the next gift fresh; this one stays editable from the dashboard.
