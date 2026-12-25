@@ -40,7 +40,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "A few rules keep it right. Write both names, even if you only know one of them well; a message meant for one half of the couple can go in a separate card. On the envelope, use their first names or “the newlyweds” rather than “Mr. and Mrs.” unless you know which surname they're using. Keep any advice positive, and leave out divorce jokes, exes and anything about how hard marriage is.",
+          text: "A few rules keep it right. Write both names, even if you only know one of them well; a message meant for one half of the couple can go in a separate card. On the envelope, use their first names or “the newlyweds” rather than “Mr. and Mrs.” unless you know which surname they're using. Keep any advice positive, and leave out divorce jokes, exes and anything about how hard marriage is. If they've only just got engaged, [engagement wishes](/blog/engagement-wishes) has the lines for the news itself.",
         },
         { type: "h2", text: "Short wedding wishes for a card" },
         {
@@ -318,7 +318,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Unas cuantas reglas lo dejan bien. Escribe los dos nombres aunque solo conozcas bien a uno; si quieres decirle algo solo a uno de los dos, mejor en otra tarjeta. En el sobre, sus nombres de pila o «a los novios». Si das un consejo, que sea positivo, y deja fuera los chistes de divorcios, los ex y cualquier cosa sobre lo duro que es el matrimonio.",
+          text: "Unas cuantas reglas lo dejan bien. Escribe los dos nombres aunque solo conozcas bien a uno; si quieres decirle algo solo a uno de los dos, mejor en otra tarjeta. En el sobre, sus nombres de pila o «a los novios». Si das un consejo, que sea positivo, y deja fuera los chistes de divorcios, los ex y cualquier cosa sobre lo duro que es el matrimonio. Si se acaban de prometer, [felicitaciones de compromiso](/blog/engagement-wishes) tiene las frases para la noticia.",
         },
         { type: "h2", text: "Felicitaciones de boda cortas para la tarjeta" },
         {

@@ -16,20 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "engagement-wishes",
-  "keyword": "engagement wishes",
-  "keyword_es": "felicitaciones de compromiso",
-  "occasion": "wedding",
-  "templates": [
-   "the-toast",
-   "scratch-card",
-   "the-letter"
-  ],
-  "angle": "Engagement wishes for the text, the card and the party, by how close you are, plus what to say when you heard last.",
-  "volume": 4400,
-  "difficulty": 0
- },
- {
   "slug": "anniversary-quotes",
   "keyword": "anniversary quotes",
   "keyword_es": "frases de aniversario",
