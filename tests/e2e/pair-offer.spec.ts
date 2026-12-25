@@ -13,6 +13,9 @@ const COUNTRY_CURRENCY: Record<string, keyof typeof OFFER> = { US: "usd", GB: "g
 
 type Setup = { ready?: number; offer?: boolean; reminders?: unknown[]; remindersDelayMs?: number; wallet?: boolean; stripeDelayMs?: number; entitlementsDelayMs?: number; checkout?: { status: number; error: string } };
 
+/** The card names the two nearest days, and from 25 December Christmas is not one of them. */
+const NOVEMBER = new Date("2026-11-24T10:00:00");
+
 const MIA_BIRTHDAY = (month: number, day: number) => [{ id: "r1", recipientName: "Mia", occasion: "birthday", month, day, locale: "en", templateSlug: null }];
 
 /**
@@ -64,6 +67,7 @@ test.describe("two more gifts under the link", () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
   test("the card button is on the first screen of a 390x844 phone, and asks for the product, never an amount", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     const { asked, errors } = await open(page, "/share-preview");
     const card = page.getByTestId("pair-offer");
     await expect(card).toContainText("Nobody likes to be forgotten.");
@@ -100,6 +104,7 @@ test.describe("two more gifts under the link", () => {
             storageState: { cookies: [], origins: [{ origin: new URL(baseURL!).origin, localStorage: [{ name: "ethos-consent", value: "denied" }] }] },
           });
           const page = await context.newPage();
+          await page.clock.setFixedTime(NOVEMBER);
           await open(page, `${locale === "es" ? "/es" : ""}/share-preview`, { wallet, stripeDelayMs: 7000 });
           // With a wallet: its pill, or the card button in the same place once four seconds have gone by
           // (a slow first load of the page in WebKit can take that long).
@@ -179,8 +184,8 @@ test.describe("two more gifts under the link", () => {
   for (const [when, rows] of [
     ["2026-12-20T10:00:00", ["Christmas in 5 days", "Valentine’s Day in 8 weeks"]],
     ["2026-12-24T10:00:00", ["Christmas in 1 day", "Valentine’s Day in 7 weeks"]],
-    // Christmas is more than 183 days off: one row, and the card is otherwise as it is.
-    ["2027-02-10T10:00:00", ["Valentine’s Day in 4 days"]],
+    // Christmas is more than 183 days off, and two gifts still have two rows: "Any other day" is the second.
+    ["2027-02-10T10:00:00", ["Valentine’s Day in 4 days", "Any other day"]],
   ] as const) {
     test(`in the busiest week (${when.slice(0, 10)}) the near day comes first, and no day a year away is named`, async ({ page }) => {
       await page.clock.setFixedTime(new Date(when));
@@ -190,7 +195,7 @@ test.describe("two more gifts under the link", () => {
       for (const [i, row] of rows.entries()) {
         const [name, away] = row.split(/ (?=in \d)/);
         await expect(days.nth(i)).toContainText(name);
-        await expect(days.nth(i)).toContainText(away);
+        if (away) await expect(days.nth(i)).toContainText(away);
       }
       await expect(page.getByTestId("pair-offer")).not.toContainText("months");
       await expect(page.getByTestId("pair-add")).toHaveText("Add both for €7.99");
@@ -203,6 +208,7 @@ test.describe("two more gifts under the link", () => {
   });
 
   test("in Spanish", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     await open(page, "/es/share-preview");
     const card = page.getByTestId("pair-offer");
     await expect(card).toContainText("Que nadie caiga en el olvido.");
@@ -344,6 +350,7 @@ test.describe("two more gifts under the link", () => {
   });
 
   test("paying, declined and bought", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     await open(page, "/share-preview?state=paying");
     await expect(page.getByTestId("pair-add")).toHaveText("One moment…");
     await expect(page.getByTestId("pair-add")).toBeDisabled();
@@ -374,7 +381,7 @@ test.describe("two more gifts under the link", () => {
       ["/share-preview?state=bought&occasion=christmas", "Start the one for Mia's birthday now"],
       ["/es/share-preview?state=bought&occasion=christmas", "Empezar ya el del cumpleaños de Mia"],
     ] as const) {
-      await page.clock.setFixedTime(new Date("2026-11-24T10:00:00"));
+      await page.clock.setFixedTime(NOVEMBER);
       await open(page, path, { reminders: MIA_BIRTHDAY(12, 10) });
       const start = page.getByTestId("pair-bought").getByRole("link");
       await expect(start).toHaveText(label);
@@ -415,6 +422,7 @@ test.describe("two more gifts under the link", () => {
   });
 
   test("on a short 320 px phone (640 px) the name and date share a line, the distance goes under them, and nothing leaves the screen", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     await page.setViewportSize({ width: 320, height: 640 });
     await open(page, "/es/share-preview");
     const row = page.getByTestId("pair-days").locator("li").nth(1);
@@ -429,6 +437,7 @@ test.describe("two more gifts under the link", () => {
   });
 
   test("on a 320 px phone the day rows keep the name on one line and the distance goes under the date", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     // Tall enough not to be a short screen: there the rows are one line each (the test above).
     await page.setViewportSize({ width: 320, height: 800 });
     await open(page, "/es/share-preview");
@@ -446,6 +455,7 @@ test.describe("two more gifts under the link", () => {
   });
 
   test("a gift sent on one of the two says so; a sender with no offer sees no card at all", async ({ page }) => {
+    await page.clock.setFixedTime(NOVEMBER);
     await open(page, "/share-preview?used=1", { ready: 1, offer: false });
     await expect(page.getByTestId("pair-used")).toContainText("This one was already paid for. Nothing to pay.");
     await expect(page.getByTestId("pair-used")).toContainText("One left, ready for Christmas.");
