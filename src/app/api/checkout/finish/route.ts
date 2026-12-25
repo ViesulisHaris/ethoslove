@@ -35,7 +35,8 @@ export async function GET(request: NextRequest) {
   const { data: purchase } = await admin.from("purchases").select("user_id, status, template_slugs, stripe_session_id, created_at").eq("id", purchaseId).maybeSingle();
   const slug = purchase?.template_slugs[0];
   if (!purchase?.user_id || !slug) return to(`${lang}/dashboard`);
-  const { data: sent } = await admin.from("gifts").select("id").eq("user_id", purchase.user_id).eq("template_slug", slug).in("status", ["live", "scheduled"]).gte("updated_at", purchase.created_at).limit(1);
+  // By when it was sent: a row also changes when its recipient opens it, or its day comes.
+  const { data: sent } = await admin.from("gifts").select("id").eq("user_id", purchase.user_id).eq("template_slug", slug).in("status", ["live", "scheduled"]).gte("published_at", purchase.created_at).limit(1);
   const next = `${lang}${sent?.length ? "/dashboard" : await wayBackToGift(admin, { ...purchase, user_id: purchase.user_id })}`;
 
   const user = await getCurrentUser();

@@ -26,6 +26,8 @@ const world = vi.hoisted(() => ({
   /** May this account write into this gift's folder? */
   owns: (() => false) as (giftId: string) => boolean,
   stored: new Set<string>(),
+  /** When a file went up, for the ones sent during the test. */
+  putAt: new Map<string, string>(),
   passwords: [] as { p_gift_id: string; p_password: string | null }[],
   /** A slow line: no file is up before this is over. */
   slow: null as Promise<void> | null,
@@ -73,6 +75,7 @@ vi.mock("@/lib/editor/upload", async (original) => {
       world.uploading += 1;
       await world.slow;
       world.stored.add(path);
+      world.putAt.set(path, new Date().toISOString());
     },
   };
 });
@@ -80,10 +83,13 @@ vi.mock("@/lib/editor/upload", async (original) => {
 const { deleteGift, loadGiftForEdit } = await import("@/app/actions/gift");
 const { deleteBlob, getBlob, putBlob } = await import("@/lib/editor/blob-store");
 const { stuckUploads } = await import("@/lib/editor/failed-uploads");
+const { goesOutByItself } = await import("@/lib/editor/back-from-paying");
 const { opensAsReply } = await import("@/lib/editor/reply-seed");
 const { holdsGift, useEditor } = await import("@/lib/editor/store");
 const { sendGift } = await import("@/lib/editor/send-gift");
 const { resumePath, resumedGift } = await import("@/components/pricing/offers");
+const { pruneOpenedGiftStorage } = await import("@/lib/gift/storage-cleanup");
+const { giftStoragePaths } = await import("@/lib/gift/storage-paths");
 
 const SLUG = "bouquet";
 const BUYER = { id: "11111111-1111-4111-8111-111111111111", email: "mia@example.test", app_metadata: {} };
@@ -141,6 +147,7 @@ beforeEach(async () => {
   world.offline = false;
   world.owns = (giftId) => rows().some((row) => row.id === giftId && row.user_id === world.user?.id);
   world.stored = new Set(PHOTOS.map(oldFile));
+  world.putAt.clear();
   world.passwords = [];
   world.slow = null;
   world.uploading = 0;
@@ -156,9 +163,10 @@ beforeEach(async () => {
     },
     storage: {
       from: (bucket: string) => ({
-        list: async (folder: string) => ({ data: [...world.stored].filter((path) => path.startsWith(`${bucket}/${folder}/`)).map((path) => ({ name: path.split("/").pop(), id: path })), error: null }),
+        list: async (folder: string) => ({ data: [...world.stored].filter((path) => path.startsWith(`${bucket}/${folder}/`)).map((path) => ({ name: path.split("/").pop(), id: path, created_at: world.putAt.get(path) })), error: null }),
         remove: async (keys: string[]) => (keys.forEach((key) => world.stored.delete(`${bucket}/${key}`)), { data: [], error: null }),
-        createSignedUrls: async (keys: string[]) => ({ data: keys.map((key) => ({ path: key, signedUrl: `https://files.example/${key}?token=1` })), error: null }),
+        // A file that isn't there gets no address, and the others get theirs.
+        createSignedUrls: async (keys: string[]) => ({ data: keys.map((key) => ({ path: key, signedUrl: world.stored.has(`${bucket}/${key}`) ? `https://files.example/${key}?token=1` : null })), error: null }),
       }),
     },
   };
@@ -167,6 +175,7 @@ beforeEach(async () => {
 afterEach(async () => {
   // The store outlives a test, and writes a local save still waiting when the next editor opens.
   useEditor.getState().flushLocal();
+  vi.useRealTimers();
   for (const id of [...PHOTOS, ...Object.values(FILES)]) await deleteBlob(id);
   vi.restoreAllMocks();
   vi.unstubAllEnvs();
@@ -247,6 +256,18 @@ async function pickPhoto(id: string) {
   const objectUrl = URL.createObjectURL(blob);
   useEditor.setState({ assets: { ...assets, [id]: { id, kind: "photo", local: true, objectUrl, status: "local", progress: 0 } } });
   patch({ photos: [...data.photos, { ...photo(id), url: objectUrl }] });
+}
+
+/** A clip just picked on this phone, and the still frame taken from it. */
+async function pickClip(id: string) {
+  const picked = { [id]: new Blob([id], { type: "video/mp4" }), [`${id}p`]: new Blob([`${id}p`], { type: "image/webp" }) };
+  const urls: Record<string, string> = {};
+  for (const [key, blob] of Object.entries(picked)) {
+    await putBlob(key, blob);
+    urls[key] = URL.createObjectURL(blob);
+    useEditor.setState((s) => ({ assets: { ...s.assets, [key]: { id: key, kind: key === id ? "video" : "photo", local: true, objectUrl: urls[key], status: "local", progress: 0 } } }));
+  }
+  useEditor.getState().patch({ video: { url: urls[id], poster: urls[`${id}p`] } });
 }
 
 /** Another gift for someone else on the template's own page, never saved to an account: this phone has the only copy. */
@@ -475,6 +496,7 @@ describe("coming back from paying", () => {
   it("shows the files this phone has no copy of, and saves them where they are", async () => {
     for (const id of PHOTOS) await deleteBlob(id);
     fake.tables.gifts = [draftRow({ data: withEveryFile() })];
+    for (const path of giftStoragePaths(withEveryFile())) world.stored.add(path);
     await openRow(rows()[0]);
     useEditor.getState().patch({ message: "From the laptop." });
 
@@ -486,10 +508,163 @@ describe("coming back from paying", () => {
     expect(serializedForServer()).toMatchObject({ photos: photos.map(({ url }) => ({ url })), music: { url: music!.url }, video, voiceNote });
   });
 
-  it("keeps an edit to a sent gift that its row refuses until it is paid for", async () => {
-    fake.tables.gifts = [draftRow({ user_id: OTHER.id, status: "live", published_at: "2026-12-24T20:10:00.000Z" })];
+  it("saves a clip and its still frame where they went up, when this browser kept neither file", async () => {
+    await openFromMyGifts();
+    await pickClip("clip000002");
+    await useEditor.getState().uploadPending();
+    expect(await useEditor.getState().syncNow()).toBe(true);
+    const { video } = rows()[0].data as GiftData;
+    expect(video).toEqual({ url: `gifts/${OLD}/clip000002.mp4`, poster: `gifts/${OLD}/clip000002p.webp` });
+    useEditor.getState().flushLocal();
+    // A private tab, or an iPhone that never finished writing them down.
+    for (const id of ["clip000002", "clip000002p"]) await deleteBlob(id);
+    covered();
+
+    await comeBackFromPaying();
+    expect(useEditor.getState().serializedForServer().video).toEqual(video);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+  });
+
+  /** A gift that is out already, opened from My gifts by its sender. */
+  async function openSentGift() {
+    fake.tables.gifts = [draftRow({ user_id: OTHER.id, status: "live", published_at: "2026-12-24T20:10:00.000Z", updated_at: "2026-12-24T20:10:00.000Z", storage_pruned_at: null })];
+    fake.tables.gift_views = [{ id: "v1", gift_id: OLD }];
     world.user = OTHER;
     await openById(OLD);
+  }
+
+  it("does so for a clip its row doesn't list yet, however many times the gift is opened before it is sent", async () => {
+    await openSentGift();
+    await pickClip("clip000003");
+    await useEditor.getState().uploadPending();
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    useEditor.getState().flushLocal();
+    for (const id of ["clip000003", "clip000003p"]) await deleteBlob(id);
+
+    // The first payment is cancelled, the second goes through.
+    for (let visit = 1; visit <= 2; visit++) {
+      await comeBackFromPaying();
+      useEditor.getState().saveHere();
+      // Shown by its address, saved by its place in Storage.
+      expect(useEditor.getState().data.video?.url).toMatch(/^https:\/\/files\.example\//);
+      expect(useEditor.getState().serializedForServer().video).toEqual({ url: `gifts/${OLD}/clip000003.mp4`, poster: `gifts/${OLD}/clip000003p.webp` });
+    }
+    covered();
+    expect(stuck()).toEqual([]);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+  });
+
+  it("keeps the photo being paid for on a sent gift when its recipient opens that gift meanwhile", async () => {
+    await openSentGift();
+    await pickPhoto("photo00005");
+    await useEditor.getState().uploadPending();
+    // The row takes it only once it is paid for, and the first opening clears away what the row doesn't list.
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    await pruneOpenedGiftStorage(OLD);
+    covered();
+
+    await comeBackFromPaying();
+    expect(stuck()).toEqual([]);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    expect(photosOf(rows()[0])).toEqual([...PHOTOS, "photo00005"].map(oldFile));
+    expect(photosOf(rows()[0]).filter((path) => !world.stored.has(path))).toEqual([]);
+    await deleteBlob("photo00005");
+  });
+
+  it("sends again a file that was cleared away because the gift waited longer than a day", async () => {
+    await openSentGift();
+    await pickPhoto("photo00006");
+    await useEditor.getState().uploadPending();
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    // Nothing lists it yet, so the daily sweep takes it.
+    expect(world.stored.delete(oldFile("photo00006"))).toBe(true);
+    covered();
+
+    await comeBackFromPaying();
+    await vi.waitFor(() => expect(stuck()).toEqual([]));
+    expect(world.stored.has(oldFile("photo00006"))).toBe(true);
+    expect(await sendGift({ removeWatermark: false })).toMatchObject({ ok: true });
+    expect(photosOf(rows()[0])).toEqual([...PHOTOS, "photo00006"].map(oldFile));
+
+    // On a phone that has lost its own copy too, it is named instead.
+    await pickPhoto("photo00007");
+    await useEditor.getState().uploadPending();
+    useEditor.getState().flushLocal();
+    world.stored.delete(oldFile("photo00007"));
+    await deleteBlob("photo00007");
+    await comeBackFromPaying();
+    expect(stuck()).toEqual([{ group: "photos", count: 1, title: undefined, reason: "missing", retryable: false }]);
+    await deleteBlob("photo00006");
+  });
+
+  it("opens the gift all the same when the line drops while it asks for its files' addresses", async () => {
+    await openSentGift();
+    await pickPhoto("photo00008");
+    await useEditor.getState().uploadPending();
+    useEditor.getState().flushLocal();
+    const loaded = await loadGiftForEdit(OLD);
+    world.offline = true;
+    if (loaded.ok) await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: OTHER.id, remote: structuredClone(loaded.data) as RemoteGift, back: true });
+    world.offline = false;
+    // Not told that any of them is gone, it takes them all for sent, as it did.
+    expect(useEditor.getState()).toMatchObject({ hydrated: true, giftId: OLD, data: { recipientName: "Leo" } });
+    expect(stuck()).toEqual([]);
+    expect(useEditor.getState().serializedForServer().photos.map((p) => p.url)).toEqual([...PHOTOS, "photo00008"].map(oldFile));
+    await deleteBlob("photo00008");
+  });
+
+  it("takes no opening by the recipient for a change made on another device: what is being paid for stays", async () => {
+    await openSentGift();
+    useEditor.getState().patch({ message: "One more thing." });
+    useEditor.getState().setRemoveWatermark(true);
+    expect(await useEditor.getState().syncNow()).toBe(false);
+    // The clean-up marks the row, ten minutes later, and the row says it changed then.
+    const opened = new Date(Date.now() + 600_000).toISOString();
+    Object.assign(rows()[0], { storage_pruned_at: opened, updated_at: opened });
+    covered();
+    await comeBackFromPaying();
+    expect(useEditor.getState()).toMatchObject({ removeWatermark: true, data: { message: "One more thing." } });
+
+    // Sent again from the laptop, it has changed: its words are the row's.
+    Object.assign(rows()[0], { data: { ...(rows()[0].data as GiftData), message: "Sent again from the laptop." }, published_at: opened, updated_at: opened, storage_pruned_at: null });
+    await comeBackFromPaying();
+    expect(useEditor.getState().data.message).toBe("Sent again from the laptop.");
+  });
+
+  it("goes by the server's clock: a phone running ten minutes slow still knows its own gift", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    const TEN = 10 * 60_000;
+    const now = Date.parse("2026-12-25T12:00:00.000Z");
+    /** The gift read by the server, whose clock is right, and opened on the phone a moment later. */
+    const comeBackAt = async (time: number) => {
+      vi.setSystemTime(time);
+      const loaded = await loadGiftForEdit(OLD);
+      vi.setSystemTime(time - TEN + 2_000);
+      if (loaded.ok) await useEditor.getState().init({ slug: SLUG, manifest, initial: blank, authed: true, userId: OTHER.id, remote: structuredClone(loaded.data) as RemoteGift, back: true });
+    };
+    vi.setSystemTime(now - TEN);
+    await openFromMyGifts();
+    useEditor.getState().setPassword("marmalade");
+    useEditor.getState().flushLocal();
+    rows()[0].updated_at = new Date(now + 1_000).toISOString();
+    await comeBackAt(now + 180_000);
+    expect(useEditor.getState()).toMatchObject({ keptHere: true, password: "marmalade" });
+
+    // And still sees that another device has changed it since.
+    rows()[0].updated_at = new Date(now + 300_000).toISOString();
+    await comeBackAt(now + 400_000);
+    expect(useEditor.getState().keptHere).toBe(false);
+  });
+
+  it("goes out by itself after signing in on its own send screen, just as it stands there", async () => {
+    // The session had ended. The code typed there only changes the address: nothing is opened again.
+    await openFromMyGifts();
+    const { status, keptHere } = useEditor.getState();
+    expect(goesOutByItself({ resume: true, status, keptHere })).toBe(true);
+  });
+
+  it("keeps an edit to a sent gift that its row refuses until it is paid for", async () => {
+    await openSentGift();
     useEditor.getState().patch({ message: "One more thing." });
     useEditor.getState().setRemoveWatermark(true);
     expect(await useEditor.getState().syncNow()).toBe(false);

@@ -48,6 +48,7 @@ export default async function CreatePage({ params, searchParams }: PageProps<"/[
         timezone: result.data.timezone,
         hasPassword: result.data.hasPassword,
         updatedAt: result.data.updatedAt,
+        readAt: result.data.readAt,
       };
     }
   }

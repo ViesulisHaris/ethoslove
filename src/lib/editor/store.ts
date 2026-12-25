@@ -76,7 +76,8 @@ export type EditorState = {
   openedAs: string | null;
   /**
    * The gift is as this device left it, so what was chosen for it (the date, the password, the footer)
-   * is known. Not so for one read from its row, nor when another device has changed it since.
+   * is known. Not so for one opened on the way back from paying that this device has no copy of, or that
+   * another device has changed since: it doesn't go out by itself.
    */
   keptHere: boolean;
 
@@ -179,8 +180,9 @@ export type RemoteGift = {
   unlockAt: string | null;
   timezone: string | null;
   hasPassword: boolean;
-  /** When the row last changed, by the server's clock. */
+  /** When its sender last changed it, by the server's clock, and what that clock said when it was read. */
   updatedAt?: string;
+  readAt?: string;
 };
 
 /** This device's own save reaches the row within this long of its copy here: any later, somebody else changed it. */
@@ -583,7 +585,7 @@ export const useEditor = create<EditorState>((set, get) => {
       let schedule: ScheduleSettings = { enabled: false, timezone };
       let password = "";
       let removeWatermark = false;
-      let keptHere = !remote;
+      let keptHere = !remote || !back;
 
       // Both made whole first: a draft's row is empty until its first save, and a draft this browser
       // kept from an older version can miss pieces (see completeGiftData).
@@ -607,8 +609,20 @@ export const useEditor = create<EditorState>((set, get) => {
             ? [stored.video.poster]
             : []),
         ];
-        const signed = paths.length
-          ? await signAssetUrls(paths)
+        // This device's copy, on the way back from paying. Never one of another gift, which a draft that
+        // moved to a fresh row leaves under this name, nor a draft's copy of a gift that has gone out since.
+        const left = local && local.giftId === remote.id && local.status === remote.status ? local : null;
+        // By the server's clock: this device's own may be running behind it.
+        const behind = Math.max(0, Date.parse(remote.readAt ?? "") - Date.now()) || 0;
+        const changedElsewhere = left !== null && Date.parse(remote.updatedAt ?? "") > left.updatedAt + behind + OWN_SAVE_MS;
+        const here = changedElsewhere ? null : left;
+        // What went up from here and its row doesn't list yet, like a photo being paid for on a gift
+        // that is out: asked for with the rest. One without an address has been cleared away since (the
+        // daily sweep, after a day): it goes up again from here, or is named as missing.
+        const sentUp = Object.entries(here?.uploaded ?? {}).filter(([, path]) => !paths.includes(path));
+        const asked = [...paths, ...sentUp.map(([, path]) => path)];
+        const signed = asked.length
+          ? await signAssetUrls(asked).catch(() => ({ ok: false as const, error: "unreachable" }))
           : { ok: true as const, data: {} as Record<string, string> };
         const map = signed.ok ? signed.data : {};
         const shown = (gift: GiftData): GiftData => ({
@@ -686,21 +700,19 @@ export const useEditor = create<EditorState>((set, get) => {
         // Back from paying, the gift is as it was left here. A draft's row never holds the date, the
         // password or the footer chosen for it, a file still on its way up is on this device alone, and
         // a sent gift's row refuses an edit until it is paid for. The words are the row's all the same
-        // once another device has changed it. Never a copy of another gift, which a draft that moved to
-        // a fresh row leaves under this name, nor a draft's copy of a gift that has gone out since.
-        if (local && local.giftId === remote.id && local.status === remote.status) {
-          const changedElsewhere = Date.parse(remote.updatedAt ?? "") > local.updatedAt + OWN_SAVE_MS;
-          if (!changedElsewhere) {
-            const rehydrated = await rehydrate(local, assets, { nameMissing: true });
-            data = shown(rehydrated.data);
-            assets = rehydrated.assets;
-          }
-          if (!changedElsewhere || status === "draft") {
-            schedule = local.schedule;
-            password = local.password;
-            removeWatermark = local.removeWatermark;
-          }
-          keptHere = !changedElsewhere;
+        // once another device has changed it.
+        if (here) {
+          for (const [id, path] of sentUp)
+            if (map[path]) assets[id] = { id, kind: "photo", local: false, storagePath: path, status: "uploaded", progress: 1, objectUrl: map[path] };
+          const rehydrated = await rehydrate(signed.ok ? { ...here, uploaded: {} } : here, assets, { nameMissing: true });
+          data = shown(rehydrated.data);
+          assets = rehydrated.assets;
+          keptHere = true;
+        }
+        if (left && (here || status === "draft")) {
+          schedule = left.schedule;
+          password = left.password;
+          removeWatermark = left.removeWatermark;
         }
       } else if (local) {
         const rehydrated = await rehydrate(local, {});
@@ -1445,7 +1457,8 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
     const stored = uploaded[id];
     if (!blob) {
       if (!stored) return nameMissing ? `idb:${id}` : undefined;
-      assets[id] = { id, kind, local: false, storagePath: stored, status: "uploaded", progress: 1 };
+      // With the address it is shown by: a save finds a clip and its still frame by it (refsByUrl).
+      assets[id] = { ...existing[id], id, kind, local: false, storagePath: stored, status: "uploaded", progress: 1 };
       return stored;
     }
     const objectUrl = URL.createObjectURL(blob);
@@ -1516,7 +1529,6 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
     if (video && isStoragePath(video.url)) {
       const id = video.url.split("/").pop()!.split(".")[0];
       assets[id] = {
-        // The signed address its row is shown by: a save finds the file by it (refsByUrl).
         ...existing[id],
         id,
         kind: "video",

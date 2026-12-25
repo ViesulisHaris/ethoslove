@@ -147,7 +147,7 @@ afterEach(() => {
 });
 
 describe("the editor's page, at the address a payment comes back to", () => {
-  type Editor = ReactElement<{ remote: { id: string; updatedAt?: string } | null }>;
+  type Editor = ReactElement<{ remote: { id: string; updatedAt?: string; readAt?: string } | null }>;
   const editorIn = (node: ReactNode): Editor | null => {
     if (Array.isArray(node)) return node.map(editorIn).find(Boolean) ?? null;
     if (!isValidElement<{ children?: ReactNode }>(node)) return null;
@@ -168,7 +168,18 @@ describe("the editor's page, at the address a payment comes back to", () => {
   it("opens the gift it names, and says when that was last changed", async () => {
     expect(await opens({ resume: "publish", gift: LEO })).toBe(LEO);
     expect(await opens({ resume: "open", gift: LEO })).toBe(LEO);
-    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(20) });
+    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(20), readAt: ago(0) });
+  });
+
+  it("doesn't call a sent gift changed because its recipient opened it", async () => {
+    // The clean-up after the first opening marks the row, and every edit takes the mark off again.
+    fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), storage_pruned_at: ago(3), updated_at: ago(3) })];
+    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(60) });
+    fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), storage_pruned_at: null, updated_at: ago(3) })];
+    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(3) });
+    // A draft again after a refund keeps an old mark, which says nothing about its edits.
+    fake.tables.gifts = [giftRow({ status: "draft", published_at: ago(60), storage_pruned_at: ago(50), updated_at: ago(3) })];
+    expect(editorIn(await render({ resume: "publish", gift: LEO }))!.props.remote).toMatchObject({ updatedAt: ago(3) });
   });
 
   it("shows My gifts when that gift can't be opened, never the page's own gift, which would go out in its place", async () => {
@@ -310,16 +321,23 @@ describe('"Publish my gift" in the "One step left" email', () => {
 
   it("shows My gifts once it has been sent, so a second tap doesn't ask for it again", async () => {
     for (const status of ["live", "scheduled"]) {
-      fake.tables.gifts = [giftRow({ status, updated_at: ago(5) })];
+      fake.tables.gifts = [giftRow({ status, published_at: ago(5), updated_at: ago(5) })];
       expect(await tap()).toBe("/dashboard");
       expect(await tap({ lang: "es" })).toBe("/es/dashboard");
     }
     // Sent before, and paid for more on it since: that is what is waiting.
-    fake.tables.gifts = [giftRow({ status: "live", updated_at: ago(60) })];
+    fake.tables.gifts = [giftRow({ status: "live", published_at: ago(60), updated_at: ago(60) })];
     expect(await tap()).toBe(waiting);
     // Another template's gift says nothing about this one.
-    fake.tables.gifts = [giftRow(), giftRow({ id: GONE, template_slug: "vinyl", status: "live", updated_at: ago(5) })];
+    fake.tables.gifts = [giftRow(), giftRow({ id: GONE, template_slug: "vinyl", status: "live", published_at: ago(5), updated_at: ago(5) })];
     expect(await tap()).toBe(waiting);
+  });
+
+  it("doesn't take an older gift for it because that one was opened, or came due, since", async () => {
+    // Made by a guest: this gift is on their device alone, and My gifts would show them nothing.
+    stripeHas(checkout(resumePath(SLUG)));
+    fake.tables.gifts = [giftRow({ id: GONE, status: "live", published_at: ago(3 * 1440), storage_pruned_at: ago(5), updated_at: ago(5) })];
+    expect(await tap()).toBe(resumePath(SLUG));
   });
 });
 
@@ -374,7 +392,10 @@ describe("the send screen", () => {
   it("opens at both addresses, with the gift as it was left on this device, and sends by itself at one of them", () => {
     expect(shell).toContain('const back = search.get("resume");');
     expect(shell).toContain('const resumePublish = back === "publish";');
-    expect(shell).toContain('open={publishOpen || ((resumePublish || back === "open") && ready && authed && !resumeDismissed)}');
+    // Only once this visit has read the gift: the store still holds it as this tab had it before, and
+    // what is on the send screen is written down as the newest.
+    expect(shell).toContain('open={publishOpen || ((resumePublish || back === "open") && loaded && ready && authed && !resumeDismissed)}');
+    expect(shell).toMatch(/\.init\(initArgs\)\n\s*\.then\(\(\) => \{\n\s*if \(active\) setLoaded\(true\);/);
     expect(shell).toContain('back: new URLSearchParams(window.location.search).has("resume"),');
     // Not the device it was left on: it waits, whatever the tab does from here.
     expect(shell).toContain('if (active && resumePublish && !useEditor.getState().keptHere) window.history.replaceState(null, "", addressThatWaits(window.location.href));');

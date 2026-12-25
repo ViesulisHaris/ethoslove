@@ -7,10 +7,14 @@ import { giftStorageObjectKeys } from "./storage-paths";
 
 type AdminClient = NonNullable<ReturnType<typeof getSupabaseAdminClient>>;
 type Bucket = typeof GIFTS_BUCKET | typeof REACTIONS_BUCKET;
-type ListedObject = { name: string; id?: string | null; metadata?: unknown };
+type ListedObject = { name: string; id?: string | null; metadata?: unknown; created_at?: string | null; updated_at?: string | null };
+/** A file in Storage, and when it was last put there (0 when Storage doesn't say). */
+type StoredFile = { key: string; putAt: number };
 
 const LIST_PAGE_SIZE = 1000;
 const REMOVE_BATCH_SIZE = 100;
+/** A file no gift lists is left alone until it is this old, as in the daily sweep (storage_orphans, migration 0006). */
+const LEFTOVER_AFTER_MS = 24 * 3_600_000;
 
 export type StorageCleanupResult = {
   deleted: number;
@@ -29,8 +33,8 @@ function isFolderLike(item: ListedObject): boolean {
   return item.id == null && item.metadata == null;
 }
 
-async function listStorageKeys(admin: AdminClient, bucket: Bucket, prefix: string): Promise<{ keys: string[]; errors: string[] }> {
-  const keys: string[] = [];
+async function listStorageFiles(admin: AdminClient, bucket: Bucket, prefix: string): Promise<{ files: StoredFile[]; errors: string[] }> {
+  const files: StoredFile[] = [];
   const errors: string[] = [];
   let offset = 0;
 
@@ -49,11 +53,11 @@ async function listStorageKeys(admin: AdminClient, bucket: Bucket, prefix: strin
     for (const item of page) {
       const key = `${prefix}/${item.name}`;
       if (isFolderLike(item)) {
-        const nested = await listStorageKeys(admin, bucket, key);
-        keys.push(...nested.keys);
+        const nested = await listStorageFiles(admin, bucket, key);
+        files.push(...nested.files);
         errors.push(...nested.errors);
       } else {
-        keys.push(key);
+        files.push({ key, putAt: Date.parse(item.updated_at ?? item.created_at ?? "") || 0 });
       }
     }
 
@@ -61,7 +65,7 @@ async function listStorageKeys(admin: AdminClient, bucket: Bucket, prefix: strin
     offset += LIST_PAGE_SIZE;
   }
 
-  return { keys, errors };
+  return { files, errors };
 }
 
 async function removeStorageKeys(admin: AdminClient, bucket: Bucket, keys: string[]): Promise<string[]> {
@@ -81,12 +85,12 @@ export async function deleteGiftStorage(giftId: string): Promise<StorageCleanupR
   const errors: string[] = [];
 
   for (const bucket of [GIFTS_BUCKET, REACTIONS_BUCKET] as const) {
-    const listed = await listStorageKeys(admin, bucket, giftId);
+    const listed = await listStorageFiles(admin, bucket, giftId);
     errors.push(...listed.errors);
-    if (listed.keys.length === 0) continue;
-    const removeErrors = await removeStorageKeys(admin, bucket, listed.keys);
+    if (listed.files.length === 0) continue;
+    const removeErrors = await removeStorageKeys(admin, bucket, listed.files.map((file) => file.key));
     errors.push(...removeErrors);
-    if (removeErrors.length === 0) deleted += listed.keys.length;
+    if (removeErrors.length === 0) deleted += listed.files.length;
   }
 
   return { deleted, kept: 0, errors };
@@ -95,6 +99,10 @@ export async function deleteGiftStorage(giftId: string): Promise<StorageCleanupR
 /**
  * After a live gift has been opened, remove upload leftovers that are no longer referenced
  * by the published gift JSON. Scheduled gifts are skipped until they become live.
+ *
+ * A leftover less than a day old stays: its sender can be adding it to this very gift, and the row
+ * takes a photo that has to be paid for only once it is. The first opening often comes while they are
+ * at the checkout, and the gift then went out again with a photo that wasn't there.
  */
 export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCleanupResult> {
   const admin = getSupabaseAdminClient();
@@ -119,18 +127,22 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
   if ((count ?? 0) < 1) return { deleted: 0, kept: 0, errors: [], skipped: "unopened" };
 
   const keep = new Set(giftStorageObjectKeys(gift.data as Database["public"]["Tables"]["gifts"]["Row"]["data"]));
-  const listed = await listStorageKeys(admin, GIFTS_BUCKET, giftId);
+  const listed = await listStorageFiles(admin, GIFTS_BUCKET, giftId);
   if (listed.errors.length) return { deleted: 0, kept: keep.size, errors: listed.errors };
 
-  const stale = listed.keys.filter((key) => !keep.has(key));
+  const leftovers = listed.files.filter((file) => !keep.has(file.key));
+  const stale = leftovers.filter((file) => file.putAt <= Date.now() - LEFTOVER_AFTER_MS).map((file) => file.key);
   const removeErrors = await removeStorageKeys(admin, GIFTS_BUCKET, stale);
   if (removeErrors.length) return { deleted: 0, kept: keep.size, errors: removeErrors };
 
-  await admin
-    .from("gifts")
-    .update({ storage_pruned_at: new Date().toISOString() })
-    .eq("id", giftId)
-    .is("storage_pruned_at", null);
+  // Marked as done once nothing is left waiting: until then a later opening, or the daily job, looks again.
+  const waiting = leftovers.length - stale.length;
+  if (waiting === 0)
+    await admin
+      .from("gifts")
+      .update({ storage_pruned_at: new Date().toISOString() })
+      .eq("id", giftId)
+      .is("storage_pruned_at", null);
 
-  return { deleted: stale.length, kept: keep.size, errors: [] };
+  return { deleted: stale.length, kept: keep.size + waiting, errors: [] };
 }

@@ -586,16 +586,19 @@ export async function reminderNameFor(reminderId: string): Promise<ActionResult<
 }
 
 /** Loads an existing gift (owner) for editing. */
-export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id: string; shortId: string; templateSlug: string; status: string; data: unknown; unlockAt: string | null; timezone: string | null; hasPassword: boolean; updatedAt: string }>> {
+export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id: string; shortId: string; templateSlug: string; status: string; data: unknown; unlockAt: string | null; timezone: string | null; hasPassword: boolean; updatedAt: string; readAt: string }>> {
   const ctx = await requireContext();
   if (!ctx.ok) return { ok: false, error: ctx.error };
   const { data, error } = await ctx.supabase
     .from("gifts")
-    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash, updated_at")
+    .select("id, short_id, template_slug, status, data, unlock_at, timezone, password_hash, updated_at, published_at, storage_pruned_at")
     .eq("id", giftId)
     .eq("user_id", ctx.user.id)
     .single();
   if (error || !data) return { ok: false, error: "not_found" };
+  // The clean-up after a sent gift is opened marks its row, which moves `updated_at` too. Every edit
+  // takes the mark off, so a marked gift was last changed by its sender when it was sent, or soon after.
+  const markedSince = data.status !== "draft" && data.storage_pruned_at ? data.published_at : null;
   return {
     ok: true,
     data: {
@@ -607,7 +610,8 @@ export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id
       unlockAt: data.unlock_at,
       timezone: data.timezone,
       hasPassword: Boolean(data.password_hash),
-      updatedAt: data.updated_at,
+      updatedAt: markedSince ?? data.updated_at,
+      readAt: new Date().toISOString(),
     },
   };
 }

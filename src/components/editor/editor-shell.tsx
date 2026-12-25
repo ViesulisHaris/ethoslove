@@ -122,6 +122,9 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
   const [phonePreview, setPhonePreview] = useState(false);
   const [publishOpen, setPublishOpen] = useState(false);
   const [resumeDismissed, setResumeDismissed] = useState(false);
+  // This visit has read its gift (init() below). Until then the store can hold the same gift as this tab
+  // had it before, and a send screen opened by the address would write those words down as the newest.
+  const [loaded, setLoaded] = useState(false);
   // Back from paying: "publish" sends the gift by itself, "open" shows its send screen (resumePath and
   // sendScreenPath, components/pricing/offers.ts).
   const back = search.get("resume");
@@ -370,6 +373,7 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
         .getState()
         .init(initArgs)
         .then(() => {
+          if (active) setLoaded(true);
           // Back from paying, but the gift isn't as this device left it: it waits for the button.
           if (active && resumePublish && !useEditor.getState().keptHere) window.history.replaceState(null, "", addressThatWaits(window.location.href));
           // A reminder e-mail's "Open my gift" (?start=, or the cookie the gallery way round): a new
@@ -588,7 +592,7 @@ export function EditorShell({ slug, manifest, user, remote, supabaseConfigured, 
         </div>
       </div>
       <PublishSheet
-        open={publishOpen || ((resumePublish || back === "open") && ready && authed && !resumeDismissed)}
+        open={publishOpen || ((resumePublish || back === "open") && loaded && ready && authed && !resumeDismissed)}
         onOpenChange={(v) => {
           setPublishOpen(v);
           if (!v) setResumeDismissed(true);
