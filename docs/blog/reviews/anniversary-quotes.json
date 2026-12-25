@@ -1,0 +1,150 @@
+{
+  "slug": "anniversary-quotes",
+  "keyword": "anniversary quotes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the 'six words' rule the post's own examples break (table, intro, short-quotes paragraph), to add more funny quotes (Benjamin Franklin), and to stop knocking texts just before the templates. Polish: a usage tip under McLaughlin."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All quotes, dates and template claims verified. Asked to fix the eight-word caption example in both languages, 'usually' to 'often' credited to Lennon, the past tense 'te amé a ti' in the Bradstreet translation, and a clumsy 'como «como dice el refrán»'. Spanish polish on several phrases."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 7,
+            "search": 8
+          },
+          "overall": 7,
+          "dealbreakers": [],
+          "summary": "Too thin against lists of 75 to 181: asked for a 'for him and for her' section, more funny quotes, new short quotes, answers to the 'cute way' and 'wish my man' People also ask questions, 'wedding anniversary quotes' and 'frases de aniversario de bodas' in headings, 'happy anniversary quotes' in the lead, and a link to love quotes for her."
+        }
+      ],
+      "applied": [
+        "Caption example cut to Bradstreet's 'If ever two were one' in both tables; 'six words' wording fixed in the intro and the short-quotes paragraph",
+        "New section 'Anniversary quotes for him and for her' (Christina Rossetti, The Tempest, Burns's 'A Red, Red Rose'), mirrored in Spanish, with how to wish him a happy anniversary in its opening",
+        "Funny section: Benjamin Franklin (Poor Richard 1738) and Benedick (Much Ado About Nothing 2.3) added, intro rewritten",
+        "Short list: Song of Solomon 2:16 and The Tempest added; 'comes with its source'",
+        "FAQ: 'How do you say happy anniversary in a cute way?' added in both languages",
+        "Headings: 'Wedding anniversary quotes for a couple' and 'Frases de aniversario de bodas para padres y amigos'",
+        "Lead says 'happy anniversary quotes'; title 'Happy anniversary quotes: romantic, short and funny'",
+        "'often credited' / 'se atribuye a menudo'; 'ese eres tú'; 'como se suele decir'",
+        "Templates paragraph no longer knocks texts; countdown 'if you set one'",
+        "Link to love quotes for her in both languages",
+        "McLaughlin usage tip; Spanish polish taken (admite, esposa, llevan consigo, se la leyeron, subject for vuelve a leer, Saint-Exupéry cite marked as translation)"
+      ],
+      "rejected": [
+        "Search: a separate FAQ for 'How do I wish my man a happy anniversary?': the FAQ is capped at six questions, so it is answered in the opening of the new for-him-and-for-her section instead",
+        "Search polish: Nash's full four lines left out: the poem is under copyright and two lines are enough to quote"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made. Asked for a table row covering years 2 to 24, not 5 to 15, and for the Hepburn/Lennon advice to give Browning's own words ('Grow old along with me!') rather than the misquote under his name."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made; Rossetti, The Tempest, Franklin, Benedick (including 'after two acts of swearing off marriage') and Song of Solomon verified. One error: 'Burns set it to an old tune' is wrong (Gow's 'Major Graham' was recent; Burns said he picked up an old Scots song in the country), in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made. Asked to replace the Tempest line in the short list (it repeats the section above) with a new one, to give the Tempest quote a steer and a line to send for him, and to correct the Burns tune sentence."
+        }
+      ],
+      "applied": [
+        "Table row 'Two to twenty-four years' (ES 'De dos a veinticuatro años')",
+        "Wrong-name advice now gives Browning's own words to sign with his name, in both languages",
+        "Short list: Twelfth Night's 'Journeys end in lovers meeting' replaces the Tempest repeat (ES Noche de Reyes)",
+        "A paragraph under the Tempest quote: who it suits and a plain line to send him",
+        "Burns: 'built it from an old Scots song he said he'd picked up in the country' (ES matching)",
+        "Polish taken to head off fixes: Burns named in the for-him-and-for-her opening, 'a line about the two of you', 'than hear how romantic you find it', 'más elevada', 'names its poet or book'; the Spanish opening of that section shortened to 'una tarjeta para tu pareja' to keep the answer-first paragraph within 60 words"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Each quote comes with a real source and usually a concrete way to add your own sentence under it, so you can pick one by the year you're marking and send it tonight without signing it with the wrong name."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only anniversary-quotes page that traces each line to its poem, book or interview, corrects the two most shared wrong attributions with sources, and follows every quote with a specific line to write under it, in English and natural Spain Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the long unsourced lists that rank, it gives a smaller set of quotes with their real sources, says which fits which year, corrects two wrong attributions and shows how to finish each quote with a line of your own."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: reword the Our Timeline note so 'followed' doesn't read as part of the replaced line; 'Every quote here names where it comes from'",
+        "Editor: make the 'twentieth' prose match the table's 'choosing each other again'",
+        "Search: name silver and golden in the 25-year row; one more 'for her' quote if it can be sourced"
+      ]
+    }
+  ]
+}
