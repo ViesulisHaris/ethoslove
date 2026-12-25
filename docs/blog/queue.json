@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "anniversary-quotes",
-  "keyword": "anniversary quotes",
-  "keyword_es": "frases de aniversario",
-  "occasion": "anniversary",
-  "templates": [
-   "our-timeline",
-   "the-letter",
-   "museum"
-  ],
-  "angle": "Anniversary quotes checked to their authors, for a partner and for a couple you love, and how to pair one with a line of your own. Distinct from happy-anniversary-wishes (your own wishes). Picked by its Spanish keyword.",
-  "volume": 6600,
-  "volume_es": 320,
-  "difficulty": 8
- },
- {
   "slug": "happy-anniversary-to-my-husband",
   "keyword": "happy anniversary to my husband",
   "keyword_es": "feliz aniversario esposo",
