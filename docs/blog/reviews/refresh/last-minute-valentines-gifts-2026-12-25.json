@@ -1,0 +1,136 @@
+{
+  "slug": "last-minute-valentines-gifts",
+  "keyword": "last minute valentines gifts",
+  "change": "Push the pages that sit just off page one (seo-backlog): a link to /templates/bouquet (\"digital bouquet you build stem by stem\" / \"ramo de flores virtual que montas tallo a tallo\"; Spain mobile 10 for \"ramo de flores virtual\" on 25 Dec, 90 a month in Mexico, 70 in Spain; Search Console 10.3 for that phrase, 12.0 for \"ramo virtual\"), inside a sentence in the post's first third, both languages. updated set to today (every h2 already opens with its 40 to 60 word answer).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The new sentence at the end of the flowers item helps (a fallback where \"order by Thursday\" could fail), but Bouquet is premium and nothing there says so: a reader in a hurry would expect a free swap. Polish: \"this year\" could read as 2026 now the post is dated 25 Dec (the lead names 2027)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The claims are exact (stem by stem, premium, scheduling with a time zone; the link resolves). Fix: the post already had VOICE.md's two product mentions in the text (the first section's occasion, ecard and last-minute links, and the digital section), so a bouquet sentence in the buying list makes a third: move it to the digital section, or cut an existing mention."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Sorted by time left, with the 2027 Sunday warning and lines to copy, it beats a page one of product lists; the link sits at a fifth of the post with text that says what the page is, overlapping nothing. Polish: say the bouquet is premium."
+        }
+      ],
+      "applied": [
+        "The bouquet sentence left the flowers item and joined the existing mention in the first section, so the text still has two product mentions: EN \"a [virtual valentine](/occasions/valentines) or a [valentine ecard](/gifts/valentines-ecards) is made on your phone\" → \"a [virtual valentine](/occasions/valentines), a [valentine ecard](/gifts/valentines-ecards) or a [digital bouquet you build stem by stem](/templates/bouquet) (premium) is made on your phone\"; ES likewise with \"o un [ramo de flores virtual que montas tallo a tallo](/templates/bouquet) (premium)\". The link is now at 12% of the post.",
+        "\"(premium)\" beside the bouquet (reader fix, search polish)."
+      ],
+      "rejected": [
+        "Moving the sentence to the digital section (editor's first option): that section is at 56% of the post, and the owner's rule (seo-backlog.md, \"How to link\", 6 Dec 2026) puts a link this routine adds in the first third. The editor's other option, one mention instead of three, was taken by folding it into the first-section mention.",
+        "Polish \"this year\" → \"In 2027\": the lead names Sunday 14 February 2027, and the words were not part of today's change."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The fix is right (\"(premium)\" beside the bouquet, in the first-section mention, the flowers item back as it was); I'd send a friend here over a product list because it starts from how much time is left and gives the words to write. Polish: split the now-long sentence; \"In 2027\" for \"This year\"."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The bouquet now sits inside the existing first-section mention, so the text has two product mentions as VOICE.md allows; the singular verb with three subjects joined by «o» is correct Spanish, and every claim checks against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The bouquet sits where the reader is down to hours, beside the other things made on a phone, so its link text explains itself; sorted by time left with lines to write, the post gives more than page one's product round-ups. Polish: split the sentence; \"In 2027\"."
+        }
+      ],
+      "applied": [
+        "After this round passed, the long-distance-anniversary-ideas editor (round 3) pointed out that the typed \"(premium)\" breaks VOICE.md's \"Never type a fact that the code holds\": EN and ES \"(premium)\" → \"({free:bouquet})\" (renders \"paid once\" / \"de pago único\"), so a fresh panel reads it in round 3."
+      ],
+      "rejected": [
+        "Polish from the final round (split the sentence, \"In 2027\"): not applied after the final round, as RUBRIC.md says."
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "\"(paid once)\" reads correctly, attaches only to the bouquet and says up front it costs money; I'd send a friend this over product lists because it starts from the hours left and gives the words to write. Polish: split the sentence; \"In 2027\"."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The token renders \"paid once\" / \"de pago único\" and would still read right if the tier changed; two product mentions, no typed price, idiomatic Spanish, every claim checked against the code. Polish: split the sentence."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Starting from the time left, with the 2027 Sunday warning and words to write, it beats page one's product round-ups; the bouquet link's text says what the page is and overlaps no post. Polish: split the sentence; \"In 2027\"."
+        }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish from the final round (split the sentence, \"In 2027\" for \"This year\"): not applied after the final round, as RUBRIC.md says."
+      ]
+    }
+  ]
+}

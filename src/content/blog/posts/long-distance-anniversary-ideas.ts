@@ -53,7 +53,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Left it too late to send anything? Order something to their door on the day from a shop in their city: flowers in the morning, or dinner from the place you went together, timed to arrive just before the call.",
+          text: "Left it too late to send anything? Order something to their door on the day from a shop in their city: flowers in the morning, or dinner from the place you went together, timed to arrive just before the call. If no florist there delivers, a [digital bouquet you build stem by stem](/templates/bouquet) ({free:bouquet}) can be on their phone today instead, set to open at the hour you choose.",
         },
         { type: "h2", text: "An anniversary date on a video call" },
         {
@@ -202,7 +202,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Se te ha hecho tarde para enviar nada? Encarga algo a su puerta ese mismo día en una tienda de su ciudad: flores por la mañana, o la cena del sitio al que fuisteis juntos, para que llegue justo antes de la llamada.",
+          text: "¿Se te ha hecho tarde para enviar nada? Encarga algo a su puerta ese mismo día en una tienda de su ciudad: flores por la mañana, o la cena del sitio al que fuisteis juntos, para que llegue justo antes de la llamada. Si allí no reparte ninguna floristería, un [ramo de flores virtual que montas tallo a tallo](/templates/bouquet) ({free:bouquet}) puede estar hoy mismo en su móvil, programado para abrirse a la hora que elijas.",
         },
         { type: "h2", text: "Una cita de aniversario por videollamada" },
         {

@@ -245,6 +245,12 @@ only then moves the "Updated" date: the date changes when the words are better, 
     "regalo digital de San Valentín", for readers apart on the 14th). For a later refresh of that post (search
     reviewer): a counted title and the PAA "What is the best way to propose at Christmas?". Next on this item:
     `/occasions/valentines` from christmas-message-for-boyfriend (26 Dec), then `/digital-cards` once the test knows it.
+  - 2026-12-25 (second run): `/templates/bouquet` ("ramo de flores virtual" 10.3 and "ramo virtual" 12.0 in Search Console,
+    10 on Spain mobile today; Mexico 90 and 70 a month) now linked in the first third of last-minute-valentines-gifts
+    (inside the existing "down to hours" mention) and long-distance-anniversary-ideas (the late-sender paragraph),
+    "digital bouquet you build stem by stem" / "ramo de flores virtual que montas tallo a tallo". The fortune cookie
+    template is already 6 to 8 on US mobile. Next on this item: `/occasions/valentines` from
+    christmas-message-for-boyfriend (26 Dec), then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

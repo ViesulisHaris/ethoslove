@@ -3,6 +3,40 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-25 (second run): /templates/bouquet linked from two posts with "ramo de flores virtual" and "digital bouquet"
+- **Page:** /templates/bouquet (links from /blog/last-minute-valentines-gifts and /blog/long-distance-anniversary-ideas,
+  both languages)
+- **Why:** Second run of a Friday, no weekly job. No comparison post is 60 days old. First open backlog item, "push the
+  pages that sit just off page one": its named next pages wait (christmas-message-for-boyfriend from 26 Dec,
+  `/digital-cards` still unknown to the test), so the page nearest page one with the most searches. The fortune cookie
+  template was checked first ("digital fortune cookie" 11 on 24 Dec, "fortune cookie virtual" 14) but is 8 and 6 on US
+  mobile today, already page one. The bouquet template sells to searchers and is linked inside a sentence from only
+  two posts with its words. Search Console (28 days to 23 Dec, brand left out): /es/templates/bouquet 553 impressions
+  at 17.3, 28 clicks; "ramo de flores virtual" 105 at 10.3, "ramo virtual" 59 at 12.0, "flores virtuales" 71 at 28.8;
+  /templates/bouquet 119 at 40.4 ("digital bouquet" 14 at 28.9). Measured today: Spain "ramo de flores virtual" and
+  "flores virtuales" 70 a month each (KD 42 to 45); Mexico "flores virtuales" 320, "ramo de flores virtual" 90, "ramo
+  virtual" 70 (KD 0 to 2). Spain's mobile page one: DigiBouquet, free virtual-flower and WhatsApp-rose sites, florists'
+  build-a-bouquet pages, ours 10th; People also ask includes "¿Cómo mandar flores a distancia?". Neither host was
+  touched by this routine since 11 Dec. The page's Spanish title is "Ramo de flores virtual con tarjeta" and its
+  English "Digital Bouquet Maker", so nothing for a person.
+- **What changed:** last-minute-valentines-gifts (12% of the post): the bouquet joins the existing "If it's down to
+  hours" sentence beside the virtual valentine and ecard links, "digital bouquet you build stem by stem ({free:bouquet})"
+  / "ramo de flores virtual que montas tallo a tallo"; `updated` today (its h2 openings were done 11 Dec).
+  long-distance-anniversary-ideas (28%): after "Left it too late to send anything?", "If no florist there delivers, a
+  digital bouquet you build stem by stem ({free:bouquet}) can be on their phone today instead, set to open at the hour
+  you choose." `updated` left as it was (not every h2 has its 40 to 60 word opening yet).
+- **Panel:** 10/10/10 after 3 rounds for each host
+  (`docs/blog/reviews/refresh/<slug>-2026-12-25.json`). Round 1: a sentence in the Valentine post's flowers item made a
+  third product mention (VOICE.md allows two), so the link joined the first-section mention instead of moving to the
+  digital section at 56% (the first-third rule); "at their midnight" misled a reader ordering on the day; both had to
+  say the bouquet is paid. Round 2: "paid once" and "premium" written as the `{free:bouquet}` token in both posts. Left for later: "In 2027" for
+  "This year" in the Valentine post; "twenty-nine hours" holds only five hours apart, a monthly-anniversary line and a
+  title naming the plan in the anniversary post. Blog tests, lint, type check and the full tests pass; `next build --webpack`
+  (with `NODE_USE_ENV_PROXY=1`) passes and prerenders all four pages with the link and "(paid once)" / "(de pago único)".
+- **Cost:** $0.05 (four top 10s, two keyword overviews); balance $2.76
+- **Check on:** 2027-01-08 whether /es/templates/bouquet moves from about 10 to page one's top half for "ramo de flores
+  virtual" and from 12 for "ramo virtual" (Search Console, the 14 days before against the latest 14).
+
 ## 2026-12-25: christmas-proposal-ideas links /occasions/valentines with "virtual valentine"
 - **Page:** /blog/christmas-proposal-ideas (for /occasions/valentines), both languages
 - **Why:** First run of a Friday, no weekly job (the rank check ran yesterday). No comparison post is 60 days old. First
