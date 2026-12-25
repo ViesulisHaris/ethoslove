@@ -1,0 +1,36 @@
+{
+  "slug": "christmas-proposal-ideas",
+  "keyword": "christmas proposal ideas",
+  "change": "Push the pages that sit just off page one (seo-backlog): one sentence at the end of the tip \"Will a Christmas engagement take over Christmas?\", both languages, in the first fifth of the post, linking /occasions/valentines (\"virtual valentine\" / \"regalo digital de San Valentín\"; 2,900 US searches a month, 33,100 in February, KD 12; 9 on US mobile on 24 Dec, 16 on 21 Dec; Search Console 17 to 21 for \"virtual valentines gifts\" and \"virtual valentine's day gifts\"). updated set to today (the h2 openings were done on 11 Dec).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It lets the reader pick a moment by their partner's temperament, then gives hiding spots, words to say and what to have ready, more usable tonight than a plain list. The new lines sit in the branch for readers moving to the 14th and skip cleanly. Polish: \"Apart on Valentine's Day?\" for \"Apart on the 14th?\"." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 10 }, "overall": 9, "dealbreakers": [], "summary": "The new sentence is true (The Letter is wax-sealed, opened with a tap, and is the Valentine page's first idea; /occasions/valentines resolves) and the Spanish is natural. Fix: `updated` to 2026-12-25, since the words changed (SEO-AGENT.md step 3). Polish: the sentence repeats the video-call idea of \"When you can't be in the same room\"." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: move the sentence from the tip into \"When you can't be in the same room\", because in the tip it is a second detour and repeats that section's video-call advice. Keep the anchors. Polish for a later change: a counted title (the top 10 lead with numbers) and the PAA question \"What is the best way to propose at Christmas?\"." }
+      ],
+      "applied": [
+        "updated 2026-12-11 → 2026-12-25.",
+        "The repeated advice cut: EN \"...can ask the question while you're both on a video call.\" → \"...can ask the question, and \\\"When you can't be in the same room\\\" below shows how to do it on a call.\"; ES \"...puede hacer la pregunta mientras habláis por videollamada.\" → \"...puede hacer la pregunta, y en «Si no podéis estar en la misma habitación», más abajo, te contamos cómo hacerlo por videollamada.\""
+      ],
+      "rejected": [
+        "Moving the link into \"When you can't be in the same room\": the owner's rule (seo-backlog.md, \"How to link\", 6 Dec 2026) puts a link this routine adds in the first third of the post, and that section is near the end. The repetition it named was fixed in place instead.",
+        "Polish \"Apart on Valentine's Day?\": the sentence follows straight on from the Valentine's Day link, and the editor found \"the 14th\" clear.",
+        "Polish: a counted title and a PAA FAQ, left for a later change (seo-backlog)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It takes the reader from choosing the moment to hiding the ring, keeping December quiet, three proposal lines and the hour after; the new pointer sends a reader apart on the 14th to the how-to without repeating it." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Both round-1 fixes are in; the quoted section names match the h2s exactly in both languages, the «» and straight quotes follow each language's use in the post, and every product claim checks out against the code." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "It beats the listicles on page one by helping choose the moment, then giving the hiding place, three proposals and the hour after; under the first-third rule the link is one a reader apart on the 14th would follow, a short aside that keeps the Christmas intent." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Polish carried over (\"Apart on Valentine's Day?\", a counted title, a PAA FAQ): not applied after the final round, as RUBRIC.md says."
+      ]
+    }
+  ]
+}

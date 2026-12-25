@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-25: christmas-proposal-ideas links /occasions/valentines with "virtual valentine"
+- **Page:** /blog/christmas-proposal-ideas (for /occasions/valentines), both languages
+- **Why:** First run of a Friday, no weekly job (the rank check ran yesterday). No comparison post is 60 days old. First
+  open backlog item, "push the pages that sit just off page one": its next step was `/occasions/valentines` from
+  christmas-proposal-ideas once 14 days had passed since its 11 Dec refresh, which is today. "virtual valentine" (2,900 a
+  month, 33,100 in February, KD 12) was 9 on US mobile on 24 Dec (16 on 21 Dec); Search Console (28 days to 23 Dec, brand
+  left out) has the page at 17.2 for "virtual valentines gifts" (28 impressions), 21.2 for "virtual valentine's day
+  gifts" (25) and 12.3 for "virtual valentine" (12), no clicks. Today's US mobile top 10 for "virtual valentine" is free
+  ecard sites and a Canva how-to (DataForSEO showed Google redirect links instead of domains today); its People also ask
+  includes "What do long distance couples do on Valentine's Day?". The host post itself is small (29 impressions,
+  "christmas proposal ideas" about 45), but after today its readers are the ones moving the question to the 14th.
+- **What changed:** One sentence at the end of the tip "Will a Christmas engagement take over Christmas?", in the first
+  fifth of the post, after its Valentine's proposal link: "Apart on the 14th? A virtual valentine, such as a sealed
+  letter they open with a tap, can ask the question, and \"When you can't be in the same room\" below shows how to do it
+  on a call." Spanish anchor "regalo digital de San Valentín". `updated` today (the h2 openings were done 11 Dec).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/christmas-proposal-ideas-2026-12-25.json`). Round 1:
+  `updated` had to move; the sentence repeated the far section's video-call advice (now a pointer to it). The search
+  reviewer's ask to move the link into that section was turned down under the first-third rule. Left for a later change:
+  a counted title (page one leads with 40, 25, 200, 15 ideas) and the PAA "What is the best way to propose at
+  Christmas?". Blog tests, lint, type check and the full tests pass; `next build --webpack` (with
+  `NODE_USE_ENV_PROXY=1`) passes and prerenders both languages with the link.
+- **Cost:** $0.01 (two top 10s); balance $2.96
+- **Check on:** 2027-01-08 whether /occasions/valentines holds page one for "virtual valentine" and moves from 17 to 21 for
+  "virtual valentines gifts" (Search Console, the 14 days before against the latest 14).
+
 ## 2026-12-24 (second run): happy-heavenly-birthday's Spanish title says "29 frases para mamá, papá…"
 - **Page:** /es/blog/happy-heavenly-birthday
 - **Why:** Second run of a Thursday; the weekly jobs ran this morning. No comparison post is 60 days old. The first open

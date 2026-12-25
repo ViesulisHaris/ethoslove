@@ -6990,3 +6990,17 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
 | 2026-12-24T18:22Z | on_page/content_parsing/live | 0.00015 | blog: wedding-wishes |
+| 2026-12-25T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-proposal-ideas → /occasions/valentines |
+| 2026-12-25T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: christmas-proposal-ideas → /occasions/valentines |
+| 2026-12-25T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: engagement-wishes |
+| 2026-12-25T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: engagement-wishes |
+| 2026-12-25T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: engagement-wishes |
+| 2026-12-25T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: engagement-wishes |
+| 2026-12-25T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: engagement-wishes |
+| 2026-12-25T06:21Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:21Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:21Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:21Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:22Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:22Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |
+| 2026-12-25T06:22Z | on_page/content_parsing/live | 0.00015 | blog: engagement-wishes |

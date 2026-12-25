@@ -1,0 +1,43 @@
+{
+  "slug": "engagement-wishes",
+  "keyword": "engagement wishes",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "Asked to drop the lead's promise of lines for the party (there are none), to tell readers to swap untrue details in the borrowable card lines (housewarming, furniture), and to change “post it” to “send it” so US readers don't read it as social media." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 9, "spanish": 8 }, "overall": 8, "dealbreakers": [], "summary": "Verified every template, free-note and source claim. Asked to fix the card length (two or three vs three to five sentences), drop the party promise, remove “a day or two”, which the Emily Post page doesn't give, give the coworker list a specific wish, and fix Spanish: the imperfect «terminabais» with «desde», «algo verdadero», «un plan que vayas en serio», «con tres a cinco», and saying the old rule is English-language etiquette in the takeaway and FAQ." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Asked to drop the party promise in both leads and to add a line for aunts and uncles writing to a niece or nephew, since the ranking pages sort by every relationship. Polish: use “simple” in a heading (People also ask uses it twice)." }
+      ],
+      "applied": [
+        "Lead (EN and ES) now promises lines for the first text and the card only.",
+        "Card list intro: lines to borrow, with an instruction to swap any detail that isn't true (EN and ES).",
+        "“post it” changed to “send it”.",
+        "Card length made consistent: three sentences in the formula section (EN and ES).",
+        "Removed “a day or two” from the heard-it-late section; now “Hearing it after their parents is just the order the news travels in” (EN and ES).",
+        "Replaced the repeated coworker line with a specific wish (Emma/Ana, quiet weekends).",
+        "Spanish: «os acabáis / os termináis» in the table, sample and FAQ; «algo cierto» throughout; «un plan que sientas de verdad»; «con entre tres y cinco frases»; «piensa en lo que viene»; «La vieja norma de etiqueta en inglés» in the takeaway and FAQ.",
+        "Added an aunt-to-nephew quote in both languages and renamed the family heading to include nephew.",
+        "Polish taken: “Short and simple” heading (EN and ES); replaced the duplicate “whole story” text line; ES «le preguntaron», «de Emily Post», «sí lo leen», «tiene que hacer dos cosas», «Muy feliz por vosotros»; removed the stacked “?”.”."
+      ],
+      "rejected": [
+        "No fix rejected. Polish left out: a religious line, moving the proposal link to the end, gift examples in the takeaway, and the ES description's “lo que sobra” (it would make the description longer than 160 characters)."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Beats a plain list of wishes with a three-line formula and a worked example, sincere lines by relationship that welcome the new partner by name, and help with the awkward cases (late news, jokes to skip, congratulations or best wishes, whether to give a gift), all usable tonight." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Instead of a padded list of interchangeable wishes, it gives a formula with a worked example and specific lines by closeness, and backs the etiquette questions with linked, accurately quoted Emily Post and Miss Manners sources. All round-1 fixes were made correctly." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Beats the big line dumps (Adobe, Hallmark, The Knot) with a three-line formula, ready lines by closeness, and sourced answers they leave out: congratulations vs best wishes, what to say if you heard late, which jokes to skip. Covers every People also ask question, with no overlap." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: don't call “Are you pregnant?” a joke (“The couple will hear each one a dozen times that week”).",
+        "Search: “Lines to borrow. Add both their names, and swap any detail…”.",
+        "Editor: vary the third “we're so glad it's you” in the aunt quote; «que seguro que llora en la boda»; ES title “o el mensaje”; ES description “lo que sobra”; vary “Wishing you a happy engagement” in the coworker list; avoid two «enorme» in the Spanish sample."
+      ]
+    }
+  ]
+}

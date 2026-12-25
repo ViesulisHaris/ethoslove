@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-proposal-ideas",
   published: "2026-11-10",
-  updated: "2026-12-11",
+  updated: "2026-12-25",
   occasion: "wedding",
   templates: ["scratch-card", "snow-globe", "the-letter"],
   content: {
@@ -38,7 +38,7 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "Will a Christmas engagement take over Christmas?",
-          text: "For some people that's the point: every 25th becomes your anniversary too. Others would rather keep the two apart. If you're not sure which your partner is, pick a day in the week after Christmas. You still get the lights and the time off, and the date belongs to you. If even the week after feels too close, our [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) give you the same planning seven weeks later.",
+          text: "For some people that's the point: every 25th becomes your anniversary too. Others would rather keep the two apart. If you're not sure which your partner is, pick a day in the week after Christmas. You still get the lights and the time off, and the date belongs to you. If even the week after feels too close, our [Valentine's Day proposal ideas](/blog/valentines-proposal-ideas) give you the same planning seven weeks later. Apart on the 14th? A [virtual valentine](/occasions/valentines), such as a sealed letter they open with a tap, can ask the question, and \"When you can't be in the same room\" below shows how to do it on a call.",
         },
         { type: "h2", text: "Christmas proposal ideas at home" },
         {
@@ -219,7 +219,7 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "¿Se comerá la pedida a la Navidad?",
-          text: "Para algunas personas esa es la gracia: cada 25 pasa a ser también vuestro aniversario. Otras prefieren no mezclarlo. Si no sabes cuál es tu caso, elige un día de la semana después de Navidad. Sigues teniendo las luces y los días libres, y la fecha es solo vuestra. Si prefieres separarla del todo de la Navidad, nuestras [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) te ayudan a planearla igual, siete semanas después.",
+          text: "Para algunas personas esa es la gracia: cada 25 pasa a ser también vuestro aniversario. Otras prefieren no mezclarlo. Si no sabes cuál es tu caso, elige un día de la semana después de Navidad. Sigues teniendo las luces y los días libres, y la fecha es solo vuestra. Si prefieres separarla del todo de la Navidad, nuestras [ideas para pedir matrimonio en San Valentín](/blog/valentines-proposal-ideas) te ayudan a planearla igual, siete semanas después. ¿Ese día estaréis lejos? Un [regalo digital de San Valentín](/occasions/valentines), como una carta sellada que se abre con un toque, puede hacer la pregunta, y en «Si no podéis estar en la misma habitación», más abajo, te contamos cómo hacerlo por videollamada.",
         },
         { type: "h2", text: "Ideas para pedir matrimonio en Navidad en casa" },
         {
