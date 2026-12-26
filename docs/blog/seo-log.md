@@ -7051,3 +7051,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
 | 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
 | 2026-12-25T18:22Z | on_page/content_parsing/live | 0.00015 | blog: birthday-wishes-for-boyfriend |
+| 2026-12-26T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: occasions/valentines |
+| 2026-12-26T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: occasions/valentines |

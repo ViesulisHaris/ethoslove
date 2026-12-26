@@ -251,6 +251,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     "digital bouquet you build stem by stem" / "ramo de flores virtual que montas tallo a tallo". The fortune cookie
     template is already 6 to 8 on US mobile. Next on this item: `/occasions/valentines` from
     christmas-message-for-boyfriend (26 Dec), then `/digital-cards` once the test knows it.
+  - 2026-12-26: `/occasions/valentines` now linked from christmas-message-for-boyfriend's card section, its Valentine
+    sentences now a paragraph of their own ("virtual Valentine's gift" / "regalo digital de San Valentín", for readers
+    apart on the 14th). Search Console still has the page at 12 to 21 for its searches (28 days to 24 Dec); 9th on US
+    mobile for "virtual valentines gifts" today. Next on this item: the next page at 11 to 20 with the most searches
+    (Search Console: /es/blog/happy-birthday-sister, "feliz cumpleaños hermana" 98 impressions at 8.2, the page 289 at
+    12.3 with no clicks; /es/blog/anniversary-letter-to-boyfriend, "carta de aniversario" 84 at 9.3), then
+    `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "christmas-message-for-boyfriend",
   published: "2026-11-11",
-  updated: "2026-12-12",
+  updated: "2026-12-26",
   occasion: "christmas",
   templates: ["snow-globe", "fireside", "the-letter"],
   content: {
@@ -52,7 +52,11 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one. Wishing his family and your friends too? Our [merry Christmas wishes](/blog/merry-christmas-wishes) have lines for everyone else on your list. Seven weeks later, the same rule works for his Valentine's card: our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) go from a new boyfriend to a husband.",
+          text: "Too much for two lines? Then it's a letter, and our [Christmas letter to your boyfriend](/blog/christmas-letter-to-boyfriend) walks you through one. Wishing his family and your friends too? Our [merry Christmas wishes](/blog/merry-christmas-wishes) have lines for everyone else on your list.",
+        },
+        {
+          type: "p",
+          text: "Seven weeks later, the same rule works for his Valentine's card: our [Valentine's Day messages for him](/blog/valentines-day-messages-for-him) go from a new boyfriend to a husband. Apart on Valentine's Day? A [virtual Valentine's gift](/occasions/valentines) carries the card's two lines to his phone instead.",
         },
         { type: "h2", text: "Sweet and romantic Christmas wishes for your boyfriend" },
         {
@@ -242,7 +246,11 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla. ¿Felicitas también a su familia y a tus amigos? Nuestras [frases de Navidad](/blog/merry-christmas-wishes) tienen líneas para todos los demás. Siete semanas después, la misma regla sirve para su tarjeta de San Valentín: nuestros [mensajes de San Valentín para él](/blog/valentines-day-messages-for-him) van del novio reciente al marido.",
+          text: "¿No cabe en dos frases? Entonces es una carta, y nuestra [carta de Navidad para tu novio](/blog/christmas-letter-to-boyfriend) te guía para escribirla. ¿Felicitas también a su familia y a tus amigos? Nuestras [frases de Navidad](/blog/merry-christmas-wishes) tienen líneas para todos los demás.",
+        },
+        {
+          type: "p",
+          text: "Siete semanas después, la misma regla sirve para su tarjeta de San Valentín: nuestros [mensajes de San Valentín para él](/blog/valentines-day-messages-for-him) van del novio reciente al marido. ¿El 14 de febrero estaréis lejos? Un [regalo digital de San Valentín](/occasions/valentines) le lleva las dos frases de la tarjeta al móvil.",
         },
         { type: "h2", text: "Felicitaciones de Navidad bonitas y románticas para tu novio" },
         {

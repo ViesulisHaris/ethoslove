@@ -1,0 +1,34 @@
+{
+  "slug": "christmas-message-for-boyfriend",
+  "keyword": "christmas message for boyfriend",
+  "change": "Push the pages that sit just off page one (seo-backlog): two sentences on the 14th, now their own paragraph after the card-lines paragraph (about a quarter of the post), both languages, linking /occasions/valentines (\"virtual Valentine's gift\" / \"regalo digital de San Valentín\"). Search Console, 28 days to 24 Dec, brand left out: \"virtual valentines gifts\" 33 impressions at 16.6, \"virtual valentine's day gifts\" 27 at 20.6, \"virtual valentine\" 12 at 12.3; 9th on US mobile for \"virtual valentines gifts\" and outside the top 10 for \"virtual valentine\" today (2,900 US searches a month, 33,100 in February, KD 12). updated set to today (the h2 openings were done on 12 Dec).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: delete the new sentence, or move it into the closing \"Browse...\" line: at the end of the card paragraph it was a fourth link in a row and a February plug, \"those two lines\" had no clear antecedent after the Valentine's messages sentence, and it looked like a third product mention." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "The sentence is true: the Valentine page's first idea, The Letter, is free and a two-line note fits its free 500 characters; it promises nothing paid; the link resolves; text product mentions stay at two (the \"opens on his phone\" section and this one); the Spanish is natural. Polish: \"Apart on Valentine's Day?\" for \"Apart on the 14th?\"." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Unlike the message lists on page one, it sorts lines by the moment he'll read them and adds where to hide one and how to time it across time zones; the link sits in the first third, inside a sentence, with a reason (being apart). Polish: name the month, and give the Valentine sentences their own paragraph." }
+      ],
+      "applied": [
+        "The Valentine's messages sentence and the new sentence moved into a paragraph of their own after the card-lines paragraph, in both languages, so the Christmas links no longer come four in a row (reader; search polish).",
+        "EN \"Apart on the 14th? A [virtual Valentine's gift](/occasions/valentines) carries those two lines to his phone instead of a card.\" → \"Apart on Valentine's Day? A [virtual Valentine's gift](/occasions/valentines) carries the card's two lines to his phone instead.\"; ES \"¿Ese día estaréis lejos? Un [regalo digital de San Valentín](/occasions/valentines) le lleva esas dos frases al móvil en lugar de una tarjeta.\" → \"¿El 14 de febrero estaréis lejos? Un [regalo digital de San Valentín](/occasions/valentines) le lleva las dos frases de la tarjeta al móvil.\" (reader's antecedent; editor and search polish)."
+      ],
+      "rejected": [
+        "Deleting the sentence or moving it into the closing \"Browse...\" line: the owner's rule (seo-backlog.md, \"How to link\", 6 Dec 2026) puts a link this routine adds in the first third, inside a sentence, never in a closing line. The distraction and antecedent were fixed in place instead, and the editor counted the text's product mentions at two."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It sorts lines by the moment he reads them, so a reader can pick one and send it tonight; the Valentine sentences now read as a brief aside in their own paragraph and \"the card's two lines\" points back clearly." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Last round's polish is in, both languages say the same, the Spanish is natural Spain Spanish, every claim checks out against the code and text product mentions stay at two. Polish: \"en lugar de la tarjeta\" to match the English \"instead\" (optional)." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "It tells the reader what to say at each moment he'll read it, with lines specific enough to send and places to hide them, where page one is mostly long lists of interchangeable wishes; the Valentine link is its own short paragraph in the first third with a reason to click." }
+      ],
+      "applied": [],
+      "rejected": [
+        "Editor's polish \"en lugar de la tarjeta\": not applied after the final round, as RUBRIC.md says (and it repeats \"tarjeta\")."
+      ]
+    }
+  ]
+}

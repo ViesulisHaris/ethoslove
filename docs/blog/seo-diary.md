@@ -3,6 +3,33 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-26: christmas-message-for-boyfriend links /occasions/valentines with "virtual Valentine's gift"
+- **Page:** /blog/christmas-message-for-boyfriend (for /occasions/valentines), both languages
+- **Why:** First run of a Saturday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old (the
+  oldest was checked 16 Nov). First open backlog item, "push the pages that sit just off page one": its next step was
+  `/occasions/valentines` from christmas-message-for-boyfriend once 14 days had passed since its 12 Dec refresh, which is
+  today. The page is not yet safely on page one: Search Console (28 days to 24 Dec, brand left out) has it at 16.6 for
+  "virtual valentines gifts" (33 impressions), 20.6 for "virtual valentine's day gifts" (27) and 12.3 for "virtual
+  valentine" (12), no clicks; US mobile today puts it 9th for "virtual valentines gifts" and outside the top 10 for
+  "virtual valentine" (9 on 24 Dec; 2,900 a month, 33,100 in February, KD 12). Both top 10s are free ecard sites, a
+  Canva how-to, r/LongDistance and The Strategist's gift list; People also ask: "Can I send a virtual Valentine's card?",
+  "What do long distance couples do on Valentine's Day?". The host post had 32 impressions in the same 28 days
+  ("christmas eve message to my boyfriend" 12 at 4.9). The sales report shows no blog landing page yet, so it didn't
+  decide between candidates.
+- **What changed:** The post's Valentine sentence (about a quarter of the way in) is now its own paragraph, ending "Apart
+  on Valentine's Day? A virtual Valentine's gift carries the card's two lines to his phone instead." Spanish: "¿El 14
+  de febrero estaréis lejos? Un regalo digital de San Valentín le lleva las dos frases de la tarjeta al móvil."
+  `updated` today (the h2 openings were done 12 Dec).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/christmas-message-for-boyfriend-2026-12-26.json`).
+  Round 1: the reader found the sentence a fourth link in a row with an unclear "those two lines", and asked to cut it
+  or move it to the closing line; it got its own paragraph and a clear antecedent instead (the closing line is outside
+  the first third), and the editor counted the text's product mentions at two. Blog tests, lint, type check and the
+  full tests pass; `next build --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and prerenders both languages with the
+  link.
+- **Cost:** $0.01 (two top 10s); balance $2.71
+- **Check on:** 2027-01-09 whether /occasions/valentines moves from 16.6 for "virtual valentines gifts" and 12.3 for
+  "virtual valentine" toward page one's top half (Search Console, the 14 days before against the latest 14).
+
 ## 2026-12-25 (second run): /templates/bouquet linked from two posts with "ramo de flores virtual" and "digital bouquet"
 - **Page:** /templates/bouquet (links from /blog/last-minute-valentines-gifts and /blog/long-distance-anniversary-ideas,
   both languages)
