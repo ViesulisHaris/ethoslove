@@ -1,0 +1,28 @@
+{
+  "slug": "happy-birthday-sister",
+  "keyword": "happy birthday sister",
+  "change": "Seen but not clicked (Search Console, 28 days to 24 Dec, brand left out): \"feliz cumpleaños hermana\" 98 impressions at 8.2 with no clicks (USA 39 at 7.1, Mexico 28 at 9.5, Spain 10 at 8.4); /es/blog/happy-birthday-sister 289 at 12.3, no clicks. Nearly every result above it on Spain and Mexico mobile puts a count in its title (56, 60, 62, 89 frases; 23 cartas). The Spanish title is now \"Feliz cumpleaños, hermana: 29 frases para copiar y mandar\" (16 quotes + 6 funny + 7 short lines in the Spanish body) and the description names the kinds of line and the sisters they are for. updated set to today (every h2 already had its opening answer).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Would tap the new title; the 29 is accurate (16 + 6 + 7) and the description matches the page. Every line is something a sibling would actually send, sorted by which sister she is, rather than a long wall of greeting-card phrases. Polish: \"que emocionan, graciosas o cortas\" mixes a clause with adjectives." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the description joined a relative clause (\"que emocionan\") to two adjectives, and right after \"tu hermana\" it read for a moment as describing her; list three adjectives. Count of 29 and every template, scheduling and price claim verified against the code." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the same agreement problem in the description, and \"de un hermano\" broke the \"para…\" list. The counted title is honest and matches the pattern of the results around it. Polish for later: a full \"carta de cumpleaños para mi hermana\", lines for a sister far away, searched words in the funny heading." }
+      ],
+      "applied": ["Spanish description: \"29 frases de feliz cumpleaños para tu hermana: emotivas, graciosas y cortas, para la mayor, la pequeña o tu gemela. Frases de hermano y cómo escribir la tuya.\" (the search reviewer's structure, keeping \"feliz cumpleaños\" at the front; \"Con\" dropped to stay within 160 characters)"],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round 1 points handled: the adjectives agree with \"frases\" and the brother has his own sentence, so nothing reads as from the twin. Every line carries a real sibling memory and is sorted by which sister she is, so one can be sent tonight without sounding copied." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Fix made correctly: three parallel adjectives, each matching a section; a clean \"para…\" list; natural Spain Spanish for a snippet. The rest is unchanged from what round 1 passed and still reads as a friend wrote it." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Fix made correctly, and keeping \"feliz cumpleaños\" at the front beats the proposed wording. You leave with a line that sounds like your own sister, not one of 200 generic ones, and the title now carries a true count like the pages around it." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": ["\"Frases de hermano\" could read \"Frases de un hermano\" or \"También de hermano\" (all three reviewers; not applied after the pass)", "A later refresh: a short full \"carta de cumpleaños para mi hermana\" under its own h3, and two or three lines for a sister who lives far away"]
+    }
+  ]
+}

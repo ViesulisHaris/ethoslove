@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "happy-birthday-sister",
   published: "2026-12-11",
+  updated: "2026-12-26",
   occasion: "birthday",
   templates: ["popup-card", "birthday-cinema", "balloons"],
   content: {
@@ -223,8 +224,8 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Feliz cumpleaños, hermana: frases que solo tú puedes enviar",
-      description: "Frases de feliz cumpleaños para tu hermana mayor o pequeña, de un hermano, para tu gemela o tu hermana del alma: graciosas, tiernas y cómo escribir la tuya.",
+      title: "Feliz cumpleaños, hermana: 29 frases para copiar y mandar",
+      description: "29 frases de feliz cumpleaños para tu hermana: emotivas, graciosas y cortas, para la mayor, la pequeña o tu gemela. Frases de hermano y cómo escribir la tuya.",
       keyword: "feliz cumpleaños hermana",
       lead: "La mejor felicitación de cumpleaños para una hermana junta un recuerdo que solo tenéis vosotras con una frase sencilla sobre lo que significa para ti hoy. «Feliz cumpleaños a la que me cortó el flequillo con las tijeras de la cocina en 1998. Sigues siendo la primera persona a la que llamo». Más abajo: frases para una hermana mayor o pequeña, de un hermano, para tu gemela o tu hermana del alma, graciosas, cortas, y cómo escribir la tuya en tres pasos.",
       takeaways: [

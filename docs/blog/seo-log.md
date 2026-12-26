@@ -7086,3 +7086,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-26T14:23Z | on_page/content_parsing/live | 0.00015 | blog: origami-crane-meaning |
 | 2026-12-26T14:23Z | on_page/content_parsing/live | 0.00015 | blog: origami-crane-meaning |
 | 2026-12-26T14:23Z | on_page/content_parsing/live | 0.00015 | blog: origami-crane-meaning |
+| 2026-12-26T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: happy-birthday-sister |
+| 2026-12-26T16:42Z | serp/google/organic/live/advanced | 0.006 | seo: happy-birthday-sister |

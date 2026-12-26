@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-26 (second run): happy-birthday-sister's Spanish title counts its 29 lines
+- **Page:** /es/blog/happy-birthday-sister
+- **Why:** Second run of a Saturday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First
+  open backlog item, "push the pages that sit just off page one", named this page next. It is already linked from four
+  posts (happy-birthday-brother, -cousin, -message, maid-of-honor-speech), so this run did the item's other half, the
+  page's own title. Search Console (28 days to 24 Dec, brand left out): "feliz cumpleaños hermana" 98 impressions at 8.2
+  with no clicks (USA 39 at 7.1, Mexico 28 at 9.5, Spain 10 at 8.4); the Spanish page 289 at 12.3, no clicks. Seen but
+  not clicked. Spain and Mexico mobile top 10 today: nearly every title puts a count in it ("56 frases para copiar", "60
+  frases y felicitaciones", "62 mensajes bonitos", "89 frases", "23 cartas"), next to Cumple Genial, Canva, image sites,
+  Pinterest and a YouTube song. Ours had none. The AI overview groups ready lines as short, moving, far away and funny.
+  People also ask: "¿Qué le puedo decir a mi hermana en su cumpleaños?", "¿Qué frase bonita puedo dedicar a mi
+  hermana?". The sales report shows no blog landing page yet, so it didn't decide between candidates.
+- **What changed:** Spanish title "Feliz cumpleaños, hermana: 29 frases para copiar y mandar" (16 quotes, 6 funny and 7
+  short lines in the Spanish body). Spanish description "29 frases de feliz cumpleaños para tu hermana: emotivas,
+  graciosas y cortas, para la mayor, la pequeña o tu gemela. Frases de hermano y cómo escribir la tuya." `updated` today
+  (every h2 already had its opening answer). The English is unchanged.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/happy-birthday-sister-2026-12-26.json`). Round 1: the
+  description mixed "que emocionan" with two adjectives and "de un hermano" broke the "para…" list; now three adjectives
+  and the brother in his own sentence. Left for later: a short "carta de cumpleaños para mi hermana" (Search Console
+  shows "…que la haga llorar") and lines for a sister far away. Blog tests, lint, type check and the full tests pass;
+  `next build --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and prerenders the new Spanish title and description.
+- **Cost:** $0.01 (two top 10s); balance $2.58
+- **Check on:** 2027-01-09 whether "feliz cumpleaños hermana" gets clicks at about 8 (Search Console, the 14 days before
+  against the latest 14). If not, try counting every ready line in the title, as the search reviewer suggested.
+
 ## 2026-12-26: christmas-message-for-boyfriend links /occasions/valentines with "virtual Valentine's gift"
 - **Page:** /blog/christmas-message-for-boyfriend (for /occasions/valentines), both languages
 - **Why:** First run of a Saturday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old (the

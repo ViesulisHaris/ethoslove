@@ -258,6 +258,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (Search Console: /es/blog/happy-birthday-sister, "feliz cumpleaños hermana" 98 impressions at 8.2, the page 289 at
     12.3 with no clicks; /es/blog/anniversary-letter-to-boyfriend, "carta de aniversario" 84 at 9.3), then
     `/digital-cards` once the test knows it.
+  - 2026-12-26 (second run): /es/blog/happy-birthday-sister is already linked from four posts, and its keyword sits at 8.2
+    with 98 impressions and no clicks, so it got the item's other half: a Spanish title and description with a count
+    ("29 frases para copiar y mandar"), like nearly every result above it. Next on this item:
+    /es/blog/anniversary-letter-to-boyfriend ("carta de aniversario" 84 at 9.3; the page 220 at 10.7), then
+    `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every
