@@ -16,21 +16,6 @@
   "not_before": "2026-12-27"
  },
  {
-  "slug": "family-recipe-book",
-  "keyword": "family recipe book",
-  "keyword_es": "recetario familiar",
-  "occasion": "mothers-day",
-  "templates": [
-   "recipe-box",
-   "favorite-person",
-   "the-letter"
-  ],
-  "angle": "How to make a family recipe book: collecting the recipes before it's too late, what to write beside each one, photos, and a digital version that the whole family can open. Recipe Box shows one recipe doing it.",
-  "volume": 1300,
-  "volume_es": 20,
-  "difficulty": 9
- },
- {
   "slug": "origami-crane-meaning",
   "keyword": "origami crane meaning",
   "keyword_es": "significado de la grulla de papel",

@@ -150,7 +150,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Cook her recipe, then show her.** Ask for it on the phone, make it, and send or bring her a photo of the result, good or bad.",
+            "**Cook her recipe, then show her.** Ask for it on the phone, make it, and send or bring her a photo of the result, good or bad. If most of her recipes live only in her head, here is [how to make a family cookbook](/blog/how-to-make-a-family-cookbook) from them.",
             "**Interview her.** Ten questions about her life, recorded on your phone with her permission. The family will thank you for it later.",
             "**Collect the grandchildren.** One line or one drawing from each, put together in one envelope or one message.",
             "**Take her out, just you.** Lunch, the garden centre, a drive past the house she grew up in.",
@@ -344,7 +344,7 @@ export const post: BlogPost = {
         {
           type: "list",
           items: [
-            "**Cocina su receta y enséñasela.** Pídesela por teléfono, prepárala y mándale o llévale una foto del resultado, salga bien o mal.",
+            "**Cocina su receta y enséñasela.** Pídesela por teléfono, prepárala y mándale o llévale una foto del resultado, salga bien o mal. Si casi todas sus recetas están solo en su cabeza, aquí tienes [cómo hacer un recetario familiar](/blog/how-to-make-a-family-cookbook) con ellas.",
             "**Entrevístala.** Diez preguntas sobre su vida, grabadas con el móvil si a ella le parece bien. La familia te lo agradecerá más adelante.",
             "**Junta a los nietos.** Una frase o un dibujo de cada uno, todo en un mismo sobre o en un mismo mensaje.",
             "**Llévatela por ahí, sin nadie más.** Una comida, el vivero, un paseo en coche por delante de la casa donde creció.",

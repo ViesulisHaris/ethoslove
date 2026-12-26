@@ -1,0 +1,102 @@
+{
+  "slug": "how-to-make-a-family-cookbook",
+  "keyword": "how to make a family cookbook",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "\"Starting now leaves comfortable time for Mother's Day\" is misleading for UK readers. The post is dated 26 Dec 2026 and UK Mothering Sunday is 7 March 2027, about ten weeks away, while the same paragraph asks for about three months. The line will also be false for anyone who reads it in spring."
+          ],
+          "summary": "Replace the 'starting now' Mother's Day line with a count-back by country; say in the Recipe Box note that the card has no space for the method, so the steps go in the letter."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Source accuracy: Katrina recipes not said to be handwritten; 'families have been gathering recipes ever since' overreaches the community-cookbook source; credit 'most of' the card advice to the National Archives article; clippings need 'extra' not 'the most' care; fix the Mother's Day timing; Spanish 'las vagas' is a calque, use 'las que van a ojo'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix the stale Mother's Day timing; add testing to the eight steps, which the lead promises; add servings, oven temperature and pan size to the standard recipe format."
+        }
+      ],
+      "applied": [
+        "Mother's Day line now counts back three months by country (EN) and from a May date (ES)",
+        "Recipe Box note says there is no space for the method and to put the steps in the letter (EN+ES)",
+        "Testing added to the step list and summary paragraph (EN+ES)",
+        "Servings, oven temperature, pan size and the 'moderate oven' card added to the recipe format (EN+ES)",
+        "Katrina: 'handwritten' removed",
+        "'ever since' line replaced with 'A family cookbook is the same idea, made for one family's table.'",
+        "'Most of that advice comes from' Ritzenthaler",
+        "Clippings: 'extra care', limited handling and sleeves",
+        "ES 'las vagas' -> 'las que van a ojo'",
+        "Editor polish taken in ES ('su letra', 'quien cocina dejó de fijarse', 'el escaneo de la ficha manuscrita') and a clearer link sentence in happy-birthday-grandma"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It solves the part people actually get stuck on, getting recipes out of relatives who don't measure, with messages you can send tonight, sample lines to write beside each dish and sourced advice on keeping the old cards."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It is the only page for this search that pairs a working method for getting recipes out of cooks who don't measure with conservation advice sourced from the National Archives and a realistic three-month timeline tied to the reader's own Mother's Day. All round-1 fixes verified."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the current results, it gives the actual messages to send relatives, a way to measure a cook who measures by eye, sample story notes and sourced advice for keeping the original cards, alongside the usual collect, test, organise and print steps."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: FAQ timeline for ten to twenty recipes; 'Don't wait for a reason' wording",
+        "Search: 'Don't put it off'; have each cook proofread their recipes before printing; brackets around the testing clause",
+        "Editor: ES 'aquí te contamos'; brackets in the step paragraph; ES 'su letra' antecedent"
+      ]
+    }
+  ]
+}

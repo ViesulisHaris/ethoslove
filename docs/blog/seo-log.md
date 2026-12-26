@@ -7061,3 +7061,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-26T06:21Z | serp/google/organic/live/advanced | 0.004 | blog: 10-year-anniversary-ideas |
 | 2026-12-26T06:21Z | on_page/content_parsing/live | 0.00015 | blog: 10-year-anniversary-ideas |
 | 2026-12-26T06:21Z | on_page/content_parsing/live | 0.00015 | blog: 10-year-anniversary-ideas |
+| 2026-12-26T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: family-recipe-book |
+| 2026-12-26T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: family-recipe-book |
+| 2026-12-26T10:20Z | serp/google/organic/live/advanced | 0.004 | blog: family-recipe-book |
+| 2026-12-26T10:20Z | serp/google/organic/live/advanced | 0.004 | blog: family-recipe-book |
+| 2026-12-26T10:20Z | serp/google/organic/live/advanced | 0.004 | blog: family-recipe-book |
+| 2026-12-26T10:21Z | serp/google/organic/live/advanced | 0.004 | blog: family-recipe-book |
+| 2026-12-26T10:22Z | on_page/content_parsing/live | 0.00015 | blog: family-recipe-book |
+| 2026-12-26T10:22Z | on_page/content_parsing/live | 0.00015 | blog: family-recipe-book |
+| 2026-12-26T10:22Z | on_page/content_parsing/live | 0.00015 | blog: family-recipe-book |
+| 2026-12-26T10:22Z | on_page/content_parsing/live | 0.00015 | blog: family-recipe-book |
