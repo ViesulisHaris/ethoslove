@@ -1,0 +1,149 @@
+{
+  "slug": "origami-crane-meaning",
+  "keyword": "origami crane meaning",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 8,
+            "trust": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to correct the Paper Crane fallbacks (tap-to-fold is for holding; a separate let-go button replaces blowing) and 'every crease reveals a line'; to stop hiding the note inside a crane nobody will unfold; to clear up 'post it flat' vs 'nothing presses its wings'; to tell a first-time folder what paper and how long; to rewrite the garbled temple-flame sentence; and to drop the unsupported 'every account from people who knew her'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: the post says the cranes in Hiden Senbazuru Orikata are 'folded from a single uncut sheet' (ES: 'de una sola hoja sin cortar'). They aren't. The renzuru in that book are folded from one sheet that has been partly cut (slits), and the book mostly shows how to lay out those cuts. Sources: Tokyo Metropolitan Library EDO TOKYO Digital Museum (library.metro.tokyo.lg.jp, 'How to Fold Cranes out of a Piece of Paper'); origamiheaven.com Public Paperfolding History Project."
+          ],
+          "summary": "Renzuru are cut from one sheet, not uncut (dealbreaker). Also: both Paper Crane fallbacks; 'no apparent injuries' as the city writes; pictures 'as well as' paper cranes, not 'later'; replace 'every account' with the family and the Hiroshima museum; 'post it flat' contradicts the wings and reads British; Spanish fixes ('que te mejores', 'valen igual', 'asume la culpa', 'no aclara si quieres decir')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error: the post says the 1797 Hiden Senbazuru Orikata shows joined cranes folded 'from a single uncut sheet'. Those linked cranes (renzuru) are made from one sheet that has been cut. The Spanish repeats it ('de una sola hoja sin cortar')."
+          ],
+          "summary": "Same renzuru error (dealbreaker). Asked for the '1000 paper cranes meaning' words in a heading (1,300 searches a month), a FAQ answering the receiver's question 'What does it mean when someone gives you 1000 paper cranes?', and a sourced line instead of 'every account'."
+        }
+      ],
+      "applied": [
+        "Renzuru: 'each chain folded from one sheet with a few careful cuts' (EN and ES).",
+        "Paper Crane note: both fallbacks (tap-to-fold for holding, let-it-go for phones that can't listen); lines appear as the folds land, three to six.",
+        "Sadako: NPS 1,300 and the family's about 1,400; 'her family and the Hiroshima Peace Memorial Museum both say she reached her thousand'; 'no apparent injuries'.",
+        "Wikipedia attribution: pictures of cranes 'as well as' paper ones.",
+        "Peace meaning dated to Sadako's story in the 1950s instead of the war.",
+        "Heading now '1000 paper cranes meaning: the senbazuru legend'; new FAQ 'What does it mean when someone gives you 1000 paper cranes?' (EN and ES).",
+        "Writing: a card beside the crane, or inside with 'unfold me' on a wing.",
+        "Sending: a small box or stiff card envelope; 'if you can't wait for it to arrive'; Paper Crane sentence rewritten so it doesn't repeat 'skips the post'.",
+        "New first-timer paragraph (any square, 15 cm / 6 in, a video, half an hour for the first) and a colour line sourced to Hiroshima city's guidance.",
+        "Temple-flame sentence rewritten; 'take the wish with it' dropped; 'Some moments it fits'.",
+        "Spanish: 'que te mejores', 'valen igual', 'asume la culpa', 'no aclara si quieres decir', 'grulla japonesa', 'Déjala', 'tu pareja tira de una pestaña'."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made. One left: 'a small box or a stiff card envelope ... as long as nothing presses its wings' still lets a reader post a spread crane in an envelope; say box, or wings closed in a card envelope."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Dealbreaker and all round-1 fixes made correctly; every claim checked against the saved sources and the template code. One Spanish fix: the Hiroshima colour line says the city 'pide que ... se doblen', which overstates the source's permission; use 'dice que ... pueden ser del color que quieras'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the ranking pages, which mostly stop at symbolism and history, it answers every People-also-ask question and tells the person holding a crane what it says in their situation, what to write with it and how to get it to someone far away."
+        }
+      ],
+      "applied": [
+        "Sending paragraph: a small box so nothing squashes it, or wings closed in a card envelope with a note to open them (EN and ES).",
+        "Spanish colour line: 'dice que ... pueden ser del color que quieras'.",
+        "Spanish polish taken to keep it matching the English: dropped 'mejor de lo que parece'."
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers the meaning in the first line, then covers what you need with a crane in hand this week (what giving or finding one says, lines to write, how to post it without crushing it) alongside an honest account of Sadako and the 644."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against Hiroshima city's pages, the NPS article, Wikipedia or the template code, and it gets right the 644-versus-a-thousand story most top results repeat wrongly; specific, warm, and the same post in natural Spanish from Spain."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The ranking pages mostly give symbolism, history or folding; this one answers every People-also-ask question and tells the person with a crane what it says in their situation, what to write and how to send it."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Word order: 'put it in a small box, so nothing squashes it, with a short note' (EN and ES).",
+        "ES: quote «muerte» after shi.",
+        "'unfold me (gently)'.",
+        "Link 'step-by-step video' to one checked folding guide."
+      ]
+    }
+  ]
+}
