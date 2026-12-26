@@ -1,0 +1,143 @@
+{
+  "slug": "10-year-anniversary-ideas",
+  "keyword": "10 year anniversary ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to drop the unsupported 'what most couples end up doing', to stop saying most ideas cost a tin and an evening (the page includes trips and diamonds), and to fix 'ten envelopes, one every month' (ten envelopes can't cover twelve months)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Unwrapped's receipt and tags carry the current year (Template.tsx), so the card can't say it prints 'the whole decade', and the names aren't on the barcode: rewrite the note and suggest a custom title. 'Takeaway' is British; Spanish 'platillos' is Latin American, 'simboliza' must agree with 'los 10 años', and 'domingos lentos por la mañana' reads translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Answer the symbol question as ranking pages do (the daffodil, blue or silver), name some destinations in the where-to-go section, put the searched words '10 year anniversary gift ideas' and 'bodas de estaño' in a heading, and remove unsupported 'most couples' generalisations."
+        }
+      ],
+      "applied": [
+        "Removed 'which is what most couples end up doing' and the other 'most couples' claims (trip list, FAQ)",
+        "Budget line now 'Plenty of the ideas... cost no more than a tin and an evening'",
+        "Ten envelopes open 'one a month for the next ten months'",
+        "Unwrapped note rewritten to match Template.tsx: receipt with your names, the tags carry this year's date, give it your own title",
+        "'takeaway' to 'the food you ordered'; 'platillos' to 'platos pequeños'; '¿Qué simbolizan...?'; Spanish Sunday-mornings line rewritten",
+        "Added the daffodil and blue or silver, as flower guides list them, in a paragraph and the symbol FAQ, with a bulb-planting idea",
+        "Added a destinations line (Lisbon, Kyoto, Iceland, a lake cabin)",
+        "Gift heading now '10 year anniversary gift ideas in tin and aluminum' / 'Regalos para las bodas de estaño que no son una broma'",
+        "Polish taken: the Aron study line no longer implies it tested price; 1922 complaint attributed to one member of the American National Retail Jewelers Association; 'biscuit tin' and 'match' made neutral; 'Seal them on the night'; small Spanish wording fixes"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes all made correctly. One fix: the Unwrapped note implied a custom title fixes the dating, but the template's wording is about a single year throughout (tags, receipt header, 'one very good year'), so someone paying for a decade gift could be surprised."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made. One fix: in the Unwrapped note, the gift tags don't carry the year (Template.tsx prints 'to {name}'); the stat cards, gold present and receipt do."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It answers all seven People also ask questions and, unlike the gift listicles that rank, turns the tin tradition into a usable plan: its sourced history, a decade dinner, a method for ordering ten years of photos and card lines to borrow."
+        }
+      ],
+      "applied": [
+        "Removed the Unwrapped template from the post (both languages and post.templates): it is written for one year throughout, so recommending it for a decade stretched what it does; this answers both the reader's and the editor's fix",
+        "Polish taken to head off fixes: 'one attendee' as TIME says; FAQ now 'flexibility and resilience' like the body; 'A good 10 year anniversary plan either goes back...' instead of the unsupported 'plans couples remember'; engraving turnaround line on the flask item; ES 'lata de té o de café' and 'una década de robarme la manta'"
+      ],
+      "rejected": [
+        "Reader's and editor's rewording of the Unwrapped note: not needed once the template is out of the post"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a typical gift-list page because it gives a plan you could carry out this week (a tin that holds the real gift, concrete trips and dinners, steps for putting ten years of photos in order, and card lines you would actually send) instead of a list of tin products."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code or the cited source, and the post gives a sourced history of the tin tradition, usable lines and plans, and accurate template notes, in Spanish that reads native."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It pairs concrete, usable ideas (gifts, plans, places, a photo method and card lines) with a sourced account of where the tin tradition comes from, and answers every People also ask question, where the ranking pages are mostly gift lists."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'ideally a week before the day'; name sweets, coffee or tea in the tea-tin item",
+        "Editor: ES 'que más fácil es que guarde'; Coontz paraphrase 'inventing reasons for the symbolism'",
+        "Search: 'bodas de estaño' at the start of the ES description; for-him/for-her markers; a gemstone if sourced"
+      ]
+    }
+  ]
+}

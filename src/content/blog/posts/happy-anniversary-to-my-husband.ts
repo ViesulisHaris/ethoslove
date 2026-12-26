@@ -112,7 +112,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Anniversary messages for your husband by year" },
         {
           type: "p",
-          text: "The first anniversary is about the surprise that a year has gone already; the fifth and tenth are about what you've built; the 25th and beyond are about who he has been all that time. Match the message to the year and half the work is done.",
+          text: "The first anniversary is about the surprise that a year has gone already; the fifth and tenth are about what you've built; the 25th and beyond are about who he has been all that time. Match the message to the year and half the work is done. For a tenth, these [10 year anniversary ideas](/blog/10-year-anniversary-ideas) give you the gift and the plan to go with the card: tin, trips and a decade in photos.",
         },
         {
           type: "p",
@@ -336,7 +336,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Mensajes de aniversario para tu esposo según los años" },
         {
           type: "p",
-          text: "El primero va de la sorpresa de que ya haya pasado un año; el quinto y el décimo, de lo que habéis construido; el 25 y los siguientes, de quién ha sido él durante todo ese tiempo. Ajusta el mensaje al año y tienes la mitad hecha.",
+          text: "El primero va de la sorpresa de que ya haya pasado un año; el quinto y el décimo, de lo que habéis construido; el 25 y los siguientes, de quién ha sido él durante todo ese tiempo. Ajusta el mensaje al año y tienes la mitad hecha. Para el décimo, estas [ideas para 10 años de casados](/blog/10-year-anniversary-ideas) te dan el regalo y el plan que acompañan a la tarjeta: estaño, escapadas y la década en fotos.",
         },
         {
           type: "p",
