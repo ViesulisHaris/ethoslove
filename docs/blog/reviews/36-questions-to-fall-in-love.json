@@ -1,0 +1,139 @@
+{
+  "slug": "36-questions-to-fall-in-love",
+  "keyword": "36 questions to fall in love",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the scratch-card note to flag that English question 6 (151 characters) runs past the 140-character caption, and for the fortune-cookie note to drop 'in order', since the recipient opens any cookie."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Berger's interview with Aron was for The Book of Beautiful Questions, so the link text should not say it was 'for A More Beautiful Question' (both languages). Same caption-length and cookie-order fixes as the reader. Polish: three decks in the tip, cleaner Spanish for Q6, Q33 and Q35, link the boyfriend version of deep questions too."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "The scratch-card note says all of Set I fits one question per card. Question 6 is 151 characters and a photo caption stops at 140 (LIMITS.captionMaxChars in src/config/site.ts, enforced in src/components/editor/sections/photos.tsx), so a reader who follows it gets question 6 cut off."
+          ],
+          "summary": "Same scratch-card fix (trim question 6). Polish: drop 'almost as well' for video calls, a clearer tip heading, and links from older posts that mention the 36 questions."
+        }
+      ],
+      "applied": [
+        "Scratch-card note (English) says a caption holds 140 characters, so trim question 6",
+        "Fortune-cookie note, both languages: cookies open in any order, so choose questions that stand alone",
+        "Berger interview attributed to his site, not the book, both languages",
+        "Polish taken: video call line no longer claims 'almost as well'; tip says three decks; 'absolutely' cut; deep questions linked for boyfriend and girlfriend; Spanish Q6, Q33, Q35 and the 'lamentaríais' lines tidied"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made correctly. Asked that the Question cards tip say the game deals its own questions, not the 36, so nobody taps expecting these. Polish: drop unsupported 'most often' and 'more than strangers' claims; say the sample answers come from across Set III."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round-1 fix in and correct, every claim checks against the code or the saved sources; it gives the original timing protocol with why each rule matters, separates the study from the NYT myth and adds real guidance for long-term couples and for playing by text, which the top results don't."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Last round's dealbreaker fixed. Asked that the post say how Catron's story ended, since that is the first thing someone asking 'do they work?' wants to know. Polish: a printable version for the pdf variant; a line on eye contact over video."
+        }
+      ],
+      "applied": [
+        "Catron's outcome added in both languages (they fell in love and are still together, as A More Beautiful Question reports); the unverified 'might have happened anyway' wording left out",
+        "Question cards tip says the game has its own questions, not the 36, both languages",
+        "Polish taken to head off fixes: 'most often' voice-note claim and the 'more than strangers' comparison removed (body and FAQ, both languages); sample answers introduced as from across Set III"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It has the full list and also shows how to run it tonight: a timed table, an agreed pass for the hard questions, sample answers for couples already together, and rules for video or text, which the top results don't."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim in both languages checks against the code and the saved sources, the Spanish reads as written in Spain, and no ranking page gives couples this much they can use."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Full list in the study's order with rules, a timing table, a straight answer to whether it works with findings, and advice for long-term couples and long distance; it answers all four People also ask questions, a combination the ranking pages don't offer."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: number each sample answer; 'guess their answer first' instead of 'often wrong about two'; clearer two-couples line; avoid 'usually' on vague answers",
+        "Editor: tidier Spanish for 'Haced de ello una noche' and 'cuatro minutos de tu vida'; 'did the rest' linkage",
+        "Search: link A More Beautiful Question's PDF for the pdf variant; 'later married' if an opened source confirms it"
+      ]
+    }
+  ]
+}

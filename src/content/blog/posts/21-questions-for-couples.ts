@@ -57,7 +57,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Why the order matters more than the questions" },
         {
           type: "p",
-          text: "The famous 36 questions to fall in love, from Arthur and Elaine Aron's 1997 study, come in [three sets of twelve that grow more intense](https://news.berkeley.edu/2015/02/12/love-in-the-lab/), and partners answer them in turn. The Arons say themselves that they didn't write them to make people fall in love: they were testing how two people get close. What carries over to a game at home is the shape. Each answer goes a little further than the last one, and you both give up about the same amount.",
+          text: "The famous 36 questions to fall in love, from Arthur and Elaine Aron's 1997 study, come in [three sets of twelve that grow more intense](https://news.berkeley.edu/2015/02/12/love-in-the-lab/), and partners answer them in turn. The Arons say themselves that they didn't write them to make people fall in love: they were testing how two people get close. What carries over to a game at home is the shape. Each answer goes a little further than the last one, and you both give up about the same amount. If you'd rather play the original, our [36 questions to fall in love](/blog/36-questions-to-fall-in-love) has the full list and the rules.",
         },
         {
           type: "p",
@@ -286,7 +286,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Por qué el orden importa más que las preguntas" },
         {
           type: "p",
-          text: "Las famosas 36 preguntas para enamorarse, del estudio de Arthur y Elaine Aron de 1997, vienen en [tres bloques de doce que van ganando intensidad](https://news.berkeley.edu/2015/02/12/love-in-the-lab/), y se responden por turnos. Los propios Aron dicen que no las escribieron para que la gente se enamorase: estaban estudiando cómo se acercan dos personas. Lo que sirve para un juego en casa es la forma. Cada respuesta va un poco más allá que la anterior, y los dos os abrís más o menos lo mismo.",
+          text: "Las famosas 36 preguntas para enamorarse, del estudio de Arthur y Elaine Aron de 1997, vienen en [tres bloques de doce que van ganando intensidad](https://news.berkeley.edu/2015/02/12/love-in-the-lab/), y se responden por turnos. Los propios Aron dicen que no las escribieron para que la gente se enamorase: estaban estudiando cómo se acercan dos personas. Lo que sirve para un juego en casa es la forma. Cada respuesta va un poco más allá que la anterior, y los dos os abrís más o menos lo mismo. Si preferís jugar al original, en nuestras [36 preguntas para enamorarse](/blog/36-questions-to-fall-in-love) tenéis la lista completa y las reglas.",
         },
         {
           type: "p",
