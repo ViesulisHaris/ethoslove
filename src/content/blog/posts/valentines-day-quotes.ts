@@ -130,7 +130,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Funny Valentine's Day quotes" },
         {
           type: "p",
-          text: "The wittiest lines about love are old ones, which is useful: they're funny without being a meme they've already seen.",
+          text: "The wittiest lines about love are old ones, which is useful: they're funny without being a meme they've already seen. If you want something sillier, our [Valentine's Day puns](/blog/valentines-day-puns) pair puns with where to leave them.",
         },
         {
           type: "list",
@@ -385,7 +385,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Frases graciosas de San Valentín" },
         {
           type: "p",
-          text: "Las frases más ingeniosas sobre el amor son antiguas, y eso ayuda: hacen gracia sin ser un meme que ya ha visto.",
+          text: "Las frases más ingeniosas sobre el amor son antiguas, y eso ayuda: hacen gracia sin ser un meme que ya ha visto. Si buscas algo más de broma, nuestros [juegos de palabras de San Valentín](/blog/valentines-day-puns) te dicen dónde dejar muchos de ellos, del café a la fiambrera.",
         },
         {
           type: "list",

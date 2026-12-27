@@ -1,5 +1,19 @@
 [
  {
+  "slug": "valentine-week-list",
+  "keyword": "valentine week list",
+  "keyword_es": "semana de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "rose-dome",
+   "box-of-chocolates",
+   "paper-hearts"
+  ],
+  "angle": "The seven days from Rose Day (7 Feb) to Valentine's Day with the date, what each day means and one thing to send each day, including from far away; current results are bare date lists.",
+  "volume": 880,
+  "difficulty": 5
+ },
+ {
   "slug": "things-to-talk-about-with-your-boyfriend",
   "keyword": "things to talk about with your boyfriend",
   "keyword_es": "temas de conversación con tu novio",
@@ -133,5 +147,258 @@
   "difficulty": 0,
   "rd": 2,
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason. Still skipped 22 Dec 2026 for the same reason."
+ },
+ {
+  "slug": "get-well-soon-messages",
+  "keyword": "get well soon messages",
+  "keyword_es": "mensajes de pronta recuperación",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "bouquet"
+  ],
+  "angle": "Get well messages sorted by who's ill and how ill (a cold, surgery, a long illness), with what not to write; current results are generic card-shop lists.",
+  "volume": 22200,
+  "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-son",
+  "keyword": "letter to my son",
+  "keyword_es": "frases para mi hijo",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake"
+  ],
+  "angle": "A letter to your son for the moments parents write one (a birthday, leaving home, his wedding, a hard year), with structure and sample paragraphs; picked by the Spanish 'frases para mi hijo' (1,600), where results are thin quote lists.",
+  "volume": 1300,
+  "volume_es": 1600,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-birthday-poem",
+  "keyword": "happy birthday poem",
+  "keyword_es": "poema de cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "birthday-cinema"
+  ],
+  "angle": "Short original birthday poems sorted by who they're for, plus how to write four lines of your own; distinct from love-poems-for-him/her.",
+  "volume": 2400,
+  "difficulty": 0
+ },
+ {
+  "slug": "birthday-countdown-ideas",
+  "keyword": "birthday countdown ideas",
+  "keyword_es": "cuenta atrás para un cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "midnight-countdown",
+   "the-letter"
+  ],
+  "angle": "Ways to count down to someone's birthday (seven days, the last 24 hours, the last minute before midnight), with what to send each day; shows Midnight Countdown timed to the second.",
+  "volume": 590,
+  "difficulty": 0
+ },
+ {
+  "slug": "birthday-scavenger-hunt",
+  "keyword": "birthday scavenger hunt",
+  "keyword_es": "búsqueda del tesoro de cumpleaños",
+  "occasion": "birthday",
+  "templates": [
+   "scratch-card",
+   "pack-your-bags"
+  ],
+  "angle": "A birthday scavenger hunt for an adult partner or friend, with clue lines that rhyme and the gift at the end; distinct from valentines-day-scavenger-hunt.",
+  "volume": 720,
+  "difficulty": 0
+ },
+ {
+  "slug": "2-year-anniversary-ideas",
+  "keyword": "2 year anniversary ideas",
+  "keyword_es": "ideas para 2 años de novios",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter"
+  ],
+  "angle": "Second-anniversary ideas with the cotton tradition explained (with its source) and things to do at home or out.",
+  "volume": 480,
+  "difficulty": 1
+ },
+ {
+  "slug": "5-year-anniversary-ideas",
+  "keyword": "5 year anniversary ideas",
+  "keyword_es": "ideas para 5 años de casados",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "scrapbook"
+  ],
+  "angle": "Fifth-anniversary ideas with the wood tradition (sourced), a five-year look back and plans for the next five.",
+  "volume": 590,
+  "difficulty": 3
+ },
+ {
+  "slug": "happy-anniversary-to-my-wife",
+  "keyword": "happy anniversary to my wife",
+  "keyword_es": "feliz aniversario esposa",
+  "occasion": "anniversary",
+  "templates": [
+   "the-letter",
+   "jar-of-reasons"
+  ],
+  "angle": "Anniversary messages a husband can actually send his wife, sorted by year and tone; the counterpart to happy-anniversary-to-my-husband.",
+  "volume": 1000,
+  "difficulty": 5
+ },
+ {
+  "slug": "pregnancy-announcement-to-parents",
+  "keyword": "pregnancy announcement to parents",
+  "keyword_es": "cómo decir a tus padres que estás embarazada",
+  "occasion": "just-because",
+  "templates": [
+   "the-announcement",
+   "scratch-card"
+  ],
+  "angle": "Ways to tell your parents (and in-laws) you're expecting, in person or from far away, with lines to say; distinct from pregnancy-announcement-to-husband.",
+  "volume": 720,
+  "difficulty": 3
+ },
+ {
+  "slug": "letter-to-my-best-friend",
+  "keyword": "letter to my best friend",
+  "keyword_es": "carta para mi mejor amiga",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "scrapbook"
+  ],
+  "angle": "A no-occasion letter to your best friend (thank you, moving away, a hard time) with sample paragraphs; picked by 'carta para mi mejor amiga' (260), where Spanish results are thin. Distinct from birthday-letter-to-best-friend.",
+  "volume": 320,
+  "volume_es": 260,
+  "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-grandson",
+  "keyword": "letter to my grandson",
+  "keyword_es": "frases para mi nieto",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "recipe-box"
+  ],
+  "angle": "What a grandparent writes to a grandson, with sample lines; picked by 'frases para mi nieto' (170), where Spanish results are thin quote lists. The pair of letter-to-my-granddaughter.",
+  "volume": 140,
+  "volume_es": 170,
+  "difficulty": 0
+ },
+ {
+  "slug": "secret-admirer-notes",
+  "keyword": "secret admirer notes",
+  "keyword_es": "notas de admirador secreto",
+  "occasion": "valentines",
+  "templates": [
+   "doodle-note",
+   "fortune-cookie"
+  ],
+  "angle": "Secret admirer notes that charm rather than alarm: how to keep it kind, when to reveal yourself, with lines to borrow.",
+  "volume": 170,
+  "difficulty": 0
+ },
+ {
+  "slug": "gift-tag-messages",
+  "keyword": "what to write on a gift tag",
+  "keyword_es": "dedicatorias para regalos",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "fortune-cookie"
+  ],
+  "angle": "Short dedications for a gift, by occasion and person, in a line or two; picked by 'dedicatorias para regalos', where the Spanish results are thin lists.",
+  "volume": 50,
+  "volume_es": 90,
+  "difficulty": 14
+ },
+ {
+  "slug": "games-for-couples",
+  "keyword": "games for couples",
+  "keyword_es": "juegos para parejas",
+  "occasion": "just-because",
+  "templates": [
+   "scratch-card",
+   "fortune-cookie"
+  ],
+  "angle": "Games for two at home, on a date and on two phones, linking the site's free games; picked by 'juegos para parejas' (1,600, KD 0). Check overlap with games-to-play-over-text and long-distance-relationship-games before writing.",
+  "volume_es": 1600,
+  "difficulty": 0
+ },
+ {
+  "slug": "happy-fathers-day-messages",
+  "keyword": "happy fathers day messages",
+  "keyword_es": "frases para el día del padre",
+  "occasion": "fathers-day",
+  "templates": [
+   "the-letter",
+   "jar-of-reasons"
+  ],
+  "angle": "Father's Day messages sorted by who's writing (son, daughter, partner, from far away); picked by 'frases para el día del padre' (1,900, KD 0).",
+  "volume_es": 1900,
+  "difficulty": 0,
+  "not_before": "2027-04-10"
+ },
+ {
+  "slug": "3-year-anniversary-ideas",
+  "keyword": "3 year anniversary ideas",
+  "keyword_es": "ideas para 3 años de novios",
+  "occasion": "anniversary",
+  "templates": [
+   "our-timeline",
+   "the-letter"
+  ],
+  "angle": "Third-anniversary ideas with the leather tradition (sourced) and plans that fit a couple three years in.",
+  "volume": 320,
+  "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-grandmother",
+  "keyword": "letter to my grandma",
+  "keyword_es": "carta para mi abuela",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "recipe-box"
+  ],
+  "angle": "A letter to your grandmother (thank you, from far away, for her birthday) with sample paragraphs; picked by 'carta para mi abuela'.",
+  "volume_es": 70,
+  "difficulty": 0
+ },
+ {
+  "slug": "anniversary-letter-to-girlfriend",
+  "keyword": "anniversary letter to girlfriend",
+  "keyword_es": "carta de aniversario para mi novia",
+  "occasion": "anniversary",
+  "templates": [
+   "the-letter",
+   "our-timeline"
+  ],
+  "angle": "The counterpart to anniversary-letter-to-boyfriend: a structure and sample letters by year; 'carta de aniversario' showed in Search Console (85 impressions, position 9).",
+  "volume": 140,
+  "volume_es": 50,
+  "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-future-husband",
+  "keyword": "letter to my future husband",
+  "keyword_es": "carta para mi futuro esposo",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake"
+  ],
+  "angle": "A letter to the man you will marry, for the engagement or the wedding morning, with structure, sample lines and how to schedule it to open on the day.",
+  "volume": 140,
+  "difficulty": 0
  }
 ]

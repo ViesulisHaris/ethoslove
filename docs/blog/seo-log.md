@@ -7109,3 +7109,16 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-27T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-mothers-day-messages |
 | 2026-12-27T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-mothers-day-messages |
 | 2026-12-27T06:22Z | on_page/content_parsing/live | 0.00015 | blog: happy-mothers-day-messages |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:20Z | dataforseo_labs/google/keyword_ideas/live | 0.03 | blog: queue refill |
+| 2026-12-27T10:21Z | dataforseo_labs/google/keyword_overview/live | 0.0156 | blog: queue refill |
+| 2026-12-27T10:21Z | dataforseo_labs/google/keyword_overview/live | 0.0144 | blog: queue refill |
+| 2026-12-27T10:22Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-day-puns |
+| 2026-12-27T10:22Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentines-day-puns |
+| 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |
+| 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |
+| 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |

@@ -1,0 +1,55 @@
+{
+  "slug": "valentines-day-puns",
+  "keyword": "valentines day puns",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 8, "usable": 9, "trust": 10 }, "overall": 8, "dealbreakers": [], "summary": "The lead promised puns for a card and a text but there was no text section; wanted the animal heading to say cards, a clearer dog note, a workable hobby-pun method (knead for need), real puns for friends, US/UK wording (toastie, takeaway, sweets), no unsourced 'most used', and a closing line that isn't filler." },
+        { "reviewer": "editor", "scores": { "accuracy": 8, "voice": 9, "spanish": 8 }, "overall": 8, "dealbreakers": [], "summary": "Fortune Cookie holds the slips plus one message cookie, so 'three cookies to twenty' was wrong; the link from the quotes post overclaimed; 'most used' unsourced; UK-only toastie and takeaway; Spanish grammar (fijarse en, cuesta encontrar, el resto repeated), two Spanish jokes not about love, and 'casi tanto' understated the Met's 'roughly equal'." },
+        { "reviewer": "search", "scores": { "better": 8, "search": 8 }, "overall": 8, "dealbreakers": [], "summary": "Missing the card/text set and the cute classics the AI overview leads with (lava you, octopi my heart, pho real) plus a chocolate pun; same in Spanish; the FAQ should answer 'funny Valentine's catchphrase' in those words." }
+      ],
+      "applied": [
+        "Added 'Cute Valentine's puns for a card or a text' with the cute classics and four timed texts, and the Spanish equivalent",
+        "Animal heading now says Valentine's cards; dog note asks kisses for 'the one who fills my bowl'",
+        "Hobby intro now explains the method (knead for need, granite for granted); friend lines replaced with real puns (all-thyme, grate friends); fries line clarified",
+        "grilled cheese, dinner, candy or sweets; 'most used' became 'easiest to use' in both languages",
+        "Fortune Cookie note: three to twenty slips, the last cookie holds your message (EN and ES)",
+        "Quotes-post link sentences corrected in both languages",
+        "Spanish fixes: fijarse en, cuesta encontrar, los demás, two love-themed jokes, 'más o menos lo mismo que'",
+        "Closing paragraph rewritten; FAQ answers 'catchy, funny Valentine's catchphrases'",
+        "Polish taken to head off fixes: 'took off at the same time as the printed card', removed the duplicate 'I'm stuck on you', swapped the repeated 'Mint to be' caption, Spanish kids' table repeats reduced, 'encaja a la perfección'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "Round 1 fixes confirmed. Five lines in pun lists weren't puns (on a roll, hedgehogs, player two, heart race, one of a kind): replace with real puns, and mirror in Spanish." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "All round 1 fixes made correctly. One fix: the Spanish joke needs the personal 'a' ('Te presento a una miga') for the pun to land. Polish on leftover 'a domicilio', a clause not in the English, 'Ponla', and 'twenty years in'." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Each pun comes with where to put it and a sincere line to follow, rather than a list of 100+ to scroll; every People also ask question is answered; no overlap with existing posts." }
+      ],
+      "applied": [
+        "Replaced the five non-puns: 'I only have pies for you', 'I turtle-y love you', 'You always console me', 'I'm in this for the long run', 'You're a-maze-ing, valentine', with Spanish counterparts",
+        "'Te presento a una miga'",
+        "Polish taken: 'la cena', dropped the extra Spanish clause, 'Pon la tuya', 'from a first Valentine's Day to a long marriage' (EN and ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It tells you what to stick each pun on, when to send it and what sincere line to put after it, where a bare pun list only gives you the puns." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Each pun comes attached to a real object or moment, with the sincere line to follow it, and the Spanish is a genuinely localised set of jokes rather than translated English puns; every template and history claim checked." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The top results are lists of 70 to 125 puns to scroll; this one says what object, hobby or moment each pun goes with, adds a sincere line, and answers all five People also ask questions." }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'Owl be home by six. Please act surprised and delighted.'; a coworker line",
+        "Editor: fewer repeats of 'media naranja' and 'Me tienes en el bote' in the Spanish; 'beetroot' for UK readers; shorter Spanish link sentence in the quotes post",
+        "Search: 'Cute and funny' in the title; a coworker line"
+      ]
+    }
+  ]
+}
