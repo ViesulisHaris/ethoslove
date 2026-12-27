@@ -1,0 +1,35 @@
+{
+  "slug": "i-love-you-in-french",
+  "keyword": "i love you in french",
+  "change": "Seen but not clicked, on the Spanish side (Search Console, 28 days to 25 Dec, brand left out): /es/blog/i-love-you-in-french 419 impressions at 13.6 with 1 click; \"te quiero en frances\" 125 at 9.9, \"je t'aime significado\" 79 at 11.2, \"je t'aime que significa\" 26, \"te quiero mucho en frances\" 18 at 14.4, \"que significa je t'aime\" 16, no clicks; Mexico 117, Spain 77. Mexico mobile page one for \"je t'aime significado\" leads with j'aime vs je t'aime and je t'aime vs je t'aime bien pages; People also ask: what je t'aime says, how to reply, how to pronounce it, te quiero mucho, no te quiero, mi amor te quiero. Spanish title now \"Te quiero en francés: qué significa je t'aime y cómo decirlo\" and a description that opens with the meaning; a first FAQ on what je t'aime means (with j'aime = me gusta) in both languages; a te quiero mucho FAQ in place of the one that repeated the h2 \"Do French people say je t'aime?\"; table rows for je t'aime tellement / fort and je ne t'aime pas / plus; the bien/beaucoup rule made exact; the je t'aime, mon amour line. updated set to today (every h2 already had its opening answer).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 10, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "Fix: \"Add an adverb / Adding a word makes it weaker\" (takeaways and body, both languages) contradicted the new je t'aime tellement / fort row; name bien and beaucoup. The Spanish FAQ line \"Sola es romántica, o el cariño a la familia cercana\" read like a translation." },
+        { "reviewer": "editor", "scores": { "accuracy": 9, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "The same four bien/beaucoup fixes, and the Spanish FAQ as \"Sola expresa amor de pareja o el cariño por la familia cercana\". Verified the new row's French and respellings, the XOXO, Letter and Passport claims against their manifests and schemas, and the links. Polish: \"No digas beaucoup: le quita fuerza\"." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Add j'aime (without t') = me gusta to the meaning FAQ, since page one leads with j'aime vs je t'aime; answer the People also ask questions \"te quiero mucho en francés\" and \"no te quiero en francés\" in both languages. Polish: \"mi amor te quiero\" = je t'aime, mon amour." }
+      ],
+      "applied": [
+        "bien or beaucoup named in both takeaways and both body paragraphs",
+        "Spanish meaning FAQ reworded as the editor wrote it, plus j'aime le chocolat = me gusta el chocolate (and the English to match, with the editor's polish \"means romantic love\")",
+        "a FAQ \"How do you say I love you so much in French?\" / \"¿Cómo se dice te quiero mucho en francés?\"",
+        "a first-table row \"Je ne t'aime pas. / Je ne t'aime plus.\" for no te quiero, both languages",
+        "\"No digas beaucoup: le quita fuerza\"; the je t'aime, mon amour line after the pet-names example, both languages"
+      ],
+      "rejected": [
+        "A second new FAQ for no te quiero: the test caps FAQs at six, the same in both languages, so it went in the first table instead, and the te quiero mucho FAQ replaced \"Do French people say I love you?\", which the h2 of the same words already answers in full."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It gives the phrase and how to say it in the first line, then stops you sending the wrong one (bien, beaucoup, moi non plus, tu me manques backwards) and hands you replies, pet names and lines with translations you can send tonight. Polish: say tellement is for a partner and fort for anyone." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "All round-1 fixes in and correct; the new rows' French and respellings follow the table; the h2 still covers what the removed FAQ said; the two languages are the same post, six FAQs each. The outside sources are unchanged and could not be re-opened from this network. Polish: \"No uses beaucoup\" in the FAQ; the English description could name \"I love you so much\"." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "One page answers meaning, pronunciation in Spanish-friendly spelling, the bien/beaucoup/adore scale with whom to say each to, replies, pet names and translated lines for a letter, which the ranking pages cover only in pieces; the Spanish title and description now serve both query groups. Polish: je te kiffe as slang; j'aime can also be said of a person." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

@@ -263,6 +263,13 @@ only then moves the "Updated" date: the date changes when the words are better, 
     ("29 frases para copiar y mandar"), like nearly every result above it. Next on this item:
     /es/blog/anniversary-letter-to-boyfriend ("carta de aniversario" 84 at 9.3; the page 220 at 10.7), then
     `/digital-cards` once the test knows it.
+  - 2026-12-27: /es/blog/anniversary-letter-to-boyfriend waits until 6 Jan (it took a monthiversary link on 23 Dec).
+    /es/blog/i-love-you-in-french instead (419 impressions at 13.6, 1 click; "te quiero en frances" 125 at 9.9, "je t'aime
+    significado" and its variants about 150 at 11 to 12): a Spanish title and description that say "qué significa je
+    t'aime", a meaning FAQ, a te quiero mucho FAQ and rows for je t'aime tellement / fort and je ne t'aime pas. Next on
+    this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan; meanwhile `/templates/scratch-card` ("scratch card
+    maker" 85 at 11.2, "digital scratch cards" 129 at 16.8; linked from five posts), then `/digital-cards` once the test
+    knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

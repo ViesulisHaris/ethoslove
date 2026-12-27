@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "i-love-you-in-french",
   published: "2026-12-10",
+  updated: "2026-12-27",
   occasion: "just-because",
   templates: ["the-letter", "xoxo", "passport"],
   content: {
@@ -13,7 +14,7 @@ export const post: BlogPost = {
       lead: "I love you in French is *je t'aime*, said zhuh-TEM. It's the romantic one: add *bien* or *beaucoup* and it shrinks to \"I like you\", which is the trap most learners fall into. Below: how to pronounce it, what *je t'adore* really means, how to answer it, the pet names that go with it, and short French lines for a letter, each with its meaning.",
       takeaways: [
         "*Je t'aime* (zhuh-TEM) is \"I love you\" to a partner, and also to your child or your parents.",
-        "Adding a word makes it weaker: *je t'aime bien* means \"I like you\".",
+        "Adding *bien* or *beaucoup* makes it weaker: *je t'aime bien* means \"I like you\".",
         "*Je t'adore* sounds bigger in English but is usually the lighter one in French.",
         "Answer with *moi aussi* or *je t'aime aussi*. Never *moi non plus*: that's \"me neither\".",
       ],
@@ -31,9 +32,11 @@ export const post: BlogPost = {
             ["Je vous aime.", "zhuh voo-ZEM", "I love you (to more than one person)."],
             ["Je suis amoureux de toi. / Je suis amoureuse de toi.", "zhuh swee-zah-moo-RUH / -RUHZ duh TWAH", "I'm in love with you. (A man says amoureux, a woman amoureuse.)"],
             ["Je t'aime de tout mon cœur.", "zhuh TEM duh too mohn KUR", "I love you with all my heart."],
+            ["Je t'aime tellement. / Je t'aime fort.", "zhuh TEM tel-MAHN / zhuh TEM FOR", "I love you so much. / I love you lots. (Not beaucoup: that weakens it.)"],
             ["Je t'aime à la folie.", "zhuh TEM ah lah foh-LEE", "I'm crazy about you."],
             ["Tu me manques.", "tew muh MAHNK", "I miss you."],
             ["Je pense à toi.", "zhuh PAHNSS ah TWAH", "I'm thinking of you."],
+            ["Je ne t'aime pas. / Je ne t'aime plus.", "zhuh nuh TEM PAH / zhuh nuh TEM PLEW", "I don't love you. / I don't love you any more."],
           ],
         },
         {
@@ -57,7 +60,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Je t'aime, je t'aime bien, je t'adore: what each one means" },
         {
           type: "p",
-          text: "*Je t'aime* on its own is the strong, romantic one. Add an adverb and it gets weaker, not stronger: *je t'aime bien* means \"I like you\" and *je t'aime beaucoup* means \"I like you a lot\". The verb *aimer* means both to like and to love, so the plain form carries the most weight.",
+          text: "*Je t'aime* on its own is the strong, romantic one. Add *bien* or *beaucoup* and it gets weaker, not stronger: *je t'aime bien* means \"I like you\" and *je t'aime beaucoup* means \"I like you a lot\". The verb *aimer* means both to like and to love, so the plain form carries the most weight.",
         },
         {
           type: "p",
@@ -129,7 +132,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Put one before or after the phrase: *Bonne nuit, mon cœur. Je t'aime.* Good night, my heart. I love you.",
+          text: "Put one before or after the phrase: *Bonne nuit, mon cœur. Je t'aime.* Good night, my heart. I love you. And \"I love you, my love\" is *je t'aime, mon amour*.",
         },
         { type: "h2", text: "French love lines for a letter or a text, with their meaning" },
         {
@@ -196,6 +199,10 @@ export const post: BlogPost = {
       ],
       faq: [
         {
+          q: "What does je t'aime mean?",
+          a: "*Je t'aime* means \"I love you\". Word for word it's \"I you love\": *je* (I), *t'* (you) and *aime*, from the verb *aimer*. On its own it means romantic love, or the love you have for close family. Add *bien* after it and it drops to \"I like you\". Without the *t'*, *j'aime* means \"I like\" or \"I love\" a thing: *j'aime le chocolat*, I like chocolate.",
+        },
+        {
           q: "Is je t'aime correct?",
           a: "Yes. *Je t'aime* is the correct and standard way to say \"I love you\" to one person in French, spelled with an apostrophe because *te* drops its e before a vowel. To several people at once, or to someone you call *vous*, it's *je vous aime*.",
         },
@@ -208,8 +215,8 @@ export const post: BlogPost = {
           a: "*Je t'aime* is romantic love, said to a partner or close family. *Je t'adore* sounds stronger in English but usually means \"I really like you\" or \"you're wonderful\", and French speakers say it to friends without any romantic meaning. Note the *t'*: without it, *j'adore* is about something or someone else, as in *j'adore cette chanson*, I love this song. If you mean love, say *je t'aime*.",
         },
         {
-          q: "Do French people say I love you?",
-          a: "They do, but less often than English speakers. *Je t'aime* is kept for a partner, usually in private, and for close family such as children and parents. With friends, French speakers say *je t'adore* or *je t'aime bien* instead, so the plain *je t'aime* keeps its weight.",
+          q: "How do you say I love you so much in French?",
+          a: "Say *je t'aime fort* or, stronger, *je t'aime tellement*, \"I love you so much\". Don't build it with *beaucoup*: *je t'aime beaucoup* means \"I like you a lot\", which is less, not more.",
         },
         {
           q: "How do you spell je t'aime?",
@@ -218,13 +225,13 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Te quiero en francés: je t'aime y lo que cambia su sentido",
-      description: "Te quiero y te amo en francés se dicen je t'aime. Cómo pronunciarlo, por qué je t'aime bien es menos, cómo responder, apodos y frases con traducción.",
+      title: "Te quiero en francés: qué significa je t'aime y cómo decirlo",
+      description: "Je t'aime significa te quiero y te amo en francés. Cómo se pronuncia, por qué je t'aime bien es menos, cómo responder, te quiero mucho y frases con traducción.",
       keyword: "te quiero en francés",
-      lead: "Te quiero en francés se dice *je t'aime*, y suena más o menos «yö TEM». En francés no hay dos frases como te quiero y te amo: *je t'aime* es las dos, y es romántica. Si le añades *bien* o *beaucoup* baja a «me caes bien», la trampa en la que cae casi todo el mundo. Aquí tienes la pronunciación, qué significa de verdad *je t'adore*, cómo responder, los apodos y frases cortas con su traducción.",
+      lead: "Te quiero en francés se dice *je t'aime*, y suena más o menos «yö TEM». En francés no hay dos frases como te quiero y te amo: *je t'aime* significa las dos cosas, y es romántica. Si le añades *bien* o *beaucoup* baja a «me caes bien», la trampa en la que cae casi todo el mundo. Aquí tienes la pronunciación, qué significa de verdad *je t'adore*, cómo responder, los apodos y frases cortas con su traducción.",
       takeaways: [
         "*Je t'aime* (yö TEM) es te quiero y te amo a la vez: a tu pareja, y también a tus hijos o tus padres.",
-        "Añadir una palabra la debilita: *je t'aime bien* significa «me caes bien».",
+        "Añadir *bien* o *beaucoup* la debilita: *je t'aime bien* significa «me caes bien».",
         "*Je t'adore* parece más fuerte, pero en francés suele ser la más ligera.",
         "Responde *moi aussi* o *je t'aime aussi*. Nunca *moi non plus*: significa «yo tampoco».",
       ],
@@ -242,9 +249,11 @@ export const post: BlogPost = {
             ["Je vous aime.", "yö vu-SEM", "Os quiero (a varias personas)."],
             ["Je suis amoureux de toi. / Je suis amoureuse de toi.", "yö sui-sa-mu-RÖ / -RÖS dö TUA", "Estoy enamorado de ti. / Estoy enamorada de ti."],
             ["Je t'aime de tout mon cœur.", "yö TEM dö tu mon KÖR", "Te quiero con todo mi corazón."],
+            ["Je t'aime tellement. / Je t'aime fort.", "yö TEM tel-MAN / yö TEM FOR", "Te quiero muchísimo. / Te quiero mucho. (No digas beaucoup: le quita fuerza.)"],
             ["Je t'aime à la folie.", "yö TEM a la fo-LÍ", "Te quiero con locura."],
             ["Tu me manques.", "tü mö MANK", "Te echo de menos."],
             ["Je pense à toi.", "yö PANS a TUA", "Pienso en ti."],
+            ["Je ne t'aime pas. / Je ne t'aime plus.", "yö nö TEM PA / yö nö TEM PLÜ", "No te quiero. / Ya no te quiero."],
           ],
         },
         {
@@ -268,7 +277,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Je t'aime, je t'aime bien, je t'adore: qué significa cada una" },
         {
           type: "p",
-          text: "*Je t'aime* a secas es la fuerte, la romántica. Si le añades un adverbio se debilita en vez de reforzarse: *je t'aime bien* significa «me caes bien» y *je t'aime beaucoup*, «te tengo mucho cariño». El verbo *aimer* sirve para gustar y para querer, así que la forma sin nada es la que más pesa.",
+          text: "*Je t'aime* a secas es la fuerte, la romántica. Si le añades *bien* o *beaucoup* se debilita en vez de reforzarse: *je t'aime bien* significa «me caes bien» y *je t'aime beaucoup*, «te tengo mucho cariño». El verbo *aimer* sirve para gustar y para querer, así que la forma sin nada es la que más pesa.",
         },
         {
           type: "p",
@@ -340,7 +349,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Ponlo antes o después de la frase: *Bonne nuit, mon cœur. Je t'aime.* Buenas noches, corazón. Te quiero.",
+          text: "Ponlo antes o después de la frase: *Bonne nuit, mon cœur. Je t'aime.* Buenas noches, corazón. Te quiero. Y «mi amor, te quiero» es *je t'aime, mon amour*.",
         },
         { type: "h2", text: "Frases de amor en francés para una carta o un mensaje, con su traducción" },
         {
@@ -407,6 +416,10 @@ export const post: BlogPost = {
       ],
       faq: [
         {
+          q: "¿Qué significa je t'aime?",
+          a: "*Je t'aime* significa «te quiero» y también «te amo»: el francés usa la misma frase para las dos. Palabra por palabra es «yo te amo»: *je* (yo), *t'* (te) y *aime*, del verbo *aimer*. Sola expresa amor de pareja o el cariño por la familia cercana. Con *bien* detrás baja a «me caes bien». Y sin la *t'*, *j'aime* significa «me gusta»: *j'aime le chocolat*, me gusta el chocolate.",
+        },
+        {
           q: "¿Je t'aime es correcto?",
           a: "Sí. *Je t'aime* es la forma correcta y normal de decir te quiero o te amo a una persona en francés, con apóstrofo porque *te* pierde la e delante de vocal. A varias personas a la vez, o a alguien a quien tratas de *vous*, es *je vous aime*.",
         },
@@ -419,8 +432,8 @@ export const post: BlogPost = {
           a: "*Je t'aime* es amor romántico, para la pareja o la familia cercana. *Je t'adore* parece más fuerte, pero suele significar «me encantas» o «eres genial», y los franceses se lo dicen a los amigos sin ningún sentido romántico. Fíjate en la *t'*: sin ella, *j'adore* habla de otra cosa o de otra persona, como en *j'adore cette chanson*, me encanta esta canción. Si lo que quieres decir es te quiero, di *je t'aime*.",
         },
         {
-          q: "¿Los franceses dicen te quiero?",
-          a: "Sí, pero menos que en español. *Je t'aime* se guarda para la pareja, normalmente en privado, y para la familia cercana, como hijos y padres. Con los amigos se dice *je t'adore* o *je t'aime bien*, y por eso el *je t'aime* a secas conserva todo su peso.",
+          q: "¿Cómo se dice te quiero mucho en francés?",
+          a: "Di *je t'aime fort* o, con más fuerza, *je t'aime tellement*, «te quiero muchísimo». No lo traduzcas con *beaucoup*: *je t'aime beaucoup* se queda en «te tengo mucho cariño», que es menos, no más.",
         },
         {
           q: "¿Cómo se escribe je t'aime?",

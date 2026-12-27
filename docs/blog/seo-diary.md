@@ -3,6 +3,33 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-27: i-love-you-in-french's Spanish title says "qué significa je t'aime"
+- **Page:** /es/blog/i-love-you-in-french (FAQ and table in both languages)
+- **Why:** First run of a Sunday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First open
+  backlog item, "push the pages that sit just off page one": its named next page, /es/blog/anniversary-letter-to-boyfriend,
+  took a link on 23 Dec and waits until 6 Jan; `/templates/jar-of-reasons` (8.4, sells to searchers) is already linked
+  from 15 posts. So the next page at 11 to 20 with the most impressions, never touched by this routine: Search Console
+  (28 days to 25 Dec, brand left out) gives /es/blog/i-love-you-in-french 419 impressions at 13.6 with 1 click; "te
+  quiero en frances" 125 at 9.9, "je t'aime significado" 79 at 11.2, "je t'aime que significa" 26, "te quiero mucho en
+  frances" 18 at 14.4, "que significa je t'aime" 16, no clicks (Mexico 117, Spain 77). The title answered only half of
+  that: people ask what *je t'aime* means. Mexico mobile page one: j'aime vs je t'aime, je t'aime vs je t'aime bien,
+  Reverso-type translations, two r/French threads, a song. People also ask: "¿Qué dice je t'aime?", how to reply and
+  pronounce it, "¿Cómo se dice te quiero mucho en francés?", "...no te quiero...", "...mi amor te quiero...".
+- **What changed:** Spanish title "Te quiero en francés: qué significa je t'aime y cómo decirlo" and a description that
+  opens "Je t'aime significa te quiero y te amo en francés". In both languages: a first FAQ on what *je t'aime* means
+  (word for word, and *j'aime* = me gusta), a te quiero mucho FAQ (tellement, fort, not beaucoup) in place of the FAQ
+  that repeated the h2 "Do French people say je t'aime?", table rows for *je t'aime tellement / fort* and *je ne t'aime
+  pas / plus*, "bien or beaucoup" where the rule said "an adverb", and *je t'aime, mon amour*. `updated` today (every h2
+  already had its opening answer).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/i-love-you-in-french-2026-12-27.json`). Round 1: the
+  "adding a word makes it weaker" rule contradicted the new tellement/fort row; a Spanish FAQ line read like a
+  translation; the search reviewer wanted j'aime and the PAA questions answered. Left for later: *je te kiffe* as slang,
+  "I love you so much" in the English description. Blog tests, lint, type check and the full tests pass; `next build
+  --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and prerenders the new Spanish title.
+- **Cost:** $0.01 (two top 10s); balance $2.53
+- **Check on:** 2027-01-10 whether /es/blog/i-love-you-in-french gets clicks for "te quiero en francés" and "je t'aime
+  significado" and moves from 13.6 toward page one (Search Console, the 14 days before against the latest 14).
+
 ## 2026-12-26 (second run): happy-birthday-sister's Spanish title counts its 29 lines
 - **Page:** /es/blog/happy-birthday-sister
 - **Why:** Second run of a Saturday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First

@@ -7096,3 +7096,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-26T18:21Z | on_page/content_parsing/live | 0.00015 | blog: 36-questions-to-fall-in-love |
 | 2026-12-26T18:21Z | on_page/content_parsing/live | 0.00015 | blog: 36-questions-to-fall-in-love |
 | 2026-12-26T18:21Z | on_page/content_parsing/live | 0.00015 | blog: 36-questions-to-fall-in-love |
+| 2026-12-27T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: i-love-you-in-french |
+| 2026-12-27T04:43Z | serp/google/organic/live/advanced | 0.004 | seo: i-love-you-in-french |
