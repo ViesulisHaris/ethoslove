@@ -147,7 +147,7 @@ export const post: BlogPost = {
         },
         {
           q: "Can I send a virtual valentine anonymously?",
-          a: "On Ethos, the name shown as the sender is whatever you type in \"Your name\", up to 40 characters, so \"Your secret admirer\" works. Be sure they'll welcome it: an anonymous link from an unknown number can feel unsettling rather than romantic, so a playful hint is kinder than none.",
+          a: "On Ethos, the name shown as the sender is whatever you type in \"Your name\", up to 40 characters, so \"Your secret admirer\" works. Be sure they'll welcome it: an anonymous link from an unknown number can feel unsettling rather than romantic, so a playful hint is kinder than none. Our guide to [secret admirer notes](/blog/secret-admirer-notes) has lines to borrow and when to reveal yourself.",
         },
       ],
     },
@@ -292,7 +292,7 @@ export const post: BlogPost = {
         },
         {
           q: "¿Se puede enviar una tarjeta de San Valentín virtual de forma anónima?",
-          a: "En Ethos, el nombre que aparece como remitente es lo que escribas en «Tu nombre», hasta 40 caracteres, así que «Tu admirador secreto» vale. Asegúrate de que le va a hacer ilusión: un enlace anónimo de un número desconocido puede inquietar más que enamorar, así que una pista divertida es más amable que ninguna.",
+          a: "En Ethos, el nombre que aparece como remitente es lo que escribas en «Tu nombre», hasta 40 caracteres, así que «Tu admirador secreto» vale. Asegúrate de que le va a hacer ilusión: un enlace anónimo de un número desconocido puede inquietar más que enamorar, así que una pista divertida es más amable que ninguna. Nuestra guía de [cartas de admirador secreto](/blog/secret-admirer-notes) tiene frases para copiar y cuándo desvelarte.",
         },
       ],
     },

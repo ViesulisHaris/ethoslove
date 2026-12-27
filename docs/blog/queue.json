@@ -281,19 +281,6 @@
   "difficulty": 0
  },
  {
-  "slug": "secret-admirer-notes",
-  "keyword": "secret admirer notes",
-  "keyword_es": "notas de admirador secreto",
-  "occasion": "valentines",
-  "templates": [
-   "doodle-note",
-   "fortune-cookie"
-  ],
-  "angle": "Secret admirer notes that charm rather than alarm: how to keep it kind, when to reveal yourself, with lines to borrow.",
-  "volume": 170,
-  "difficulty": 0
- },
- {
   "slug": "gift-tag-messages",
   "keyword": "what to write on a gift tag",
   "keyword_es": "dedicatorias para regalos",

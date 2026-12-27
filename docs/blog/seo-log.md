@@ -7129,3 +7129,13 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-27T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
 | 2026-12-27T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: /templates/scratch-card |
 | 2026-12-27T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: /templates/scratch-card |
+| 2026-12-27T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: secret-admirer-notes |
+| 2026-12-27T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: secret-admirer-notes |
+| 2026-12-27T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: secret-admirer-notes |
+| 2026-12-27T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: secret-admirer-notes |
+| 2026-12-27T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: secret-admirer-notes |
+| 2026-12-27T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: secret-admirer-notes |
+| 2026-12-27T18:21Z | on_page/content_parsing/live | 0.00015 | blog: secret-admirer-notes |
+| 2026-12-27T18:21Z | on_page/content_parsing/live | 0.00015 | blog: secret-admirer-notes |
+| 2026-12-27T18:21Z | on_page/content_parsing/live | 0.00015 | blog: secret-admirer-notes |
+| 2026-12-27T18:21Z | on_page/content_parsing/live | 0.00015 | blog: secret-admirer-notes |
