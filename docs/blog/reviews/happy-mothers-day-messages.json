@@ -1,0 +1,149 @@
+{
+  "slug": "happy-mothers-day-messages",
+  "keyword": "happy mothers day messages",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to make the grief advice use a name in its own example and say clearly whose mother; to drop 'the tag on flowers' from the short lines (too long for a tag, per the table); and to add lines for a friend or sister who is a mother."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to stop 'as every year' covering Portugal; to not call the domestic-service custom medieval (British Library); 'in the post' to 'paper card'; to drop an unsourced 'what people miss most'; to break two three-adjective lists and one repeated opening pattern; and five Spanish fixes (plural 'Sirven', person switch, 'la madre que ves que es', 'a dónde' and 'el largo')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a section on new mothers, daughters, sisters and friends (Hallmark and Shutterfly cover them); FAQ answers for the unanswered PAA questions (sweet emotional message, inspirational messages and wishes); the first-Sunday-of-May date first in the Spanish takeaway and dates; 'frases' in the Spanish title; and clearer wording on length in the description."
+        }
+      ],
+      "applied": [
+        "Grief paragraph rewritten with a name in the example and a clear subject, both languages, combining the reader's and editor's fixes",
+        "Short-lines paragraph: no flower tag; 'Keep a short message specific' opening; Spanish 'Estos sirven'",
+        "New h2 for a new mother, a daughter, a sister or a friend, with four lines, both languages; the lead mentions it",
+        "Two FAQ entries (sweet emotional message; inspirational messages and wishes), both languages",
+        "Spanish title 'Mensajes y frases del Día de la Madre, según quién escribe'; Spanish takeaway and dates lead with the first Sunday of May",
+        "English description: 'and how long each should be'",
+        "Dates: 'and Mexico, as every year, on 10 May'",
+        "British Library sentence reworded in both languages",
+        "'A paper card has to be sent a week early'",
+        "Three-adjective endings replaced in both FAQs",
+        "Spanish: 'te pareces ya a ella', 'la madre que ves en ella cada día', 'Ajusta la extensión según dónde lo vaya a leer', table head 'Extensión'",
+        "Polish taken: 'Mommy (or Mummy)', 'roses, peonies, tulips, sunflowers and more'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than a long list of generic wishes: it gives lines sorted by who is writing, each built on a real detail, plus how long to make it, what to ask the kids and when to send it, so I could write and send mine tonight. All round-one fixes made; polish only."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made except the Spanish 'funciona cuando' opening. Asked for: 'solo puede sonar a disculpa' (stronger than the English) to 'sin más, puede sonar'; the Spanish takeaway's 'lo' with no antecedent rewritten; 'funciona cuando es concreto' to 'tiene que ser concreto'; 'Ojalá hoy te sientes' (misread as 'feel') to 'Ojalá hoy puedas sentarte'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All six round-one fixes made. Asked only that the Spanish takeaway name Mother's Day and stop 'lo celebra' pointing back to 'el primer domingo de mayo'."
+        }
+      ],
+      "applied": [
+        "Spanish takeaway: 'Día de la Madre en 2027: domingo 2 de mayo en varios países, 7 de marzo en el Reino Unido y 9 de mayo en Estados Unidos.' (the editor's wording, which also settles the search reviewer's fix)",
+        "'un «ojalá estuviera ahí», sin más, puede sonar a disculpa'",
+        "'tiene que ser concreto'",
+        "'Ojalá hoy puedas sentarte, comer algo que no hayas cocinado tú y oír cuánto te queremos'",
+        "Polish taken to head off fixes: English takeaway 'what you call her'; Spanish description 'en nombre de los niños'; 'que nunca llegas a mandar'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a three-part formula and then believable, specific lines sorted by who is actually writing, including from far away, complicated and grieving cases, so I could send one tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim holds against the code and the saved sources; messages organised by who's writing, with concrete quotes, a length table, the 2027 dates by country and grief guidance that a generic list doesn't give, and Spanish written naturally for Spain. All round-two fixes made."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are long lists sorted by recipient; this sorts by who is writing and adds sendable lines built on a real detail, a length table, grief guidance, the kids' three questions, far-away timing and 2027 dates, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Name the two dates in 'The two dates have different roots' (editor, search)",
+        "Spanish takeaway: 'el primer domingo de mayo (día 2)' (search)",
+        "A mother-to-be line (search)",
+        "'a la hora y en la zona horaria que elijas'; 'Relaciónalo con' for 'Átalo a'; 'colours' for consistency (editor)",
+        "Takeaway wording on grouping; 'a card has room for three or four' (reader)"
+      ]
+    }
+  ]
+}

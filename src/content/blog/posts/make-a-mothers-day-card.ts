@@ -112,7 +112,7 @@ export const post: BlogPost = {
         { type: "quote", text: "You didn't have to come to every school play. You came anyway, and you clapped the loudest. Happy Mother's Day." },
         {
           type: "p",
-          text: "For a mother far away, name the habit that travels with you: \"Two time zones away and I still hear you say 'take a jacket' every time I leave the house.\" If the card needs to say more than fits on a fold, write a letter and tuck it inside: our [letter to your mother](/blog/letter-to-mom-from-daughter) has a structure and lines to borrow.",
+          text: "For a mother far away, name the habit that travels with you: \"Two time zones away and I still hear you say 'take a jacket' every time I leave the house.\" If the card needs to say more than fits on a fold, write a letter and tuck it inside: our [letter to your mother](/blog/letter-to-mom-from-daughter) has a structure and lines to borrow. For messages sorted by who is writing, from a son, from a partner on behalf of the kids or from far away, see these [Happy Mother's Day messages](/blog/happy-mothers-day-messages).",
         },
         { type: "h2", text: "When is Mother's Day, and when to start your card" },
         {
@@ -310,7 +310,7 @@ export const post: BlogPost = {
         { type: "quote", text: "No tenías por qué venir a todas las funciones del cole. Viniste igual, y fuiste la que más aplaudió. Feliz Día de la Madre." },
         {
           type: "p",
-          text: "Para una madre que vive lejos, nombra la costumbre que viaja contigo: «A dos husos horarios de distancia y sigo oyéndote decir “coge una chaqueta” cada vez que salgo de casa». Si la tarjeta tiene que decir más de lo que cabe en un pliegue, escribe una carta y métela dentro: nuestra [carta para tu madre](/blog/letter-to-mom-from-daughter) tiene una estructura y frases para tomar prestadas.",
+          text: "Para una madre que vive lejos, nombra la costumbre que viaja contigo: «A dos husos horarios de distancia y sigo oyéndote decir “coge una chaqueta” cada vez que salgo de casa». Si la tarjeta tiene que decir más de lo que cabe en un pliegue, escribe una carta y métela dentro: nuestra [carta para tu madre](/blog/letter-to-mom-from-daughter) tiene una estructura y frases para tomar prestadas. Si buscas mensajes según quién escribe, de un hijo, de tu pareja en nombre de los niños o desde lejos, mira estos [mensajes para el Día de la Madre](/blog/happy-mothers-day-messages).",
         },
         { type: "h2", text: "Cuándo es el Día de la Madre y cuándo empezar la tarjeta" },
         {

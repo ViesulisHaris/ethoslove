@@ -1,21 +1,5 @@
 [
  {
-  "slug": "happy-mothers-day-messages",
-  "keyword": "happy mothers day messages",
-  "keyword_es": "mensajes para el día de la madre",
-  "occasion": "mothers-day",
-  "templates": [
-   "bouquet",
-   "recipe-box",
-   "the-letter"
-  ],
-  "angle": "Mother's Day messages by who's writing (son, daughter, partner on behalf of the kids, from far away) and by length, with what to write when it's complicated. not_before is ten weeks before Mothering Sunday in the UK (7 Mar 2027).",
-  "volume": 27100,
-  "volume_es": 720,
-  "difficulty": 5,
-  "not_before": "2026-12-27"
- },
- {
   "slug": "things-to-talk-about-with-your-boyfriend",
   "keyword": "things to talk about with your boyfriend",
   "keyword_es": "temas de conversación con tu novio",
