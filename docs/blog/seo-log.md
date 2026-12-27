@@ -7127,3 +7127,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-27T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
 | 2026-12-27T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
 | 2026-12-27T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
+| 2026-12-27T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: /templates/scratch-card |
+| 2026-12-27T16:43Z | serp/google/organic/live/advanced | 0.006 | seo: /templates/scratch-card |

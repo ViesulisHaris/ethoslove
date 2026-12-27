@@ -1,0 +1,35 @@
+{
+  "slug": "birthday-card-ideas",
+  "keyword": "birthday card ideas",
+  "change": "One sentence at the end of the scratch-off card section linking /templates/scratch-card with the searched words (\"digital scratch card\" / \"rasca y gana digital\"), both languages; updated set to 2026-12-27.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": { "answers": 10, "usable": 10, "trust": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts cards by the time you have, with working steps and lines you'd actually write, where the ranking pages give galleries; the new sentence reads as a shortcut for the drying time, not an ad, and keeps the text at two product mentions. Polish: say 'paid once' and 'on their phone' in the new sentence; 'ten to fifteen minutes' to match the table."
+        },
+        {
+          "reviewer": "editor",
+          "scores": { "accuracy": 10, "voice": 10, "spanish": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The new sentence matches the scratch card manifest and Template.tsx (a photo and a line under foil, cleared with a finger), the Spanish uses the manifest's 'metalizado' and reads like Spain, and the text stays at two product mentions; each idea with a time, materials and a line beats the top results. Polish: 'under each card's foil' for the stack."
+        },
+        {
+          "reviewer": "search",
+          "scores": { "better": 10, "search": 10 },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "You can pick a card by the time you have and make it tonight, rather than browse a gallery or a shop; the link sits where the reader hits the drying-time obstacle, with the searched words as its anchor in both languages. Polish for the next refresh: the 'greeting card trends for 2026' FAQ will soon read as stale."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

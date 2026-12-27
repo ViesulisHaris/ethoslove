@@ -270,6 +270,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan; meanwhile `/templates/scratch-card` ("scratch card
     maker" 85 at 11.2, "digital scratch cards" 129 at 16.8; linked from five posts), then `/digital-cards` once the test
     knows it.
+  - 2026-12-27 (second run): `/templates/scratch-card` (85 impressions at 11.2 for "scratch card maker", 129 at 16.8 for
+    "digital scratch cards"; out of the US mobile top 20 today) now linked from birthday-card-ideas' scratch-off section
+    ("digital scratch card" / "rasca y gana digital"). how-to-ask-someone-to-be-your-valentine refused it: a third
+    product mention in its text. Next on this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan, then
+    `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

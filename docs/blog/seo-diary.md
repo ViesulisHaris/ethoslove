@@ -3,6 +3,31 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-27 (second run): birthday-card-ideas links /templates/scratch-card with "digital scratch card"
+- **Page:** /templates/scratch-card (link from /blog/birthday-card-ideas, both languages)
+- **Why:** Second run of a Sunday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First
+  open backlog item, "push the pages that sit just off page one": its named next page, /es/blog/anniversary-letter-to-boyfriend,
+  waits until 6 Jan, so the item's "meanwhile" page, `/templates/scratch-card`. Search Console (28 days to 25 Dec, brand
+  left out): the page 605 impressions at 23.3 with 3 clicks; "scratch card maker" 85 at 11.2, "digital scratch cards" 129
+  at 16.8, "digital scratch card" 175 at 30.4. On US mobile today it is out of the top 20 for both "scratch card maker"
+  and "digital scratch card" (12 for the first on 3 Dec). Page one: Scraaatch, Send a Scratch, embeddable.co, Gifft.me,
+  Common Ninja, InteractiveWish, Puzzel.org, two Reddit threads, YouTube. People also ask: "How can I make my own scratch
+  card?", "Can I create scratch cards online?", "Is there a free app for creating digital scratch cards?". Linked inside
+  a sentence before from five posts only. birthday-card-ideas has a DIY scratch-off card section and was never touched
+  by this routine.
+- **What changed:** at the end of birthday-card-ideas' "The scratch-off card" section: "Short on drying time? A digital
+  scratch card puts a photo and a line under foil they clear with a finger." / "¿No da tiempo a que seque? Un rasca y gana
+  digital esconde una foto y una frase bajo un metalizado que se quita con el dedo." `updated` today. Also tried the same
+  link on the "With a reveal" item of how-to-ask-someone-to-be-your-valentine: the reader counted it as a third product
+  mention in the text (VOICE.md allows two), with the template block a paragraph below, so that post was left unchanged.
+- **Panel:** 10/10/10 after 1 round (`docs/blog/reviews/refresh/birthday-card-ideas-2026-12-27.json`). Left for later:
+  "paid once" and "on their phone" in the new sentence, the "greeting card trends for 2026" FAQ at the next refresh. Blog
+  tests, lint, type check and the full tests pass; `next build --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and
+  prerenders both languages with the link.
+- **Cost:** $0.012 (two top 20s); balance $2.20
+- **Check on:** 2027-01-10 whether /templates/scratch-card moves from 11.2 for "scratch card maker" and 16.8 for "digital
+  scratch cards" toward page one (Search Console, the 14 days before against the latest 14).
+
 ## 2026-12-27: i-love-you-in-french's Spanish title says "qué significa je t'aime"
 - **Page:** /es/blog/i-love-you-in-french (FAQ and table in both languages)
 - **Why:** First run of a Sunday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First open

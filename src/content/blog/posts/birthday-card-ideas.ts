@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "birthday-card-ideas",
   published: "2026-12-10",
+  updated: "2026-12-27",
   occasion: "birthday",
   templates: ["popup-card", "birthday-cinema", "scratch-card"],
   content: {
@@ -72,7 +73,7 @@ export const post: BlogPost = {
         { type: "h3", text: "The scratch-off card" },
         {
           type: "p",
-          text: "Write a short line or a plan on the card (\"Saturday: the coast, just us\"), cover it with clear packing tape, then paint over it with about two parts acrylic paint to one part dish soap. Two coats, left to dry, and a coin scratches it off. For what to hide under it, see these [scratch card ideas](/blog/scratch-card-ideas).",
+          text: "Write a short line or a plan on the card (\"Saturday: the coast, just us\"), cover it with clear packing tape, then paint over it with about two parts acrylic paint to one part dish soap. Two coats, left to dry, and a coin scratches it off. For what to hide under it, see these [scratch card ideas](/blog/scratch-card-ideas). Short on drying time? A [digital scratch card](/templates/scratch-card) puts a photo and a line under foil they clear with a finger.",
         },
         { type: "h2", text: "Funny birthday card ideas" },
         {
@@ -262,7 +263,7 @@ export const post: BlogPost = {
         { type: "h3", text: "La tarjeta de rasca y gana" },
         {
           type: "p",
-          text: "Escribe una frase corta o un plan en la tarjeta («Sábado: la playa, tú y yo»), tápalo con cinta de embalar transparente y píntalo encima con una mezcla de dos partes de pintura acrílica por una de lavavajillas líquido. Dos capas, deja secar, y se rasca con una moneda. Para saber qué esconder debajo, mira estas [ideas para tarjetas de rasca y gana](/blog/scratch-card-ideas).",
+          text: "Escribe una frase corta o un plan en la tarjeta («Sábado: la playa, tú y yo»), tápalo con cinta de embalar transparente y píntalo encima con una mezcla de dos partes de pintura acrílica por una de lavavajillas líquido. Dos capas, deja secar, y se rasca con una moneda. Para saber qué esconder debajo, mira estas [ideas para tarjetas de rasca y gana](/blog/scratch-card-ideas). ¿No da tiempo a que seque? Un [rasca y gana digital](/templates/scratch-card) esconde una foto y una frase bajo un metalizado que se quita con el dedo.",
         },
         { type: "h2", text: "Ideas para tarjetas de cumpleaños graciosas" },
         {
