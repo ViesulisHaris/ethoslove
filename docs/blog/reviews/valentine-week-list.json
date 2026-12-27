@@ -1,0 +1,99 @@
+{
+  "slug": "valentine-week-list",
+  "keyword": "valentine week list",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Long-distance intro and takeaway said 'their morning' while the table gave other times; the Hug Day table cell didn't say ten seconds of what; Chocolate Day and Teddy Day had no line to send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Paper Hearts' letter opens on a tap after night falls, not by itself (Template.tsx); the Cadbury sentence's 'who' hung off 'the 1860s'; Spanish: 'sitúa en Richard Cadbury' unnatural, 'la mitad de la semana' read as half the week, one sentence mixed vosotros and tú imperatives."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Day counts slipped (six vs seven days left after Rose Day, 'six small things', 'day one of seven' in an eight-day week); the anti-Valentine list gave only names where ranking pages explain each day."
+        }
+      ],
+      "applied": [
+        "Long-distance intro and takeaway now say 'timed by their clock', main gift 'at midnight as their 14th begins' (both languages)",
+        "Hug Day cell: 'A ten-second hug, or a voice note'",
+        "Sample lines added for Chocolate Day and Teddy Day (both languages)",
+        "Day counts corrected: seven more days, seven small things, 'Day one of eight' (both languages)",
+        "One-line meaning for each anti-Valentine day (both languages)",
+        "Paper Hearts note: night falls and the letter is one tap away",
+        "Cadbury sentence restructured; Spanish uses 'atribuye ... a'",
+        "Spanish: 'Los días centrales', 'Elige' (tú)",
+        "Polish taken: whiteboard marker, hoodie 'sent', 'oso de peluche', Spanish title with 'fechas'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made; beyond the dates it gives something concrete to do or send each day, with lines worth copying and a long-distance schedule in their time."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page with the 2027 dates and weekdays next to one concrete gesture per day, a long-distance plan and the anti-Valentine dates, and every claim checks out against the code or a named source."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Pairs the 2027 dates with something to do each day, lines to borrow, a long-distance plan timed to their clock, a low-budget list and dated anti-Valentine days, where ranking pages offer a dates list with gift links; every People also ask question answered."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'The boxed kind has a good story'; table cell 'Midnight, as their 14th begins'",
+        "Editor: Spanish wording tweaks ('Hay una cosa que se llama', 'Haz un guiño a la semana entera', 'antes de que acabe el mes'), 'A note that finally says it'",
+        "Search: name Rose, Propose and Chocolate Day in the budget sentence; note on the Hug/Kiss order mix-up"
+      ]
+    }
+  ]
+}

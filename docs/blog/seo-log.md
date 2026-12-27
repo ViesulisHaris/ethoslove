@@ -7122,3 +7122,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |
 | 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |
 | 2026-12-27T10:22Z | serp/google/organic/live/advanced | 0.004 | blog: valentines-day-puns |
+| 2026-12-27T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: valentine-week-list |
+| 2026-12-27T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: valentine-week-list |
+| 2026-12-27T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
+| 2026-12-27T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |
+| 2026-12-27T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: valentine-week-list |

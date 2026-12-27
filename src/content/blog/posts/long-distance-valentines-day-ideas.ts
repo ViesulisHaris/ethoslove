@@ -104,7 +104,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "More ideas by budget are in [long distance relationship gifts](/blog/long-distance-relationship-gifts), with separate lists for a [long distance boyfriend](/blog/long-distance-gifts-for-boyfriend) and a [long distance girlfriend](/blog/long-distance-gifts-for-girlfriend).",
+          text: "More ideas by budget are in [long distance relationship gifts](/blog/long-distance-relationship-gifts), with separate lists for a [long distance boyfriend](/blog/long-distance-gifts-for-boyfriend) and a [long distance girlfriend](/blog/long-distance-gifts-for-girlfriend). To spread it over the whole week instead, the [Valentine week list](/blog/valentine-week-list) has one small thing to send each day from Rose Day on 7 February.",
         },
         {
           type: "tip",
@@ -298,7 +298,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Tienes más ideas por presupuesto en [regalos para parejas a distancia](/blog/long-distance-relationship-gifts), con listas aparte para un [novio a distancia](/blog/long-distance-gifts-for-boyfriend) y una [novia a distancia](/blog/long-distance-gifts-for-girlfriend).",
+          text: "Tienes más ideas por presupuesto en [regalos para parejas a distancia](/blog/long-distance-relationship-gifts), con listas aparte para un [novio a distancia](/blog/long-distance-gifts-for-boyfriend) y una [novia a distancia](/blog/long-distance-gifts-for-girlfriend). Si prefieres repartirlo por toda la semana, la [semana de San Valentín](/blog/valentine-week-list) tiene un detalle para enviar cada día, desde el Día de la Rosa, el 7 de febrero.",
         },
         {
           type: "tip",
