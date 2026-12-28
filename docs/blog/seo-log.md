@@ -7228,3 +7228,11 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-28T04:47Z | serp/google/organic/live/advanced | 0.004 | seo: how-to-ask-her-to-be-your-girlfriend |
 | 2026-12-28T04:47Z | serp/google/organic/live/advanced | 0.004 | seo: how-to-ask-her-to-be-your-girlfriend |
 | 2026-12-28T04:47Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | seo: how-to-ask-her-to-be-your-girlfriend |
+| 2026-12-28T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: things-to-talk-about-with-your-boyfriend |
+| 2026-12-28T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: things-to-talk-about-with-your-boyfriend |
+| 2026-12-28T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: things-to-talk-about-with-your-boyfriend |
+| 2026-12-28T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: things-to-talk-about-with-your-boyfriend |
+| 2026-12-28T06:21Z | dataforseo_labs/google/ranked_keywords/live | 0.024 | blog: monday refill |
+| 2026-12-28T06:21Z | dataforseo_labs/google/ranked_keywords/live | 0.024 | blog: monday refill |
+| 2026-12-28T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: monday refill |
+| 2026-12-28T06:21Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: monday refill |

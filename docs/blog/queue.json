@@ -1,20 +1,5 @@
 [
  {
-  "slug": "things-to-talk-about-with-your-boyfriend",
-  "keyword": "things to talk about with your boyfriend",
-  "keyword_es": "temas de conversación con tu novio",
-  "occasion": "just-because",
-  "templates": [
-   "fortune-cookie",
-   "text-thread"
-  ],
-  "angle": "Topics rather than a question list: what to talk about on the phone, over text, on a long drive and when the conversation has gone flat, with a first line for each; distinct from questions-to-ask-your-boyfriend, which it links up to as its hub.",
-  "volume": 5400,
-  "volume_es": 30,
-  "difficulty": 3,
-  "group": "questions"
- },
- {
   "slug": "never-have-i-ever-questions-for-couples",
   "keyword": "never have i ever questions for couples",
   "keyword_es": "preguntas de yo nunca para parejas",
@@ -25,7 +10,6 @@
   ],
   "angle": "Never have I ever for couples sorted by how well you know each other (new, years in, long distance), with the rules for two players and a spicy set kept tasteful; shows a scratch card revealing one statement at a time. Found in trycandle.app and connectedcouples.app's rankings, 21 Dec 2026.",
   "volume": 1300,
-  "volume_es": null,
   "difficulty": 0
  },
  {
@@ -373,5 +357,63 @@
   "angle": "A letter to the man you will marry, for the engagement or the wedding morning, with structure, sample lines and how to schedule it to open on the day.",
   "volume": 140,
   "difficulty": 0
+ },
+ {
+  "slug": "letter-to-my-sister",
+  "keyword": "letter to my sister",
+  "keyword_es": "carta para mi hermana",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake"
+  ],
+  "angle": "What to put in a letter to your sister (shared childhood details, the thing you never said, a hard year, her wedding or a new baby), with a structure and sample paragraphs; the Spanish results are thin lists of phrases. Added on the 28 Dec refill.",
+  "volume": 320,
+  "volume_es": 50,
+  "difficulty": 0
+ },
+ {
+  "slug": "romantic-gestures-for-him",
+  "keyword": "romantic gestures for him",
+  "keyword_es": "detalles románticos para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "jar-of-reasons",
+   "the-letter",
+   "scratch-card"
+  ],
+  "angle": "Year-round romantic gestures for him sorted by time and money (two minutes, an evening, a weekend), with what to say alongside each; distinct from romantic-gestures-for-valentines-day, which is about one day. trycandle.app ranks for 'romantic gestures' (1,900). Added on the 28 Dec refill.",
+  "volume": 390,
+  "volume_es": 10,
+  "difficulty": 0
+ },
+ {
+  "slug": "online-activities-for-couples",
+  "keyword": "online activities for couples",
+  "keyword_es": "actividades online para parejas",
+  "occasion": "just-because",
+  "templates": [
+   "fortune-cookie",
+   "text-thread"
+  ],
+  "angle": "Things two people can do online together, in the same room or apart: games on two phones, watching in sync, building something together, with how long each takes. trycandle.app ranks 12th for it (6,600, KD 12). Check it against virtual-date-ideas-long-distance before writing: if the searchers want long-distance dates, make that post answer it instead. Added on the 28 Dec refill.",
+  "volume": 6600,
+  "difficulty": 12
+ },
+ {
+  "slug": "christmas-letter-to-son",
+  "keyword": "christmas letter to son",
+  "keyword_es": "carta de navidad para mi hijo",
+  "occasion": "christmas",
+  "templates": [
+   "the-letter",
+   "the-stocking",
+   "snow-globe"
+  ],
+  "angle": "A Christmas letter from a parent to a son (a child, a teenager, a grown son away from home), with a structure and sample paragraphs. Chosen by Search Console: 'carta de navidad para mi hijo' showed us at position 3 in December with no post answering it. Added on the 28 Dec refill.",
+  "volume": 10,
+  "volume_es": 50,
+  "difficulty": 0,
+  "not_before": "2027-10-16"
  }
 ]

@@ -1,0 +1,142 @@
+{
+  "slug": "things-to-talk-about-with-your-boyfriend",
+  "keyword": "things to talk about with your boyfriend",
+  "research_note": "WebFetch and the page reader could not be used this run (hosts outside the session's network; the page reader was stopped), so the sources were checked through WebSearch results: the Gottman Institute's 'Turn Toward Instead of Away' page and Greater Good in Action's 'Exciting Activities for Couples' practice (Aron et al. 2000, JPSP 78(2), PubMed 10707334).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to change the description in both languages: it promised an opening line for every topic, which many topics don't have. Polish: US/UK-neutral 'parcel', 'match', 'queue'; an opener for the five-years topic."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to stop promising a first line for every topic (description, lead, hub link, both languages); fix Spanish calques ('llamadas de atención' for bids, 'trae un tema', 'insiste', 'se sienta vivida', 'comida de consuelo', 'si se siente', two table cells) and 'lo primero que te fijaste'; and 'already ready' in English. Verified both templates, the games and every link against the code, and the Gottman and Aron figures by search."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Unsupported claim about an Ethos page: 'The [just because](/occasions/just-because) page has ideas for a night that's about the two of you, not the admin.' src/content/occasions.ts ('just-because') and src/content/occasion-ideas.ts show the page holds gift ideas, what to write, what to add and when to send. It has no ideas for an evening."
+          ],
+          "summary": "Dealbreaker: the just-because link promised ideas for an evening; the page holds gift ideas. Fixes: description, lead and the hub's link promised a first line for every topic; add a short FAQ answer to the '50 questions' People-also-ask question. Polish: title wording, use 'what to talk about with your boyfriend' in the text, a health topic, more flirty samples."
+        }
+      ],
+      "applied": [
+        "Description, lead and the hub's new link no longer promise a first line for every topic (EN and ES)",
+        "The just-because link now says what the page holds: gift ideas that need no occasion (EN and ES)",
+        "FAQ: the daily-talk question replaced with the People-also-ask '50 questions to ask your boyfriend', answered with samples and the 160-question hub",
+        "Spanish: 'intentos de conexión', 'saca un tema', 'Repregunta', 'se note compartida', 'Si lo notas', '¿Qué comida te arregla un mal día?', '¿En qué te fijaste primero de mí?', two table cells rewritten",
+        "'already ready' cut; 'queue' and 'parcel' made neutral for US and UK readers",
+        "'What to talk about with your boyfriend' worked into the running-out section (EN and ES), with one sentence cut to keep the answer-first paragraph under 60 words"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts topics by the moment you're actually in, gives lines to send this week and says what to save for later, which a long undifferentiated question list doesn't. Round 1's description fix confirmed in both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes confirmed. One fix: 'A dream you dropped' contradicts the next sentence (his dream) and the Spanish; make it 'A dream he dropped'. Polish: the bad-day question appears three times; a quiz night isn't a class; minor Spanish word order."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the long, theme-sorted lists that rank now, it tells you what to talk about in the moment you're in, what to save for later, and gives lines to send, plus how to keep it going and what to do when it dries up. All round 1 fixes confirmed."
+        }
+      ],
+      "applied": [
+        "'A dream you dropped' -> 'A dream he dropped'",
+        "Polish taken to head off a fix: the 50-questions FAQ's deep example changed so the bad-day question doesn't appear three times (EN and ES); 'Try a class for one evening' reworded, since a quiz night isn't a class (EN and ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a flat list of questions, it sorts topics by where you are with him this week (texting, on a call, driving, on the sofa) and gives first lines you could send tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Topics sorted by where the conversation happens, first lines to send and what to save for later, which generic lists of 100 topics don't do; every claim checked against the templates, games, pages and the two sources. Round 2's fix confirmed."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of one long list of topics or questions, it tells you what to raise over text, on a call, on a drive or when talk has dried up, gives the opening line, and answers every People-also-ask question in the data."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Lead: brackets around the moment examples",
+        "50-questions FAQ deep example is close to deep question 3; pick another",
+        "ES: 'habla con historias', 'Hay investigación detrás', '¿Cómo es una buena vida…ochenta años?', word order of 'ordenadas según el tiempo que lleváis', 'basura' narrower than chores",
+        "Table 'their own ten minutes' vs the ten-minute rule; an opener for the five-years topic; long-distance tips link could say 'a bad week'; 'conversation topics' in the lead; a line for new couples"
+      ]
+    }
+  ]
+}

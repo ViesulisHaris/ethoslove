@@ -51,6 +51,10 @@ export const post: BlogPost = {
             "**Let him pass.** \"Ask me another time\" is a fine answer. Come back to it in a month.",
           ],
         },
+        {
+          type: "p",
+          text: "If questions still feel too formal, bring a topic instead: our [things to talk about with your boyfriend](/blog/things-to-talk-about-with-your-boyfriend) are sorted by the moment, over text, on the phone or on a long drive, with first lines to borrow.",
+        },
         { type: "h2", text: "Fun questions to ask your boyfriend" },
         {
           type: "p",
@@ -379,6 +383,10 @@ export const post: BlogPost = {
             "**Nunca uses la respuesta en su contra.** Si una pregunta sobre su ex o sus miedos sale luego en una discusión, dejará de contestar con sinceridad.",
             "**Deja que se la salte.** «Pregúntamelo otro día» es una respuesta válida. Vuelve a ella dentro de un mes.",
           ],
+        },
+        {
+          type: "p",
+          text: "Si las preguntas te siguen pareciendo demasiado formales, saca un tema: nuestros [temas para hablar con tu novio](/blog/things-to-talk-about-with-your-boyfriend) están ordenados según el momento (por mensaje, por teléfono o en un viaje en coche), con frases para empezar.",
         },
         { type: "h2", text: "Preguntas divertidas para tu novio" },
         {
