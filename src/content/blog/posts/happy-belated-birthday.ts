@@ -3,6 +3,7 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "happy-belated-birthday",
   published: "2026-12-12",
+  updated: "2026-12-28",
   occasion: "birthday",
   templates: ["popup-card", "balloons", "party-animals"],
   content: {
@@ -130,7 +131,7 @@ export const post: BlogPost = {
           items: [
             "Happy belated birthday. Late, but I mean every word.",
             "Missed the day, never forgot you. Happy belated.",
-            "Happy birthday, a little late and a lot of love.",
+            "Happy belated birthday, with a lot of love. I owe you a long hug.",
             "Belated birthday wishes. Those photos from Saturday look like the best night.",
             "Happy belated. Coffee this week? My treat, obviously.",
             "Hope your birthday was as good as you are. Sorry I'm late.",
@@ -189,7 +190,7 @@ export const post: BlogPost = {
       faq: [
         {
           q: "Is it correct to say \"happy belated birthday\"?",
-          a: "Yes. Strictly, it's the wishes that are late, so \"belated happy birthday\" or \"belated birthday wishes\" is the tidier grammar. But \"happy belated birthday\" is the phrase most people use and see on cards, and no one will read it as a mistake. Use whichever sounds like you.",
+          a: "Yes, and it means \"happy birthday, though the day has passed.\" Strictly, it's the wishes that are late, so \"belated happy birthday\" or \"belated birthday wishes\" is the tidier grammar. But \"happy belated birthday\" is the phrase most people use and see on cards, and no one will read it as a mistake. Use whichever sounds like you.",
         },
         {
           q: "How do you wish someone a happy belated birthday?",
@@ -207,11 +208,15 @@ export const post: BlogPost = {
           q: "How do you make a late wish feel special?",
           a: "Give it effort a quick text doesn't have: a voice note, a few photos of them from the year, or a redo with candles and the song. Most of all, book something: a dinner, a call or a day out with a real date. A plan turns an apology into something to look forward to.",
         },
+        {
+          q: "How do you say happy birthday after the day has passed?",
+          a: "\"Happy belated birthday\", \"belated birthday wishes\" or \"happy birthday, a little late\", and to soften it, \"happy belated birthday, with a lot of love\". If you'd rather not mention the delay, especially at work, write \"Hope you had a great birthday\": it still wishes them well, with no apology needed.",
+        },
       ],
     },
     es: {
-      title: "Feliz cumpleaños atrasado: felicitaciones que sí llegan",
-      description: "Feliz cumpleaños atrasado para tu pareja, amigos, familia o compañeros de trabajo: frases graciosas, mensajes cortos y cómo hacer que no parezca un olvido.",
+      title: "Feliz cumpleaños atrasado, pero con mucho cariño: 29 frases",
+      description: "Felicidades con retraso, pero con mucho cariño: 29 frases de feliz cumpleaños atrasado para tu pareja, amigos, familia o el trabajo, y hasta cuándo mandarlas.",
       keyword: "feliz cumpleaños atrasado",
       lead: "Para felicitar un cumpleaños atrasado, reconoce el retraso en una frase corta, ahórrate la excusa larga y dedica el resto del mensaje a esa persona. «Feliz cumpleaños atrasado. Llego tarde, no te he olvidado y la cena del viernes la pago yo». Aquí tienes felicitaciones para tu pareja, amigos, familia y compañeros de trabajo, frases graciosas, mensajes cortos, hasta cuándo se puede felicitar y cómo hacer que cuente.",
       takeaways: [
@@ -333,7 +338,7 @@ export const post: BlogPost = {
           items: [
             "Feliz cumpleaños atrasado. Tarde, pero lo digo de corazón.",
             "Se me pasó el día, pero tú no. Felicidades atrasadas.",
-            "Feliz cumpleaños, un poco tarde y con mucho cariño.",
+            "Feliz cumpleaños atrasado, pero con mucho cariño. Te debo un abrazo de los largos.",
             "Felicidades atrasadas. Las fotos del sábado parecen de la mejor noche.",
             "Feliz cumpleaños atrasado. ¿Un café esta semana? Invito yo, claro.",
             "Espero que tu cumpleaños fuera tan bueno como tú. Perdona el retraso.",
@@ -392,7 +397,7 @@ export const post: BlogPost = {
       faq: [
         {
           q: "¿Se dice «feliz cumpleaños atrasado»?",
-          a: "Sí. Si somos estrictos, lo que llega tarde es la felicitación, así que «felicidades atrasadas» o «felicitación con retraso» son las formas más cuidadas. Pero «feliz cumpleaños atrasado» es lo que dice casi todo el mundo y lo que sale en las tarjetas, y nadie lo va a leer como un error.",
+          a: "Sí, y significa «te felicito, aunque el día ya haya pasado». Si somos estrictos, lo que llega tarde es la felicitación, así que «felicidades atrasadas» o «felicitación con retraso» son las formas más cuidadas. Pero «feliz cumpleaños atrasado» es lo que dice casi todo el mundo y lo que sale en las tarjetas, y nadie lo va a leer como un error.",
         },
         {
           q: "¿Cómo felicitar a una persona un día después de su cumpleaños?",
@@ -409,6 +414,10 @@ export const post: BlogPost = {
         {
           q: "¿Cómo hacer que una felicitación tardía sea especial?",
           a: "Dale un esfuerzo que un mensaje rápido no tiene: una nota de voz, unas fotos suyas del año o repetir el cumpleaños con velas y canción. Sobre todo, cierra un plan: una cena, una llamada o una escapada con fecha de verdad. Un plan convierte la disculpa en algo que esperar.",
+        },
+        {
+          q: "¿Cómo se dice feliz cumpleaños si ya pasó?",
+          a: "«Felicidades atrasadas», «feliz cumpleaños atrasado» o «felicidades con retraso», y para suavizarlo, «feliz cumpleaños atrasado, pero con mucho cariño». Si prefieres no mencionar el retraso, sobre todo en el trabajo, escribe «Espero que pasaras un cumpleaños genial»: felicita igual y no hace falta pedir perdón.",
         },
       ],
     },

@@ -3,6 +3,32 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-28 (second run): happy-belated-birthday's Spanish title says "pero con mucho cariño: 29 frases"
+- **Page:** /es/blog/happy-belated-birthday
+- **Why:** Second run of a Monday; the weekly jobs ran this morning. No comparison post is 60 days old. The first open
+  backlog item still has no page free (anniversary-letter-to-boyfriend waits until 6 Jan), so the data list, item 1,
+  seen but not clicked: Search Console (28 days to 26 Dec, brand left out) gives the Spanish page 258 impressions at 8.2
+  with no clicks: "feliz cumpleaños atrasado pero con mucho cariño" 49 at 8.3, the keyword 44 at 7.8, "felicidades con
+  retraso" 32 at 8.4, "felicidades atrasadas" 20 at 9.6, "como se dice cuando felicitas a alguien despues de su
+  cumpleaños" 9. The old title ("...: felicitaciones que sí llegan") said none of it. Spain and Mexico mobile page one:
+  image boards, articles with a count and "con cariño" in the title ("43 formas de felicitar con cariño", "100 frases"),
+  a video. People also ask: "¿Cómo se dice feliz cumpleaños si ya pasó?" and "¿Qué significa decir feliz cumpleaños
+  atrasado?" had no answer. The other seen-but-not-clicked pages were touched inside 14 days (golden-birthday 20 Dec,
+  happy-birthday-cousin and happy-heavenly-birthday 24 Dec, happy-birthday-sister 26 Dec) or are Christmas pages, now
+  past. Never touched by this routine.
+- **What changed:** Spanish title "Feliz cumpleaños atrasado, pero con mucho cariño: 29 frases" (the post holds 29 lines);
+  description "Felicidades con retraso, pero con mucho cariño: 29 frases..."; one short line in each language now "pero
+  con mucho cariño" / "with a lot of love"; the first FAQ says what the phrase means; a new last FAQ in both languages,
+  "¿Cómo se dice feliz cumpleaños si ya pasó?". `updated` today (every h2 already had its opening).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/happy-belated-birthday-2026-12-28.json`). Round 1: the
+  English last FAQ lacked the Spanish answer's softening line. Left for later: "con mucho cariño" in the short-messages
+  h2 and the Spanish lead, a shareable image for the images block. Blog tests, lint, type check and the full tests pass;
+  `next build --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and prerenders the new Spanish title.
+- **Cost:** $0.008 (two top 10s); balance $1.06
+- **Check on:** 2027-01-11 whether /es/blog/happy-belated-birthday gets its first clicks for "feliz cumpleaños atrasado
+  pero con mucho cariño" and "felicidades con retraso" (Search Console, the 14 days before against the latest 14).
+  **Balance:** $1.06, so the next runs can make almost no paid calls and Thursday's rank check can't run without a top-up.
+
 ## 2026-12-28: how-to-ask-her-to-be-your-girlfriend's Spanish title says "también por chat", the page says "declararte"
 - **Page:** /es/blog/how-to-ask-her-to-be-your-girlfriend
 - **Why:** First run of a Monday: the rank check and link prospects ran (below). No comparison post is 60 days old (the

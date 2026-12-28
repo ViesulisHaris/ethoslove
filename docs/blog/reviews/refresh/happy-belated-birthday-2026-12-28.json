@@ -1,0 +1,30 @@
+{
+  "slug": "happy-belated-birthday",
+  "keyword": "happy belated birthday",
+  "change": "Seen but not clicked, on the Spanish side (Search Console, 28 days to 26 Dec, brand left out): /es/blog/happy-belated-birthday 258 impressions at 8.2 with no clicks. Its searches: \"feliz cumpleaños atrasado pero con mucho cariño\" 49 at 8.3, \"feliz cumpleaños atrasado\" 44 at 7.8, \"felicidades con retraso\" 32 at 8.4, \"felicidades atrasadas\" 20 at 9.6, \"como se dice cuando felicitas a alguien despues de su cumpleaños\" 9, \"feliz cumpleaños con retraso\" 8. Spain and Mexico mobile page one: image boards (\"20 ideas de Feliz Cumpleaños atrasado\"), articles with counts and \"con cariño\" in the title (\"...: 43 formas de felicitar con cariño\", \"100 frases para felicitar un cumpleaños atrasado\"), a video; People also ask: \"¿Cómo decir feliz cumpleaños atrasado?\", \"¿Cómo se dice feliz cumpleaños si ya pasó?\", \"¿Cómo felicitar a una persona un día después de su cumpleaños?\", \"¿Qué significa decir feliz cumpleaños atrasado?\". Spanish title now \"Feliz cumpleaños atrasado, pero con mucho cariño: 29 frases\" and a description that opens \"Felicidades con retraso, pero con mucho cariño\"; one short line in each language now says \"pero con mucho cariño\" / \"with a lot of love\"; the first FAQ says what the phrase means; a new last FAQ in both languages answers how to say happy birthday once the day has passed. updated 2026-12-28 (every h2 already had its 40 to 60 word opening).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It beats a plain list of wishes because it gives sendable lines by relationship and a timing table saying what to send depending on how late you are, with the templates only after the advice. Polish: the new FAQ partly repeats the 'Other ways to say it' paragraph; the coworker section assumes you admit the miss." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the Spanish last FAQ adds \"y para suavizarlo, «feliz cumpleaños atrasado, pero con mucho cariño»\", which the English lacked; add \"and to soften it, \\\"happy belated birthday, with a lot of love\\\"\". Polish: «aunque el día ya haya pasado»; \"especially at work\". Verified the 29 count, the three template notes against manifest, schema and Template, the price token, every internal link." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Instead of image boards or a long list of near-identical phrases, it gives 29 lines sorted by who they're for, what to send by how late you are, and a dated plan to make up for it; the title matches the top search word for word and every People also ask question is answered. Polish: «pero con mucho cariño» in the Spanish lead and an h2; a description that doesn't repeat the title; an image some day." }
+      ],
+      "applied": [
+        "the editor's fix, word for word, in the English last FAQ",
+        "the editor's polish «aunque el día ya haya pasado» and \"especially at work\", which head off a voice fix"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A three-part way to write the wish, lines by partner, friend, family and coworker, and a table of what to send by how late you are, so you can send something tonight; the round-1 changes read well. Polish: \"To soften it, try...\" as its own sentence." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "The round-1 fix is made word for word and the two last FAQs now match clause by clause; claims, template notes and links verified again. Polish: «si ya ha pasado» in the Spanish FAQ question, unless «si ya pasó» is how people search (it is the People also ask wording, so kept)." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "The other pages are image boards and long phrase lists; this one sorts 29 sendable lines by person, says how late is too late with a table and how to make the wish count; the title matches the two biggest searches and the last FAQ matches People also ask. Polish: «con mucho cariño» in the short-messages h2; a shareable image." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

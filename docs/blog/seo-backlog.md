@@ -280,6 +280,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     at 7.6, "...por chat" 44 at 6.8) got a Spanish title and description that say "también por chat" and "declararte",
     and a declararse FAQ. Next on this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan, then `/digital-cards`
     once the test knows it.
+  - 2026-12-28 (second run): still no page free, so the next seen-but-not-clicked page: /es/blog/happy-belated-birthday
+    (258 impressions at 8.2, no clicks; "feliz cumpleaños atrasado pero con mucho cariño" 49 at 8.3) got a Spanish title
+    "..., pero con mucho cariño: 29 frases" and a FAQ for "si ya pasó". Next on this item: /es/blog/anniversary-letter-to-boyfriend
+    from 6 Jan, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

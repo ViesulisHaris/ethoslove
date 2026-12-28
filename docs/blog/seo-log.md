@@ -7253,3 +7253,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-28T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-daughter |
 | 2026-12-28T14:20Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-daughter |
 | 2026-12-28T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-daughter |
+| 2026-12-28T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-belated-birthday |
+| 2026-12-28T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-belated-birthday |
