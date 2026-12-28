@@ -1,0 +1,143 @@
+{
+  "slug": "letter-to-my-daughter",
+  "keyword": "letter to my daughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix the sample's word count (about 200, not 230) and the plan's length to match; photos from age five may be in an album, not a phone; 'the lamp under your door' should be the light; add a line for parents of a baby or toddler."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 8,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Every template, scheduling and free-note claim checked against the code. Fix the 230-word count in both languages; the free-note line should point at the one encouragement letter that fits 500 characters; Spanish template notes need 'Ella' so the daughter, not the reader, acts; 'comer juntas' assumes the mother; one clumsy Spanish line; British 'lifts' and 'rings'; 'Mom and Dad' in the description."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Answer the 'from mom' People also ask question 'What is the sweetest thing you can say to your daughter?'; add a birthday section with a sample for a young child, for the 'on her birthday' variant; 'What daughters most want' is an unsupported ranking and 'lifts' is British."
+        }
+      ],
+      "applied": [
+        "Sample described as about 200 words (EN and ES); the plan's length changed to 200 to 300 words",
+        "Photos tip: on your phone or in an old album",
+        "Graduation line: 'your light on under the door ... more nights than I can count'",
+        "New h2 'A letter to my daughter on her birthday' with a sample for an eight-year-old and a paragraph for a baby or toddler (EN and ES)",
+        "New FAQ 'What is the sweetest thing you can say to your daughter?' with a message to copy (EN and ES)",
+        "Free-note line now points at 'the encouragement letter above'",
+        "Spanish Recipe Box and Keepsake notes start with 'Ella'; 'comer juntas' became 'quedar para comer'; 'Nada que no quisieras que leyera su pareja'",
+        "'lifts to the station' became 'driving her to the station', with 'many daughters'; 'rings' became 'calls'; description says 'a mother and a father'",
+        "Polish taken to head off fixes: the mother compliment line no longer claims exclusivity; the Dad letter gains a hope; the study line says the readers 'mostly' noticed the warmth; 'Hay un estudio que respalda'; the Angelou FAQ uses the publisher's wording; 'bike puncture' became 'bike chain'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes in. One fix: the Angelou FAQ answer says 'the daughter she never had' twice in one sentence, in both languages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes verified against the code and counted. Fix the doubled phrase in the Angelou FAQ (EN and ES) and attribute the 'daughter she never had' wording to the publisher. Polish: a gendered Spanish phrase in the toddler line, 'no dormirte' vs delaying bedtime, the bike-seat tense, two sentences starting with 'many'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes in: the 'sweetest thing' FAQ, the birthday section, the fathers line. Every People also ask question answered. One fix: the doubled phrase in the Angelou FAQ, likely to be shown as a snippet."
+        }
+      ],
+      "applied": [
+        "Angelou FAQ (EN and ES) rewritten in the editor's words: had a son and no daughter; her publisher describes the book as dedicated to the daughter she never had but sees all around her",
+        "Polish taken to head off fixes: Spanish toddler line no longer assumes the mother ('Quería que quedara por escrito'); 'para retrasar la hora de dormir'; 'sin que yo te sujetara el sillín'; the Spanish leave-out item now names the thing to drop ('Lo que no querrías que leyera su pareja'); 'What a daughter often wants to hear from her father' so two sentences don't start with 'many'"
+      ],
+      "rejected": [
+        "Editor polish to rename the Spanish h2s 'Carta de una madre a su hija': kept to match the English headings and the 'carta a mi hija' keyword; not a fix"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a page of generic sample letters, it gives a five-part plan you can follow tonight, concrete letters from a mother and a father, lines for each big moment and clear advice on what to leave out."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a usable plan plus full, specific sample letters from a mother and from a father, a line for every big moment, and an honest answer for people looking for the Angelou book, with every product claim matching the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the book listings, personal open letters and long sample lists that rank now, it gives one repeatable five-part plan with samples from Mom and Dad, for a birthday, a hard week and a falling-out, plus what to leave out and how to hand it over, and it answers the Angelou book search."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'reread ... the voice' -> 'go back to'; table 'when you're not there to say it'; 'grandpa' for 'grandad'",
+        "Editor: Spanish 'la hora de dormir' twice in the birthday sample; Spanish fathers sentence mirroring the English; 've por todas partes a su alrededor'; open the Penguin Random House link once (web blocked from this session)",
+        "Search: a short wedding-morning sample; a one-line message from Dad"
+      ]
+    }
+  ]
+}

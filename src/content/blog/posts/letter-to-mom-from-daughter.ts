@@ -145,7 +145,7 @@ export const post: BlogPost = {
         { type: "h2", text: "If you're the mother: a letter to your daughter" },
         {
           type: "p",
-          text: "Plenty of people searching this are on the other side of it. The structure turns round easily: why you're writing, two small memories of her as a child, something she does now that you admire, a line of yours you've heard her say, and \"I love you\". For an adult daughter on Mother's Day, especially one who has become a mother herself, thank her for the mother she is: \"Watching you with Leo, I see all the patience I wish I'd had.\" For her graduation, our [graduation messages for your daughter](/blog/graduation-message-for-daughter) have lines for every length.",
+          text: "Plenty of people searching this are on the other side of it. The structure turns round easily: why you're writing, two small memories of her as a child, something she does now that you admire, a line of yours you've heard her say, and \"I love you\". For an adult daughter on Mother's Day, especially one who has become a mother herself, thank her for the mother she is: \"Watching you with Leo, I see all the patience I wish I'd had.\" Our [letter to my daughter](/blog/letter-to-my-daughter) guide has full sample letters from a mother and a father. For her graduation, our [graduation messages for your daughter](/blog/graduation-message-for-daughter) have lines for every length.",
         },
         { type: "h2", text: "How to give your mom the letter" },
         {
@@ -341,7 +341,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Si eres la madre: una carta para tu hija" },
         {
           type: "p",
-          text: "Mucha gente que busca esto está al otro lado. La estructura se da la vuelta sin problema: por qué escribes, dos recuerdos pequeños de ella de niña, algo que hace ahora y que admiras, una frase tuya que le has oído decir, y «te quiero». Para una hija adulta el Día de la Madre, sobre todo si ya es madre, agradécele la madre que es: «Viéndote con Leo, veo toda la paciencia que me habría gustado tener a mí». Para su graduación, nuestros [mensajes de graduación para tu hija](/blog/graduation-message-for-daughter) tienen frases de todas las extensiones.",
+          text: "Mucha gente que busca esto está al otro lado. La estructura se da la vuelta sin problema: por qué escribes, dos recuerdos pequeños de ella de niña, algo que hace ahora y que admiras, una frase tuya que le has oído decir, y «te quiero». Para una hija adulta el Día de la Madre, sobre todo si ya es madre, agradécele la madre que es: «Viéndote con Leo, veo toda la paciencia que me habría gustado tener a mí». Nuestra guía para escribir una [carta a mi hija](/blog/letter-to-my-daughter) tiene cartas completas de una madre y de un padre. Para su graduación, nuestros [mensajes de graduación para tu hija](/blog/graduation-message-for-daughter) tienen frases de todas las extensiones.",
         },
         { type: "h2", text: "Cómo darle la carta a tu madre" },
         {
