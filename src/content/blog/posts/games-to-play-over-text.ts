@@ -67,7 +67,7 @@ export const post: BlogPost = {
             "**Guess my answer.** Ask a question about yourself and let them guess before you reveal: \"What would I order at 2 in the morning?\" For a crush, it shows how much they've been paying attention, which is the point.",
             "**Kiss, marry, avoid.** Name three film characters or famous people; they choose one of each. Send: \"Kiss, marry, avoid: Mr Darcy, Shrek, Sherlock Holmes.\" Keep it to fictional or famous names, never friends.",
             "**Truth or dare.** Over text, the dare has to be something a phone can do: \"Truth or dare? If dare: send me the last photo in your camera roll that isn't a screenshot.\" Dares that need a photo or a voice note work; anything else gets ignored. Our [truth or dare questions for couples](/blog/truth-or-dare-questions-for-couples) has a long list of both.",
-            "**Never have I ever.** Send: \"Never have I ever sent a text to the wrong person. Have you?\" Each of you answers \"I have\" or \"I haven't\", with the story if there is one.",
+            "**Never have I ever.** Send: \"Never have I ever sent a text to the wrong person. Have you?\" Each of you answers \"I have\" or \"I haven't\", with the story if there is one. Our [never have I ever questions for couples](/blog/never-have-i-ever-questions-for-couples) has a long-distance round to start from.",
           ],
         },
         {
@@ -233,7 +233,7 @@ export const post: BlogPost = {
             "**Adivina mi respuesta.** Haz una pregunta sobre ti y que adivine antes de que lo digas: «¿Qué crees que pediría a las 2 de la mañana?». Con un crush, demuestra cuánta atención te ha estado prestando, que es justo lo que quieres saber.",
             "**Beso, boda o huida.** Di tres personajes de ficción o famosos; tiene que elegir uno para cada cosa. Manda: «Beso, boda o huida: el señor Darcy, Shrek y Sherlock Holmes». Siempre con ficción o famosos, nunca con amigos.",
             "**Verdad o reto.** Por chat, el reto tiene que poder hacerse con un móvil: «¿Verdad o reto? Si eliges reto, mándame la última foto de tu carrete que no sea una captura». Funcionan los retos con una foto o una nota de voz; los demás se ignoran. En nuestras [preguntas de verdad o reto para parejas](/blog/truth-or-dare-questions-for-couples) tienes una lista larga de las dos cosas.",
-            "**Yo nunca.** Manda: «Yo nunca he mandado un mensaje a la persona equivocada. ¿Y tú?». Cada uno responde «yo sí» o «yo no», y cuenta la historia si la hay.",
+            "**Yo nunca.** Manda: «Yo nunca he mandado un mensaje a la persona equivocada. ¿Y tú?». Cada uno responde «yo sí» o «yo no», y cuenta la historia si la hay. Nuestras [preguntas de yo nunca para parejas](/blog/never-have-i-ever-questions-for-couples) traen una ronda a distancia para empezar.",
           ],
         },
         {

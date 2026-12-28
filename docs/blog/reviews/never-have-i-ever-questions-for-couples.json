@@ -1,0 +1,103 @@
+{
+  "slug": "never-have-i-ever-questions-for-couples",
+  "keyword": "never have i ever questions for couples",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a rule for when the speaker has done the statement too (common when reading from a list), and for the Scratch Card note to say twelve photo cards plus a separate last card for the message. Polish: clearer long-distance and sip wording."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "Factual error about a linked post: the line says 21 questions uses 'the same two rules' (two passes, nothing brought back in an argument). 21-questions-for-couples.ts gives one pass each and has no 'never in an argument' rule. Its rules are take turns, both answer, one pass, one follow-up, no arguing with an answer.",
+            "Claims the sources don't make: USC (page2.json) never says the volleyball team played 'without drinks'. It says the game is 'most commonly associated with alcohol, although it is not necessary'. USC never uses the word icebreaker, so 'Both call it an icebreaker' is false (only Dartmouth, page3.json, says 'ice-breaker'). Dartmouth says 'One game we play at home', not 'a family version', and its version includes sipping a drink. The FAQ line 'recorded the game played with fingers and no alcohol at all' repeats the stretch."
+          ],
+          "summary": "Asked to make the folklore sentences match the archives (USC: drinking optional, no 'icebreaker'; Dartmouth: played at home, calls it an icebreaker), to fix the 21-questions rules claim and the FAQ on playing without alcohol, to say twelve photo cards plus a final card, and to fix four Spanish statements that read as translated or ungrammatical."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error about an internal link. The post says truth or dare and 21 questions use the same two rules (two passes, nothing comes back in an argument). 21-questions-for-couples.ts says one pass each for the whole game, and has no rule about bringing answers up later."
+          ],
+          "summary": "Asked to correct the line saying 21 questions uses the same two house rules (it gives one pass each), to stop the spicy intro promising 'early nights' the list doesn't have, and to untangle the voice-note sentence that mixed text and calls, in both languages."
+        }
+      ],
+      "applied": [
+        "Folklore paragraph and no-alcohol FAQ rewritten to match the USC and Dartmouth entries, in both languages",
+        "21 questions line corrected: truth or dare shares the two rules, 21 questions has you both answer every question",
+        "Rule added for when the speaker has done the statement too",
+        "Scratch Card note: up to twelve photo cards, then a final card with the message; caption sits under the photo",
+        "Spicy intro no longer promises 'early nights'",
+        "Long-distance voice-note sentence untangled in both languages",
+        "Spanish: four statements rewritten (bronca, dejado por mensaje, cita preparada por la familia, mote); polish taken: 'besado a alguien', 'mandado comida a domicilio', a line telling players to switch the gender of the statements"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts 91 statements by how long you've been together and tells you how to run the night for two (scoring options, two passes, nothing comes back in an argument, what to say when an answer stings), where the top results are long lists sorted by tone."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made correctly; every claim checks against the USC, Dartmouth and Gottman pages and the two templates' code, and the Spanish reads as natural Spanish from Spain, so it beats lists that cite nothing and describe nothing they can stand behind."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of a bigger undifferentiated pile of prompts, it matches rounds to the couple's stage, adds two-player scoring, pass and no-ammunition rules, a plan for an answer that stings and a long-distance method, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader and search: 'Each send one statement' could read 'You each send one statement'",
+        "Reader: 'something most people have done' could be 'easy to own up to'; reader: the list rule could say 'if the speaker has done it, they lose a point and tell too'",
+        "Search: description could name the rounds",
+        "Editor: swap the near-duplicate 'reread our old messages' in the new-couples list; tie the speaker-loses rule to the ten-fingers row"
+      ]
+    }
+  ]
+}

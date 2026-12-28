@@ -26,7 +26,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "That's why it sits next to the other question games for two. If you'd rather ask without the dares, our lists of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) and [questions to ask your girlfriend](/blog/questions-to-ask-your-girlfriend) have 160 each. Before you start this one, agree four house rules. It takes a minute and it decides how the evening goes:",
+          text: "That's why it sits next to the other question games for two. If you'd rather ask without the dares, our lists of [questions to ask your boyfriend](/blog/questions-to-ask-your-boyfriend) and [questions to ask your girlfriend](/blog/questions-to-ask-your-girlfriend) have 160 each, and [never have I ever for couples](/blog/never-have-i-ever-questions-for-couples) trades the dares for confessions. Before you start this one, agree four house rules. It takes a minute and it decides how the evening goes:",
         },
         {
           type: "list",
@@ -272,7 +272,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Por eso encaja con los otros juegos de preguntas para dos. Si prefieres preguntar sin retos, nuestras [preguntas para hacerle a tu novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para hacerle a tu novia](/blog/questions-to-ask-your-girlfriend) tienen 160 cada una. Antes de empezar con este, acordad cuatro reglas de la casa. Se tarda un minuto y decide cómo va la noche:",
+          text: "Por eso encaja con los otros juegos de preguntas para dos. Si prefieres preguntar sin retos, nuestras [preguntas para hacerle a tu novio](/blog/questions-to-ask-your-boyfriend) y [preguntas para hacerle a tu novia](/blog/questions-to-ask-your-girlfriend) tienen 160 cada una, y [el yo nunca para parejas](/blog/never-have-i-ever-questions-for-couples) cambia los retos por confesiones. Antes de empezar con este, acordad cuatro reglas de la casa. Se tarda un minuto y decide cómo va la noche:",
         },
         {
           type: "list",
