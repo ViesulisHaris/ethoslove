@@ -3,6 +3,44 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-28: how-to-ask-her-to-be-your-girlfriend's Spanish title says "también por chat", the page says "declararte"
+- **Page:** /es/blog/how-to-ask-her-to-be-your-girlfriend
+- **Why:** First run of a Monday: the rank check and link prospects ran (below). No comparison post is 60 days old (the
+  oldest check is 16 Nov, due 15 Jan). The first open backlog item has no page free (anniversary-letter-to-boyfriend
+  waits until 6 Jan, `/digital-cards` waits for a person), so the data list, item 1, seen but not clicked: Search Console
+  (28 days to 26 Dec, brand left out) gives the Spanish page 438 impressions at 8.3 with 2 clicks (0.46%), rising to
+  about 550 a day at 6 since 22 Dec, mostly Latin America: "como declararse a una chica para que sea tu novia" 72 at
+  7.6, "como pedirle que sea mi novia por chat" 44 at 6.8, the keyword 39 at 10.6, "...a una mujer..." 20, "texto para
+  pedirle que sea mi novia por whatsapp" 12. The page never said "declararte" or "por chat". Mexico (all KD 0): "como
+  declararse" 170 a month, the keyword 110, "...por chat" 90, "como declararse a una chica" 70. Mexico's mobile page
+  one: idea lists ("23 ideas originales", "16 formas románticas", "3 ideas románticas"), a letter, a forum and a Reddit
+  thread, a video block. People also ask: "¿Qué ideas hay para pedirle a una chica que sea mi novia?", "¿Cómo se dice
+  quieres ser mi novia?". 19th on Spain mobile in today's rank check. Never touched by this routine.
+- **What changed:** Spanish title "Cómo pedirle a una chica que sea tu novia, también por chat"; description "Cómo
+  declararte y pedirle a una chica que sea tu novia: frases en persona o por chat, ideas bonitas, señales de que está
+  lista y qué hacer si duda."; the lead says "dónde declararte" and "por WhatsApp o por chat"; h2s "...por WhatsApp o por
+  chat" and "Ideas bonitas para pedirle que sea tu novia" (with a new opening); the last FAQ asks "¿Cómo declararse a una
+  chica para que sea tu novia?". `updated` left as it was (not every h2 has its 40 to 60 word opening yet). The English
+  is unchanged.
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/how-to-ask-her-to-be-your-girlfriend-2026-12-28.json`).
+  Round 1: "frases y por chat" read as a cut-off title; the new ideas opening repeated the list below it. Left for later:
+  a third chat message in both languages, "frases" in the what-to-say h2, a short sample letter. Blog tests, lint, type
+  check and the full tests pass; `next build --webpack` (with `NODE_USE_ENV_PROXY=1`) passes and prerenders the new
+  Spanish title.
+- **Rank check:** narrowed to the 74 phrases in the top 30 on 24 Dec, to keep the balance over $1 (seo-ranks.md): top 10
+  for 25 of 72 with results, top 30 for 62. New on page one: "digital christmas gift" 9 (17), "frases para galletas de
+  la fortuna" 5 (12), "ideas de fotos de san valentín en pareja" 5 (22), "carta de san valentín para mi novia" 10 (17).
+  "virtual valentine" fell to 12 (9). Ten phrases out of the top 30, among them "ideas para pedir matrimonio en san
+  valentín" (3).
+- **Link prospects:** 2 new (link-prospects.md): Bonobology's English anniversary-ideas article (the Spanish one is
+  listed from 21 Dec) and a long-distance digital gift list that links 2luv. The rest were directories and automatic
+  profiles.
+- **Cost:** $0.90 (rank check $0.57, link prospects $0.31, this change $0.02); balance $1.25
+- **Check on:** 2027-01-11 whether /es/blog/how-to-ask-her-to-be-your-girlfriend's click rate rises from 0.46% at about 8,
+  and whether "como declararse a una chica para que sea tu novia" and "...por chat" get clicks (Search Console, the 14
+  days before against the latest 14). **Balance:** at $1.25, Thursday's full rank check ($3.70) can't run without a
+  top-up; the next runs make few or no paid calls.
+
 ## 2026-12-27 (second run): birthday-card-ideas links /templates/scratch-card with "digital scratch card"
 - **Page:** /templates/scratch-card (link from /blog/birthday-card-ideas, both languages)
 - **Why:** Second run of a Sunday, no weekly job (the rank check ran 24 Dec). No comparison post is 60 days old. First

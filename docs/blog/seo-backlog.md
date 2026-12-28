@@ -275,6 +275,11 @@ only then moves the "Updated" date: the date changes when the words are better, 
     ("digital scratch card" / "rasca y gana digital"). how-to-ask-someone-to-be-your-valentine refused it: a third
     product mention in its text. Next on this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan, then
     `/digital-cards` once the test knows it.
+  - 2026-12-28: no page on this item is free, so the data list's seen-but-not-clicked page:
+    /es/blog/how-to-ask-her-to-be-your-girlfriend (438 impressions at 8.3, 2 clicks; "como declararse a una chica..." 72
+    at 7.6, "...por chat" 44 at 6.8) got a Spanish title and description that say "también por chat" and "declararte",
+    and a declararse FAQ. Next on this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan, then `/digital-cards`
+    once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

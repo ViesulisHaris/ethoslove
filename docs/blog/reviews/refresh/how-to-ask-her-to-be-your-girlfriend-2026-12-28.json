@@ -1,0 +1,32 @@
+{
+  "slug": "how-to-ask-her-to-be-your-girlfriend",
+  "keyword": "how to ask her to be your girlfriend",
+  "change": "Seen but not clicked, on the Spanish side (Search Console, 28 days to 26 Dec, brand left out): /es/blog/how-to-ask-her-to-be-your-girlfriend 438 impressions at 8.3 with 2 clicks (0.46%), rising to about 550 a day at 6 since 22 Dec, mostly Latin America. Its searches: \"como declararse a una chica para que sea tu novia\" 72 at 7.6, \"como pedirle que sea mi novia por chat\" 44 at 6.8, \"como pedirle a una chica que sea tu novia\" 39 at 10.6, \"como declararse a una mujer para que sea tu novia\" 20, \"texto para pedirle que sea mi novia por whatsapp\" 12. Mexico (KD 0): \"como declararse\" 170 a month, the keyword 110, \"...por chat\" 90, \"como declararse a una chica\" 70. Mexico mobile page one leans on idea lists (23 ideas, 16 formas, 3 ideas), a letter and forum threads; People also ask: \"¿Qué ideas hay para pedirle a una chica que sea mi novia?\", \"¿Cómo se dice quieres ser mi novia?\". Spanish title now \"Cómo pedirle a una chica que sea tu novia, también por chat\", a description that opens \"Cómo declararte y pedirle...\" and names frases, por chat and ideas; the lead says \"dónde declararte\" and \"por WhatsApp o por chat\"; h2s \"Cómo pedirle que sea tu novia por WhatsApp o por chat\" and \"Ideas bonitas para pedirle que sea tu novia\" with a new opening; the last FAQ asks \"¿Cómo declararse a una chica para que sea tu novia?\". updated left as it was (not every h2 has its 40 to 60 word opening yet). The English is unchanged.",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 9, "usable": 9, "trust": 10 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the title \"...: frases y por chat\" read as cut off; use \"..., también por chat\". The new ideas opening named three ideas the list below repeats; cut them. Polish: a third chat message; a short sample letter." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 9, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the ideas opening was padded, not parallel (\"o volver\") and added to the English; reworded to match it. Polish: the same title as the reader. Verified both template notes against manifest, schema and Template, The Letter's free line, every link, the title and description lengths." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: \"frases y por chat\" is broken Spanish in the title (offered \"...: frases y mensajes\"); the ideas opening repeated the bullets. Polish: \"frases\" in an h2; a third chat message in both languages." }
+      ],
+      "applied": [
+        "title \"Cómo pedirle a una chica que sea tu novia, también por chat\" (59 characters), the reader's and editor's wording",
+        "the ideas opening exactly as the editor wrote it: \"Las mejores ideas son pequeñas y privadas: un gesto que haga el momento más divertido y que le deje decir que no sin nadie mirando. Algunas que funcionan:\""
+      ],
+      "rejected": [
+        "The search reviewer's title \"...: frases y mensajes\": it drops \"por chat\", a searched phrase (44 impressions at 6.8, 90 a month in Mexico), while the description already promises the frases. The round-2 search reviewer accepted this."
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "Instead of a list of staged proposals, it tells you when to ask, the exact words in person or by chat, and what to answer if she says not yet; both round-1 fixes made. Polish: a third chat message for someone who has only been chatting." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Round-1 fix made verbatim; the title reads as one phrase; the declararte wording brings in the searched phrasing without changing the advice or overlapping another post; the Spanish is natural and still the same post as the English. Polish: \"por chat o WhatsApp\" only if a later round wants it tighter." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "It gives the exact words in the first paragraph, then when to ask, what to send by chat and what to answer if she says not yet, where the top 10 lean on idea lists, a letter and forum threads; the title keeps \"por chat\". Polish: \"Qué decirle: frases para pedirle que sea tu novia\" as the h2; a third chat message in both languages." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

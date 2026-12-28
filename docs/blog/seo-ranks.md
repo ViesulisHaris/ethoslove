@@ -4,6 +4,104 @@ Weekly, from DataForSEO (`ranked_keywords`, US), written by the daily SEO routin
 (`docs/blog/SEO-AGENT.md`): the keywords with the most searches that the site ranks for, newest
 section first.
 
+## 2026-12-28
+
+The Monday check, narrowed to fit the balance: the 74 phrases in the top 30 on 24 Dec (15 US, 59 Spain), Google's mobile
+top 30 each, $0.57. A full list (about 480 phrases, $3.70 on 24 Dec) would have taken the balance under the $1 floor
+(it was $2.16 at the start), so the rest waits for Thursday if the balance allows. Matched as before, on a title ending
+"- Ethos" (the results now carry Google redirect links instead of our addresses, so each page is named by its title).
+Two phrases came back with no organic results ("alternativas a gifft.me", "what to get a boyfriend who says he wants
+nothing"), so 72 were read.
+
+**Top 10: 25 of 72. Top 30: 62 of 72** (the same phrases on 24 Dec: 24 and 74 of 74, so a narrower list, not comparable
+with a full check).
+
+| Phrase | Market | Position | Page | Monthly searches |
+|---|---|---|---|---|
+| alternativas a lovepaper | Spain | 1, 10 | "Alternativas a LovePaper: 6 webs de cartas de amor" | – |
+| carta de navidad para mi mamá | Spain | 2 | "Carta de Navidad para mi mamá y frases de feliz Navidad" | 10 |
+| sorpresa de cumpleaños a medianoche para mi novio | Spain | 2 | "Sorpresa de cumpleaños a medianoche para tu novio" | – |
+| alternativas a yourlovepage | Spain | 2 | "Alternativas a YourLovePage: 5 webs de amor comparadas" | – |
+| gifft.me alternatives | US | 3 | "Gifft.me alternatives: 7 virtual gift sites compared" | – |
+| búsqueda del tesoro de san valentín | Spain | 3 | "Búsqueda del tesoro de San Valentín: pistas y escondites" | – |
+| digital snow globe | US | 3 | "Digital Snow Globe with Your Photos Inside" | 79 |
+| ideas para el cumpleaños de mi novio a distancia | Spain | 4 | "Ideas para el cumpleaños de tu novio a distancia" | – |
+| carta de aniversario para mi novio | Spain | 5 | "Carta de aniversario para tu novio, con 3 cartas de ejemplo" | 50 |
+| feliz cumpleaños guapa | Spain | 5 | "Feliz cumpleaños, guapa: frases que dicen algo más" | – |
+| virtual christmas gift | US | 5 | "Virtual Christmas Cards and Digital Gifts That Arrive on Time" | 70 |
+| frases para galletas de la fortuna | Spain | 5 | "Frases para galletas de la fortuna graciosas y para imprimir" | 10 |
+| ideas de fotos de san valentín en pareja | Spain | 5 | "Ideas de fotos de San Valentín en pareja (con el móvil)" | – |
+| ideas de cartas para abrir cuando | Spain | 6 | "Ideas de cartas para abrir cuando, y qué meter en cada una" | – |
+| dedicatorias de aniversario | Spain | 7 | "Dedicatorias de aniversario: qué escribir en la tarjeta" | – |
+| carta de san valentín para mi novio | Spain | 7 | "Carta de San Valentín para mi novio: ideas y 4 ejemplos" | – |
+| crear ramo de flores online | Spain | 7 | "Ramo de flores virtual con tarjeta: créalo y envíalo" | 10 |
+| carta de amor para mi marido | Spain | 8 | "Carta de amor para mi marido: ejemplos a los 5, 15 y 30 años" | – |
+| ramo de flores virtual | Spain | 8 | "Ramo de flores virtual con tarjeta: créalo y envíalo" | 70 |
+| cumpleaños de oro | Spain | 9 | "Cumpleaños de oro: qué es, cómo calcularlo e ideas" | – |
+| digital christmas gift | US | 9 | "Virtual Christmas Cards and Digital Gifts That Arrive on Time" | 90 |
+| digital fortune cookie | US | 10 | "Digital Fortune Cookie Maker" | 140 |
+| carta de cumpleaños para mi novio | Spain | 10 | "Carta de cumpleaños para tu novio, con 3 ejemplos" | – |
+| carta de cumpleaños para mi mejor amiga | Spain | 10 | "Carta de cumpleaños para mi mejor amiga: 6 ejemplos" | – |
+| carta de san valentín para mi novia | Spain | 10, 11 | "Carta de San Valentín para mi novia: 3 cartas de ejemplo" | 30 |
+| ideas para tarjetas de cumpleaños | Spain | 11 | "Ideas para tarjetas de cumpleaños que puedes hacer hoy" | 140 |
+| flores virtuales para mi novia | Spain | 11 | "Flores virtuales para mi novia que no parezcan de catálogo" | – |
+| carta de navidad para mi hija | Spain | 11 | "Carta de Navidad para mi hija y frases para felicitarla" | – |
+| ideas para celebrar 6 meses de novios | Spain | 11, 22 | "Regalos para 6 meses de novios: el primer medio año" | 10 |
+| feliz cumpleaños hasta el cielo | Spain | 11 | "Feliz cumpleaños hasta el cielo: mensajes para recordar" | 260 |
+| mensaje de graduación para mi mejor amiga | Spain | 11 | "Mensaje de graduación para mi mejor amiga: frases y carta" | – |
+| mensaje de san valentín para mi madre | Spain | 11 | "Mensajes de San Valentín para tu madre, de hijo o hija" | – |
+| virtual valentine | US | 12 | "Virtual Valentines and Digital Gifts: 12 Ideas Beyond Roses" | 2,900 (33,100 in Feb) |
+| cosas bonitas para decirle a tu novia | Spain | 12 | "Cosas bonitas y frases cortas para decirle a tu novia" | – |
+| how to ask a guy to be your boyfriend | US | 12 | "How to ask a guy to be your boyfriend (and what to say)" | – |
+| mensajes de san valentín para mi novia | Spain | 12 | "Mensajes de San Valentín para tu novia o tu mujer" | 70 |
+| scratch card ideas | US | 14 | "Scratch card ideas, and how to make a DIY scratch off card" | 90 |
+| regalos digitales | Spain | 14 | "Regalos digitales y virtuales: crea uno gratis online" | 140 |
+| ideas de halloween para parejas | Spain | 15 | "Ideas de Halloween para parejas, según las ganas" | – |
+| feliz cumpleaños abuela | Spain | 15 | "Feliz cumpleaños, abuela: frases que leerá dos veces" | – |
+| preguntas para mi marido | Spain | 15 | "Preguntas para tu marido: 101 para la vida de casados" | – |
+| deep questions to ask your boyfriend | US | 16 | "56 deep questions to ask your boyfriend, easy to brave" | 4,400 |
+| mejores páginas para hacer regalos digitales | Spain | 16, 28 | "Regalos digitales y virtuales: crea uno gratis online" | – |
+| ideas para san valentín para mi novio | Spain | 17 | "Ideas para San Valentín para tu novio, según cómo es" | – |
+| preguntas para hacerle a tu crush | Spain | 17 | "Preguntas para hacerle a tu crush: 60, del hola a la cita" | – |
+| valentines day message for mom | US | 18 | "Valentine's Day messages for mom, from a son or daughter" | – |
+| ideas para rasca y gana | Spain | 18 | "Ideas para rasca y gana y cómo hacer uno casero" | – |
+| lenguaje del amor regalos | Spain | 18 | "Lenguaje del amor regalos: qué significa, con ideas" | 10 |
+| cómo pedirle a una chica que sea tu novia | Spain | 19 | "Cómo pedirle a una chica que sea tu novia (y qué decir)" | 110 (Mexico) |
+| te quiero en francés | Spain | 19 | "Te quiero en francés: je t'aime y lo que cambia su sentido" | – |
+| cómo escribir una carta de amor | Spain | 20 | "Cómo escribir una carta de amor: 5 pasos, ideas y ejemplos" | 170 |
+| feliz cumpleaños abuelo | Spain | 21 | "Feliz cumpleaños, abuelo: frases a partir de sus historias" | – |
+| regalo digital | Spain | 21 | "Regalos digitales y virtuales: crea uno gratis online" | 140 |
+| ideas para pedir matrimonio en navidad | Spain | 23 | "Ideas para pedir matrimonio en Navidad, en casa o fuera" | 10 |
+| cómo pedirle a un chico que sea tu novio | Spain | 23 | "Cómo pedirle a un chico que sea tu novio (y qué decirle)" | – |
+| digital gift for mom | US | 23 | "Digital Gifts for Mom: Ideas for Her Birthday" | 50 |
+| qué escribir en una tarjeta de graduación | Spain | 24 | "Qué escribir en una tarjeta de graduación, para cada uno" | – |
+| regalo virtual | Spain | 25 | "Regalos digitales y virtuales: crea uno gratis online" | 590 |
+| cómo enviar una tarjeta de san valentín virtual | Spain | 26 | "Cómo enviar una tarjeta de San Valentín virtual a tiempo" | – |
+| mensajes de san valentín para amigos | Spain | 26 | "Mensajes de San Valentín para tu mejor amigo o amiga" | – |
+| canciones para dedicar a tu novio | Spain | 23 | "Canciones para dedicar a tu novio según lo que sientes" | 390 |
+| preguntas graciosas para mi novia | Spain | 29 | "66 preguntas graciosas para tu novia, según su humor" | – |
+
+**What moved since 24 Dec:** new on page one: "digital christmas gift" 9 (17), "frases para galletas de la fortuna" 5 (12),
+"ideas de fotos de san valentín en pareja" 5 (22), "carta de san valentín para mi novia" 10 (17). Up five or more:
+"mensajes de san valentín para mi novia" 12 (28), "mejores páginas para hacer regalos digitales" 16 (27), "regalo
+digital" 21 (30), "preguntas para mi marido" 15 (23), "preguntas para hacerle a tu crush" 17 (24), "digital snow globe" 3
+(8), "ideas para el cumpleaños de mi novio a distancia" 4 (9), "deep questions to ask your boyfriend" 16 (21), "te quiero
+en francés" 19 (24), "feliz cumpleaños abuela" 15 (20), "lenguaje del amor regalos" 18 (23). Off page one: "virtual
+valentine" 12 (9), "ideas para tarjetas de cumpleaños" 11 (8), "flores virtuales para mi novia" 11 (8), "carta de navidad
+para mi hija" 11 (9). Down five or more: "valentines day message for mom" 18 (11), "cómo enviar una tarjeta de san
+valentín virtual" 26 (20). Out of today's mobile top 30: "ideas para pedir matrimonio en san valentín" (3), "cómo
+pedirle a alguien que sea tu san valentín" (9), "digital wedding gift" (12), "mensaje de cumpleaños para mi novia" (16),
+"poemas de amor para mi novio" and "mensaje de perdón para mi novia" (18), "mensajes de buenas noches para mi novia" (20),
+"feliz aniversario amor" (24), "what to say to your boyfriend when he's stressed" (27), "questions to ask your wife" (29).
+No `ranked_keywords` pull this time (balance).
+
+**Search Console (28 days to 26 Dec, brand left out)**: 79,362 impressions, 953 clicks (42,465 and 510 to 22 Dec, much of
+the rise Christmas posts). Blog pages: /es/blog/gifft-me-alternatives 15,061 at 3.7 (150 clicks); /blog/gifft-me-alternatives
+8,713 at 5.2 (83); /es/blog/christmas-wishes-for-daughter 5,270 at 8.7 (57); /es/blog/christmas-letter-to-mom 4,477 at 7.2
+(47); /blog/monthiversary-ideas 1,355 at 12.8 (1); /es/blog/happy-birthday-cousin 990 at 8.3 (7); /es/blog/merry-christmas-wishes
+884 at 5.0 (9); /blog/deep-questions-to-ask-your-boyfriend 679 at 32.5 (3); /es/blog/how-to-ask-her-to-be-your-girlfriend
+438 at 8.3 (2), refreshed today.
+
 ## 2026-12-24
 
 The Thursday check, written to disk as it ran: Google's mobile top 30 for 478 phrases (257 US, 22 UK for the product

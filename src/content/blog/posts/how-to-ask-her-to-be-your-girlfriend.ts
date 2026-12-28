@@ -189,10 +189,10 @@ export const post: BlogPost = {
       ],
     },
     es: {
-      title: "Cómo pedirle a una chica que sea tu novia (y qué decir)",
-      description: "Cómo pedirle a una chica que sea tu novia: señales de que está lista, dónde y cuándo, qué decirle, cómo hacerlo por WhatsApp y qué hacer si dice que aún no.",
+      title: "Cómo pedirle a una chica que sea tu novia, también por chat",
+      description: "Cómo declararte y pedirle a una chica que sea tu novia: frases en persona o por chat, ideas bonitas, señales de que está lista y qué hacer si duda.",
       keyword: "cómo pedirle a una chica que sea tu novia",
-      lead: "Para pedirle a una chica que sea tu novia, espera a que os veáis con regularidad y a que ella también proponga planes. Luego pregúntaselo en persona, en un sitio tranquilo y con palabras sencillas: «Me gustas mucho y no quiero conocer a nadie más. ¿Quieres ser mi novia?». Y déjale contestar. Aquí tienes las señales de que está lista, dónde pedírselo, frases que puedes usar, cómo hacerlo por WhatsApp y qué hacer si te dice que aún no.",
+      lead: "Para pedirle a una chica que sea tu novia, espera a que os veáis con regularidad y a que ella también proponga planes. Luego pregúntaselo en persona, en un sitio tranquilo y con palabras sencillas: «Me gustas mucho y no quiero conocer a nadie más. ¿Quieres ser mi novia?». Y déjale contestar. Aquí tienes las señales de que está lista, dónde declararte, frases que puedes usar, cómo hacerlo por WhatsApp o por chat y qué hacer si te dice que aún no.",
       takeaways: [
         "Pregúntaselo cuando ella ya haga planes contigo, no para averiguar si le gustas.",
         "En persona, en privado y al final de una cita, no al principio.",
@@ -277,7 +277,7 @@ export const post: BlogPost = {
           type: "p",
           text: "Si te bloqueas al hablar, escríbelo. Una carta corta que lee sentada a tu lado cuenta como pedírselo en persona. Nuestra guía sobre [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) te ayuda si la hoja en blanco te asusta tanto como la pregunta.",
         },
-        { type: "h2", text: "Cómo pedirle que sea tu novia por WhatsApp" },
+        { type: "h2", text: "Cómo pedirle que sea tu novia por WhatsApp o por chat" },
         {
           type: "p",
           text: "Si vais a veros en los próximos días, espera y pregúntaselo en persona. Por mensaje tiene que contestar algo importante mirando una pantalla, y tú no le ves la sonrisa. El mensaje tiene sentido si tenéis una relación a distancia, si os conocisteis por internet y lleváis tiempo sin poder quedar, o si no vais a coincidir en semanas. Aun así, una llamada o una videollamada es un paso más cerca.",
@@ -298,10 +298,10 @@ export const post: BlogPost = {
           type: "p",
           text: "Y luego suelta el móvil un rato. Mandar «??» diez minutos después convierte una pregunta bonita en presión.",
         },
-        { type: "h2", text: "Formas bonitas de pedirle que sea tu novia" },
+        { type: "h2", text: "Ideas bonitas para pedirle que sea tu novia" },
         {
           type: "p",
-          text: "Un gesto pequeño puede hacer el momento más divertido, siempre que la pregunta siga siendo privada y pueda decir que no sin nadie mirando. Algunos que funcionan:",
+          text: "Las mejores ideas son pequeñas y privadas: un gesto que haga el momento más divertido y que le deje decir que no sin nadie mirando. Algunas que funcionan:",
         },
         {
           type: "list",
@@ -365,8 +365,8 @@ export const post: BlogPost = {
           a: "Sí, si no vais a veros pronto: una relación a distancia o semanas sin coincidir. Escribe un mensaje completo y no una frase suelta, mándalo cuando pueda leerlo con calma y dile que no hace falta que conteste ya. Si os vais a ver en pocos días, espera y pregúntaselo en persona.",
         },
         {
-          q: "¿Qué le digo a una chica para pedirle que sea mi novia?",
-          a: "Dile qué te ha gustado, dile lo que quieres y pregúntaselo con la palabra dentro: «Me han encantado estos dos meses. No quiero conocer a nadie más. ¿Quieres ser mi novia?». Luego calla y deja que conteste. Evita «¿Qué somos?», que le deja a ella el trabajo de preguntar.",
+          q: "¿Cómo declararse a una chica para que sea tu novia?",
+          a: "Declararte y pedírselo pueden ser la misma frase. Dile qué te ha gustado, dile lo que quieres y pregúntaselo con la palabra dentro: «Me han encantado estos dos meses. No quiero conocer a nadie más. ¿Quieres ser mi novia?». Luego calla y deja que conteste. Evita «¿Qué somos?», que le deja a ella el trabajo de preguntar.",
         },
       ],
     },
