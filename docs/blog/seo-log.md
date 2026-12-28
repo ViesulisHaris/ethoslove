@@ -7255,3 +7255,12 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-28T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-daughter |
 | 2026-12-28T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-belated-birthday |
 | 2026-12-28T16:43Z | serp/google/organic/live/advanced | 0.004 | seo: happy-belated-birthday |
+| 2026-12-28T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
+| 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |

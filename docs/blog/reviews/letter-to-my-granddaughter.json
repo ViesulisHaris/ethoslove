@@ -1,0 +1,102 @@
+{
+  "slug": "letter-to-my-granddaughter",
+  "keyword": "letter to my granddaughter",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "A newborn can't grab glasses (make it a finger); the five-part plan should include something she admires in her now, as the lead and samples do; 'the words in his hand' is unclear; drop the depression study from the takeaways (adult grandchildren, not a writing tip); 'picked them out of my plate' is unnatural."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Every template, scheduling, free-note and study claim checked against the code and the sources. The Grandma sample is about 200 words, not 250 (both languages); write 4:10 with a colon; Spanish grammar: 'algo en lo que te has fijado', 'Diles a sus padres', two broken 'recuerdo de ella que era' clauses; the Spanish 'dedicatoria' FAQ question doesn't match its answer."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The 'message to my granddaughter' and 'frases para mi nieta' results are lists by occasion: add short messages for a hard day, missing her and a grown granddaughter; say 'birthday' in the Grandma sample's heading, since birthday letters rank for this search."
+        }
+      ],
+      "applied": [
+        "Grandma sample: 'you grabbed my finger' (EN and ES)",
+        "Plan item 3 adds one thing you admire in her now, with examples; the memory example became falling asleep on your shoulder (EN and ES)",
+        "Grandpa paragraph: 'A letter gives her those words in his own handwriting' (EN and ES)",
+        "Takeaway on the study replaced with 'If she's very young, write it for the woman she'll be when she reads it' (EN and ES)",
+        "'picked them off my plate'",
+        "Sample described as about 200 words; plan length 200 to 300 words, a page typed or two by hand (EN and ES)",
+        "Three new short messages: an exam, missing her, a grown granddaughter (EN and ES)",
+        "Heading 'A sample birthday letter to my granddaughter from Grandma' / 'Carta de cumpleaños de una abuela para su nieta'",
+        "4:10 in both languages; Spanish grammar fixes as given; Spanish FAQ question now '¿Qué debe decir un abuelo o una abuela en una carta a su nieta?'",
+        "Polish taken to head off fixes: lead 'Put in why you're writing now'; Spanish 'aventura compartida', 'hacéis juntos', 'en el ordenador', 'durante tres días', 'y nadie me había avisado', 'para que la abra más adelante'"
+      ],
+      "rejected": [
+        "Search polish: FAQ question 'What do you say in a heartfelt letter...' not taken, because the site's filler test rejects 'heartfelt'"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All five round-1 fixes made correctly. Beats the top results because it gives a five-part plan, a believable sample from each grandparent, messages a grandparent would actually send and questions that jog real family stories, so the letter can be written tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made correctly and every product and study claim checks out. Unlike the top results, which are lists of generic quotes, it gives a five-part plan, two complete sample letters in a real grandparent's voice, family-story prompts drawn from the 'Do You Know' research, and first lines for every age."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made. The top results are mostly one person's open letter, a generic AI sample or long quote lists; this answers every People also ask question with a plan, two full samples, family stories, a by-age table, messages to send and words with proof beside them."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: FAQ length to match 'a page typed or two by hand'; 'school report' is British",
+        "Editor: 'a cualquier edad'; 'Te he dejado algo'; 'una lista' instead of 'un juego'; keep the outside toilet in Spanish; 'one generation down' ambiguity; 'christening or baptism'",
+        "Search: also link happy birthday grandpa; Spanish FAQ wording closer to the 'dedicatoria' question"
+      ]
+    }
+  ]
+}

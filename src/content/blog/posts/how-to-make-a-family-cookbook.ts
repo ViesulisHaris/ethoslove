@@ -143,7 +143,7 @@ export const post: BlogPost = {
           items: [
             "**The wedding book.** Both families send one recipe each, so the couple start with dishes from both sides.",
             "**The leaving-home book.** The twelve dinners they grew up on, written for one person and a small pan.",
-            "**The grandparent book.** Their recipes plus answers to questions about their childhood kitchen.",
+            "**The grandparent book.** Their recipes plus answers to questions about their childhood kitchen. A grandparent making one for a grandchild can open it with a [letter to a granddaughter](/blog/letter-to-my-granddaughter) or grandson.",
             "**The holiday book.** Only what the family eats on its big days, in the order it's served.",
             "**The memorial book.** Someone's recipes gathered after they've gone, with a page from everyone who ate at their table.",
           ],
@@ -323,7 +323,7 @@ export const post: BlogPost = {
           items: [
             "**El de boda.** Cada familia manda una receta, para que la pareja empiece con platos de los dos lados.",
             "**El de irse de casa.** Las doce cenas con las que creció, escritas para una persona y una sartén pequeña.",
-            "**El de los abuelos.** Sus recetas y sus respuestas sobre la cocina de su infancia.",
+            "**El de los abuelos.** Sus recetas y sus respuestas sobre la cocina de su infancia. Si es una abuela o un abuelo quien lo hace para sus nietos, puede abrirlo con unas [frases para su nieta](/blog/letter-to-my-granddaughter) o su nieto.",
             "**El de las fiestas.** Solo lo que la familia come en sus días grandes, en el orden en que se sirve.",
             "**El de recuerdo.** Las recetas de alguien que ya no está, con una página de cada persona que comió en su mesa.",
           ],
