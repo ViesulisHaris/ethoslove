@@ -1,57 +1,50 @@
 {
   "slug": "anniversary-ecards",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "rounds": [
     {
-      "fact": 10,
-      "searcher": 8,
-      "reader": 8,
+      "fact": 8,
+      "searcher": 10,
+      "reader": 9,
       "fixes": [
-        "Searcher: the hero now says which card is free ({note:} token), since the lead renders low on the page; new FAQ \"What are some good ecards for a couple?\" (People also ask: good ecards for couples), EN and ES, with Paper Moon and the picnic; the EN description starts \"Anniversary ecards\" (also under the 160-character limit)",
-        "Reader: payment, app, send, schedule and free-email sentences reworded off the sibling pages (valentines, funny-valentines, new-year, birthday, christmas), each new wording checked again for six-word runs shared with any sibling; ES lead calque \"las cosas que etiquetas\" -> \"las cosas a las que pones etiqueta\"",
-        "Fact-checker (nit): \"the link only shows the time left\" -> \"shows only a countdown\" (the waiting screen also shows the name and date)",
-        "gift-guides test: \"single payment each\" reads as per gift; now \"one payment for the template\""
-      ]
-    },
-    {
-      "fact": 10,
-      "searcher": 9,
-      "reader": 7,
-      "fixes": [
-        "Searcher: the hero says what the free card is (a sealed note of up to 500 characters, or a sealed letter with photos with the note off); The Award is labelled the funny one in its heading and in the wife answer (\"Funny Anniversary Ecards\" ranks); the free-online FAQ question adds \"or by email\"",
-        "Reader: the lead run-on split (\"is paid once, at publishing, and no subscription follows; the design stays yours\"); ES section 2 agreement (\"Mándalo\" after \"Una de pago\" -> \"Envía el enlace\") and the stray contrastive \"sí\"; ES hero \"hasta el día y la hora que elijas\"; section 2 and the send answers reworded off new-year, birthday, valentines and funny-valentines (\"hold off until breakfast\", \"brings up a countdown and nothing else\", \"wherever the two of you talk most\", \"vuestro chat de siempre\"); the free answer opens \"Just one\"",
-        "Fact-checker (nit): the ES app answer also names a tablet, as the EN one does",
-        "Heading word limit (nine): the award heading is now \"The funny one: a trophy for what they deny\""
+        "Fact: with the note on, any photo makes The Letter paid (publish.ts premiumExtras), so the free FAQ says 'as a note of up to 500 characters with no photos' (ES 'como nota de hasta 500 caracteres y sin fotos') and the create-online FAQ adds 'no photos'",
+        "Fact: Picnic's parcel has no tag and comes before the note when a date is planned (picnic/spread.ts sequence), so the tags are on the things and the note comes 'after the date you planned, if there is one'",
+        "Reader: ES 'vosotros dos' (masculine plural) removed from ideasTitle, lead, Paper Moon and Vinyl heading; 'qué os dijisteis'; award label 'El motivo del premio'; the generic wedding wish replaced with 'Fifteen years, and you still dance to every song at every wedding'; 'el enlace enseña'; 'para siempre' dropped; 'una sola tarjeta para la pareja', 'su vida en pareja'"
       ]
     },
     {
       "fact": 8,
-      "searcher": 9,
-      "reader": 8,
+      "searcher": 10,
+      "reader": 9,
       "fixes": [
-        "Fact-checker (dealbreaker): the locked scheduled link was said to show only a countdown; scheduled-screen.tsx also shows the sender name and when it opens. Now: \"the link shows your name, when it opens and a countdown, but none of the card\" / \"el enlace enseña tu nombre, cuándo se abre y una cuenta atrás, pero nada de la tarjeta\"",
-        "Searcher: the hero says the other five are paid once (\"The Letter … is free; the other five are paid once and can stay shut until the hour you pick\" / \"las otras cinco son de pago único\"); the send question adds \"online\"",
-        "Reader (8.5): section 2 \"set the date, the hour they usually wake up and their time zone\" (was clumsy); the wife answer keeps the list pattern (\"…: the award, the funny one\"), EN and ES; ES couple answer no longer repeats \"los dos\" (\"mandada al chat que comparten\"); ES letter \"espera al final a que le den al play\""
+        "Fact: lead's note-on free condition adds 'and no photos'; note-off create FAQ 'one to ten photos' (over ten is morePhotos); 'A short note on The Letter, with no photos, is free' and the ecard-site FAQ likewise; 'in full' / 'entera' dropped; QR 'one scan opens the link on their phone'",
+        "Reader: ES Vinyl 'un título que solo entendáis tu pareja y tú'; Picnic tags reworded (the objects are fixed, the tags are yours); 'with no photos but a song'; couple FAQ ('a couple who are close friends'); ES distance 'en su hora'; 'Let the letter tell one evening well'; ES Vinyl heading"
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Fact: note-off free Letter 'one to ten photos' everywhere (photos.min 1); ', at publishing' dropped from the payment sentence",
+        "Reader: sign-off 'from everyone in your household' / 'el nombre de cada persona de tu casa'; ES Picnic 'cada una' twice; ES distance sentence ('hora' three times); 'sin fotos, y con canción'"
       ]
     },
     {
       "fact": 10,
-      "searcher": 9,
-      "reader": 9,
-      "fixes": [
-        "Searcher: the People-also-ask \"which is the best eCard company\" answered without naming any: new FAQ \"What should I look for in an ecard site?\" / \"¿Qué miro al elegir una web de tarjetas virtuales?\" (really free or a trial, account or app to open it, a set hour in their time zone, pay once or monthly; then what this site does, with Schedule the reveal under Extras, as the Extras test asks); the EN description shortened",
-        "Reader: \"sign off with every name in the family\"; ES section 2 no longer repeats the heading verb or \"enlace\" (\"Si es de pago, la tarjeta se queda cerrada hasta el desayuno\", \"hasta esa hora, enseña tu nombre\"); ES description ends \"Hay una gratis\" (valentines ends \"Una es gratis\")",
-        "Fact-checker (nit): the free idea heading is neutral in both setups: \"The free one: sealed in wax for the date\" / \"La gratis: sellada con lacre para la fecha\""
-      ]
-    },
-    {
-      "fact": 6,
       "searcher": 10,
       "reader": 9,
       "fixes": [
-        "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) \"the whole Letter costs nothing\" is false with the note off, since video, voice and photos past ten are extras (publish.ts:121-126, en.json:4339); now \"The Letter, with up to ten photos, costs nothing\", and \"in full, with your photos\" -> \"with up to ten photos\" in the lead and the first FAQ, EN and ES; scheduling sentences say \"can\" (\"a paid card can open at a set hour\", \"pueden abrirse a la hora que fijes\", \"puede quedarse cerrada\"); the free heading \"a letter sealed in wax\" (the old one read as sealed until the date)",
-        "Reader: semicolons in the ecard-site FAQ, EN and ES (\"abrirla\" had no antecedent); ES section 2 \"la hora a la que suele despertarse\" (\"desayuno\" twice)",
-        "Searcher: 10, optional polish not applied"
+        "Reader: ES award line 'Doce años de «no duermo, descanso la vista»' (a calque before); fewer 'the two of you' (Vinyl heading 'An album of your years, with liner notes', send FAQ 'the chat you always use'); 'one couch you still won’t let me nap on'; optional: ES rose word order, ES description opens with 'Tarjetas de aniversario virtuales', Picnic 'a handwritten tag in your words', ES 'con entre una y diez fotos'"
+      ]
+    },
+    {
+      "fact": 7,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) the real song is not held for the end with the song strip on (SongStrip.tsx:14-30, NEXT_PUBLIC_SONG_STRIP=1 per the e2e specs): The Letter 'a real song they tap to hear' / 'que suena con un toque'; Vinyl 'the record spins without it, and the song plays when they tap it' / 'el disco gira sin ella y la canción suena cuando la tocan'",
+        "Reader: the tenth-anniversary wish shared new-year's count-and-couch shape, now 'you still hide the good scissors from me' / 'todavía me escondes las tijeras buenas'; ideasTitle 'Six to send on the day'; 'If there’s a song that’s yours'; Picnic 'the basket needs three at least'; ES lead repeated 'tu pareja'"
       ]
     }
   ],
@@ -232,6 +225,63 @@
           "reader": 9,
           "fixes": [
             "held: not 10/10/10 within five rounds. Applied to the draft: EN app answer 'any browser, on a phone or a computer' ('the browser on their phone' is on funny-valentines and valentines); ES app answer 'una página web a la que lleva el enlace' ('detrás del enlace' read translated); ES free-email answer 'la tarjeta se abre desde el propio enlace' (new-year has 'se reproduce en su navegador' next to the same attachment point)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "rounds": [
+        {
+          "fact": 10,
+          "searcher": 8,
+          "reader": 8,
+          "fixes": [
+            "Searcher: the hero now says which card is free ({note:} token), since the lead renders low on the page; new FAQ \"What are some good ecards for a couple?\" (People also ask: good ecards for couples), EN and ES, with Paper Moon and the picnic; the EN description starts \"Anniversary ecards\" (also under the 160-character limit)",
+            "Reader: payment, app, send, schedule and free-email sentences reworded off the sibling pages (valentines, funny-valentines, new-year, birthday, christmas), each new wording checked again for six-word runs shared with any sibling; ES lead calque \"las cosas que etiquetas\" -> \"las cosas a las que pones etiqueta\"",
+            "Fact-checker (nit): \"the link only shows the time left\" -> \"shows only a countdown\" (the waiting screen also shows the name and date)",
+            "gift-guides test: \"single payment each\" reads as per gift; now \"one payment for the template\""
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 9,
+          "reader": 7,
+          "fixes": [
+            "Searcher: the hero says what the free card is (a sealed note of up to 500 characters, or a sealed letter with photos with the note off); The Award is labelled the funny one in its heading and in the wife answer (\"Funny Anniversary Ecards\" ranks); the free-online FAQ question adds \"or by email\"",
+            "Reader: the lead run-on split (\"is paid once, at publishing, and no subscription follows; the design stays yours\"); ES section 2 agreement (\"Mándalo\" after \"Una de pago\" -> \"Envía el enlace\") and the stray contrastive \"sí\"; ES hero \"hasta el día y la hora que elijas\"; section 2 and the send answers reworded off new-year, birthday, valentines and funny-valentines (\"hold off until breakfast\", \"brings up a countdown and nothing else\", \"wherever the two of you talk most\", \"vuestro chat de siempre\"); the free answer opens \"Just one\"",
+            "Fact-checker (nit): the ES app answer also names a tablet, as the EN one does",
+            "Heading word limit (nine): the award heading is now \"The funny one: a trophy for what they deny\""
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 9,
+          "reader": 8,
+          "fixes": [
+            "Fact-checker (dealbreaker): the locked scheduled link was said to show only a countdown; scheduled-screen.tsx also shows the sender name and when it opens. Now: \"the link shows your name, when it opens and a countdown, but none of the card\" / \"el enlace enseña tu nombre, cuándo se abre y una cuenta atrás, pero nada de la tarjeta\"",
+            "Searcher: the hero says the other five are paid once (\"The Letter … is free; the other five are paid once and can stay shut until the hour you pick\" / \"las otras cinco son de pago único\"); the send question adds \"online\"",
+            "Reader (8.5): section 2 \"set the date, the hour they usually wake up and their time zone\" (was clumsy); the wife answer keeps the list pattern (\"…: the award, the funny one\"), EN and ES; ES couple answer no longer repeats \"los dos\" (\"mandada al chat que comparten\"); ES letter \"espera al final a que le den al play\""
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 9,
+          "reader": 9,
+          "fixes": [
+            "Searcher: the People-also-ask \"which is the best eCard company\" answered without naming any: new FAQ \"What should I look for in an ecard site?\" / \"¿Qué miro al elegir una web de tarjetas virtuales?\" (really free or a trial, account or app to open it, a set hour in their time zone, pay once or monthly; then what this site does, with Schedule the reveal under Extras, as the Extras test asks); the EN description shortened",
+            "Reader: \"sign off with every name in the family\"; ES section 2 no longer repeats the heading verb or \"enlace\" (\"Si es de pago, la tarjeta se queda cerrada hasta el desayuno\", \"hasta esa hora, enseña tu nombre\"); ES description ends \"Hay una gratis\" (valentines ends \"Una es gratis\")",
+            "Fact-checker (nit): the free idea heading is neutral in both setups: \"The free one: sealed in wax for the date\" / \"La gratis: sellada con lacre para la fecha\""
+          ]
+        },
+        {
+          "fact": 6,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) \"the whole Letter costs nothing\" is false with the note off, since video, voice and photos past ten are extras (publish.ts:121-126, en.json:4339); now \"The Letter, with up to ten photos, costs nothing\", and \"in full, with your photos\" -> \"with up to ten photos\" in the lead and the first FAQ, EN and ES; scheduling sentences say \"can\" (\"a paid card can open at a set hour\", \"pueden abrirse a la hora que fijes\", \"puede quedarse cerrada\"); the free heading \"a letter sealed in wax\" (the old one read as sealed until the date)",
+            "Reader: semicolons in the ecard-site FAQ, EN and ES (\"abrirla\" had no antecedent); ES section 2 \"la hora a la que suele despertarse\" (\"desayuno\" twice)",
+            "Searcher: 10, optional polish not applied"
           ]
         }
       ]
