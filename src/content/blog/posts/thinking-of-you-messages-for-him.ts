@@ -78,7 +78,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Timing matters more here than anywhere. If he has a hospital visit at two or an exam at nine, send it after, when the adrenaline drops, not before, when he's trying to concentrate. If the hard week is stress more than sadness, our post on [what to say to your boyfriend when he's stressed](/blog/what-to-say-to-your-boyfriend-when-hes-stressed) has lines for whether he wants to talk, wants space or wants a distraction.",
+          text: "Timing matters more here than anywhere. If he has a hospital visit at two or an exam at nine, send it after, when the adrenaline drops, not before, when he's trying to concentrate. If the hard week is stress more than sadness, our post on [what to say to your boyfriend when he's stressed](/blog/what-to-say-to-your-boyfriend-when-hes-stressed) has lines for whether he wants to talk, wants space or wants a distraction. If he's ill or just out of surgery, our [get well soon messages](/blog/get-well-soon-messages) are sorted by how ill he is.",
         },
         { type: "h2", text: "Thinking of you messages for him when you're apart" },
         {
@@ -260,7 +260,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Aquí el momento importa más que en ningún otro sitio. Si tiene una visita al hospital a las dos o un examen a las nueve, mándalo después, cuando baje la adrenalina, no antes, cuando intenta concentrarse. Si lo de esta semana es más estrés que tristeza, nuestro artículo sobre [qué decirle a tu novio cuando está estresado](/blog/what-to-say-to-your-boyfriend-when-hes-stressed) tiene frases para si quiere hablar, si necesita espacio o si quiere distraerse.",
+          text: "Aquí el momento importa más que en ningún otro sitio. Si tiene una visita al hospital a las dos o un examen a las nueve, mándalo después, cuando baje la adrenalina, no antes, cuando intenta concentrarse. Si lo de esta semana es más estrés que tristeza, nuestro artículo sobre [qué decirle a tu novio cuando está estresado](/blog/what-to-say-to-your-boyfriend-when-hes-stressed) tiene frases para si quiere hablar, si necesita espacio o si quiere distraerse. Si está enfermo o acaba de salir de una operación, nuestros [mensajes de pronta recuperación](/blog/get-well-soon-messages) están ordenados según lo que le pase.",
         },
         { type: "h2", text: "Mensajes de pienso en ti para él cuando estáis lejos" },
         {

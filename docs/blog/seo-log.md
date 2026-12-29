@@ -7265,3 +7265,10 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
 | 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
 | 2026-12-29T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: happy-birthday-niece |
+| 2026-12-29T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: get-well-soon-messages |
+| 2026-12-29T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: get-well-soon-messages |
+| 2026-12-29T06:21Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |
+| 2026-12-29T06:21Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |
+| 2026-12-29T06:21Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |
+| 2026-12-29T06:22Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |
+| 2026-12-29T06:22Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |

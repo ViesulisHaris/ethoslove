@@ -77,19 +77,6 @@
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason. Still skipped 22 Dec 2026 for the same reason."
  },
  {
-  "slug": "get-well-soon-messages",
-  "keyword": "get well soon messages",
-  "keyword_es": "mensajes de pronta recuperación",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "bouquet"
-  ],
-  "angle": "Get well messages sorted by who's ill and how ill (a cold, surgery, a long illness), with what not to write; current results are generic card-shop lists.",
-  "volume": 22200,
-  "difficulty": 0
- },
- {
   "slug": "letter-to-my-son",
   "keyword": "letter to my son",
   "keyword_es": "frases para mi hijo",

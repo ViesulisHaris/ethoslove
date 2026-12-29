@@ -1,0 +1,147 @@
+{
+  "slug": "get-well-soon-messages",
+  "keyword": "get well soon messages",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for lines for a friend or a parent, and for US-neutral wording in three sample lines (\"you're off\", \"bins\"/\"parcel\", \"school run\"). Polish: funny lines, a line for mental illness, \"carry your shopping\", \"cancelled\"."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "\"Keep it to yourself\" misread the ACS privacy advice (EN and ES); three Spanish lines read as translated (\"lo correcto decir\", \"dentro de él\", \"la página de sin motivo\"). Polish: \"some\" not \"many\" units ban flowers, attribute false optimism to the ACS, \"may\" not \"often\", \"in the hospital\", several Spanish tense and wording fixes."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a funny get well soon messages section and a section for a sick child, which ranking pages such as Hallmark's cover. Polish: soften \"work for anyone\" on the link to a post written for him, prayer lines, name the new sections in the description."
+        }
+      ],
+      "applied": [
+        "New sections: for a friend or a parent, funny get well soon messages, for a child (EN and ES)",
+        "US-neutral sample lines: not well, a package taken in or an errand run, picking up the kids, carry your bags, called off",
+        "\"don't pass it on\" / \"no lo vayas contando\" for the ACS privacy point",
+        "Spanish: the three translated lines rewritten, plus the editor's tense and wording polish and consistent table punctuation",
+        "\"some units, such as intensive care\"; false optimism attributed to the ACS via MD Anderson; \"may be welcome later\"; \"in the hospital\"; \"article\"",
+        "A line for someone struggling mentally; the link to thinking-of-you-messages-for-him now points at its hard-week lines",
+        "Descriptions name the funny, friend, parent and child sections"
+      ],
+      "rejected": [
+        "Editor polish to merge the four clauses above the illness table: voice scored 10 and the paragraph answers the heading on its own",
+        "Search polish to add prayer lines: left out to avoid padding; the post stays non-religious"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It sorts messages by how ill the person is, with lines to send tonight, a specific offer to copy and an honest warning about ward flower rules, where a typical list page stacks interchangeable card verses. Polish: \"a lift\" and \"film night\" read British."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made. Two Spanish fixes: the verbless \"Cálido, sencillo y firmado como siempre\" and the stacked \"o … o\" in the friend-or-parent heading and opening. Polish: the child's \"brave\" line clashes with the advice against \"You're so brave\", \"upgraded\" jokes about the illness, \"tus padres\" in the Spanish description, \"serio\" for \"formal\"."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of one long list of wishes, it sorts messages by what the person is going through, pairs them with a what-not-to-write table and sourced timing and flower advice, and answers all four People also ask questions. Polish: a prayer line; \"Get well soon messages after surgery\" as the h3."
+        }
+      ],
+      "applied": [
+        "Spanish: \"Que sea cálido y sencillo, y fírmalo como siempre\"; heading and opening \"un amigo, tu madre o tu padre\"",
+        "Child line no longer praises bravery; the funny line no longer jokes about the illness getting worse (EN and ES)",
+        "\"tus padres\" in the Spanish description; \"serio\" for \"formal\"",
+        "\"a ride to an appointment\", \"movie night\"; h3 \"Get well soon messages after surgery\""
+      ],
+      "rejected": [
+        "Search polish to add a prayer line: left out again to keep the post non-religious and unpadded",
+        "Editor polish to vary the three \"For X,\" section openings: optional, and each opening answers its heading on its own"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a list of card verses because it gives lines you'd send tonight, sorted by how ill the person is, then says what to offer, what not to say, when to follow up and to check the ward before sending flowers."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-2 fixes are in; every source line is an accurate paraphrase of MD Anderson, the American Cancer Society and Brigham, the Ethos claims match the code, and the Spanish reads as native Spain Spanish, so it is more trustworthy than the verse lists that rank."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the long line collections that rank for this, it helps you choose what to send by how ill the person is, then adds what not to say, when to follow up and a ward flower check, and answers all four People also ask questions."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: \"just knock or text\" in place of \"our number's on the back\"; a prayer line",
+        "Editor: \"para ella\" in the Sharon Parker sentence; vary the section openers; \"tu madre o tu padre\" in the Spanish description",
+        "Search: a prayer line"
+      ]
+    }
+  ]
+}
