@@ -3,6 +3,35 @@
 One entry a day from the daily SEO routine (`docs/blog/SEO-AGENT.md`), newest first: what changed,
 the data behind it, what it cost, and when to check whether it worked.
 
+## 2026-12-29: happy-birthday-niece's Spanish title says "23 mensajes y frases"
+- **Page:** /es/blog/happy-birthday-niece
+- **Why:** First run of a Tuesday, no weekly job (the rank check ran 28 Dec). No comparison post is 60 days old. The
+  first open backlog item still has no page free (anniversary-letter-to-boyfriend waits until 6 Jan), so the data list,
+  item 1, seen but not clicked: Search Console (28 days to 27 Dec, brand left out) gives the Spanish page 672 impressions
+  at 9.1 with 8 clicks (1.2%), mostly Colombia, Venezuela, Mexico and Ecuador, rising since 22 Dec: "mensaje de
+  cumpleaños para mi sobrina" 127 at 8.3, "palabras de cumpleaños para mi sobrina" 51 at 9.8, "frases de cumpleaños para
+  una sobrina" 46 at 9.2, "mensajes de cumpleaños para mi sobrina" 29, "frases cortas de cumpleaños para una sobrina" 17.
+  The old title said "frases" and never "mensaje". Colombia mobile page one: an images block, counts in the titles ("100
+  frases", "102 frases ... con mucho amor"), "frases cortas y para WhatsApp", a dedication "a la distancia". People also
+  ask: "¿Qué le puedo decir a mi sobrina por su cumpleaños?", "¿Qué frases motivadoras puedo dedicar a mi sobrina?".
+  /gifft-me-alternatives has more impressions at 1% but they are people looking for Gifft itself; the other
+  seen-but-not-clicked pages were touched inside 14 days. Last touched by this routine 15 Dec (links only).
+- **What changed:** Spanish title "Feliz cumpleaños, sobrina: 23 mensajes y frases de tía o tío" and description "23
+  mensajes y frases de cumpleaños para tu sobrina..."; the lead says "mensajes y frases"; the first Spanish FAQ asks the
+  People-also-ask question; Spanish headings now say "Mensajes de cumpleaños para una sobrina adulta", "Un mensaje largo:
+  palabras de cumpleaños para tu sobrina", "Frases cortas de cumpleaños para tu sobrina, para WhatsApp y redes". In both
+  languages a line for a niece far away and a last FAQ on a motivational line. `updated` left as it was (not every h2
+  has its 40 to 60 word opening yet).
+- **Panel:** 10/10/10 after 2 rounds (`docs/blog/reviews/refresh/happy-birthday-niece-2026-12-29.json`). Round 1: the
+  Spanish FAQ's tense read Latin American; no heading said "mensaje", "palabras" or "frases cortas de cumpleaños"; no
+  line for a niece far away. Left for later: a plain clause on what sending a template costs, "her age in reasons", a
+  "Que Dios te bendiga" short line. Blog tests, lint, type check and the full tests pass; `next build --webpack` (with
+  `NODE_USE_ENV_PROXY=1`) passes and prerenders the new Spanish title.
+- **Cost:** $0.004 (one top 10); balance $1.02
+- **Check on:** 2027-01-12 whether /es/blog/happy-birthday-niece's click rate rises from 1.2% at about 9, and whether
+  "mensaje de cumpleaños para mi sobrina" and "palabras de cumpleaños para mi sobrina" get clicks (Search Console, the 14
+  days before against the latest 14). **Balance:** $1.02, so the next runs can make almost no paid calls until a top-up.
+
 ## 2026-12-28 (second run): happy-belated-birthday's Spanish title says "pero con mucho cariño: 29 frases"
 - **Page:** /es/blog/happy-belated-birthday
 - **Why:** Second run of a Monday; the weekly jobs ran this morning. No comparison post is 60 days old. The first open

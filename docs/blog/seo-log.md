@@ -7264,3 +7264,4 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
 | 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
 | 2026-12-28T18:22Z | on_page/content_parsing/live | 0.00015 | blog: letter-to-my-granddaughter |
+| 2026-12-29T04:42Z | serp/google/organic/live/advanced | 0.004 | seo: happy-birthday-niece |

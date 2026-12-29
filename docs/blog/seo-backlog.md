@@ -284,6 +284,10 @@ only then moves the "Updated" date: the date changes when the words are better, 
     (258 impressions at 8.2, no clicks; "feliz cumpleaños atrasado pero con mucho cariño" 49 at 8.3) got a Spanish title
     "..., pero con mucho cariño: 29 frases" and a FAQ for "si ya pasó". Next on this item: /es/blog/anniversary-letter-to-boyfriend
     from 6 Jan, then `/digital-cards` once the test knows it.
+  - 2026-12-29: still no page free, so the next seen-but-not-clicked page: /es/blog/happy-birthday-niece (672 impressions
+    at 9.1, 1.2%; "mensaje de cumpleaños para mi sobrina" 127 at 8.3) got a Spanish title "...: 23 mensajes y frases de
+    tía o tío", headings with "mensajes", "palabras" and "frases cortas", a far-away line and a motivational FAQ. Next on
+    this item: /es/blog/anniversary-letter-to-boyfriend from 6 Jan, then `/digital-cards` once the test knows it.
 
 - [ ] **Posts with no outside source (the owner, 4 Dec 2026).** 64 of the 98 posts link to nothing
   outside the site and 20 more to one site only (count the https links in each post file). Every

@@ -1,0 +1,32 @@
+{
+  "slug": "happy-birthday-niece",
+  "keyword": "happy birthday niece",
+  "change": "Seen but not clicked, on the Spanish side (Search Console, 28 days to 27 Dec, brand left out): /es/blog/happy-birthday-niece 672 impressions at 9.1 with 8 clicks (1.2%), mostly Colombia, Venezuela, Mexico and Ecuador. Its searches: \"mensaje de cumpleaños para mi sobrina\" 127 at 8.3, \"palabras de cumpleaños para mi sobrina\" 51 at 9.8, \"frases de cumpleaños para una sobrina\" 46 at 9.2, \"frases de cumpleaños para mi sobrina\" 34, \"mensajes de cumpleaños para mi sobrina\" 29, \"frases cortas de cumpleaños para una sobrina\" 17. The old title (\"Feliz cumpleaños, sobrina: frases por edad, de tía o tío\") never said \"mensaje\". Colombia mobile top 10: an images block, titles with counts (\"100 frases\", \"102 frases ... con mucho amor\"), \"frases cortas y para WhatsApp\", a dedication \"a la distancia\", \"que Dios te bendiga\", Pinterest; People also ask: \"¿Qué le puedo decir a mi sobrina por su cumpleaños?\", \"¿Cómo decir Feliz cumpleaños de una manera bonita?\", \"¿Cómo decirle algo bonito a mi sobrina?\", \"¿Qué frases motivadoras puedo dedicar a mi sobrina?\". Spanish title now \"Feliz cumpleaños, sobrina: 23 mensajes y frases de tía o tío\" and a description that opens \"23 mensajes y frases de cumpleaños para tu sobrina\"; the lead says \"mensajes y frases\"; the first Spanish FAQ asks the People-also-ask question; Spanish headings say \"Mensajes de cumpleaños para una sobrina adulta\", \"Un mensaje largo: palabras de cumpleaños para tu sobrina\", \"Frases cortas de cumpleaños para tu sobrina, para WhatsApp y redes\"; in both languages a new h3 and line for a niece far away and a new last FAQ on a motivational line. updated left as it was (not every h2 has its 40 to 60 word opening yet).",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "It gives lines tied to a real detail (the goalkeeper save, the dinosaur names, the goggles at dinner), sorted by age and by who's sending, with a three-step way to write your own, where generic lists don't. Polish: \"her age in reasons\" reads twice; say plainly that the three templates are paid." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fix: the Spanish motivational FAQ's «Este año aprendiste ... lo vas a sacar» reads Latin American and clipped; «has aprendido ... lo vas a conseguir». Polish: «Algo real de ella», the full stop outside a guillemet, «me has ganado al ajedrez», «ser quien la felicite primero» (neutral for an uncle). Verified the 22 count, the three template notes, scheduling, every link." },
+        { "reviewer": "search", "scores": { "better": 9, "search": 9 }, "overall": 9, "dealbreakers": [], "summary": "Fixes: no Spanish heading says \"mensaje\" or \"palabras de cumpleaños\" or \"frases cortas de cumpleaños\"; rename the adult h2, the long-message h3 and the short h2; page one has a dedication for a niece far away and the post gives no line, so add one in both languages and count 23. Polish: a \"Que Dios te bendiga\" short line." }
+      ],
+      "applied": [
+        "the editor's fix, word for word",
+        "the editor's polish «Algo real de ella», the guillemet, «me has ganado», «ser quien la felicite primero», which head off voice and Spanish fixes",
+        "the search reviewer's adult h2 and short h2, word for word; the long-message h3 as \"Un mensaje largo: palabras de cumpleaños para tu sobrina\" (keeps the post's \"tu\" and reads naturally)",
+        "the far-away h3 and line in both languages, and 22 to 23 in the Spanish title and description"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        { "reviewer": "reader", "scores": { "answers": 10, "usable": 10, "trust": 10 }, "overall": 10, "dealbreakers": [], "summary": "A rule, an example and a ready-to-send text in the first paragraph, then lines sorted by age and sender and a way to write your own: better than the long generic wish lists; the far-away line is usable as it is. Polish: \"just as badly as ever\"; \"her age in reasons\"; a plain clause on what sending a template costs." },
+        { "reviewer": "editor", "scores": { "accuracy": 10, "voice": 10, "spanish": 10 }, "overall": 10, "dealbreakers": [], "summary": "Every round-1 fix and polish made correctly; the 23 count, the template notes, scheduling and links verified again; the new headings are natural Spain Spanish. Polish: \"para tu sobrina: WhatsApp y redes\" to avoid two «para»." },
+        { "reviewer": "search", "scores": { "better": 10, "search": 10 }, "overall": 10, "dealbreakers": [], "summary": "Where the results offer long lists of interchangeable phrases, this post gives lines tied to real details, sorted by age and by sender, with a way to write your own and when to send it; the title and headings now say mensajes, frases cortas and palabras, and two People also ask questions are answered." }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

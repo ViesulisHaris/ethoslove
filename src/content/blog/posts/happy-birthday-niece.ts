@@ -97,6 +97,8 @@ export const post: BlogPost = {
           type: "p",
           text: "When the age gap has closed into a friendship, write like a friend: the inside joke, the show you both watch, the plan for next year. \"Happy birthday to my niece, my favourite person to text about terrible television.\"",
         },
+        { type: "h3", text: "For a niece who's far away" },
+        { type: "quote", text: "Happy birthday. I'm singing to you from far away this year, and just as badly. Save me a slice of cake. I miss you very much." },
         { type: "h3", text: "For a niece by marriage or a great-niece" },
         {
           type: "p",
@@ -191,13 +193,17 @@ export const post: BlogPost = {
           q: "What do you say to a niece turning 18?",
           a: "Talk to her as an adult for the first time, with a memory from when she was small. \"Happy 18th. I remember you at four, wearing goggles to dinner. I'm proud of who you've become, and my door and my phone are always open.\" Skip advice speeches: one line of pride says more.",
         },
+        {
+          q: "What's a motivational birthday line for a niece?",
+          a: "One that names something she has already done, so the encouragement stands on something real: \"This year you learned to swim a whole length of the pool. Whatever you go after next, you'll get there too.\" For a teenager or a grown niece: \"You don't have to have it all figured out. Keep doing what makes you you, and I'm here for whatever comes.\" A fact about her beats a famous quote.",
+        },
       ],
     },
     es: {
-      title: "Feliz cumpleaños, sobrina: frases por edad, de tía o tío",
-      description: "Frases de feliz cumpleaños para una sobrina por edad (pequeña, adolescente, adulta) y por quién la envía: tía, tío, graciosas, cortas, y cómo escribir la tuya.",
+      title: "Feliz cumpleaños, sobrina: 23 mensajes y frases de tía o tío",
+      description: "23 mensajes y frases de cumpleaños para tu sobrina: cortos, graciosos o emotivos, por edad y de parte de su tía o su tío. Y cómo escribir el tuyo.",
       keyword: "feliz cumpleaños sobrina",
-      lead: "La mejor felicitación de cumpleaños para una sobrina nombra algo que le encanta ahora mismo y algo en lo que te has fijado de ella este año. «Feliz cumpleaños a la niña que se sabe el nombre científico de todos los dinosaurios» gana a «eres muy especial» a cualquier edad. ¿Vas con prisa? Envía: «Feliz cumpleaños a la mejor portera de la familia. Vi esa parada. El helado después del próximo partido lo pago yo». Abajo: frases por edad, de tía o tío, graciosas y cortas.",
+      lead: "La mejor felicitación de cumpleaños para una sobrina nombra algo que le encanta ahora mismo y algo en lo que te has fijado de ella este año. «Feliz cumpleaños a la niña que se sabe el nombre científico de todos los dinosaurios» gana a «eres muy especial» a cualquier edad. ¿Vas con prisa? Envía: «Feliz cumpleaños a la mejor portera de la familia. Vi esa parada. El helado después del próximo partido lo pago yo». Abajo: mensajes y frases por edad, de tía o tío, graciosos y cortos.",
       takeaways: [
         "Nombra algo concreto que le encante ahora mismo. Es la frase que va a recordar.",
         "A las pequeñas se les lee la tarjeta en voz alta; las adolescentes la leen solas. Escribe para quien la va a leer.",
@@ -246,7 +252,7 @@ export const post: BlogPost = {
           type: "p",
           text: "Dos reglas con adolescentes. La primera: un mensaje privado gana a una publicación, y una foto de bebé en Instagram puede sentarle como una emboscada. Si publicas algo, pregúntale antes o usa una foto de este año. La segunda: en la tarjeta no comentes su físico, su peso ni su vida amorosa. Comenta lo que hace.",
         },
-        { type: "h2", text: "Felicitaciones de cumpleaños para una sobrina adulta" },
+        { type: "h2", text: "Mensajes de cumpleaños para una sobrina adulta" },
         {
           type: "p",
           text: "A los 18, a los 21 y después, escríbele como a otra persona adulta, con una capa de historia compartida. Aquí funciona una anécdota: el día que os perdisteis en el zoo, el primer concierto al que la llevaste, la noche que te llamó a ti en vez de a sus padres.",
@@ -266,9 +272,9 @@ export const post: BlogPost = {
         { type: "quote", text: "Ser tu tía es el mejor trabajo al que nunca me presenté. Feliz cumpleaños. Llámame si necesitas algo, o nada." },
         { type: "quote", text: "Feliz cumpleaños a mi persona favorita para meterme en líos. No le digas a tu madre lo del segundo helado." },
         { type: "h3", text: "De parte de un tío" },
-        { type: "quote", text: "Feliz cumpleaños, campeona. Este año me ganaste al ajedrez y todavía no lo he superado. Revancha en Navidad." },
+        { type: "quote", text: "Feliz cumpleaños, campeona. Este año me has ganado al ajedrez y todavía no lo he superado. Revancha en Navidad." },
         { type: "quote", text: "Tu tío está orgulloso de ti. Ya está. Esa es la tarjeta. Feliz cumpleaños." },
-        { type: "h3", text: "Un mensaje de cumpleaños más largo para tu sobrina" },
+        { type: "h3", text: "Un mensaje largo: palabras de cumpleaños para tu sobrina" },
         {
           type: "p",
           text: "Para una tarjeta con sitio para escribir, o un mensaje que leerá dos veces. Cuenta lo que has visto este año y luego lo que le deseas.",
@@ -282,8 +288,10 @@ export const post: BlogPost = {
         { type: "h3", text: "Para la sobrina que se ha vuelto amiga" },
         {
           type: "p",
-          text: "Cuando la diferencia de edad se ha convertido en amistad, escríbele como a una amiga: la broma vuestra, la serie que veis juntos, el plan para el año que viene. «Feliz cumpleaños a mi sobrina, mi persona favorita para comentar series malísimas por WhatsApp.»",
+          text: "Cuando la diferencia de edad se ha convertido en amistad, escríbele como a una amiga: la broma vuestra, la serie que veis juntos, el plan para el año que viene. «Feliz cumpleaños a mi sobrina, mi persona favorita para comentar series malísimas por WhatsApp».",
         },
+        { type: "h3", text: "Para una sobrina que está lejos" },
+        { type: "quote", text: "Feliz cumpleaños, sobrina. Este año me toca cantarte desde lejos, y voy a desafinar igual. Guárdame un trozo de tarta. Te echo mucho de menos." },
         { type: "h3", text: "Para una sobrina política o una sobrina nieta" },
         {
           type: "p",
@@ -308,7 +316,7 @@ export const post: BlogPost = {
             "Cuando seas famosa, acuérdate de quién te enseñó a eructar el abecedario.",
           ],
         },
-        { type: "h2", text: "Felicitaciones cortas para tu sobrina y frases para redes" },
+        { type: "h2", text: "Frases cortas de cumpleaños para tu sobrina, para WhatsApp y redes" },
         {
           type: "p",
           text: "Para un mensaje a primera hora, el grupo de la familia o una tarjeta con otras diez firmas. Doce palabras o menos, un detalle real.",
@@ -339,7 +347,7 @@ export const post: BlogPost = {
         { type: "h2", text: "Cómo enviarla para que se acuerde" },
         {
           type: "p",
-          text: "Una tarjeta escrita a mano sigue siendo la que más probablemente guardará en un cajón. Un audio es el que escuchará dos veces. Si vive lejos, envía el mensaje para que le llegue a la hora del desayuno donde está ella, no donde estás tú. Nuestras [ideas de sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) explican cómo calcular la hora si quieres ser la primera.",
+          text: "Una tarjeta escrita a mano sigue siendo la que más probablemente guardará en un cajón. Un audio es el que escuchará dos veces. Si vive lejos, envía el mensaje para que le llegue a la hora del desayuno donde está ella, no donde estás tú. Nuestras [ideas de sorpresa de cumpleaños a medianoche](/blog/midnight-birthday-surprise-ideas) explican cómo calcular la hora si quieres ser quien la felicite primero.",
         },
         {
           type: "p",
@@ -363,8 +371,8 @@ export const post: BlogPost = {
       ],
       faq: [
         {
-          q: "¿Qué escribo en una tarjeta de cumpleaños para mi sobrina?",
-          a: "Nombra algo que le encante ahora mismo, algo en lo que te hayas fijado de ella este año, y hazle una oferta que dure más que el día, como tortitas en tu casa cuando quiera. Por ejemplo: «Feliz 9 cumpleaños a la mejor portera de la familia. Vi esa parada. El helado después del próximo partido lo pago yo».",
+          q: "¿Qué le puedo decir a mi sobrina por su cumpleaños?",
+          a: "En la tarjeta o en el mensaje, nombra algo que le encante ahora mismo, algo en lo que te hayas fijado de ella este año, y hazle una oferta que dure más que el día, como tortitas en tu casa cuando quiera. Por ejemplo: «Feliz 9 cumpleaños a la mejor portera de la familia. Vi esa parada. El helado después del próximo partido lo pago yo».",
         },
         {
           q: "¿Cuál es una frase de cumpleaños emotiva para una sobrina?",
@@ -377,6 +385,10 @@ export const post: BlogPost = {
         {
           q: "¿Qué le digo a una sobrina que cumple 18?",
           a: "Háblale como a una adulta por primera vez, con un recuerdo de cuando era pequeña. «Feliz 18 cumpleaños. Me acuerdo de ti con cuatro años, cenando con las gafas de piscina. Estoy orgullosa de la persona en la que te has convertido, y mi puerta y mi teléfono siempre están abiertos». Sáltate los sermones: una frase de orgullo dice más.",
+        },
+        {
+          q: "¿Qué frase motivadora le puedo dedicar a mi sobrina?",
+          a: "Una que nombre algo que ya ha conseguido, para que el ánimo se apoye en algo real: «Este año has aprendido a nadar un largo entero de la piscina. Lo próximo que te propongas, también lo vas a conseguir». Para una adolescente o una sobrina adulta: «No tienes que tenerlo todo claro. Sigue haciendo lo que te hace ser tú, y aquí me tienes para lo que venga». Algo real de ella vale más que una cita famosa.",
         },
       ],
     },
