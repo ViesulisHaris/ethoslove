@@ -7274,3 +7274,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-29T06:22Z | on_page/content_parsing/live | 0.00015 | blog: get-well-soon-messages |
 | 2026-12-29T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: letter-to-my-son |
 | 2026-12-29T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-my-son |
+| 2026-12-29T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-poem |
+| 2026-12-29T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: happy-birthday-poem |
+| 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
+| 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
+| 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |

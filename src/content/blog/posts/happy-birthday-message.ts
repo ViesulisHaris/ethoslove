@@ -175,7 +175,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For famous lines to open a card, [happy birthday quotes, and who really said them](/blog/happy-birthday-quotes) checks the names under the funny ones too.",
+          text: "For famous lines to open a card, [happy birthday quotes, and who really said them](/blog/happy-birthday-quotes) checks the names under the funny ones too. To say it in four rhyming lines instead, our [happy birthday poems](/blog/happy-birthday-poem) are sorted by who they're for.",
         },
         { type: "h2", text: "Ten happy birthday wishes that work for almost anyone" },
         {
@@ -424,7 +424,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si quieres una frase célebre para abrir la tarjeta, en [frases de cumpleaños y quién las dijo de verdad](/blog/happy-birthday-quotes) se comprueban los nombres, también los de las graciosas.",
+          text: "Si quieres una frase célebre para abrir la tarjeta, en [frases de cumpleaños y quién las dijo de verdad](/blog/happy-birthday-quotes) se comprueban los nombres, también los de las graciosas. Si prefieres decirlo en cuatro versos con rima, nuestros [poemas de cumpleaños](/blog/happy-birthday-poem) están ordenados por destinatario.",
         },
         { type: "h2", text: "Diez felicitaciones de cumpleaños que sirven para casi todo el mundo" },
         {

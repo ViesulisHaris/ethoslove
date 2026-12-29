@@ -1,18 +1,5 @@
 [
  {
-  "slug": "happy-birthday-poem",
-  "keyword": "happy birthday poem",
-  "keyword_es": "poema de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "the-letter",
-   "birthday-cinema"
-  ],
-  "angle": "Short original birthday poems sorted by who they're for, plus how to write four lines of your own; distinct from love-poems-for-him/her.",
-  "volume": 2400,
-  "difficulty": 0
- },
- {
   "slug": "birthday-countdown-ideas",
   "keyword": "birthday countdown ideas",
   "keyword_es": "cuenta atrás para un cumpleaños",

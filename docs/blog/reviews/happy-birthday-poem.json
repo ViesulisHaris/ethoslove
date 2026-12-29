@@ -1,0 +1,140 @@
+{
+  "slug": "happy-birthday-poem",
+  "keyword": "happy birthday poem",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Lead promised an author for both borrowed poems though Monday's Child is traditional; the grandparent poem's 'blow out every one' read as blowing out birthdays. Polish: Dad line, the explanation under the poetic lines, takeaway on the poet's name, a note for other ages, 'Thursday'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Lead promised an author's name for both borrowed poems though Monday's Child is traditional (both languages); 'May this year be as kind to you...' was a stock card wish that broke the section's own rule (both languages); 'que es lleno de pena' was ungrammatical Spanish. Polish: Gutenberg edition title, 'three-line pattern', gender-neutral Spanish speaker, 'lo mal que aparca', the recipient blowing in the Spanish card note."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a poem for a grown-up son or daughter (the only child poem was for a six-year-old), and answers to two People Also Ask questions the post left out: a nice short birthday message, and the most beautiful short poem. Polish: a two-line verse example, 'funny birthday poem' in the heading, links to the per-person birthday posts."
+        }
+      ],
+      "applied": [
+        "Lead (both languages) now names the two borrowed verses as a Rossetti poem and a traditional nursery rhyme, not two with authors",
+        "Grandparent poem now says 'blown the candles out' and 'than any of us' (Spanish: 'que ninguno de nosotros')",
+        "Replaced the stock wish 'May this year be as kind to you...' with a line about the day, in both languages",
+        "Fixed the Spanish Wednesday line to 'el niño del miércoles está lleno de pena'",
+        "Added a poem for a grown-up son or daughter, with links to the son and daughter birthday posts, in both languages",
+        "FAQ: replaced the card-follow-up question with 'What is a nice short birthday message?' and added 'What is the most beautiful short poem ever written?', in both languages",
+        "Polish taken: takeaway on the poet's name, Gutenberg edition title, 'three-line pattern', gender-neutral Spanish midnight poem, 'lo mal que aparca', the recipient blowing in the Spanish Birthday Cinema note"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-one fixes made correctly. Beats the top results because instead of a wall of generic verse it gives a short original poem for the exact person, with real details to swap, a ten-minute way to write your own and clear advice on when to send it tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made correctly. One Spanish fix: 'quien nombra uno está dando su gusto' is a calque; use 'está hablando de su gusto'. Polish: the matching English 'giving its own taste', 'en diez minutos' in the Spanish description, 'la mayoría' parity note."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three round-one fixes made. Unlike the long undifferentiated or literary lists that rank, it gives original four-line poems sorted by exactly who you're writing to, a ten-minute method with a worked example, short answers to the People also ask questions, and when and where to send the poem. Polish (not applied): 'funny birthday poem' in a heading, links to the per-person birthday posts, the whole Rossetti stanza."
+        }
+      ],
+      "applied": [
+        "Spanish FAQ: 'está dando su gusto' changed to 'está hablando de su gusto'",
+        "Matching English polish: 'is only telling you its own taste'"
+      ],
+      "rejected": [
+        "Polish 'en diez minutos' in the Spanish description: the description would go over the 160-character limit the test sets"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing kept last round was lost. Beats the top results because it gives original four-line poems for the person you're actually writing to, shows how to write your own in ten minutes and says when to send it, where the usual result is a long list of generic verses. Polish (recorded, not applied): a Wednesday row in the Monday's Child table."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round 2's fix made correctly. No top result matches this mix in both languages: original four-line poems for each recipient, a ten-minute method with a worked line-by-line example, and classics with checked dates, exact final lines and linked sources instead of unattributed verses."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Nothing lost since last round. Beats the top results because it gives original, ready-to-copy four-line poems for each recipient plus a way to write your own, sourced classics and advice on when to send it, where the ranking pages are long undifferentiated collections or literary anthologies. Polish (recorded, not applied): search words in the funny and parent headings, links to the per-person birthday posts."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_recorded": [
+        "Reader: a Wednesday row in the Monday's Child table",
+        "Search: 'funny birthday poem' and 'a birthday poem for your mother/father' in headings; links to the per-person birthday posts under matching headings"
+      ]
+    }
+  ]
+}
