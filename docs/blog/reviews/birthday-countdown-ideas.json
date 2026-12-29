@@ -1,0 +1,139 @@
+{
+  "slug": "birthday-countdown-ideas",
+  "keyword": "birthday countdown ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the 24-hour schedule (a midnight-the-night-before message a reader who remembers in the morning can't send), the table recommending 30 days for children against the tip and FAQ, the 'One link a day' label on scheduled messages, an unclear balloon instruction, and 'pudding' (UK-only)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All product claims and both studies checked against the code and the sources. Asked to fix the 30-day row recommended for children, 'One link a day', 'pudding', 'go on holiday' (UK wording), the Spanish 'posavasos' (a coaster) and the calque 'cuenta atrás el último día'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for the same 24-hour schedule fix, a separate 10-day row for children so the table matches the tip and FAQ, and 'One message a day'. Polish: a countdown-box label, a midnight line, a friend-group idea."
+        }
+      ],
+      "applied": [
+        "Length table: 30 days now for a milestone; a separate 10-day row for children, matching the tip and FAQ (EN and ES)",
+        "24-hour list starts at 9am with '15 hours. Don't make plans tonight.' (EN and ES)",
+        "'One link a day' -> 'One message a day'",
+        "Balloon idea: they pop them all on the birthday and read the slips (EN and ES)",
+        "'pudding' -> 'dessert'; 'go on holiday' -> 'go away on a trip'",
+        "ES: 'portavasos'; 'haz la cuenta atrás del último día'; 'Una llamada al llegar a cero'",
+        "Polish taken: '12:00am' -> midnight; 'the post' -> delivery; birthday-letter link described as prompts and three sample letters; Midnight Countdown card says to send the link with the '7.'; link-in sentence in midnight-birthday-surprise-ideas reworded from 'try these'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes confirmed. One fix: the 6pm clue said 'where to be', contradicting 'Telling too much' (a clue says when and what to wear, not where)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks against the code and the two studies, the time arithmetic is right, and the Spanish reads as written in Spain; beats the top results with a reasoned day-by-day plan, a timed last-24-hours schedule and sourced reasons to count down at all."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One page gives a seven-day table with a reason for each day, a clock-timed last-24-hours schedule, lines to send, time-zone handling for living apart and a plan for children, where the ranking pages are kids' printables, apps and thin spam lists."
+        }
+      ],
+      "applied": [
+        "6pm clue: 'what time to be ready' instead of 'where to be' (EN and ES)",
+        "Polish raised by two reviewers: 'days of the week' -> 'days of the countdown' (EN and ES); Midnight Countdown card: send the link a little after the '7.', once they ask what it means"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a generic list of countdown ideas, it gives a plan you can start tonight, with timed messages, lines to copy and fallbacks for being late, living apart or planning for a child."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product claim, both studies and the time arithmetic check out, the Spanish reads as written in Spain, and the post beats the results with a reasoned plan rather than a list."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One page gives a dated day-by-day plan with the reason for each step, a last-24-hours timetable, lines to send, and versions for living apart and for children, where most competitors are idea lists, countdown tools or products."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "reader: 'Post a box' -> 'Mail a box'; description's 'final minute'; photo-a-day ordering",
+        "editor: ES description could add 'con frases para mandar'",
+        "search: drop 'Keep tonight free' from the 6pm clue; more on milestone countdowns if revisited"
+      ]
+    }
+  ]
+}

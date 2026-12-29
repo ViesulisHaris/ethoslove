@@ -7279,3 +7279,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
 | 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
 | 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
+| 2026-12-29T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-countdown-ideas |
+| 2026-12-29T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: birthday-countdown-ideas |

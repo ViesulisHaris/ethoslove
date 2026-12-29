@@ -74,7 +74,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you can't be there, give him something that opens at midnight where he is. Our guide to [long-distance birthday ideas for your boyfriend](/blog/long-distance-birthday-ideas-for-boyfriend) plans a whole day across time zones.",
+          text: "If you can't be there, give him something that opens at midnight where he is. Our guide to [long-distance birthday ideas for your boyfriend](/blog/long-distance-birthday-ideas-for-boyfriend) plans a whole day across time zones. To build up to midnight over the week before, there's a day-by-day plan in [birthday countdown ideas](/blog/birthday-countdown-ideas).",
         },
         { type: "h2", text: "What to say at midnight" },
         {
@@ -206,7 +206,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si no puedes estar, dale algo que se abra a medianoche allí donde esté. Nuestra guía de [ideas para el cumpleaños de tu novio a distancia](/blog/long-distance-birthday-ideas-for-boyfriend) planea un día entero con diferencia horaria.",
+          text: "Si no puedes estar, dale algo que se abra a medianoche allí donde esté. Nuestra guía de [ideas para el cumpleaños de tu novio a distancia](/blog/long-distance-birthday-ideas-for-boyfriend) planea un día entero con diferencia horaria. Y para ir preparando la medianoche durante la semana anterior, tienes un plan día a día en [ideas de cuenta atrás para un cumpleaños](/blog/birthday-countdown-ideas).",
         },
         { type: "h2", text: "Qué decirle a medianoche" },
         {
