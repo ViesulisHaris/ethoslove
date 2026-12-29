@@ -86,7 +86,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For a teenager, send it as a text in the morning and say the rest at dinner, away from his friends. For an 18th or 21st, our [happy birthday message guide](/blog/happy-birthday-message) has more milestone lines. Writing for his sister too? Our [happy birthday daughter](/blog/happy-birthday-daughter) wishes are the companion to this one.",
+          text: "For a teenager, send it as a text in the morning and say the rest at dinner, away from his friends. For an 18th or 21st, our [happy birthday message guide](/blog/happy-birthday-message) has more milestone lines. Writing for his sister too? Our [happy birthday daughter](/blog/happy-birthday-daughter) wishes are the companion to this one. If a card won't hold it all, our [letter to my son](/blog/letter-to-my-son) has full sample letters from a mother and a father.",
         },
         { type: "h2", text: "Funny birthday wishes for your son" },
         {
@@ -287,7 +287,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "A un adolescente, mándale un mensaje por la mañana y dile el resto en la cena, lejos de sus amigos. Para los 18 o los 21, nuestra [guía de mensajes de feliz cumpleaños](/blog/happy-birthday-message) tiene más frases para cumpleaños señalados. ¿Escribes también a su hermana? Nuestras felicitaciones de [feliz cumpleaños, hija](/blog/happy-birthday-daughter) son la pareja de esta.",
+          text: "A un adolescente, mándale un mensaje por la mañana y dile el resto en la cena, lejos de sus amigos. Para los 18 o los 21, nuestra [guía de mensajes de feliz cumpleaños](/blog/happy-birthday-message) tiene más frases para cumpleaños señalados. ¿Escribes también a su hermana? Nuestras felicitaciones de [feliz cumpleaños, hija](/blog/happy-birthday-daughter) son la pareja de esta. Si no te cabe en una tarjeta, nuestras [frases para mi hijo](/blog/letter-to-my-son) traen cartas completas de una madre y de un padre.",
         },
         { type: "h2", text: "Felicitaciones de cumpleaños graciosas para tu hijo" },
         {

@@ -1,0 +1,136 @@
+{
+  "slug": "letter-to-my-son",
+  "keyword": "letter to my son",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The title promises samples for every age but there was no full letter for a young son; UK-only words for US readers: 'lifts', 'trainers', 'sports day', 'swim a width', 'bins'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 7
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "The post gives a wrong figure about its own sample: 'about 220 words' for the Daniel letter, which is 173 words (ES: 188)."
+          ],
+          "summary": "Correct the stated sample length; 'ring' and 'trainers' to 'call' and 'shoes'; Spanish fixes: 'algo en lo que te fijaste', 'No le quites importancia', the Chesterfield quote's grammar and missing 'siempre', 'padrino' to 'testigos', 'un recuerdo de cuando era demasiado pequeño para acordarse', 'te lo cogeré', a heading, 'jornada deportiva', 'Extenderte en tus remordimientos'. All product, template, scheduling and link claims verified against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Add a full young-son sample so 'for every age' is true; 'For a shorter note on his day' referred to nothing; 'lifts' and 'trainers' read wrong to the US searchers the keyword data is for."
+        }
+      ],
+      "applied": [
+        "Added a full sample letter for a five-year-old son (Leo) in EN and ES",
+        "'about 220 words' to 'about 170 words' (ES 'unas 190 palabras')",
+        "US/UK wording: car rides, shoes, call, 'lost a race at school', 'swim across the pool', 'garbage truck', 'doing the dishes'",
+        "'on his day' to 'on his birthday' (EN and ES)",
+        "Every Spanish fix the editor listed",
+        "Polish: reworded the closing digital-gift paragraph so it no longer mirrors letter-to-my-daughter; 'en cuanto pueda llegar'; 'Nada que no quisieras que leyera su pareja'; 'página de regalos sin motivo'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A four-part plan and believable letters from Mom and Dad for a small, teenage, 18-year-old, departing or adult son, plus where to leave it, so the reader could write one tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "'One page, 200 to 300 words' contradicted the 173-word sample and the under-150 advice for teenagers (EN and ES); 'seguir apareciendo' is a calque."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the personal essays and sample round-ups that rank, it gives a reusable plan, original letters from both parents across ages and hard moments, a first line for each milestone, and what to leave out and how to hand it over."
+        }
+      ],
+      "applied": [
+        "EN: 'Keep it to one page, or under 150 words for a teenager.' ES: 'Que no pase de una página, o de 150 palabras si es un adolescente.'",
+        "'seguir adelante'",
+        "Polish that heads off likely fixes: 'yogurt'; ES 'al camión de la basura' to match the English; 'esta siempre será su casa'; 'sobre su almohada'; 'lo que le quedaba para el autobús'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A four-part plan, believable letters from Mom and Dad for every stage of a son's life, and what to leave out and where to leave it, so the reader could write one this week."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-two fixes made correctly; every claim checked against the code and the stated sample lengths are honest; the Spanish reads native. Polish left in the record: 'una marcha' could read 'irse de casa'; ES 'jornada deportiva' could be just 'en el colegio'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the essays and round-ups that rank with a reusable plan, original letters from both parents across ages and hard moments, a first line for each milestone, and how to hand it over. Polish for a later edit: a short wedding-day letter."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

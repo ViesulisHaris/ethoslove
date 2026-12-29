@@ -89,7 +89,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For a shorter note on her day, our [happy birthday daughter](/blog/happy-birthday-daughter) wishes have lines from Dad and from Mom, and the same plan turned round works for a daughter writing back in a [letter to dad from daughter](/blog/letter-to-dad-from-daughter). Writing to the next generation down? Our [letter to my granddaughter](/blog/letter-to-my-granddaughter) adds the family stories only a grandparent can tell.",
+          text: "For a shorter note on her day, our [happy birthday daughter](/blog/happy-birthday-daughter) wishes have lines from Dad and from Mom, and the same plan turned round works for a daughter writing back in a [letter to dad from daughter](/blog/letter-to-dad-from-daughter). Writing to the next generation down? Our [letter to my granddaughter](/blog/letter-to-my-granddaughter) adds the family stories only a grandparent can tell, and her brother gets his own in our [letter to my son](/blog/letter-to-my-son).",
         },
         { type: "h2", text: "Letters to your daughter for every big moment" },
         {
@@ -327,7 +327,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para una nota más corta en su día, nuestras felicitaciones de [feliz cumpleaños, hija](/blog/happy-birthday-daughter) tienen frases de papá y de mamá, y el mismo plan al revés sirve para la hija que contesta con una [carta a mi padre](/blog/letter-to-dad-from-daughter). ¿Escribes a la generación siguiente? Nuestras [frases para mi nieta](/blog/letter-to-my-granddaughter) suman las historias de familia que solo puede contar una abuela o un abuelo.",
+          text: "Para una nota más corta en su día, nuestras felicitaciones de [feliz cumpleaños, hija](/blog/happy-birthday-daughter) tienen frases de papá y de mamá, y el mismo plan al revés sirve para la hija que contesta con una [carta a mi padre](/blog/letter-to-dad-from-daughter). ¿Escribes a la generación siguiente? Nuestras [frases para mi nieta](/blog/letter-to-my-granddaughter) suman las historias de familia que solo puede contar una abuela o un abuelo, y para su hermano tienes nuestras [frases para mi hijo](/blog/letter-to-my-son).",
         },
         { type: "h2", text: "Cartas a tu hija para cada gran momento" },
         {
