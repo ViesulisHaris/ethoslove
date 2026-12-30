@@ -103,7 +103,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "For more gift ideas for him or her, see [digital gifts](/gifts) and the pages [for a boyfriend](/gifts/for-boyfriend) and [for a girlfriend](/gifts/for-girlfriend). If last year was your first, [first anniversary ideas for your boyfriend](/blog/first-anniversary-ideas-for-boyfriend) has more ideas in the same spirit.",
+          text: "For more gift ideas for him or her, see [digital gifts](/gifts) and the pages [for a boyfriend](/gifts/for-boyfriend) and [for a girlfriend](/gifts/for-girlfriend). If last year was your first, [first anniversary ideas for your boyfriend](/blog/first-anniversary-ideas-for-boyfriend) has more ideas in the same spirit, and [5 year anniversary ideas](/blog/5-year-anniversary-ideas) is there for when you reach the wood anniversary.",
         },
         { type: "h2", text: "Two years in photos: how to make a timeline" },
         {
@@ -289,7 +289,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Para más ideas de regalo para él o para ella, mira los [regalos digitales](/gifts) y las páginas [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend). Si el año pasado fue el primero, en [ideas para el primer aniversario con tu novio](/blog/first-anniversary-ideas-for-boyfriend) tienes más en la misma línea.",
+          text: "Para más ideas de regalo para él o para ella, mira los [regalos digitales](/gifts) y las páginas [para tu novio](/gifts/for-boyfriend) y [para tu novia](/gifts/for-girlfriend). Si el año pasado fue el primero, en [ideas para el primer aniversario con tu novio](/blog/first-anniversary-ideas-for-boyfriend) tienes más en la misma línea, y [ideas para 5 años de casados](/blog/5-year-anniversary-ideas) te espera para cuando lleguéis a las bodas de madera.",
         },
         { type: "h2", text: "Dos años en fotos: cómo hacer una línea del tiempo" },
         {

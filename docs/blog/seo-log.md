@@ -7288,3 +7288,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-30T06:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-scavenger-hunt |
 | 2026-12-30T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: 2-year-anniversary-ideas |
 | 2026-12-30T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: 2-year-anniversary-ideas |
+| 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: 5-year-anniversary-ideas |
+| 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: 5-year-anniversary-ideas |
