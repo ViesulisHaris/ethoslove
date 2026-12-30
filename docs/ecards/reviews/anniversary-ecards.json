@@ -1,33 +1,18 @@
 {
   "slug": "anniversary-ecards",
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "rounds": [
     {
-      "fact": 8,
+      "fact": 10,
       "searcher": 10,
-      "reader": 9,
+      "reader": 8,
       "fixes": [
-        "Fact: with the note on, any photo makes The Letter paid (publish.ts premiumExtras), so the free FAQ says 'as a note of up to 500 characters with no photos' (ES 'como nota de hasta 500 caracteres y sin fotos') and the create-online FAQ adds 'no photos'",
-        "Fact: Picnic's parcel has no tag and comes before the note when a date is planned (picnic/spread.ts sequence), so the tags are on the things and the note comes 'after the date you planned, if there is one'",
-        "Reader: ES 'vosotros dos' (masculine plural) removed from ideasTitle, lead, Paper Moon and Vinyl heading; 'qué os dijisteis'; award label 'El motivo del premio'; the generic wedding wish replaced with 'Fifteen years, and you still dance to every song at every wedding'; 'el enlace enseña'; 'para siempre' dropped; 'una sola tarjeta para la pareja', 'su vida en pareja'"
-      ]
-    },
-    {
-      "fact": 8,
-      "searcher": 10,
-      "reader": 9,
-      "fixes": [
-        "Fact: lead's note-on free condition adds 'and no photos'; note-off create FAQ 'one to ten photos' (over ten is morePhotos); 'A short note on The Letter, with no photos, is free' and the ecard-site FAQ likewise; 'in full' / 'entera' dropped; QR 'one scan opens the link on their phone'",
-        "Reader: ES Vinyl 'un título que solo entendáis tu pareja y tú'; Picnic tags reworded (the objects are fixed, the tags are yours); 'with no photos but a song'; couple FAQ ('a couple who are close friends'); ES distance 'en su hora'; 'Let the letter tell one evening well'; ES Vinyl heading"
-      ]
-    },
-    {
-      "fact": 9,
-      "searcher": 10,
-      "reader": 9,
-      "fixes": [
-        "Fact: note-off free Letter 'one to ten photos' everywhere (photos.min 1); ', at publishing' dropped from the payment sentence",
-        "Reader: sign-off 'from everyone in your household' / 'el nombre de cada persona de tu casa'; ES Picnic 'cada una' twice; ES distance sentence ('hora' three times); 'sin fotos, y con canción'"
+        "Reader: The Letter 'a real song they tap to hear' shared a six-word run with birthday-ecards, now 'a real song that starts when they tap'",
+        "Reader: ES 'Firmo diez más' (firmar por), now 'Firmo por otros diez'",
+        "Reader: the '[N] years, and you still ...' shape six times; the friends' wish now 'Five years since your wedding, and I’ve lost count of the dishwasher arguments' / 'Cinco años desde vuestra boda, y ya he perdido la cuenta de las discusiones por el lavavajillas'; 'At every wedding, the dance floor doesn’t empty until you two leave' / 'En todas las bodas, la pista no se vacía hasta que os vais'",
+        "Reader (optional, taken): 'watch your first-date film together over the call'",
+        "Searcher (optional, taken): ES description opens 'Tarjetas y felicitaciones de aniversario virtuales en un enlace'",
+        "Fact-checker: no dealbreaker, nothing to fix (non-blocking: reduced motion stops the vinyl spin, as the template's own guide still says it spins; free replies; the free-note split test)"
       ]
     },
     {
@@ -35,16 +20,37 @@
       "searcher": 10,
       "reader": 9,
       "fixes": [
-        "Reader: ES award line 'Doce años de «no duermo, descanso la vista»' (a calque before); fewer 'the two of you' (Vinyl heading 'An album of your years, with liner notes', send FAQ 'the chat you always use'); 'one couch you still won’t let me nap on'; optional: ES rose word order, ES description opens with 'Tarjetas de aniversario virtuales', Picnic 'a handwritten tag in your words', ES 'con entre una y diez fotos'"
+        "Reader: ES Vinyl 'la canción suena cuando la tocan' was circular; now 'la canción suena con un toque aparte' (not 'cuando tocan el disco': the song starts from its own button or the end card, SongStrip.tsx:19-21, vinyl/Template.tsx:74-76)",
+        "Reader (optional, taken): ES 'deja fijar la fecha, la hora y su zona horaria'",
+        "Fact-checker: no dealbreaker, nothing to fix; Searcher: nothing to fix (optional description change not taken)"
       ]
     },
     {
-      "fact": 7,
+      "fact": 10,
       "searcher": 10,
       "reader": 9,
       "fixes": [
-        "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) the real song is not held for the end with the song strip on (SongStrip.tsx:14-30, NEXT_PUBLIC_SONG_STRIP=1 per the e2e specs): The Letter 'a real song they tap to hear' / 'que suena con un toque'; Vinyl 'the record spins without it, and the song plays when they tap it' / 'el disco gira sin ella y la canción suena cuando la tocan'",
-        "Reader: the tenth-anniversary wish shared new-year's count-and-couch shape, now 'you still hide the good scissors from me' / 'todavía me escondes las tijeras buenas'; ideasTitle 'Six to send on the day'; 'If there’s a song that’s yours'; Picnic 'the basket needs three at least'; ES lead repeated 'tu pareja'"
+        "Reader: EN Vinyl 'the song plays when they tap it' read as tapping the record; now 'the song plays from a tap of its own'",
+        "Reader: the pancakes wish was a fourth '[N] years, and you two still' line; now 'Twenty years of Sunday pancakes, and the last one always gets split' / 'y la última siempre se reparte'",
+        "Reader (optional, taken): ES lead 'a tu pareja y a ti'",
+        "Fact-checker: no dealbreaker, nothing to fix; Searcher: nothing to fix (optional ES description change not taken)"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 9,
+      "fixes": [
+        "Reader: the parents' wish was a second '[N] years, and you still' line in a row; now 'Thirty-five years of bringing each other coffee in bed. We noticed.' / 'Treinta y cinco años llevándoos el café a la cama. Nos hemos fijado.'",
+        "Fact-checker: no dealbreaker, nothing to fix; Searcher: nothing to fix"
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 10,
+      "fixes": [
+        "None: all three gave 10 with no dealbreaker and nothing to fix (optional reader tweaks not taken). Published."
       ]
     }
   ],
@@ -282,6 +288,56 @@
             "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) \"the whole Letter costs nothing\" is false with the note off, since video, voice and photos past ten are extras (publish.ts:121-126, en.json:4339); now \"The Letter, with up to ten photos, costs nothing\", and \"in full, with your photos\" -> \"with up to ten photos\" in the lead and the first FAQ, EN and ES; scheduling sentences say \"can\" (\"a paid card can open at a set hour\", \"pueden abrirse a la hora que fijes\", \"puede quedarse cerrada\"); the free heading \"a letter sealed in wax\" (the old one read as sealed until the date)",
             "Reader: semicolons in the ecard-site FAQ, EN and ES (\"abrirla\" had no antecedent); ES section 2 \"la hora a la que suele despertarse\" (\"desayuno\" twice)",
             "Searcher: 10, optional polish not applied"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "rounds": [
+        {
+          "fact": 8,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Fact: with the note on, any photo makes The Letter paid (publish.ts premiumExtras), so the free FAQ says 'as a note of up to 500 characters with no photos' (ES 'como nota de hasta 500 caracteres y sin fotos') and the create-online FAQ adds 'no photos'",
+            "Fact: Picnic's parcel has no tag and comes before the note when a date is planned (picnic/spread.ts sequence), so the tags are on the things and the note comes 'after the date you planned, if there is one'",
+            "Reader: ES 'vosotros dos' (masculine plural) removed from ideasTitle, lead, Paper Moon and Vinyl heading; 'qué os dijisteis'; award label 'El motivo del premio'; the generic wedding wish replaced with 'Fifteen years, and you still dance to every song at every wedding'; 'el enlace enseña'; 'para siempre' dropped; 'una sola tarjeta para la pareja', 'su vida en pareja'"
+          ]
+        },
+        {
+          "fact": 8,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Fact: lead's note-on free condition adds 'and no photos'; note-off create FAQ 'one to ten photos' (over ten is morePhotos); 'A short note on The Letter, with no photos, is free' and the ecard-site FAQ likewise; 'in full' / 'entera' dropped; QR 'one scan opens the link on their phone'",
+            "Reader: ES Vinyl 'un título que solo entendáis tu pareja y tú'; Picnic tags reworded (the objects are fixed, the tags are yours); 'with no photos but a song'; couple FAQ ('a couple who are close friends'); ES distance 'en su hora'; 'Let the letter tell one evening well'; ES Vinyl heading"
+          ]
+        },
+        {
+          "fact": 9,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Fact: note-off free Letter 'one to ten photos' everywhere (photos.min 1); ', at publishing' dropped from the payment sentence",
+            "Reader: sign-off 'from everyone in your household' / 'el nombre de cada persona de tu casa'; ES Picnic 'cada una' twice; ES distance sentence ('hora' three times); 'sin fotos, y con canción'"
+          ]
+        },
+        {
+          "fact": 10,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "Reader: ES award line 'Doce años de «no duermo, descanso la vista»' (a calque before); fewer 'the two of you' (Vinyl heading 'An album of your years, with liner notes', send FAQ 'the chat you always use'); 'one couch you still won’t let me nap on'; optional: ES rose word order, ES description opens with 'Tarjetas de aniversario virtuales', Picnic 'a handwritten tag in your words', ES 'con entre una y diez fotos'"
+          ]
+        },
+        {
+          "fact": 7,
+          "searcher": 10,
+          "reader": 9,
+          "fixes": [
+            "held: not 10/10/10 within five rounds. Applied to the draft: fact-checker (dealbreaker) the real song is not held for the end with the song strip on (SongStrip.tsx:14-30, NEXT_PUBLIC_SONG_STRIP=1 per the e2e specs): The Letter 'a real song they tap to hear' / 'que suena con un toque'; Vinyl 'the record spins without it, and the song plays when they tap it' / 'el disco gira sin ella y la canción suena cuando la tocan'",
+            "Reader: the tenth-anniversary wish shared new-year's count-and-couch shape, now 'you still hide the good scissors from me' / 'todavía me escondes las tijeras buenas'; ideasTitle 'Six to send on the day'; 'If there’s a song that’s yours'; Picnic 'the basket needs three at least'; ES lead repeated 'tu pareja'"
           ]
         }
       ]

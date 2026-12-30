@@ -1,0 +1,143 @@
+{
+  "slug": "birthday-scavenger-hunt",
+  "keyword": "birthday scavenger hunt",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix the birthday-card riddle (its obvious answer is 'a birthday'), the mirror couplet ('a year older than us all'), the decade theme's three clues against the post's six to ten, 'a sweet' (UK), and the Scratch Card note, which bent the template into a clue trail it can't be (all cards sit on one phone)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All claims verified against the templates, routes and sources. Two Spanish calques to fix: 'la basura sale, el lavavajillas se pone' and 'le dan a la búsqueda un calentamiento'. Polish: 'Trabaja hacia atrás', 'entre tú y él', the birthday-card riddle."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Top results cover children's hunts and the post had nothing for a child; asked for a kids' clue section. The keyboard and handrail riddles don't have birthday answers; asked for cake and balloon riddles. Also the mirror couplet. Polish: move the Elsa Maxwell history out of the opening section."
+        }
+      ],
+      "applied": [
+        "Birthday-card riddle reworded (EN, ES, both FAQs); keyboard and handrail riddles replaced with cake and balloon",
+        "Mirror couplet rewritten",
+        "Decade theme: two or three clues per decade; 'snack' for 'sweet'",
+        "Scratch Card note rewritten as the last stop or a link for a birthday you can't be at",
+        "Pack Your Bags note says up to five short clues (schema MAX_CLUES)",
+        "Added a kids' clue section in both languages",
+        "Spanish calques fixed; 'Empieza por el final'; 'te separan ocho pistas de él'",
+        "Polish taken: history moved into the group section; 'recycling' for 'bins'; page-number fallback for the shelf clue; sofa couplet fixed"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made except the decade theme: 'One clue for each decade' still clashed with 'two or three clues' per decade, and the FAQ repeated it. Polish: pillow couplet, 'post' envelopes, the table's 60 to 90 minutes against 'one hour'."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [
+            "Factual error in the Spanish group section: «Este es el juego de fiesta más antiguo.» means 'This is the oldest party game', which is false and is not in either cited source. The English it comes from, 'This is the older party game.', is also unsupported: neither Wikipedia (Maxwell popularized it in the 1930s; treasure hunt is another name for the same game) nor UChicago says the list version came before the clue trail."
+          ],
+          "summary": "Round-1 Spanish fixes made correctly. New dealbreaker: the 'older/oldest party game' line, unsupported by the sources; fix to 'the classic party version'. Polish: duck couplet, «pista» used in a second sense, «chat de grupo», a stiff takeaway."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All four round-1 fixes made. The description still said the post was for a partner or friend and the lead didn't mention the kids' clues, so a parent wouldn't tap; asked for both to say adults or kids."
+        }
+      ],
+      "applied": [
+        "'Older/oldest party game' replaced with 'The list is the classic party version' / 'La lista es la versión clásica de fiesta'",
+        "Decade theme reworded in body and FAQ, both languages",
+        "Description: 'for adults or kids'; lead mentions clues for kids (both languages)",
+        "Polish taken: duck and pillow couplets, table 'About an hour', 'Send numbered envelopes ahead', «insinúa», «chat de grupo», Spanish takeaway"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "In one page it gives a night-before plan, lines to copy tonight for adults, kids and groups, and a real ending, so the whole hunt runs without a second tab."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No top result gives this much to use the same night: ready-to-copy rhymes in both languages, clues only the birthday person could solve, a backwards hiding plan and a group list with scoring, every fact sourced or checked against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The one page that takes a birthday hunt from plan to present: copyable rhymes for adults and kids, riddles with hiding spots, reverse hiding, a group list and written endings, where the ranking results are mostly single printable sets or idea lists."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "editor: «inflador» -> «bomba de inflar»; smoother word order for «Envía por correo con antelación sobres numerados»",
+        "search: a printing tip after the matching-cards tip; a line for teenagers in the kids section"
+      ]
+    }
+  ]
+}

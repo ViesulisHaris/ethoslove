@@ -147,7 +147,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Choosing the final gift for him? Our [digital gifts for a boyfriend](/gifts/for-boyfriend) page has ten ideas, from a love letter to a surprise trip revealed on a departures board.",
+          text: "Choosing the final gift for him? Our [digital gifts for a boyfriend](/gifts/for-boyfriend) page has ten ideas, from a love letter to a surprise trip revealed on a departures board. Planning one for a birthday instead? Our [birthday scavenger hunt](/blog/birthday-scavenger-hunt) has its own clues and a version for a group of friends.",
         },
         { type: "h2", text: "How to end the hunt: the last clue" },
         {
@@ -371,7 +371,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "¿Buscas el regalo final para él? Nuestra página de [regalos digitales para tu novio](/gifts/for-boyfriend) tiene diez ideas, de una carta de amor a un viaje sorpresa que se desvela en un panel de salidas.",
+          text: "¿Buscas el regalo final para él? Nuestra página de [regalos digitales para tu novio](/gifts/for-boyfriend) tiene diez ideas, de una carta de amor a un viaje sorpresa que se desvela en un panel de salidas. ¿La preparas para un cumpleaños? Nuestra [búsqueda del tesoro de cumpleaños](/blog/birthday-scavenger-hunt) tiene sus propias pistas y una versión para un grupo de amigos.",
         },
         { type: "h2", text: "Cómo terminar la búsqueda: la última pista" },
         {
