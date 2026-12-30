@@ -1,18 +1,5 @@
 [
  {
-  "slug": "birthday-scavenger-hunt",
-  "keyword": "birthday scavenger hunt",
-  "keyword_es": "búsqueda del tesoro de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "scratch-card",
-   "pack-your-bags"
-  ],
-  "angle": "A birthday scavenger hunt for an adult partner or friend, with clue lines that rhyme and the gift at the end; distinct from valentines-day-scavenger-hunt.",
-  "volume": 720,
-  "difficulty": 0
- },
- {
   "slug": "2-year-anniversary-ideas",
   "keyword": "2 year anniversary ideas",
   "keyword_es": "ideas para 2 años de novios",
