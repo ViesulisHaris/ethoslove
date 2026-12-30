@@ -1799,6 +1799,8 @@
       "giftcard": "Gift card",
       "upgrade": "Upgrade to Everything",
       "group": "A group card",
+      "photos": "A note with your photos",
+      "pair": "Two more gifts",
       "withBump": "{product}, plus every template",
       "withSecond": "{product}, plus a second gift"
     },

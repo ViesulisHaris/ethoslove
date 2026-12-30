@@ -1799,6 +1799,8 @@
       "giftcard": "Tarjeta regalo",
       "upgrade": "Pasar a Todo",
       "group": "Una tarjeta en grupo",
+      "photos": "Una nota con tus fotos",
+      "pair": "Dos regalos más",
       "withBump": "{product}, más todas las plantillas",
       "withSecond": "{product}, más un segundo regalo"
     },

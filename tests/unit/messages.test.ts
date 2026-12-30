@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import en from "../../messages/en.json";
 import es from "../../messages/es.json";
+import { PRODUCTS } from "@/lib/pricing/products";
 
 function flatten(obj: Record<string, unknown>, prefix = ""): string[] {
   return Object.entries(obj).flatMap(([key, value]) => {
@@ -33,6 +34,16 @@ describe("message catalogues", () => {
       }
     };
     walk(en, es);
+  });
+});
+
+/**
+ * The account page builds this key from the purchase row, so the scan below cannot see it: the note
+ * with photos and the two more gifts were listed there as "money.product.photos" (Dec 2026).
+ */
+describe("every product has a name on the account page", () => {
+  it.each(Object.keys(PRODUCTS))("%s", (id) => {
+    for (const catalogue of [en, es]) expect((catalogue.money.product as Record<string, string>)[id]).toBeTruthy();
   });
 });
 
