@@ -1,0 +1,191 @@
+{
+  "slug": "happy-anniversary-to-my-wife",
+  "keyword": "happy anniversary to my wife",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to fix 'I still slow down when I see your car' (reads as reluctance) and to cut the Gottman 'bid' paragraph, which pointed at the photo tip and left 'bid' unexplained. Polish: schedule for timetable, soften 'the only chance', cut a greeting-card short line, mention schedule-send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Spanish: 'contado de vuelta' a calque in the lead, ungrammatical 'Es tú' and 'mujer' as an address in the first-anniversary quote, 'solapa' added and wrong, 'sentirse valorado por tu pareja' mixed person. Polish: 'esposa' for 'mujer', gender-neutral writer lines, 'said back to her', the bid link, 'any of the messages above', 'Solo para el mensaje', the jar's three-reason minimum."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "No heading used 'wishes', the word the ranking titles and PAA use; no long-distance line though the post says to time one if apart; the sibling wishes and husband posts weren't linked. Polish: rework the bid paragraph, a FAQ on 'good anniversary wishes for my wife', a link from the wishes hub."
+        }
+      ],
+      "applied": [
+        "'slow down' became 'smile' in both languages",
+        "Deleted the Gottman bid paragraph in both languages; added a Merriam-Webster sentence on the word's origin to the by-year section so the post keeps two outside sources",
+        "Heading 'Short happy anniversary wishes for your wife'",
+        "Replaced the greeting-card 'Same hand to hold' line with the long-distance time-zone line, both languages",
+        "Linked happy-anniversary-wishes and happy-anniversary-to-my-husband from the by-year section, both languages",
+        "All four Spanish fixes",
+        "Polish taken: 'esposa' in the short-text line, gender-neutral Spanish writer lines, 'told back to her in your words', 'any of the messages above', 'Solo para el mensaje', schedule for timetable, 'the things you rarely say out loud', a note that the jar needs at least three reasons"
+      ],
+      "rejected": [
+        "Polish not taken: schedule-send wording (varies by app), an extra FAQ (the PAA is already answered in the body and FAQ), editing happy-anniversary-wishes (the husband post already links in)"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made. Asked for 'a line setting then beside now' to be rewritten, since it reads as broken on a phone. Polish: 'more' religious lines, schedule-send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made. Asked to drop the false 'That is why' link from the etymology to then-and-now lines (both languages), use comillas for 'anniversary' in Spanish, and fix the husband post's new link sentence: a dangling 'Writing to a wife instead' and an unnatural 'le escribes a una esposa'. Polish: 'takes' for 'holds', 'de forma más constante'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes in; every People-also-ask question is answered, and the lines to send, the where-she-reads-it and by-year tables and the hard-year section give more than the long numbered lists that rank."
+        }
+      ],
+      "applied": [
+        "The then-and-now sentence became 'Same date, different people: a line that compares then with now works in almost any year.' and the Spanish to match",
+        "Comillas for «anniversary» in Spanish",
+        "Husband post: 'If you're writing to a wife instead' and 'Si es para tu mujer'",
+        "Polish taken: 'takes' for 'holds' (the jar's minimum), 'de forma más constante' to match the study's 'most consistent'"
+      ],
+      "rejected": [
+        "Polish not taken: schedule-send (varies by app), 'more' religious wording rewrite, an extra FAQ in PAA wording (already answered)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats a generic list of wishes: a three-part formula plus lines sorted by length, mood, year and kind of hard year that can be sent tonight, and honest wording on what the free Letter includes. The round-2 fix reads correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-2 fixes made. Asked for 'prouder to be married to anyone' to become 'prouder of anyone', and for the pretérito perfecto with 'este año' in two Spanish hard-year lines (perdimos/sostuviste, echaste). Polish: the same tense point in a short line, 'sabe cómo tomo el café', a repeated 'bici', US-friendly 'done it' for 'got through it'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Where the top results are lists of 60 to 150 wishes, this post shows how to make the message hers, with lines by tone and year, a where-she-reads-it table, hard-year messages and captions, and it answers every People-also-ask question."
+        }
+      ],
+      "applied": [
+        "'I've never been prouder of anyone'",
+        "Spanish perfecto: 'hemos perdido… nos has sostenido', 'me lo has echado en cara'",
+        "Polish taken to head off the same fix: 'He visto todo lo que has cargado tú', and the perfecto with 'este año' in the by-year table, the lead, the first section and the first FAQ ('ha hecho… te has fijado', 'has dicho')",
+        "Polish taken: 'sabe cómo tomo el café', no repeated 'bici', 'I couldn't have done it without you'"
+      ],
+      "rejected": [
+        "Polish not taken: religious-wishes rewording and 'The word fits the job' (reader), an extra FAQ in PAA wording (search): both already clear and answered"
+      ]
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives lines a person would actually send and shows how to write your own, a hard year included, instead of a pile of greeting-card wishes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every round-3 fix made correctly; every product claim matches the manifests, schema and pricing copy, both sources are summarised accurately with Barton's caveat, and the Spanish reads as written in Spain with a consistent perfecto/indefinido split."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of 60 to 160 interchangeable wishes, it shows how to write a message only you could send, with lines sorted by year, tone, hard year and caption, and answers every People-also-ask question."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'For religious lines, see our happy anniversary wishes'; a softer opening than 'The word fits the job.'",
+        "Editor: perfecto in the Spanish illness line to match its neighbours (the indefinido is correct as it stands)",
+        "Search: an extra FAQ in the exact PAA wording 'What are some good anniversary wishes for my wife?'"
+      ]
+    }
+  ]
+}

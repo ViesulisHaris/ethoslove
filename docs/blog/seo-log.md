@@ -7290,3 +7290,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-30T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: 2-year-anniversary-ideas |
 | 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: 5-year-anniversary-ideas |
 | 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: 5-year-anniversary-ideas |
+| 2026-12-30T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
