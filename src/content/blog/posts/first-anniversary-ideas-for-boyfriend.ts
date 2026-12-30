@@ -54,7 +54,7 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "Check the date falls where you think it does",
-          text: "Anniversaries move around the week. If yours is on a Tuesday, decide early whether you celebrate on the night or on the weekend, and book either way: the place from your first date may be full.",
+          text: "Anniversaries move around the week. If yours is on a Tuesday, decide early whether you celebrate on the night or on the weekend, and book either way: the place from your first date may be full. When the next one comes round, our [2 year anniversary ideas](/blog/2-year-anniversary-ideas) pick up where this leaves off.",
         },
         { type: "h2", text: "1 year anniversary gift ideas for him" },
         {
@@ -193,7 +193,7 @@ export const post: BlogPost = {
         {
           type: "tip",
           title: "Comprueba qué día de la semana cae",
-          text: "Los aniversarios cambian de día cada año. Si el vuestro cae en martes, decide pronto si lo celebráis esa noche o el fin de semana, y reserva en los dos casos: el sitio de vuestra primera cita puede estar lleno.",
+          text: "Los aniversarios cambian de día cada año. Si el vuestro cae en martes, decide pronto si lo celebráis esa noche o el fin de semana, y reserva en los dos casos: el sitio de vuestra primera cita puede estar lleno. Y cuando llegue el siguiente, nuestras [ideas para 2 años de novios](/blog/2-year-anniversary-ideas) siguen donde lo deja este.",
         },
         { type: "h2", text: "Ideas de regalo para el primer aniversario con tu novio" },
         {
