@@ -140,7 +140,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Then decide together who you'll tell next, and how. Many couples wait for the first scan before telling their parents, and you can find more ways to tell them, and an older child, in our [scratch card ideas](/blog/scratch-card-ideas). For a gift he can keep from this week, there are more [digital gifts for your husband](/gifts/for-husband) and small ideas on the [just because](/occasions/just-because) page.",
+          text: "Then decide together who you'll tell next, and how. Many couples wait for the first scan before telling their parents: our guide to a [pregnancy announcement to parents](/blog/pregnancy-announcement-to-parents) covers both sets of grandparents-to-be, and there are ways to tell an older child in our [scratch card ideas](/blog/scratch-card-ideas). For a gift he can keep from this week, there are more [digital gifts for your husband](/gifts/for-husband) and small ideas on the [just because](/occasions/just-because) page.",
         },
       ],
       faq: [
@@ -300,7 +300,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Después decidid juntos a quién se lo vais a contar y cómo. Muchas parejas esperan a la primera ecografía para contárselo a sus padres, y tienes más formas de contárselo a ellos, y a un hijo mayor, en nuestras [ideas para tarjetas de rasca y gana](/blog/scratch-card-ideas). Para un regalo que pueda guardar de esta semana, hay más [regalos digitales para tu marido](/gifts/for-husband) e ideas pequeñas en la página de [porque sí](/occasions/just-because).",
+          text: "Después decidid juntos a quién se lo vais a contar y cómo. Muchas parejas esperan a la primera ecografía para contárselo a sus padres: en nuestras [ideas para anunciar el embarazo a los abuelos](/blog/pregnancy-announcement-to-parents) tienes cómo contárselo a los dos lados, y en nuestras [ideas para tarjetas de rasca y gana](/blog/scratch-card-ideas), formas de contárselo a un hijo mayor. Para un regalo que pueda guardar de esta semana, hay más [regalos digitales para tu marido](/gifts/for-husband) e ideas pequeñas en la página de [porque sí](/occasions/just-because).",
         },
       ],
       faq: [
