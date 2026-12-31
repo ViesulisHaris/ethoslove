@@ -1,0 +1,185 @@
+{
+  "slug": "2-year-anniversary-ideas",
+  "keyword": "2 year anniversary ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Make the photo count clear (about one every month or two, also in the takeaways); say the cosmos is a garden flower (body and FAQ) and seasonal; say how to make the timeline without the template (album, string on a wall)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 7,
+          "dealbreakers": [
+            "A claim about an Ethos tool the code doesn't support. The FAQ (EN and ES) says the day counter gives 'the exact number of days, weeks and hours'. src/components/tools/together-counter.tsx shows days, years/months/days, and hours · minutes · seconds (messages/en.json together.live). It shows no weeks, and src/lib/together/dates.ts has no week unit.",
+            "The Spanish example label in the Our Timeline note can't be entered. «Mayo de 2025, la ruta en la que nos perdimos» is 44 characters, and src/templates/our-timeline/schema.ts caps each label at 40 (dates: z.string().trim().max(40)). The English label ('May 2025, the hike where we got lost', 36) fits."
+          ],
+          "summary": "The day counter shows no weeks; the Spanish timeline label was over the 40-character cap; 'se salta'; Spanish FAQ to keep 'a card with one real memory'; replace UK-only 'takeaways' and 'tea towel'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Add garnet as the year-two gemstone (paragraph, table and FAQ, both languages), a likely follow-up the ranking pages answer."
+        }
+      ],
+      "applied": [
+        "Counter FAQ now says days and even hours (EN, ES)",
+        "Spanish label shortened to «Mayo de 2025, la ruta donde nos perdimos» (40 characters)",
+        "'la canción que siempre se salta'; Spanish FAQ card line matches the English",
+        "'late-night pizzas' and 'kitchen towel' for US and UK readers",
+        "Photo count: about one every month or two (body and takeaways, EN, ES)",
+        "Cosmos described as a daisy-like garden flower and as seasonal in the table",
+        "Album or string-on-a-wall option before the timeline template",
+        "Garnet added to the first paragraph, the table and the FAQ (EN, ES)",
+        "Polish taken: long-distance anniversary link, 'for him or her', ticket stubs instead of 'the photo wall', 'three things' consistent, Spanish 'te hayas fijado', 'desliza la pantalla', 'La foto movida', Spanish first paragraph keeps 'for everyday use'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The FAQ answer still said only 'the cosmos'; add 'a daisy-like garden flower' there too (EN, ES). Other round-1 fixes confirmed."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes confirmed against the code; every claim checks out and the Spanish is natural Spain Spanish, the same post as the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Answers the tradition question with a sourced origin, then gives plans for dating and married couples, a photo-timeline method and card lines, where the top results are mostly long cotton-and-china product lists."
+        }
+      ],
+      "applied": [
+        "FAQ cosmos described as a daisy-like garden flower (EN, ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beyond the cotton answer it gives a planner something to do tonight: an order-early fallback, a five-step photo timeline and four card lines plain enough to send."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Spanish 'el cosmos, parecida a la margarita' reads as a gender error and drops 'garden': use 'una planta de jardín parecida a la margarita' (paragraph and FAQ)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One page gives the traditional gift with a sourced origin, gifts and dates, a timeline method with the 730/731-day count, and card lines, where the results are gift lists or date lists."
+        }
+      ],
+      "applied": [
+        "Spanish cosmos wording fixed in the paragraph and the FAQ; that paragraph tightened to stay within 60 words"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gets you from the keyword to a gift, a plan and a written card tonight, with specifics for both dating and married couples."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix confirmed; every claim checked against the code and sources, and the Spanish is natural Spain Spanish, section for section."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "One page gives the traditional gift, dates for any budget, a way to turn two years of photos into a gift and card lines, for dating and married couples alike."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Map print line: add the date underneath",
+        "Picnic: an indoor fallback when it's cold",
+        "Spanish 'se siente como' -> 'parece'; 'pizzas de madrugada'",
+        "Optional red as the year's colour; 'cotton anniversary' in a heading; a line for husband/wife searchers"
+      ]
+    }
+  ]
+}

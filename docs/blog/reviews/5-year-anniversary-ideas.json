@@ -1,0 +1,196 @@
+{
+  "slug": "5-year-anniversary-ideas",
+  "keyword": "5 year anniversary ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 8,
+            "trust": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "'a vintage silver spoon from the year you met, found at a flea market': a couple at five years met in about 2021 or earlier, often only just before it, so a 'vintage' spoon from that year is not something they can find. A reader who tries it will fail.",
+            "The Scrapbook note says 'a torn note in your handwriting'. manifest.ts and schema.ts only say one typed line is shown 'in handwriting', so it is not the sender's own handwriting. This is an unsupported claim about Ethos."
+          ],
+          "summary": "Asked to fix the impossible 'vintage spoon from the year you met', the Scrapbook 'your handwriting' claim, the dangling 'That list is the plan', 'flats' (VOICE.md), the unsupported 'first anniversary that feels like a milestone to most couples' FAQ line, a potted tree 'taller than you' in five years, and a takeaway that overstated the research as being about anniversaries."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 7,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error about a template. The scrapbook note says 'Up to 12 photos land as polaroids that develop on the page' (ES: 'Hasta 12 fotos caen como polaroids que se revelan'). In src/templates/scrapbook/Template.tsx (lines 285-288) only the first photo is a developing polaroid. Photos 2-4 go on a photo-booth strip, photo 5 is a stamp and the rest go on a roll of film. The manifest description says the same. The EN note also says 'a torn note in your handwriting', but the note is set in a script font (SCRIPT / --gift-font-hand) with the text you type. It is not the sender's own handwriting."
+          ],
+          "summary": "Verified the Our Timeline note, links, date arithmetic and both sources. Asked to correct the Scrapbook note in both languages (one developing polaroid, booth strip, stamp, film; note in a script font), fix the FAQ milestone claim, two Spanish calques ('cueste lo que cueste', 'se siente'), an unclear subject in 'y elige uno', and 'flats'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked for a wooden gift to wear or keep (watch, cufflinks, jewellery box) that the gift-idea results cover, a better-supported 'is 5 years a big deal' answer, 'homes' for 'flats', one spelling of color in the FAQ, and clearer wording than 'Wood is one of the oldest years'."
+        }
+      ],
+      "applied": [
+        "Silver spoon: vintage from a flea market, with the year you met engraved or on a tag (EN, ES)",
+        "Scrapbook note rewritten from the manifest: one polaroid that develops, a photo-booth strip, a stamp and a roll of film; 'a torn note in handwriting' (EN, ES); lead-in now 'a scrapbook page'",
+        "'That list is the plan' replaced with 'This is the day' (ES 'Ha llegado ese día')",
+        "'two flats' to 'two homes' (ES 'dos casas')",
+        "FAQ 'Is a 5 year anniversary a big deal?' now 'Five is a round number, and for many couples it's the first anniversary that gets planned like a milestone' (EN, ES)",
+        "Tree line: you'll see how far it has come by your tenth (EN, ES)",
+        "Takeaway now states what the study found instead of 'the part research backs' (EN, ES)",
+        "Added a wooden gift to wear or keep close: watch, cufflinks, a small wooden ring box (EN, ES)",
+        "'colour' to 'color' in the FAQ answer",
+        "'Wood is one of the oldest years on any list' to 'Wood has been on anniversary lists for a long time' (EN, ES)",
+        "ES: 'parece una ocasión especial, cueste poco o mucho'; 'Tú eliges tres destinos y él o ella escoge uno'",
+        "Polish taken: ES 'fijadas', 'nada de wifi'; photo frame 'one picture from each year'; 'married or not' before the gift-page links"
+      ],
+      "rejected": [
+        "Reader's restaurant fix ('take the first table they have and count that as the second anniversary night'): replaced the dangling line with a shorter one instead, since the suggested text adds a new idea the reader didn't need"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All seven round-1 fixes confirmed. Asked to stop promising that a windowsill pot of daisies comes back every year, and to untangle the sentence leading into the Scrapbook block."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Confirmed the Scrapbook note now matches the manifest and Template.tsx and all round-1 fixes; re-verified links, arithmetic and both sources. Asked to clarify the wooden ring box 'where the first one would go' in both languages; polish on the FAQ milestone line and two Spanish phrasings."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes confirmed. Asked to reword the ring box note (could read as a proposal) and to replace the remaining unsupported 'for many couples it's the first anniversary planned like a milestone' with 'it has a name of its own: the wood anniversary'."
+        }
+      ],
+      "applied": [
+        "Daisies: 'a pot of perennial daisies to plant out in the garden, where they should flower again each year' (EN, ES)",
+        "Scrapbook lead-in: 'If your five years are mostly photo-booth strips and blurry nights out' (EN, ES)",
+        "Wooden box: 'a small wooden box for their watch and rings, with a note tucked inside the lid' (EN, ES)",
+        "FAQ big deal: 'Five is a round number, and it has a name of its own: the wood anniversary' (EN, ES)",
+        "Polish taken to head off the same 'most couples' complaint: 'By year five it's easy to fall into a well-worn routine' (EN, ES)",
+        "Polish: 'two leap days' for 'two 29 Februaries' in the English body and FAQ; ES 'decían notar una mejora mayor en cómo valoraban su relación'; ES FAQ '¿Qué color y qué flor corresponden al 5.º aniversario?'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a whole fifth-anniversary evening you could act on tonight (a wood gift with a fallback if engraving is too slow, the five-place walk, the sealed five-year lists and card lines that sound like real people), and it covers couples who aren't married."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All claims re-verified against the templates, links and arithmetic. One Spanish fix: 'es fácil tener una rutina bien rodada, y una noche que la rompe' means a smooth routine and loses the English sense; use 'es fácil caer en la rutina, y una noche que la rompa'. Polish: 'noches borrosas' reads as a calque."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are mostly gift lists, while this one page also gives a night to do, ideas for unmarried couples, a five-year photo timeline, a next-five-years ritual and card lines to copy."
+        }
+      ],
+      "applied": [
+        "ES: 'A los cinco años es fácil caer en la rutina, y una noche que la rompa,'",
+        "ES polish taken to head off a Spanish fix: 'noches de fiesta con fotos movidas' for 'noches borrosas'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a plain gift list because one page takes you from what to give, to a night to plan, a twenty-photo story, plans for the next five years and card lines you could send as they are."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Better than the top results because it uses the wood theme to build things a reader can actually do (five dated letters in a wooden box, a tree you can measure at year ten, the five-year walk) and turns the look back into five written plans for the next five, where the top results mostly list wooden products."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the gift and idea lists that rank, it answers the tradition first, then gives specific wooden gifts, a night plan, a section for dating couples, a dated photo method, a five-year plan exercise and card lines in one page."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: a record-player caveat on the records gift; 'one picture for each year, ideally the one from that year's anniversary'; how to copy their handwriting from an old note",
+        "Search: 'That's 60 months, or about 261 weeks'; a line on what wood stands for"
+      ]
+    }
+  ]
+}

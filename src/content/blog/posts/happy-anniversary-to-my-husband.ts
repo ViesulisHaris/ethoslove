@@ -141,7 +141,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If the anniversary is your parents' rather than yours, our [anniversary messages for parents](/blog/anniversary-message-for-parents) are written for that. For a couple you know, or for your partner whatever the label, there are more [happy anniversary wishes](/blog/happy-anniversary-wishes) by year, religious ones included. If you'd rather borrow someone else's words, our [anniversary quotes](/blog/anniversary-quotes) each come with their real source.",
+          text: "If the anniversary is your parents' rather than yours, our [anniversary messages for parents](/blog/anniversary-message-for-parents) are written for that. For a couple you know, or for your partner whatever the label, there are more [happy anniversary wishes](/blog/happy-anniversary-wishes) by year, religious ones included. If you'd rather borrow someone else's words, our [anniversary quotes](/blog/anniversary-quotes) each come with their real source. If you're writing to a wife instead, there are [happy anniversary messages for your wife](/blog/happy-anniversary-to-my-wife) too.",
         },
         { type: "h2", text: "What to write to your husband after a hard year" },
         {
@@ -365,7 +365,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si el aniversario es el de tus padres y no el tuyo, nuestros [mensajes de aniversario para tus padres](/blog/anniversary-message-for-parents) están escritos para eso. Para una pareja que conoces, o para tu pareja sin más, tienes más [felicitaciones de aniversario](/blog/happy-anniversary-wishes) por años, también religiosas. Si prefieres tomar prestadas las palabras de otro, nuestras [frases de aniversario](/blog/anniversary-quotes) llevan cada una su fuente real.",
+          text: "Si el aniversario es el de tus padres y no el tuyo, nuestros [mensajes de aniversario para tus padres](/blog/anniversary-message-for-parents) están escritos para eso. Para una pareja que conoces, o para tu pareja sin más, tienes más [felicitaciones de aniversario](/blog/happy-anniversary-wishes) por años, también religiosas. Si prefieres tomar prestadas las palabras de otro, nuestras [frases de aniversario](/blog/anniversary-quotes) llevan cada una su fuente real. Si es para tu mujer, también tienes [mensajes de feliz aniversario para tu esposa](/blog/happy-anniversary-to-my-wife).",
         },
         { type: "h2", text: "Qué escribirle a tu marido después de un año difícil" },
         {

@@ -104,7 +104,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If leaving isn't possible, [an anniversary night at home, planned hour by hour](/blog/anniversary-ideas-at-home), does the same job with a babysitter and a closed door. More ideas for the day itself are on the [anniversary page](/occasions/anniversary).",
+          text: "If leaving isn't possible, [an anniversary night at home, planned hour by hour](/blog/anniversary-ideas-at-home), does the same job with a babysitter and a closed door. More ideas for the day itself are on the [anniversary page](/occasions/anniversary), and if it's your fifth rather than your tenth, see [5 year anniversary ideas](/blog/5-year-anniversary-ideas).",
         },
         { type: "h2", text: "Ideas built around the number ten" },
         {
@@ -301,7 +301,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si no podéis salir, [una noche de aniversario en casa, planificada hora a hora](/blog/anniversary-ideas-at-home), cumple la misma función con alguien que cuide de los niños y la puerta cerrada. Tienes más ideas para el día en sí en la [página de aniversarios](/occasions/anniversary).",
+          text: "Si no podéis salir, [una noche de aniversario en casa, planificada hora a hora](/blog/anniversary-ideas-at-home), cumple la misma función con alguien que cuide de los niños y la puerta cerrada. Tienes más ideas para el día en sí en la [página de aniversarios](/occasions/anniversary) y, si celebráis los cinco años y no los diez, mira [ideas para 5 años de casados](/blog/5-year-anniversary-ideas).",
         },
         { type: "h2", text: "Ideas con el número diez" },
         {

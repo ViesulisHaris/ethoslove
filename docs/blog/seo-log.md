@@ -7281,3 +7281,17 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-29T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: happy-birthday-poem |
 | 2026-12-29T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: birthday-countdown-ideas |
 | 2026-12-29T18:21Z | dataforseo_labs/google/keyword_overview/live | 0.01212 | blog: birthday-countdown-ideas |
+| 2026-12-30T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: birthday-scavenger-hunt |
+| 2026-12-30T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: birthday-scavenger-hunt |
+| 2026-12-30T06:20Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-scavenger-hunt |
+| 2026-12-30T06:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-scavenger-hunt |
+| 2026-12-30T06:21Z | serp/google/organic/live/advanced | 0.004 | blog: birthday-scavenger-hunt |
+| 2026-12-30T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01272 | blog: 2-year-anniversary-ideas |
+| 2026-12-30T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: 2-year-anniversary-ideas |
+| 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: 5-year-anniversary-ideas |
+| 2026-12-30T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: 5-year-anniversary-ideas |
+| 2026-12-30T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | dataforseo_labs/google/keyword_overview/live | 0.01224 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
+| 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |

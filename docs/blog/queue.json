@@ -1,57 +1,5 @@
 [
  {
-  "slug": "birthday-scavenger-hunt",
-  "keyword": "birthday scavenger hunt",
-  "keyword_es": "búsqueda del tesoro de cumpleaños",
-  "occasion": "birthday",
-  "templates": [
-   "scratch-card",
-   "pack-your-bags"
-  ],
-  "angle": "A birthday scavenger hunt for an adult partner or friend, with clue lines that rhyme and the gift at the end; distinct from valentines-day-scavenger-hunt.",
-  "volume": 720,
-  "difficulty": 0
- },
- {
-  "slug": "2-year-anniversary-ideas",
-  "keyword": "2 year anniversary ideas",
-  "keyword_es": "ideas para 2 años de novios",
-  "occasion": "anniversary",
-  "templates": [
-   "our-timeline",
-   "the-letter"
-  ],
-  "angle": "Second-anniversary ideas with the cotton tradition explained (with its source) and things to do at home or out.",
-  "volume": 480,
-  "difficulty": 1
- },
- {
-  "slug": "5-year-anniversary-ideas",
-  "keyword": "5 year anniversary ideas",
-  "keyword_es": "ideas para 5 años de casados",
-  "occasion": "anniversary",
-  "templates": [
-   "our-timeline",
-   "scrapbook"
-  ],
-  "angle": "Fifth-anniversary ideas with the wood tradition (sourced), a five-year look back and plans for the next five.",
-  "volume": 590,
-  "difficulty": 3
- },
- {
-  "slug": "happy-anniversary-to-my-wife",
-  "keyword": "happy anniversary to my wife",
-  "keyword_es": "feliz aniversario esposa",
-  "occasion": "anniversary",
-  "templates": [
-   "the-letter",
-   "jar-of-reasons"
-  ],
-  "angle": "Anniversary messages a husband can actually send his wife, sorted by year and tone; the counterpart to happy-anniversary-to-my-husband.",
-  "volume": 1000,
-  "difficulty": 5
- },
- {
   "slug": "pregnancy-announcement-to-parents",
   "keyword": "pregnancy announcement to parents",
   "keyword_es": "cómo decir a tus padres que estás embarazada",
