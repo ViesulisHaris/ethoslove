@@ -1,0 +1,189 @@
+{
+ "slug": "pregnancy-announcement-to-parents",
+ "keyword": "pregnancy announcement to parents",
+ "rounds": [
+  {
+   "round": 1,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 8,
+      "trust": 8
+     },
+     "overall": 8,
+     "dealbreakers": [
+      "Factual error about a linked page: the post says scratch-card-ideas has 'card-by-card sets for siblings and friends'. src/content/blog/posts/scratch-card-ideas.ts has sets for a partner, parents, an older child and a gender reveal, and none for siblings or friends announcing a pregnancy (grep for sibling/brother/sister/friend finds only 'big brother/sister' in the older-child set)."
+     ],
+     "summary": "Correct the scratch-card-ideas link description (no sibling or friend sets); make the retaken-photo idea clear about who says what; the scratch card note should keep the news for the final card, which has no photo; the calendar and mug should name the year the baby is due, not 'next year'."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 8,
+      "voice": 9,
+      "spanish": 8
+     },
+     "overall": 8,
+     "dealbreakers": [],
+     "summary": "Scratch card note: the final card is title plus message with no photo (Template.tsx), so the scan needs its own caption and the news goes on the last card. Link the NICHD fact sheet that visibly carries the 10% figure. Spanish: tus/vosotros clash in a takeaway, juntadlos with tus padres, dale to dales, tejer to hacer punto."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 8,
+      "search": 8
+     },
+     "overall": 8,
+     "dealbreakers": [
+      "Factual error about our own page: 'our [scratch card ideas] have card-by-card sets for siblings and friends next' (ES 'para hermanos y amigos'). scratch-card-ideas.ts has pregnancy sets for a partner, parents, an older child and a gender reveal. It has none for siblings or friends."
+     ],
+     "summary": "Fix the false description of scratch-card-ideas; the one-call idea for parents who live apart contradicts the advice to tell separated parents on their own; the table cell 'You'll see around New Year' doesn't read after its column head (both languages). Polish: use 'grandparents-to-be' in a heading, avoid repeating the scratch-card-ideas parent set word for word."
+    }
+   ],
+   "applied": [
+    "scratch-card-ideas link now describes its older-child and gender-reveal sets (EN, ES)",
+    "retaken photo rewritten: parents on the sofa, phone secretly filming, 'Say grandparents' (EN, ES)",
+    "scratch card note: scan gets its own caption ('Look closely'), news on the last card; the old-bedroom card replaces the kitchen line that repeated scratch-card-ideas (EN, ES)",
+    "calendar and mug name the year the baby is due (EN, ES)",
+    "'Two homes, one call' now only for parents who get on, with separate back-to-back calls otherwise (EN, ES in tú form)",
+    "table cell 'Are with you around New Year' / 'Están contigo por Año Nuevo'",
+    "NICHD link moved to the fact sheet page, confirmed by search to carry the 10% figure",
+    "Spanish: vuestros padres in the takeaway, dales, hacer punto",
+    "polish taken: h2 'Pregnancy announcement ideas for parents and grandparents-to-be'; 'the first weeks after the birth' (EN, ES)"
+   ],
+   "rejected": []
+  },
+  {
+   "round": 2,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 9,
+      "trust": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "All round 1 fixes made correctly. One fix: the intro to the ideas section promised an order 'from quiet to theatrical' that the sections don't follow; name the three groups instead (EN, ES)."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 9,
+      "spanish": 10
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "All round 1 fixes verified against Template.tsx, the schemas and the sources. One fix: 'If your parents are separated, tell each one on their own' contradicts the new 'Two homes, one call' item; limit it to separated parents who don't get on (EN, ES)."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Unlike the idea roundups that rank, it takes the reader through when to tell, which reveal suits which parents, how to handle both families, distance and hard news, with lines to say."
+    }
+   ],
+   "applied": [
+    "ideas intro names its three groups (EN, ES)",
+    "separated-parents line limited to parents who don't get on (EN, ES)",
+    "polish taken to head off fixes: ES 'aunque viva en otra zona horaria' (the father, as in the EN); ES h2 'a los futuros abuelos' to match the EN h2; ES 'contigo en brazos cuando eras bebé'"
+   ],
+   "rejected": []
+  },
+  {
+   "round": 3,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "It goes past a list of prop ideas to what the reader needs this week: when to tell, how to keep both sets of parents from feeling second, how to do it from far away, the exact words and what to do if the news is hard."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 9,
+      "voice": 10,
+      "spanish": 9
+     },
+     "overall": 9,
+     "dealbreakers": [],
+     "summary": "Round 2 fix verified in both languages. Two fixes: 'Most people tell their parents after the first scan' overstates the NHS Wales source, which says 'many'; ES 'sentirse superado' means overwhelmed, not outdone (use 'eclipsado')."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Unlike the idea roundups that rank, it takes the reader from when to tell, through which reveal suits which parents, to both families, distance and hard news, with lines they can say tonight. No regressions."
+    }
+   ],
+   "applied": [
+    "'Many people wait until the first scan... to tell their parents' (EN, ES 'Mucha gente espera')",
+    "ES 'sentirse eclipsado'",
+    "polish taken to head off fixes: ES 'Diles hasta qué punto estáis seguros' (matches 'how sure you are'); ES 'Elige una hora'"
+   ],
+   "rejected": []
+  },
+  {
+   "round": 4,
+   "reviews": [
+    {
+     "reviewer": "reader",
+     "scores": {
+      "answers": 10,
+      "usable": 10,
+      "trust": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "It beats the prop-idea lists because it covers what the reader needs this week: when to tell, how to handle both sets of parents and long distance, the exact words to say, and what to do if the news is hard."
+    },
+    {
+     "reviewer": "editor",
+     "scores": {
+      "accuracy": 10,
+      "voice": 10,
+      "spanish": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Instead of a generic list of reveals, it gives a sourced answer on when to tell, how to tell both sets of parents on the same day without anyone feeling outdone, and lines to say and to put on the cards; every product claim checks against the templates and code."
+    },
+    {
+     "reviewer": "search",
+     "scores": {
+      "better": 10,
+      "search": 10
+     },
+     "overall": 10,
+     "dealbreakers": [],
+     "summary": "Unlike the idea roundups that rank, it takes the reader from when to tell, through which reveal suits which parents, to both families, distance and hard news, with lines they can say tonight."
+    }
+   ],
+   "applied": [],
+   "rejected": [],
+   "polish_not_applied": [
+    "reader: 'allow a week for delivery, more if it's going abroad'",
+    "search: trim the repeat of 'many wait until the first scan' in the NHS Wales sentence; add a newborn bodysuit idea",
+    "editor: ES description 'con el mejor momento para contárselo'; ES lead 'a las dos familias'; EN 'movies' for 'films'"
+   ]
+  }
+ ]
+}
