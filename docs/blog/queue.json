@@ -1,19 +1,5 @@
 [
  {
-  "slug": "letter-to-my-best-friend",
-  "keyword": "letter to my best friend",
-  "keyword_es": "carta para mi mejor amiga",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "scrapbook"
-  ],
-  "angle": "A no-occasion letter to your best friend (thank you, moving away, a hard time) with sample paragraphs; picked by 'carta para mi mejor amiga' (260), where Spanish results are thin. Distinct from birthday-letter-to-best-friend.",
-  "volume": 320,
-  "volume_es": 260,
-  "difficulty": 0
- },
- {
   "slug": "letter-to-my-grandson",
   "keyword": "letter to my grandson",
   "keyword_es": "frases para mi nieto",

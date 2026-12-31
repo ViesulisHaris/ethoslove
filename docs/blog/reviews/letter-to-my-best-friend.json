@@ -1,0 +1,177 @@
+{
+  "slug": "letter-to-my-best-friend",
+  "keyword": "letter to my best friend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to reconcile the 200-400 word advice with samples under 120 words, and to say the free note fits any of the eight letters rather than 'the shorter' ones."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All product claims, links and three sources verified. Four Spanish fixes: 'los autores' misread as the researchers, the calque 'el vídeo de ti', 'para cuando' read as 'by the time', and the maid-of-honor anchor should match the linked post's Spanish title."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for how to end and sign off the letter, with lines to borrow, and for a way to grow a sample into a full 200-400 word page."
+        }
+      ],
+      "applied": [
+        "EN+ES: added a paragraph on how to end and sign off, with three sign-off lines",
+        "EN+ES: added how to grow a sample to a full page (memory in four or five sentences)",
+        "EN+ES: free-note line now says any of the eight letters fits; trimmed two Spanish samples to under 500 characters so that holds in both languages",
+        "ES: 'Quienes las escribieron ... los destinatarios'; 'el vídeo en el que intentas aparcar'; 'deja de escribir cuando'; anchor 'discurso de boda para una amiga'",
+        "ES polish: 'Esta vez, gracias como es debido', 'te invito a cenar', 'zapatillas de estar por casa ... recogerme', 'Ella toca'"
+      ],
+      "rejected": [
+        "Reader polish to cut the /gifts and /occasions links: the playbook requires the /gifts link with 'digital gifts' and the matching /gifts/for-best-friend page",
+        "Reader fix to say 'under 100 words': the Spanish samples run up to about 100 words, so 'under 120' stays accurate; the full-page sentence resolves the conflict instead"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made correctly. Eight specific letters by situation, a five-part shape, start and end lines and a length guide mean you could write yours tonight, with Ethos only where it helps."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes verified; all 16 samples under 500 characters. One fix: the Spanish sign-off 'Tuya, y guardándote sitio' reads translated; use 'Siempre tuya, y siempre guardándote el sitio'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes in EN and ES. Situation-based letters, sign-offs and a length guide beat the student essays and generic lists that rank now."
+        }
+      ],
+      "applied": [
+        "ES sign-off: 'Siempre tuya, y siempre guardándote el sitio'",
+        "Editor polish taken to head off fixes: ES 'una visita con el mes ya decidido', 'así que se leen de una vez', moving sample 'Llevas seis años viviendo' without the second colon (trimmed elsewhere to stay under 500 characters: 'lo llevaré fatal', 'un audio cuando pase', 'Cómete el mundo'); EN+ES full-page sentence now gives each part two or three sentences and the memory four or five"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "You can pick the letter that matches your situation, follow a five-part shape with real start and sign-off lines, grow it to a full page and send it this week, without feeling sold to."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fix and polish verified; every sample counted under 500 characters by script. One Spanish fix: in the Seligman sentence 'un mes después de los cinco ejercicios' reads as 'a month after the five exercises'; move 'de los cinco ejercicios probados' earlier."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the sample dumps, student essays and generic letter guides because it shows how to write your own: a five-part shape, prompts and eight short letters matched to real situations, then length and how to give it."
+        }
+      ],
+      "applied": [
+        "ES Seligman sentence reordered: 'tuvieron, de los cinco ejercicios probados, la mayor subida de felicidad un mes después'",
+        "ES polish: 'la persona cuya opinión consultas antes que la tuya'; thank-you sample 'te sentaste en el suelo de mi casa', with 'así que aquí va' cut to stay under 500 characters"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It shows how to build a letter from your own memory (five-part shape, prompts, eight situation letters, sign-offs, length and how to give it), so you could write and send yours this week, with Ethos only where it helps."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Round-3 fix and polish verified; every claim holds against the code and the three sources, and all 16 samples fit the 500-character free note. It teaches the reader to write their own letter with eight real-situation samples, in Spanish that reads as written in Spain. Polish noted, not applied: 'línea' -> 'frase'; avoid 'así que' twice in a row."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the sample roundups, student essays and generic friend-letter guides that rank, it shows how to write your own letter and answers how to start, how to end, what makes them cry, how long and moving away. Polish noted: a full-length sample in a later edit."
+        }
+      ],
+      "applied": [],
+      "rejected": []
+    }
+  ]
+}

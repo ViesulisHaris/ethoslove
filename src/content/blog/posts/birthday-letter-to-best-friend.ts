@@ -140,7 +140,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "That's the shape cut to card length: one specific day, one true thing about them, one plan. It works for a good friend, a colleague or a newer friend, where a page would feel like too much. For a card or a text rather than a letter, there are lines to start from in our [birthday wishes for a friend](/blog/birthday-wishes-for-a-friend).",
+          text: "That's the shape cut to card length: one specific day, one true thing about them, one plan. It works for a good friend, a colleague or a newer friend, where a page would feel like too much. For a card or a text rather than a letter, there are lines to start from in our [birthday wishes for a friend](/blog/birthday-wishes-for-a-friend). And for a letter on no particular day, to say thank you or before a friend moves away, see our [letter to your best friend](/blog/letter-to-my-best-friend) examples.",
         },
         { type: "h3", text: "A fill-in-the-blanks birthday letter for a friend" },
         {
@@ -381,7 +381,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Esa es la estructura reducida a tarjeta: un día concreto, una cosa verdadera sobre ella y un plan. Sirve para una buena amiga, una compañera de trabajo o una amiga reciente, cuando una página sería demasiado. Si buscas algo para una tarjeta o un mensaje y no una carta, tienes frases para empezar en [feliz cumpleaños, amiga](/blog/birthday-wishes-for-a-friend).",
+          text: "Esa es la estructura reducida a tarjeta: un día concreto, una cosa verdadera sobre ella y un plan. Sirve para una buena amiga, una compañera de trabajo o una amiga reciente, cuando una página sería demasiado. Si buscas algo para una tarjeta o un mensaje y no una carta, tienes frases para empezar en [feliz cumpleaños, amiga](/blog/birthday-wishes-for-a-friend). Y para una carta sin fecha especial, para darle las gracias o antes de que se mude lejos, mira los ejemplos de [carta para tu mejor amiga](/blog/letter-to-my-best-friend).",
         },
         { type: "h3", text: "Una carta de cumpleaños para una amiga, lista para rellenar" },
         {
