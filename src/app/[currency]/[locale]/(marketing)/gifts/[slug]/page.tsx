@@ -18,8 +18,8 @@ import { RECIPIENTS, RECIPIENT_GUIDES, recipientFromSlug, recipientSlug, type Re
 import { getManifest } from "@/templates/manifests";
 import { DEMO_PHOTOS } from "@/templates/_shared/demo-photos";
 import { sendsFree } from "@/lib/gift/free-tier";
-import { occasionsInSeason } from "@/lib/gift/finder";
-import { ChristmasGifts, hasChristmasGifts } from "@/components/marketing/christmas-gifts";
+import { seasonRow } from "@/content/finder";
+import { SeasonGifts } from "@/components/marketing/season-gifts";
 import { withManifests } from "@/components/marketing/gift-idea-list";
 import { CARDS_ART } from "@/components/marketing/spread/placements";
 import { HeroTag, IdeaCards, MoreRow, QUIET_LINK, QuestionsSpread, SITE_FLOWERS, SiteHero, SitePage, Spread, WhereNext, type IdeaCard } from "@/components/marketing/spread/sections";
@@ -41,8 +41,8 @@ function pageFor(slug: string): { recipient: Recipient } | { kind: GiftGuideSlug
 }
 
 /**
- * A boyfriend's and a girlfriend's page carry a row of Christmas gifts while Christmas is in season
- * (15 Nov to 25 Dec, by the day the page is rendered with). The pages are static, so they are
+ * A partner's page carries a row of the season's gifts while Christmas or Valentine's is in season
+ * (seasonRow, content/finder.ts, by the day the page is rendered with). The pages are static, so they are
  * rendered again every hour: the row comes and goes by itself, without a deploy.
  */
 export const revalidate = 3600;
@@ -92,7 +92,7 @@ const firstSentence = (text: string) => text.trim().split(/(?<=[.!?])\s+/)[0] ??
 
 /**
  * Gift ideas for one person, laid out as the gift pages by kind are (DESIGN-LESS-TEXT.md): the hero
- * with the first idea's gift playing in the phone, the Christmas row in season, the ideas as picture
+ * with the first idea's gift playing in the phone, the season's row in season, the ideas as picture
  * cards that open to their first line and the idea in full, what to write and when to send it as
  * closed rows in the band, the questions, and the other people, the occasions and the kinds as the
  * quiet row the kind pages end on. What the numbered list printed as paragraphs is all still in the
@@ -107,7 +107,7 @@ async function RecipientPage({ recipient, locale, currency }: { recipient: Recip
   const ideas = withManifests(guide.ideas);
   const url = localizedUrl(locale, `/gifts/${slug}`);
   const ref = `gifts-${slug}`;
-  const christmas = hasChristmasGifts(recipient) && occasionsInSeason(new Date().toISOString().slice(0, 10)).includes("christmas") ? recipient : null;
+  const season = seasonRow(recipient, new Date().toISOString().slice(0, 10));
   const lead = ideas[0].manifest;
   const leadCost = templateOfferAmount(lead, currency);
   const cards: IdeaCard[] = ideas.map((idea) => ({
@@ -177,10 +177,10 @@ async function RecipientPage({ recipient, locale, currency }: { recipient: Recip
             </Link>
           </SiteHero>
 
-          {/* In season: four Christmas gifts for this person, as pictures, before the ideas (components/marketing/christmas-gifts.tsx). */}
-          {christmas ? <ChristmasGifts recipient={christmas} locale={locale} className="pt-4 pb-14 sm:pb-20" /> : null}
+          {/* In season: four gifts for the day and this person, as pictures, before the ideas (components/marketing/season-gifts.tsx). */}
+          {season ? <SeasonGifts row={season} locale={locale} className="pt-4 pb-14 sm:pb-20" /> : null}
 
-          <Spread id="person-ideas" label={t("ideasLabel")} heading={t("ideasTag", { count: ideas.length })} line={tOccasions("ideasLine")} art={christmas ? CARDS_ART.filter((piece) => piece.art !== "lily-stem-tall") : CARDS_ART} className="pt-4 pb-16 sm:pb-20 lg:pt-6 lg:pb-32">
+          <Spread id="person-ideas" label={t("ideasLabel")} heading={t("ideasTag", { count: ideas.length })} line={tOccasions("ideasLine")} art={season ? CARDS_ART.filter((piece) => piece.art !== "lily-stem-tall") : CARDS_ART} className="pt-4 pb-16 sm:pb-20 lg:pt-6 lg:pb-32">
             <IdeaCards id={`ideas-${slug}`} cards={cards} locale={locale} labels={{ make: t("make"), free: t("free"), full: t("ideaInFull"), page: t("giftPage") }} />
           </Spread>
 

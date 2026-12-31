@@ -146,7 +146,7 @@ export const SEASONS: readonly { occasion: Occasion; from: readonly [number, num
   { occasion: "christmas", from: [11, 15], to: [12, 25], everyone: true },
   { occasion: "thanksgiving", from: [11, 1], to: [11, 28], everyone: true },
   { occasion: "halloween", from: [10, 1], to: [10, 31], everyone: true },
-  { occasion: "valentines", from: [1, 25], to: [2, 14], everyone: false },
+  { occasion: "valentines", from: [1, 10], to: [2, 14], everyone: false },
 ];
 
 /** A date as the page was rendered with it: "2026-11-22". Only its month and day are read. */

@@ -4436,6 +4436,17 @@
       "line": "Made tonight, opened on their phone on Christmas morning.",
       "more": "See more Christmas gifts"
     },
+    "valentines": {
+      "label": "Valentine’s Day",
+      "heading": {
+        "boyfriend": "Valentine’s Day gifts for your boyfriend",
+        "girlfriend": "Valentine’s Day gifts for your girlfriend",
+        "husband": "Valentine’s Day gifts for your husband",
+        "wife": "Valentine’s Day gifts for your wife"
+      },
+      "line": "Made tonight, opened on their phone on the morning of the 14th.",
+      "more": "See all Valentine’s gifts"
+    },
     "month": {
       "dateLabel": "A date for it",
       "dateLink": "See date ideas like this",

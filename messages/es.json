@@ -4436,6 +4436,17 @@
       "line": "Se crea esta noche y se abre en su móvil la mañana de Navidad.",
       "more": "Ver más regalos de Navidad"
     },
+    "valentines": {
+      "label": "San Valentín",
+      "heading": {
+        "boyfriend": "Regalos de San Valentín para tu novio",
+        "girlfriend": "Regalos de San Valentín para tu novia",
+        "husband": "Regalos de San Valentín para tu marido",
+        "wife": "Regalos de San Valentín para tu esposa"
+      },
+      "line": "Se crea esta noche y se abre en su móvil la mañana del 14.",
+      "more": "Ver todos los de San Valentín"
+    },
     "month": {
       "dateLabel": "Una cita para ese día",
       "dateLink": "Ver citas como esta",

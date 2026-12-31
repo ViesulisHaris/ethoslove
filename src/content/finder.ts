@@ -1,6 +1,6 @@
 import type { Occasion } from "@/config/occasions";
 import type { GiftLocale } from "@/lib/gift/schema";
-import { FINDER_PARTNERS, FINDER_RECIPIENTS, rankGifts, shortReason, type FinderFeel, type FinderGift, type FinderReasons, type FinderRecipient, type FinderStep } from "@/lib/gift/finder";
+import { FINDER_PARTNERS, FINDER_RECIPIENTS, occasionsInSeason, rankGifts, shortReason, type FinderDay, type FinderFeel, type FinderGift, type FinderReasons, type FinderRecipient, type FinderStep } from "@/lib/gift/finder";
 import { sendsFree } from "@/lib/gift/free-tier";
 import { templateProduct, type TemplateProduct } from "@/lib/pricing/products";
 import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
@@ -1749,14 +1749,49 @@ export function finderPicks(locale: GiftLocale): FinderPick[] {
 }
 
 /**
- * The Christmas gifts for one person, best first: the block on /gifts/for-boyfriend and
- * /gifts/for-girlfriend while Christmas is in season (occasionsInSeason, lib/gift/finder.ts). The
- * finder's own ranking, so the block and the finder never disagree.
+ * The Christmas gifts for one person, best first: the row on /gifts/for-boyfriend and
+ * /gifts/for-girlfriend while Christmas is in season (seasonRow, below). The finder's own ranking, so the block and the finder never disagree.
  */
 export function christmasPicks(who: FinderRecipient, count = 4): string[] {
   return rankGifts(finderGifts(), { for: who, occasion: "christmas", feel: null })
     .slice(0, count)
     .map((gift) => gift.slug);
+}
+
+type Partner = (typeof FINDER_PARTNERS)[number];
+const isPartner = (who: FinderRecipient): who is Partner => (FINDER_PARTNERS as readonly FinderRecipient[]).includes(who);
+
+/**
+ * The Valentine's gifts on a partner's page while Valentine's is in season, by hand. The finder's own
+ * first four are no use here as they are at Christmas: for a boyfriend they are four gifts the page
+ * already lists as ideas under the row, and not one of them was made for the day. These were
+ * (`valentines` is the first occasion in their manifests), and none is among that page's ideas, so the
+ * row shows something new. Both are unit-tested. A light picture stands beside a dark one.
+ */
+export const VALENTINE_PICKS: Record<Partner, readonly string[]> = {
+  girlfriend: ["box-of-chocolates", "paper-moon", "rose-dome", "doodle-note"],
+  boyfriend: ["doodle-note", "box-of-chocolates", "heart-popup", "paper-hearts"],
+  wife: ["rose-dome", "paper-hearts", "box-of-chocolates", "heart-popup"],
+  husband: ["xoxo", "box-of-chocolates", "paper-moon", "heart-popup"],
+};
+
+/**
+ * The row of gifts for a season on one person's page of ideas (components/marketing/season-gifts.tsx),
+ * on a day; null out of season, and for the people whose page has no row then. At Christmas it is a
+ * boyfriend's and a girlfriend's page, the two whose searches peak in December (docs/marketing/
+ * growth-build/SEO-PICTURE.md, section 3), and the button opens the finder on that answer. At
+ * Valentine's it is all four partners', and the button opens the Valentine's page, which has the rest.
+ */
+export type SeasonRow = { slugs: readonly string[]; more: string } & ({ season: "christmas"; recipient: "boyfriend" | "girlfriend" } | { season: "valentines"; recipient: Partner });
+export function seasonRow(who: FinderRecipient, day: FinderDay): SeasonRow | null {
+  const season = occasionsInSeason(day);
+  if (season.includes("christmas") && (who === "boyfriend" || who === "girlfriend")) {
+    return { season: "christmas", recipient: who, slugs: christmasPicks(who), more: `${FINDER_PATH}?for=${who}&occasion=christmas` };
+  }
+  if (season.includes("valentines") && isPartner(who)) {
+    return { season: "valentines", recipient: who, slugs: VALENTINE_PICKS[who], more: "/occasions/valentines" };
+  }
+  return null;
 }
 
 /** The page's own words, and the tool's. */

@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import en from "../../messages/en.json";
 import es from "../../messages/es.json";
 import { OCCASIONS, type Occasion } from "@/config/occasions";
-import { FINDER_COPY, FINDER_FITS, FINDER_SHORT, christmasPicks, finderGifts, finderPicks, shortLine, suitedRecipients } from "@/content/finder";
+import { FINDER_COPY, FINDER_FITS, FINDER_SHORT, VALENTINE_PICKS, christmasPicks, finderGifts, finderPicks, seasonRow, shortLine, suitedRecipients } from "@/content/finder";
 import { RECIPIENTS, RECIPIENT_GUIDES } from "@/content/recipients";
 import { sendsFree } from "@/lib/gift/free-tier";
 import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE, CELEBRATE_GIFT_SLUGS } from "@/templates/held";
@@ -396,6 +396,8 @@ describe("the second question", () => {
     expect(occasionsInSeason("2026-11-29")).toEqual(["christmas"]);
     expect(occasionsInSeason("2026-12-25")).toEqual(["christmas"]);
     expect(occasionsInSeason("2026-12-26")).toEqual([]);
+    expect(occasionsInSeason("2027-01-09")).toEqual([]);
+    expect(occasionsInSeason("2027-01-10")).toEqual(["valentines"]);
     expect(occasionsInSeason("2027-02-14")).toEqual(["valentines"]);
     expect(occasionsInSeason("2027-02-15")).toEqual([]);
     expect(occasionsInSeason("not a day")).toEqual([]);
@@ -646,6 +648,40 @@ describe("the Christmas gifts for one person", () => {
       expect(picks, who).toEqual(rankGifts(GIFTS, { for: who, occasion: "christmas", feel: null }).slice(0, 4).map((g) => g.slug));
       for (const slug of picks) expect(TEMPLATE_SLUGS, who).toContain(slug);
       expect(getManifest(picks[0])!.occasions, who).toContain("christmas");
+    }
+  });
+});
+
+describe("the season's row on a person's page", () => {
+  it("has four gifts made for Valentine's Day on each partner's page, none of them already among that page's ideas", () => {
+    expect(Object.keys(VALENTINE_PICKS).sort()).toEqual([...FINDER_PARTNERS].sort());
+    for (const who of FINDER_PARTNERS) {
+      const slugs = VALENTINE_PICKS[who];
+      expect(new Set(slugs).size, who).toBe(4);
+      const ideas = RECIPIENT_GUIDES[who].en.ideas.map((idea) => idea.template);
+      for (const slug of slugs) {
+        expect(getManifest(slug)?.occasions[0], `${who}: ${slug}`).toBe("valentines");
+        expect(FINDER_FITS[slug].for, `${who}: ${slug}`).toContain(who);
+        expect(ideas, `${who}: ${slug}`).not.toContain(slug);
+      }
+    }
+  });
+
+  it("comes and goes by the day: Valentine's from 10 Jan to 14 Feb for the four partners, Christmas for two of them, nobody else, nothing between", () => {
+    for (const who of RECIPIENTS) {
+      const partner = (FINDER_PARTNERS as readonly string[]).includes(who);
+      for (const day of ["2026-12-26", "2027-01-09", "2027-02-15", "2027-07-01"]) expect(seasonRow(who, day), `${who} ${day}`).toBeNull();
+      for (const day of ["2027-01-10", "2027-02-14"]) expect(seasonRow(who, day)?.season, `${who} ${day}`).toBe(partner ? "valentines" : undefined);
+      expect(seasonRow(who, "2026-12-10")?.season, who).toBe(who === "boyfriend" || who === "girlfriend" ? "christmas" : undefined);
+    }
+    expect(seasonRow("wife", "2027-02-01")).toEqual({ season: "valentines", recipient: "wife", slugs: VALENTINE_PICKS.wife, more: "/occasions/valentines" });
+    expect(seasonRow("boyfriend", "2026-12-10")).toEqual({ season: "christmas", recipient: "boyfriend", slugs: christmasPicks("boyfriend"), more: "/gifts/finder?for=boyfriend&occasion=christmas" });
+  });
+
+  it("says its words in both languages, in one line of at most fourteen words", () => {
+    for (const messages of [en, es]) {
+      for (const season of ["christmas", "valentines"] as const) expect(messages.recipients[season].line.split(/\s+/).length).toBeLessThanOrEqual(14);
+      expect(Object.keys(messages.recipients.valentines.heading).sort()).toEqual([...FINDER_PARTNERS].sort());
     }
   });
 });

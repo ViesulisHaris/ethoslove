@@ -7,7 +7,7 @@ import { SEASONS, occasionsInSeason, type FinderDay } from "@/lib/gift/finder";
  * a phone, while the finder already led with the season (the review of 22 Nov 2026).
  *
  * First what the finder says is in season (lib/gift/finder.ts: Christmas from 15 Nov, Valentine's
- * from 25 Jan, each to its day). Then a day that has no dated season there but falls in this month
+ * from 10 Jan, each to its day). Then a day that has no dated season there but falls in this month
  * (config/occasions.ts, `peakMonth`: Thanksgiving in November, Halloween in October, Mother's Day in
  * May). Then the rest as the catalogue lists them. A day with a dated season is not led by its
  * month as well: Christmas does not stay first from the 26th to the 31st.

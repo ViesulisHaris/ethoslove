@@ -1,7 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
-import { christmasPicks, finderPicks } from "../../src/content/finder";
+import { christmasPicks, finderPicks, seasonRow } from "../../src/content/finder";
 import { ANY, occasionsFor, occasionsInSeason, rankGifts, reasonKey, type FinderAnswers } from "../../src/lib/gift/finder";
 import { PRODUCTS, type Currency } from "../../src/lib/pricing/products";
+import en from "../../messages/en.json";
+import es from "../../messages/es.json";
 import { getManifest } from "../../src/templates/manifests";
 
 /**
@@ -739,50 +741,50 @@ test.describe("the ways into the finder", () => {
   });
 });
 
-test.describe("Christmas gifts on a boyfriend's and a girlfriend's page", () => {
-  // The row is there from 15 Nov to 25 Dec, by the day the page is rendered with; the test follows the calendar.
-  const inSeason = occasionsInSeason(TODAY).includes("christmas");
+test.describe("the season's gifts on a partner's page", () => {
+  // Christmas from 15 Nov to 25 Dec (boyfriend, girlfriend), Valentine's from 10 Jan to 14 Feb (all four partners), by the
+  // day the page is rendered with; the test follows the calendar.
+  const PEOPLE = ["boyfriend", "girlfriend", "husband", "wife", "mom", "dad", "best-friend"] as const;
+  const ROW = 'section[aria-labelledby="christmas-gifts"], section[aria-labelledby="valentines-gifts"]';
+  const HEADINGS = { "": en.recipients, "/es": es.recipients } as const;
 
-  test("in season: four gifts as pictures, the finder's own first four, and a way on to the finder", async ({ page, isMobile }) => {
-    for (const [path, who, heading] of [
-      ["/gifts/for-boyfriend", "boyfriend", "Christmas gifts for your boyfriend"],
-      ["/gifts/for-girlfriend", "girlfriend", "Christmas gifts for your girlfriend"],
-      ["/es/gifts/for-boyfriend", "boyfriend", "Regalos de Navidad para tu novio"],
-    ] as const) {
-      await page.goto(path);
-      const row = page.locator('section[aria-labelledby="christmas-gifts"]');
-      if (!inSeason) {
-        await expect(row, path).toHaveCount(0);
-        continue;
+  test("in season: four gifts as pictures and one way on; out of season, and on everyone else's page, nothing", async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    for (const who of PEOPLE) {
+      const expected = seasonRow(who, TODAY);
+      for (const locale of ["", "/es"] as const) {
+        const path = `${locale}/gifts/for-${who}`;
+        await page.goto(path);
+        const row = page.locator(ROW);
+        if (!expected) {
+          await expect(row, path).toHaveCount(0);
+          continue;
+        }
+        const copy = HEADINGS[locale][expected.season];
+        await expect(row.getByRole("heading", { level: 2 }), path).toHaveText((copy.heading as Record<string, string>)[who]);
+        const gifts = expected.slugs.map((slug) => getManifest(slug)!);
+        await expect(row.locator("li a"), path).toHaveCount(4);
+        expect(await row.locator("li a").evaluateAll((links) => links.map((a) => a.getAttribute("href"))), path).toEqual(gifts.map((m) => `${locale}/templates/${m.slug}`));
+        await expect(row.locator("li a span:last-child"), path).toHaveText(gifts.map((m) => m.name[locale ? "es" : "en"]));
+        // One line of at most fourteen words, and one button.
+        expect(words(await row.locator("h2 + p").innerText()), path).toBeLessThanOrEqual(14);
+        await expect(row.getByRole("link", { name: copy.more }), path).toHaveAttribute("href", `${locale}${expected.more}`);
+        // The page's own ideas are still under it (fix round 4: as picture cards, as the pages by kind have them).
+        await expect(page.locator("main [data-cards] [data-card]").first(), path).toBeAttached();
+        // On a phone the four are one row, one card to a screen, with four dots.
+        if (isMobile) {
+          const seen = await row.locator("li").evaluateAll((cards) => cards.filter((card) => { const r = card.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }).length);
+          expect(seen, path).toBe(1);
+          await expect(row.locator("[data-dots] > span"), path).toHaveCount(4);
+        }
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), path).toBeLessThanOrEqual(0);
       }
-      await expect(row.getByRole("heading", { level: 2 }), path).toHaveText(heading);
-      const es = path.startsWith("/es");
-      const expected = christmasPicks(who).map((slug) => getManifest(slug)!);
-      await expect(row.locator("li a"), path).toHaveCount(4);
-      expect(await row.locator("li a").evaluateAll((links) => links.map((a) => a.getAttribute("href"))), path).toEqual(expected.map((m) => `${es ? "/es" : ""}/templates/${m.slug}`));
-      await expect(row.locator("li a span:last-child"), path).toHaveText(expected.map((m) => m.name[es ? "es" : "en"]));
-      // One line of at most fourteen words, and one button, which opens the finder on this answer.
-      expect(words(await row.locator("h2 + p").innerText()), path).toBeLessThanOrEqual(14);
-      await expect(row.getByRole("link", { name: es ? "Ver más regalos de Navidad" : "See more Christmas gifts" }), path).toHaveAttribute("href", `${es ? "/es" : ""}/gifts/finder?for=${who}&occasion=christmas`);
-      // The page's own ideas are still under it (fix round 4: as picture cards, as the pages by kind have them).
-      await expect(page.locator("main [data-cards] [data-card]").first(), path).toBeAttached();
-      // On a phone the four are one row, one card to a screen, with four dots.
-      if (isMobile) {
-        const seen = await row.locator("li").evaluateAll((cards) => cards.filter((card) => { const r = card.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }).length);
-        expect(seen, path).toBe(1);
-        await expect(row.locator("[data-dots] > span"), path).toHaveCount(4);
-      }
-      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), path).toBeLessThanOrEqual(0);
     }
   });
 
-  test("the button's answer opens the finder on Christmas gifts for that person, and nobody else's page has the row", async ({ page }) => {
+  test("the Christmas button's answer opens the finder on Christmas gifts for that person", async ({ page }) => {
     await page.goto("/gifts/finder?for=boyfriend&occasion=christmas");
     await expect(question(page, "Three gifts that fit")).toBeVisible();
     expect(await names(page)).toEqual(christmasPicks("boyfriend", 3).map((slug) => getManifest(slug)!.name.en));
-    for (const path of ["/gifts/for-mom", "/gifts/for-husband", "/gifts/for-best-friend"]) {
-      await page.goto(path);
-      await expect(page.locator('section[aria-labelledby="christmas-gifts"]'), path).toHaveCount(0);
-    }
   });
 });
