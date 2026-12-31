@@ -750,9 +750,10 @@ test.describe("the season's gifts on a partner's page", () => {
 
   test("in season: four gifts as pictures and one way on; out of season, and on everyone else's page, nothing", async ({ page, isMobile }) => {
     test.setTimeout(120_000);
-    for (const who of PEOPLE) {
-      const expected = seasonRow(who, TODAY);
-      for (const locale of ["", "/es"] as const) {
+    // English first: once a Spanish page has been opened, the site keeps the visitor in Spanish.
+    for (const locale of ["", "/es"] as const) {
+      for (const who of PEOPLE) {
+        const expected = seasonRow(who, TODAY);
         const path = `${locale}/gifts/for-${who}`;
         await page.goto(path);
         const row = page.locator(ROW);
