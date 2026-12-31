@@ -1,0 +1,144 @@
+{
+  "slug": "gift-tag-messages",
+  "keyword": "what to write on a gift tag",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Cut the dated 'six weeks away' line; give 'That small risk' something to refer to; rewrite the vague closing sentence of the gift-wrap history; 'her name' had no referent; the Fortune Cookie note's 'plate of gift tags in another shape' was unclear."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "'Use the name they'd use for you' said the opposite of what it meant (both languages); 'That small risk' had no antecedent; the Valentine's line goes stale; 'en/con cinco a quince palabras' is not correct Spanish; the KCUR article doesn't confirm the liners 'sold out', so cut it. Product claims verified against the manifests, schema, fill.ts and pricing FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The title promises short lines for any gift but the only general list was the funny one: add a 'Short gift tag messages for any gift' section; cut the dated Valentine's line in both languages."
+        }
+      ],
+      "applied": [
+        "Removed 'six weeks away' and reworded the Valentine's link line in both languages",
+        "Replaced 'That small risk is worth taking' with a line that refers back to the sample tag, and 'published in' the journal",
+        "Rewrote the closing sentence of the gift-wrap paragraph and cut 'and sold out' (not in the KCUR article)",
+        "'her name' to 'their name'",
+        "Fortune Cookie note now opens 'Short lines like the ones above, one to a cookie'",
+        "Fixed 'Use the name you call them at home' / 'le das en casa'",
+        "Spanish: 'entre cinco y quince palabras', 'Bastan de cinco a quince palabras' in the lead and FAQ",
+        "Added the section 'Short gift tag messages for any gift' / 'Dedicatorias cortas para cualquier regalo'",
+        "Polish taken: 'gift tag messages' in the Christmas h3, the Leo line shortened, Spanish 'dormir hasta tarde', 'le prestas atención', 'Felicidades con una semana de retraso', and one of the repeated 'here are lines' intros removed"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All five round-1 fixes made correctly. One new fix: \"Made by hand, mostly on purpose\" sits in the any-gift list but only fits a homemade present."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made; product claims and both sources verified again. Fix the clumsy Spanish «en entre cinco y quince palabras», the comma splice left in the Spanish 1917 sentence, and the third 'borrow these' closing line the new section brought back (both languages)."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made correctly. Replace the homemade-only line in the any-gift list (both languages) and join the Spanish 1917 sentence with «y»."
+        }
+      ],
+      "applied": [
+        "Replaced \"Made by hand, mostly on purpose\" with \"I hope you love it as much as I think you will\" / «Ojalá te guste tanto como creo»",
+        "Spanish 1917 sentence joined with «y»",
+        "Spanish body now opens «Bastan de cinco a quince palabras»",
+        "Removed the 'Pick the one that sounds like you' closing line in both languages",
+        "Polish taken: removed \"With all my love\" (a sign-off, not a line) in both languages, «Feliz 30 cumpleaños», and «y también algunas divertidas» in the Christmas card post's new link line"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the first page because, besides lines by occasion and person to copy tonight, it says how much fits on the tag, what to write on money or a jar of jam, and how to sign and attach it so the present reaches the right person."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A usable rule (three parts, five to fifteen words), a table of what fits where and lines tied to a specific gift, plus the cases list pages skip (money, homemade, signing as a couple or family, attaching); every product claim and outside fact checks out."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The first page is mostly tag makers, printables, shops and narrow occasion lists; this post answers the wording question in its first line, then gives ready lines by occasion, person and awkward case, with how much fits where and how to sign."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'twenty years of voice notes' could be 'every five-minute voice note' (sample line, may stay)",
+        "Editor: «Por la primera cena» instead of «Para… Para…»; «La estructura» instead of «La forma»",
+        "Search: add a retirement line; a second Santa line for a small child next December"
+      ]
+    }
+  ]
+}

@@ -1,19 +1,5 @@
 [
  {
-  "slug": "gift-tag-messages",
-  "keyword": "what to write on a gift tag",
-  "keyword_es": "dedicatorias para regalos",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "fortune-cookie"
-  ],
-  "angle": "Short dedications for a gift, by occasion and person, in a line or two; picked by 'dedicatorias para regalos', where the Spanish results are thin lists.",
-  "volume": 50,
-  "volume_es": 90,
-  "difficulty": 14
- },
- {
   "slug": "games-for-couples",
   "keyword": "games for couples",
   "keyword_es": "juegos para parejas",

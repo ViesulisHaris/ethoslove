@@ -225,6 +225,10 @@ export const post: BlogPost = {
           type: "p",
           text: "**On the back:** most folded cards carry the maker's details there, so the message goes inside, on the left if a printed verse fills the right. On a flat photo card, the back is the place for your short note and your names.",
         },
+        {
+          type: "p",
+          text: "For the tags on the presents themselves, our [gift tag messages](/blog/gift-tag-messages) have short lines by occasion and person, funny ones included.",
+        },
         { type: "h2", text: "When to post your Christmas cards" },
         {
           type: "p",
@@ -503,6 +507,10 @@ export const post: BlogPost = {
         {
           type: "p",
           text: "**Por detrás:** casi todas las tarjetas dobladas llevan ahí los datos del fabricante, así que el mensaje va dentro, a la izquierda si un texto impreso ocupa la derecha. En una tarjeta de foto plana, la parte de atrás es el sitio para tu nota corta y vuestros nombres.",
+        },
+        {
+          type: "p",
+          text: "Para las etiquetas de los regalos, nuestras [dedicatorias para regalos](/blog/gift-tag-messages) tienen frases cortas por ocasión y por persona, y también algunas divertidas.",
         },
         { type: "h2", text: "Cuándo enviar las tarjetas de Navidad por correo" },
         {
