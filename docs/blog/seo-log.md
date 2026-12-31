@@ -7297,3 +7297,8 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2026-12-30T18:20Z | serp/google/organic/live/advanced | 0.004 | blog: happy-anniversary-to-my-wife |
 | 2026-12-31T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-my-best-friend |
 | 2026-12-31T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-my-best-friend |
+| 2026-12-31T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: letter-to-my-grandson |
+| 2026-12-31T14:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-my-grandson |
+| 2026-12-31T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-grandson |
+| 2026-12-31T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-grandson |
+| 2026-12-31T14:21Z | serp/google/organic/live/advanced | 0.004 | blog: letter-to-my-grandson |

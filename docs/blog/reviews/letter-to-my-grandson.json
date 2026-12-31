@@ -1,0 +1,144 @@
+{
+  "slug": "letter-to-my-grandson",
+  "keyword": "letter to my grandson",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Grandpa's 'when I was your age' is ambiguous after 'You were six' (make it 'six too'); the Grandma sample is about 210 words, not 230; the happy-birthday-grandpa link promised letters he'd send back, which that post doesn't hold. Polish: say 'before you leave home'; 'Grandparents still matter to teenagers'; a sample for a young grandson."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "The post says the sample letter has 'about 230 words', but it has 211 in English and 215 in Spanish (counted from lines 49 and 259 of the post). This is a checkable fact and it is wrong."
+          ],
+          "summary": "Every template, free-note, scheduling, link and source claim checked against the code and the two sources. Fix the word count (230 to 210, both languages); 'maths' to 'algebra' for US and UK readers; Spanish 'diles a sus padres'; the Spanish template cards need 'Él toca' and 'Él inclina' so they don't read as orders to the reader. Polish: smoother Spanish in two lines, a heading not only for grandfathers, 'Call' over 'Ring'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The People-also-ask question on positive affirmations for a grandson is unanswered (add a sixth FAQ); the happy-birthday-grandpa anchor promises something that page doesn't hold; no Spanish heading uses 'frases', the Spanish search. Polish: a line for a young grandson and one for all the grandchildren at once."
+        }
+      ],
+      "applied": [
+        "Grandpa letter: 'when I was six too' (both languages)",
+        "Sample letter word count corrected to about 210 (both languages)",
+        "happy-birthday-grandpa link rewritten as 'When your own birthday comes round, he can borrow from our happy birthday grandpa wishes' (both languages; satisfies the reader and the search reviewer)",
+        "Sixth FAQ on positive affirmations (both languages)",
+        "Spanish h2 'Frases cortas para tu nieto'",
+        "'maths' to 'algebra' (Spanish 'álgebra')",
+        "Spanish 'diles a sus padres', 'Él toca', 'Él inclina'",
+        "Polish taken: 'before you leave home'; 'Grandparents still matter to teenagers'; Spanish 'lo que ves en él como persona' and the smoother 'Del niño...' line; Spanish heading 'Consejos para tu nieto, sin sermones'; 'Call your mother'; two short messages added: one for a young grandson (a heart-shaped stone) and one to all the grandchildren at once (answers the PAA 'short message to my grandchildren')"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three round-one fixes made correctly. Why it beats the top results: a grandparent can write tonight from a five-part plan, two full samples with details like the snail bridge and the fishing knot, and a rule-to-story table, where a list of generic phrases gives them nothing of their own to say. Polish: 'posted me a worm' is British mail usage."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fixes all made; every claim rechecked against the code and sources (word count 212/217). One fix: the new Spanish FAQ's 'la haga verdad' copies 'makes it true'. Polish: 'call me' and 'come over' for US readers; 'demasiado pequeño' to match the lead; 'que se le quede' over a literal 'que pueda llevarse'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-one fixes made. A 10 because it gives more usable material than the personal letters and sample lists that rank: a five-part plan, full letters from Grandma and Grandpa, newborn words, short messages including one to all the grandchildren, two tables, and an answer to every People-also-ask question. Polish: a faith line; more birthday or graduation lines later."
+        }
+      ],
+      "applied": [
+        "Spanish FAQ: 'Dile una de cada vez, cuando algo que haya hecho lo demuestre.'",
+        "Polish that heads off likely fixes: 'Then call me', 'Hard week? Come over.', 'sent me a worm in an envelope... It didn't survive the trip.' (US readers), Spanish 'demasiado pequeño' and 'una frase que se le quede'"
+      ],
+      "rejected": [
+        "Polish not taken: 'Mándaselo por mensaje' (WhatsApp is natural in Spain, as the editor says); a faith line and extra birthday lines (new text the next panel would have to clear, and no search question needs them)"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a grandparent a five-part plan, two full samples with details like the snail bridge and the fishing knot, and messages they could send tonight, which is more use than a page of generic quotes. Last round's polish applied correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product claim matches the manifests, schemas and extras.tsx, both sources say what the post says, the 'about 210 words' figure checks out, and the Spanish reads as natural Spain Spanish and is the same post as the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the current results (single personal letters and sample-letter collections) because one page gives a five-part plan, Grandma and Grandpa samples, newborn lines, short messages, a rule-to-story table and an open-later table, and answers all eight People-also-ask questions. The comparison used search results and summaries only: WebFetch could not reach the rival pages from this session."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_for_later": [
+        "Reader: drop the happy-birthday-grandpa sentence in the Grandpa list; 'biscuit tin' is British (cookie jar in the US)",
+        "Search: swap the worm birthday line, which is close to the granddaughter post's sandwich line; add a graduation line and a faith line",
+        "Editor: 'Mándaselo por mensaje' (optional)"
+      ]
+    }
+  ]
+}

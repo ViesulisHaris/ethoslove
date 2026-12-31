@@ -154,7 +154,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you're the granddaughter and want to write back, our [happy birthday grandma](/blog/happy-birthday-grandma) wishes cover the other direction.",
+          text: "If you're the granddaughter and want to write back, our [happy birthday grandma](/blog/happy-birthday-grandma) wishes cover the other direction. Writing to her brother or a cousin too? Our [letter to my grandson](/blog/letter-to-my-grandson) has samples for him.",
         },
         { type: "h2", text: "Words to describe your granddaughter, and how to use them" },
         {
@@ -381,7 +381,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si eres la nieta y quieres contestar, nuestras felicitaciones de [feliz cumpleaños, abuela](/blog/happy-birthday-grandma) van en la otra dirección.",
+          text: "Si eres la nieta y quieres contestar, nuestras felicitaciones de [feliz cumpleaños, abuela](/blog/happy-birthday-grandma) van en la otra dirección. ¿También le escribes a su hermano o a un primo? En nuestras [frases para mi nieto](/blog/letter-to-my-grandson) tienes ejemplos para él.",
         },
         { type: "h2", text: "Palabras para describir a tu nieta, y cómo usarlas" },
         {
