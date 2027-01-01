@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { LEGAL_UPDATED, PRIVACY_UPDATED } from "@/content/legal";
+import { COPYRIGHT_UPDATED, LEGAL_UPDATED, PRIVACY_UPDATED, TERMS_UPDATED } from "@/content/legal";
 import { OCCASIONS } from "@/config/occasions";
 import { GALLERY_LIVE, GUIDES_LIVE, PAGE_UPDATED, pageUpdated } from "@/content/page-dates";
 import { TEMPLATE_MANIFESTS } from "@/templates/manifests";
@@ -134,13 +134,16 @@ describe("sitemap dates", () => {
   it("give the legal pages the date they print", () => {
     const legal = pages.filter((p) => new URL(p.url).pathname.includes("/legal/"));
     expect(legal.length).toBeGreaterThan(0);
-    for (const p of legal) expect(p.lastModified, p.url).toBe(new URL(p.url).pathname.endsWith("/legal/privacy") ? PRIVACY_UPDATED : LEGAL_UPDATED);
+    const printed: Record<string, string> = { terms: TERMS_UPDATED, privacy: PRIVACY_UPDATED, copyright: COPYRIGHT_UPDATED, withdraw: LEGAL_UPDATED };
+    for (const p of legal) expect(p.lastModified, p.url).toBe(printed[new URL(p.url).pathname.split("/").pop()!]);
     // 3 Dec: the terms gained the paragraph on automated copying (section 14); the privacy policy's date is never
     // earlier than the terms'. 2 Dec before that: both changed for creators' discount codes. 25 Dec: the privacy
-    // policy alone, for the payment numbers kept in the browser (section 12).
-    expect(legal.some((p) => p.url.endsWith("/legal/terms") && p.lastModified === "2026-12-03")).toBe(true);
+    // policy alone, for the payment numbers kept in the browser (section 12). 1 Jan 2027: the terms alone, for the
+    // sentence on copyright notices (section 13), and the copyright page was written.
+    expect(legal.some((p) => p.url.endsWith("/legal/terms") && p.lastModified === "2027-01-01")).toBe(true);
     expect(legal.some((p) => p.url.endsWith("/legal/privacy") && p.lastModified === "2026-12-25")).toBe(true);
     expect(PRIVACY_UPDATED >= LEGAL_UPDATED).toBe(true);
+    expect(TERMS_UPDATED >= LEGAL_UPDATED).toBe(true);
   });
 
   it("give a template launched after the templates' shared date one of its own", () => {
