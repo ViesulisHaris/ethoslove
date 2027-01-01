@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { Check, Loader2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { toast } from "sonner";
@@ -343,10 +344,13 @@ export function PricingCards({
                         : cn("rounded-lg border p-3", on ? "border-ink bg-ink/5" : "border-line"),
                     )}
                   >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                    {/* Through next/image: sixty rows of 40 px pictures were sixty full posters, several megabytes, when the picker opened. */}
+                    <Image
                       src={m.thumbnail.poster}
                       alt=""
+                      width={40}
+                      height={56}
+                      sizes="40px"
                       className={quiet ? "h-14 w-10 shrink-0 rounded-[10px] object-cover" : "h-14 w-10 rounded-md object-cover"}
                     />
                     <span className="min-w-0 flex-1">

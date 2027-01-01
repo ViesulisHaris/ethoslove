@@ -142,6 +142,7 @@ export const GalleryCard = memo(function GalleryCard({ manifest, index = 0, badg
         {/* 44px tall for a thumb; the name rides along for a screen reader, which hears sixty-one of these. */}
         <Link
           href={`/create/${manifest.slug}`}
+          prefetch={false}
           onClick={() => track("gallery_pick", { template: manifest.slug, action: "make" })}
           aria-label={`${t("templates.makeThis")}: ${manifest.name[locale]}`}
           data-card-make

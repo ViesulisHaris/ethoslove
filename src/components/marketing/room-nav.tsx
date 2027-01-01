@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type FocusEvent, type PointerEvent } from "react";
+import { useEffect, useRef, useState, type ComponentProps, type FocusEvent, type PointerEvent } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -14,8 +14,8 @@ const HERE = 'a[aria-current="page"]';
 /**
  * The rooms, for a pointer: one rose pill that sits under the room you are in, glides to whichever
  * room is pointed at or focused, and glides back when the pointer leaves. Event handlers move it by
- * setting three custom properties (see .nav-lit in globals.css), so nothing re-renders on hover and
- * the browser animates only `translate` and `scale`.
+ * setting three custom properties (see .nav-lit in globals.css), so the pill re-renders nothing on
+ * hover and the browser animates only `translate` and `scale`.
  *
  * Before hydration the room you are in carries a rose background of its own, so the first paint
  * already says where you are; once the pill is under it, `data-armed` sends that background away.
@@ -72,7 +72,7 @@ export function RoomNav({ current }: { current: RoomKey | null }) {
             const here = key === current;
             return (
               <li key={href} className={cn(wide && "hidden xl:block")}>
-                <Link
+                <RoomLink
                   href={href}
                   aria-current={here ? "page" : undefined}
                   onPointerEnter={toRoom}
@@ -83,13 +83,36 @@ export function RoomNav({ current }: { current: RoomKey | null }) {
                   )}
                 >
                   {t(key)}
-                </Link>
+                </RoomLink>
               </li>
             );
           })}
         </ul>
       </div>
     </nav>
+  );
+}
+
+/**
+ * A room, fetched ahead once it is pointed at or focused rather than as soon as it is on screen. The
+ * bar is on every page, so every page on a wide screen was fetching all the rooms, their data and
+ * their scripts, for somebody who would open one of them at most.
+ */
+function RoomLink({ onPointerEnter, onFocus, ...props }: ComponentProps<typeof Link>) {
+  const [near, setNear] = useState(false);
+  return (
+    <Link
+      {...props}
+      prefetch={near ? undefined : false}
+      onPointerEnter={(event) => {
+        setNear(true);
+        onPointerEnter?.(event);
+      }}
+      onFocus={(event) => {
+        setNear(true);
+        onFocus?.(event);
+      }}
+    />
   );
 }
 

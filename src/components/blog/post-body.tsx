@@ -83,7 +83,7 @@ export async function PostBody({ blocks, locale }: { blocks: readonly BlogBlock[
                     <RichText text={block.note} />
                   </p>
                   <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-                    <Link href={`/create/${manifest.slug}`} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-forest px-4 text-sm font-medium text-cream transition-colors hover:bg-forest-raised">
+                    <Link href={`/create/${manifest.slug}`} prefetch={false} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-forest px-4 text-sm font-medium text-cream transition-colors hover:bg-forest-raised">
                       {t("makeThis")}
                       <ArrowRight className="size-3.5" />
                     </Link>

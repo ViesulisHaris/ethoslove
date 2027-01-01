@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Caveat, Caveat_Brush, DM_Serif_Display, Fraunces, Homemade_Apple, JetBrains_Mono, Newsreader, Schibsted_Grotesk, Special_Elite } from "next/font/google";
+import { Caveat, Caveat_Brush, DM_Serif_Display, Fraunces, Homemade_Apple, JetBrains_Mono, Schibsted_Grotesk, Special_Elite } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -45,14 +45,7 @@ const sansItalic = Schibsted_Grotesk({
   adjustFontFallback: false,
 });
 
-const display = Newsreader({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-  style: ["normal", "italic"],
-  axes: ["opsz"],
-  preload: false,
-});
+// The display face, Newsreader, is declared in src/app/newsreader.css: files of our own, half the size of Google's.
 
 // Small labels (a card's number and price) and a few form fields: never a headline, and when it
 // swaps in, a one-line label changes nothing around it.
@@ -193,7 +186,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[cu
     <html
       lang={locale}
       suppressHydrationWarning
-      className={`${sans.variable} ${sansItalic.variable} ${fraunces.variable} ${display.variable} ${mono.variable} ${caveat.variable} ${coverScript.variable} ${typewriter.variable} ${poster.variable} ${script.variable} h-full`}
+      className={`${sans.variable} ${sansItalic.variable} ${fraunces.variable} ${mono.variable} ${caveat.variable} ${coverScript.variable} ${typewriter.variable} ${poster.variable} ${script.variable} h-full`}
     >
       {/* Its attributes, like <html>'s, are set by the page's own inline scripts before React arrives (DocumentMark): a themed page's mark. */}
       <body suppressHydrationWarning className="flex min-h-full flex-col">

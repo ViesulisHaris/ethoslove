@@ -23,6 +23,11 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
     qualities: [60, 75, 90],
+    // How long an optimized picture is kept before it is made again: a month, not the week its file's
+    // own Cache-Control gives it below (the longer of the two counts).
+    // Only the site's own pictures go through here, and Vercel files those under their content, so a
+    // redrawn poster is a new picture at the next deploy whatever this says.
+    minimumCacheTTL: 2678400,
     remotePatterns: [
       ...(supabaseHost
         ? [{ protocol: "https" as const, hostname: supabaseHost, pathname: "/storage/v1/**" }]

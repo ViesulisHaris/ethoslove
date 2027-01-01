@@ -39,7 +39,8 @@ export function TemplateStrip({ manifests }: { manifests: TemplateManifest[] }) 
       >
         {manifests.map((m, i) => (
           <div key={m.slug} className="w-[240px] shrink-0 snap-start sm:w-[270px]">
-            <TemplateCard manifest={m} index={i} />
+            {/* The card's own width, above: as a grid's card a phone was sent every poster at twice the size it draws. */}
+            <TemplateCard manifest={m} index={i} sizes="(min-width: 640px) 270px, 240px" />
           </div>
         ))}
       </ScrollRow>

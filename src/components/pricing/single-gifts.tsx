@@ -117,6 +117,7 @@ export async function SingleGifts({
                     <Link
                       key={m.slug}
                       href={`/create/${m.slug}`}
+                      prefetch={false}
                       className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-ink/20 px-6 text-[15px] font-semibold text-ink transition-[background-color,border-color,scale] duration-200 hover:border-ink/45 hover:bg-paper focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose active:scale-[0.98] active:bg-paper-deep"
                     >
                       {t("special.cta", { name: m.name[locale] })}

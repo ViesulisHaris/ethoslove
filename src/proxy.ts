@@ -4,6 +4,8 @@ import { routing } from "@/i18n/routing";
 import { refreshSupabaseSession } from "@/lib/supabase/proxy";
 import { visitorCurrency, type Currency } from "@/lib/pricing/products";
 import { forwardedActionPath, isServerActionPost } from "@/lib/server-action-forwarding";
+import { linkedSegment } from "@/lib/linked-pages";
+import { pageOfLinked } from "@/lib/linked-path";
 import { ASKED_PATH_HEADER, isBehindWall } from "@/lib/auth/sign-in-wall";
 
 const handleI18n = createIntlMiddleware(routing);
@@ -14,18 +16,20 @@ const handleI18n = createIntlMiddleware(routing);
  * /usd/en/templates/bouquet inside, in Riga /eur/en/templates/bouquet. The address bar never shows
  * it. Whatever next-intl decided (a rewrite to /en/…, or the path as it came for /es/…) gets the
  * segment in front; its redirects go out as they are, and the request comes back through here.
+ * `linked` goes behind it: the twin of a page whose link asks for something (src/lib/linked-pages.ts).
  */
-function inCurrency(request: NextRequest, response: NextResponse, currency: Currency): NextResponse {
+function inCurrency(request: NextRequest, response: NextResponse, currency: Currency, linked: string): NextResponse {
+  const inside = (pathname: string) => `/${currency}${linked ? pathname.replace(/\/$/, "") + linked : pathname}`;
   const rewrite = response.headers.get("x-middleware-rewrite");
   if (rewrite) {
     const url = new URL(rewrite);
-    url.pathname = `/${currency}${url.pathname}`;
+    url.pathname = inside(url.pathname);
     response.headers.set("x-middleware-rewrite", url.toString());
   } else if (response.headers.get("x-middleware-next")) {
     // A plain "carry on" (and the request headers next-intl set on it) becomes a rewrite to the
     // same path with the segment: NextResponse.rewrite is nothing more than this header.
     const url = request.nextUrl.clone();
-    url.pathname = `/${currency}${url.pathname}`;
+    url.pathname = inside(url.pathname);
     response.headers.delete("x-middleware-next");
     response.headers.set("x-middleware-rewrite", url.toString());
   }
@@ -87,7 +91,15 @@ export async function proxy(request: NextRequest) {
   if (isBehindWall(path)) request.headers.set(ASKED_PATH_HEADER, `${path}${request.nextUrl.search}`);
   else request.headers.delete(ASKED_PATH_HEADER);
 
-  const response = inCurrency(request, handleI18n(request), currency);
+  // A twin has no address of its own: whoever types one gets the page it belongs to.
+  const page = pageOfLinked(path);
+  if (page) {
+    const url = request.nextUrl.clone();
+    url.pathname = `${pathname.slice(0, pathname.length - path.length)}${page}`;
+    return NextResponse.redirect(url);
+  }
+
+  const response = inCurrency(request, handleI18n(request), currency, linkedSegment(path, searchParams));
   return needsServerSession(pathname) || isServerActionPost(request) ? refreshSupabaseSession(request, response) : response;
 }
 
