@@ -6,7 +6,7 @@ upload, but only if the site does all of the following. Not legal advice.
 
 ## Once: designate the agent ($6, lasts three years)
 
-1. Make an account at https://dmca.copyright.gov/osp/login.html and designate an agent.
+1. Sign in at https://dmca.copyright.gov/dmca/login.html with a Login.gov account (free) and designate an agent.
    - Service provider: SIA "MIGLAI", with its street address (a P.O. box is refused), phone and email.
    - Alternate names: Ethos, Ethos Love, TryEthos, tryethos.io.
    - Agent: a title is allowed, "Copyright Agent", with an address, phone and email.
