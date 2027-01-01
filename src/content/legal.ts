@@ -1384,10 +1384,10 @@ export const WITHDRAW_DOCS: Record<GiftLocale, WithdrawDoc> = {
 
 /**
  * Who receives copyright notices, as 17 U.S.C. § 512(c)(2) wants it shown: name, address, phone and
- * email, the same as in the US Copyright Office's directory (docs/COPYRIGHT.md). The page prints no
- * phone line while `phone` is null; the law asks for one, so fill it in with the number given there.
+ * email, the same as in the US Copyright Office's directory (docs/COPYRIGHT.md): change one, change both.
+ * The number is the public one, for these notices; the page prints no phone line while `phone` is null.
  */
-export const COPYRIGHT_AGENT: { phone: string | null } = { phone: null };
+export const COPYRIGHT_AGENT: { phone: string | null } = { phone: "+1 (332) 283-5656" };
 
 /**
  * Copyright notices and counter-notices (/legal/copyright), linked from the footer and the terms: the

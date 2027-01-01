@@ -10,8 +10,8 @@ upload, but only if the site does all of the following. Not legal advice.
    - Service provider: SIA "MIGLAI", with its street address (a P.O. box is refused), phone and email.
    - Alternate names: Ethos, Ethos Love, TryEthos, tryethos.io.
    - Agent: a title is allowed, "Copyright Agent", with an address, phone and email.
-2. Put the same phone number in `COPYRIGHT_AGENT.phone` (`src/content/legal.ts`). The law wants name, address,
-   phone and email on the site, the same as in the directory; the page prints no phone line until then.
+2. The site has to show the same name, address, phone and email as the directory: the phone is
+   `COPYRIGHT_AGENT.phone` (`src/content/legal.ts`). It is public, so keep the line active and check its voicemail.
 3. Renew within three years, or the protection lapses. The Office emails reminders. A changed address,
    phone or email has to be changed in both places.
 
