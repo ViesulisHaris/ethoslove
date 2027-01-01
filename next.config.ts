@@ -148,6 +148,11 @@ const nextConfig: NextConfig = {
       source: "/dates/:dir(ideas|hero|kinds)/:file([^/]+\\.webp)",
       headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=31536000" }],
     },
+    // The pictures in our emails (public/email): opened again with every read of the email.
+    {
+      source: "/email/:file(.+\\.(?:png|jpg))",
+      headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=31536000" }],
+    },
     {
       source: "/trips/:file([^/]+\\.webp)",
       headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=31536000" }],

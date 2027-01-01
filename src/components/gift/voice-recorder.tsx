@@ -26,6 +26,9 @@ const S = {
   },
 };
 
+/** Plenty for one voice. Left to itself Chrome records at 128 kbps, twice the file for the same words. */
+const VOICE_BITS_PER_SECOND = 64_000;
+
 export function VoiceRecorder({
   locale,
   value,
@@ -71,7 +74,10 @@ export function VoiceRecorder({
       const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((m) =>
         MediaRecorder.isTypeSupported(m),
       );
-      const rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+      const rec = new MediaRecorder(stream, {
+        ...(mime ? { mimeType: mime } : {}),
+        audioBitsPerSecond: VOICE_BITS_PER_SECOND,
+      });
       chunks.current = [];
       rec.ondataavailable = (e) => e.data.size > 0 && chunks.current.push(e.data);
       rec.onstop = () => {

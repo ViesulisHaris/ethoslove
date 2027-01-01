@@ -60,7 +60,7 @@ function workingVideoPage() {
   return {
     createElement(tag: string) {
       if (tag === "canvas")
-        return { width: 0, height: 0, getContext: () => ({ drawImage() {} }), toBlob: (done: (b: Blob) => void) => done(new Blob(["frame"], { type: "image/webp" })) };
+        return { width: 0, height: 0, getContext: () => ({ drawImage() {} }), toDataURL: (type: string) => `data:${type};base64,`, toBlob: (done: (b: Blob) => void) => done(new Blob(["frame"], { type: "image/webp" })) };
       const listeners: Record<string, Listener[]> = {};
       const fire = (event: string) => queueMicrotask(() => (listeners[event] ?? []).splice(0).forEach((fn) => fn()));
       return {

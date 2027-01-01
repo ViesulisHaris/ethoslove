@@ -145,6 +145,7 @@ interface TemplateProps<TFields> {
 | --- | --- |
 | `node scripts/verify-templates.mjs <outDir>` | Headless phone-size walkthrough of every template with screenshots (needs `npm run dev` + `npx playwright install chromium`). |
 | `node scripts/capture-thumbnails.mjs` | Regenerates `public/templates/<slug>/poster.jpg` and `preview.webm` for the gallery. |
+| `node scripts/shrink-films.mjs` | Re-encodes new `preview*.webm` films from VP8 to VP9 (about half the size). Run it after capturing. |
 | `node scripts/gen-demo-audio.mjs` | Re-renders the demo ambient track. |
 
 ### Adding a template
