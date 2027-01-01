@@ -1,0 +1,145 @@
+{
+  "slug": "3-year-anniversary-ideas",
+  "keyword": "3 year anniversary ideas",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Fix the plant quote ('all three' read as years, addresses and plant), the unclear sunrise line, 'three stops' skipping year three, a passport cover 'tucked inside the booking', and the timeline example repeated word for word in the template note."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Our Timeline's per-photo date label is capped at 40 characters, so the example must be split into date plus caption (EN and ES); Spanish 'la canción que siempre salta' says the opposite and 'película de consuelo' is a calque; 'make and post' is UK usage."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Top results give year three a flower and colours as well as leather, and this post didn't; fix the unclear sunrise line."
+        }
+      ],
+      "applied": [
+        "Plant quote now ends 'I'd do all of it again with you' (EN/ES)",
+        "Sunrise line: flask of coffee and three years of photos to scroll through (EN/ES)",
+        "Three stops: dessert at a place you only found this year (EN/ES)",
+        "Luggage tag/passport cover: their initials, wrapped with a printout of the booking (EN/ES)",
+        "Our Timeline note: date plus caption ('March 2026', then 'the day we got the keys') (EN/ES)",
+        "ES: 'la película que siempre vuelve a ver y la canción que siempre se salta'",
+        "'make and post' -> 'make and deliver'",
+        "Added the sunflower and the colours white and jade green after the dating line (EN/ES); left out the pearl gemstone, which the guides don't agree on",
+        "Polish taken: ES leap day as '29 de febrero', 'Unas copas', dropped 'the way three years have', 'year-four envelopes', love coupons bullet reworded so it doesn't repeat the 2-year post"
+      ],
+      "rejected": [
+        "Search: the pearl as the year's gemstone, because sources disagree on it and it couldn't be verified"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "In a single read you get a gift, a specific plan for the night and card lines you'd actually send, whether you're married or dating; all five round-1 fixes were made correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every claim checks out against the code or a named source. It traces leather to its 1920s jewellers' origin and gives the Aron seven-minute finding as the reason to try something new, which the ranking listicles don't, and both languages read as the same natural post."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Put 'bodas de cuero' (210 searches a month, KD 0, the Spanish term with recorded volume) into the Spanish title, description and first heading."
+        }
+      ],
+      "applied": [
+        "ES title: 'Ideas para 3 años de novios o bodas de cuero'",
+        "ES description now opens with 'Ideas para 3 años de novios o bodas de cuero'",
+        "ES first h2: '¿Cuál es el regalo tradicional de las bodas de cuero (3 años)?'",
+        "Editor polish taken: 'Ponle a cada foto una etiqueta' in place of 'Pon a cada una una etiqueta'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike a plain list of leather gifts, it answers the tradition question at once, then gives a dating or married couple things to do this week: a plan for the night, a three-year photo timeline and card lines worth sending."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It pairs the leather and crystal tradition with its real history (TIME) and the Aron novelty study, and gives both dating and married couples things to do tonight, in two languages that read as the same natural post; the round-2 Spanish changes are correct."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the gift-shopping listicles that rank, because one page gives specific leather and crystal gifts, dates for married and dating couples, a photo-timeline method and card lines you could actually send; all round-2 fixes are in."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: reword the leather photo album item ('a few pages for each of the three years and the back half left empty')",
+        "Editor: ES h2 as '¿Qué se regala en las bodas de cuero (3 años)?'",
+        "Search: use '3rd anniversary' in one heading (gift ideas or the card section)"
+      ]
+    }
+  ]
+}
