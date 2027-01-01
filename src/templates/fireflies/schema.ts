@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** One for each firefly, said as it goes into the jar. Empty or missing ones say ours. */

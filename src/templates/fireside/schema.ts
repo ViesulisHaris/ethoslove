@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** The colour of the room once the candle is lit. */

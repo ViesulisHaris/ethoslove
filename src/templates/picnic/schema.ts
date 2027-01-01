@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** How long one line on a tag may be: three short lines of handwriting on a tag the size of a strawberry. */
 export const LABEL_MAX = 48;

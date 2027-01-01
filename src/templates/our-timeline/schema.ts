@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** One label per photo, in order (e.g. "June 2021", "The first flat"). Extra entries are ignored. */

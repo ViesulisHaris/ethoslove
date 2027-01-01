@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** What they stand accused of, after "charged with". Defaults to the house charge. */

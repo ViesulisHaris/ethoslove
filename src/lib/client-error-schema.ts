@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { CLIENT_ERROR_WHERE, type ClientErrorReport } from "./client-error";
 
 /**

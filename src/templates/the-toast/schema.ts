@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** What is in the glasses. Four, so the editor draws them as buttons. */
 export const POURS = ["champagne", "red", "white", "sparkling"] as const;

@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import type { Db } from "@/lib/commerce/db";
 import { answer, failed, jsonBody, notThere, switchedOff, unavailable } from "@/lib/group/http";
 import { withdrawEntry } from "@/lib/group/store";

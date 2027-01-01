@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   sky: z.enum(["midnight", "aurora", "dawn"]).default("midnight"),

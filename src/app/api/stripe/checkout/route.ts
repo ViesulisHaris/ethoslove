@@ -1,7 +1,7 @@
 import { groupGiftsEnabled } from "@/lib/group/flag";
 import { NextResponse, after, type NextRequest } from "next/server";
 import type Stripe from "stripe";
-import { z } from "zod";
+import * as z from "zod";
 import { REF_PATTERN } from "@/lib/attribution/ref";
 import { checkoutSourceInput, checkoutSourceRow, saveCheckoutSource } from "@/lib/attribution/checkout-source";
 import { AD_FBC, AD_FBP, AD_TTCLID, AD_TTP } from "@/lib/ads/purchase";

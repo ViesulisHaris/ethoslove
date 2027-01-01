@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import { viewerHash } from "@/lib/crypto";
 import { isShortId } from "@/lib/gift/short-id";

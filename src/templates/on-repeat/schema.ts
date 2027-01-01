@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   look: z.enum(["sunset", "lilac", "night"]).default("sunset"),

@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** One line inside each heart, read as it falls. Three to five hearts; fewer than three are filled from the template's own. */

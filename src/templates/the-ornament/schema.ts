@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const LOOKS = ["red", "gold", "green", "navy"] as const;
 

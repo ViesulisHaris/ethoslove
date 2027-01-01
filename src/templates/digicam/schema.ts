@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** The camera's body. Four, so the editor draws them as buttons. */
 export const BODIES = ["pink", "silver", "lilac", "black"] as const;

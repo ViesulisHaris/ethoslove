@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   foil: z.enum(["silver", "gold", "rose", "holo"]).default("gold"),

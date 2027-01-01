@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   fromCity: z.string().min(1).max(40).default("Riga"),

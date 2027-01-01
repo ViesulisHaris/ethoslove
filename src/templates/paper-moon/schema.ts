@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** The line written under the window once they meet. Empty: the template's own, in the gift's language. */

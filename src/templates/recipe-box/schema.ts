@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { MAX_INGREDIENTS } from "./pour";
 
 /** The counter she'd stand at. Each one sets the wood, the wall and the shadows together. */

@@ -3,7 +3,7 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import Anthropic from "@anthropic-ai/sdk";
 import type { ReactElement } from "react";
-import { z } from "zod";
+import * as z from "zod";
 import { cleanLanding } from "@/lib/attribution/source";
 import { isUndeliverable } from "@/lib/email/send";
 import type { SupportAccount } from "./account";

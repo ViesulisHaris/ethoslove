@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** Written on the wooden sign beside him. Empty: "Nora's snowman". */
