@@ -22,6 +22,7 @@ import { deleteBlob, getBlob, putBlob } from "./blob-store";
 import { UploadError, timeoutFor, uploadBlob } from "./upload";
 import { uploadTypeFor } from "./media-types";
 import { LASTING_FAILURES, groupOf, isVideoItself, noteAssetId, reasonOf, stuckUploads, type FailedGroup } from "./failed-uploads";
+import { canvasToPhoto } from "./encode";
 import { processImageFile, transformImage } from "./image";
 import { clearLocalDraft, localAssetIds, localRefs, readLocalDraft, replyDraftScope, serializeForLocal, withRefs, writeLocalDraft } from "./persistence";
 import { completeGiftData } from "./complete-data";
@@ -289,7 +290,7 @@ function within<T>(work: Promise<T>, ms: number): Promise<T> {
 }
 
 /**
- * Grabs a frame ~0.6s in as a WebP poster, or null. Within POSTER_MS: an iPhone can leave a
+ * Grabs a frame ~0.6s in as a small poster (./encode), or null. Within POSTER_MS: an iPhone can leave a
  * <video> that isn't on the page unloaded, with neither `loadedmetadata` nor `error`, and the
  * clip used to wait on it for ever.
  */
@@ -319,7 +320,7 @@ async function captureVideoPoster(file: File): Promise<Blob | null> {
         canvas.width = Math.round(video.videoWidth * scale);
         canvas.height = Math.round(video.videoHeight * scale);
         canvas.getContext("2d")!.drawImage(video, 0, 0, canvas.width, canvas.height);
-        return await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/webp", 0.85));
+        return await canvasToPhoto(canvas, 0.85);
       })(),
       POSTER_MS,
     );
@@ -1177,7 +1178,7 @@ export const useEditor = create<EditorState>((set, get) => {
             kind: "photo" as const,
             local: true,
             objectUrl: posterUrl,
-            // Whatever the canvas actually wrote: Safari has handed back PNG for "image/webp".
+            // Whatever the canvas actually wrote: a JPEG where the browser can't write WebP.
             mime: poster.type || "image/webp",
             bytes: poster.size,
             status: "local" as const,

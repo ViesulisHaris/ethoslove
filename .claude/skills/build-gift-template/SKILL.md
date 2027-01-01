@@ -176,6 +176,7 @@ draft saved before a field changed shape still renders instead of crashing.
 npm run dev                                           # in one terminal
 npx playwright install chromium                       # once per machine (a ~150MB download — ask first)
 node scripts/capture-thumbnails.mjs http://localhost:3000 <slug>
+node scripts/shrink-films.mjs <slug>   # the film in half the bytes
 ```
 
 Hide the skip link and the mute button before the poster (see `hideControls` in the script): they are controls,
