@@ -27,18 +27,18 @@ import { Button } from "@/components/ui/button";
  * doesn't stop the upgrade being offered.
  */
 async function loadAccount(userId: string, lang: "en" | "es", currency: Currency) {
-  const { purchases, unlocks } = await listMyPurchases(userId);
   const supabase = await getSupabaseServerClient();
   const now = Date.now();
   // The codes they bought, so one is never lost with the email it came in (RLS: the buyer's own).
   // The partner's name is read with the service role: profiles are each person's own to read.
-  const [passes, { data: giftCards }, membership] = supabase
+  const [{ purchases, unlocks }, passes, { data: giftCards }, membership] = supabase
     ? await Promise.all([
+        listMyPurchases(userId),
         passesOf(supabase, userId),
         supabase.from("gift_cards").select("id, code, recipient_name, redeemed_at, expires_at").eq("buyer_user_id", userId).order("created_at", { ascending: false }),
         readMembership(supabase, userId, { locale: lang, now, names: getSupabaseAdminClient() }),
       ])
-    : [[], { data: null }, null];
+    : [{ purchases: [], unlocks: [] }, [], { data: null }, null];
   const { forever, lent } = splitUnlocks(unlocks, passes.map((p) => p.purchase_id));
   return {
     purchases,

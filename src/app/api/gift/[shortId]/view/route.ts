@@ -55,11 +55,8 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/gift/[s
   // The sender's own look is not an open (lib/gift/own-view.ts): nothing is recorded and no
   // "opened your gift" email goes. Asked only of a request that carries a sign-in at all.
   if (carriesSignIn(request.cookies.getAll().map((c) => c.name), request.headers.has("authorization"))) {
-    const user = await getCurrentUser().catch(() => null);
-    if (user) {
-      const { data: gift } = await admin.from("gifts").select("user_id").eq("short_id", shortId).maybeSingle();
-      if (isOwnView(user.id, gift?.user_id)) return NextResponse.json({ ok: true, own: true });
-    }
+    const [user, { data: gift }] = await Promise.all([getCurrentUser().catch(() => null), admin.from("gifts").select("user_id").eq("short_id", shortId).maybeSingle()]);
+    if (user && isOwnView(user.id, gift?.user_id)) return NextResponse.json({ ok: true, own: true });
   }
 
   const { data, error } = await admin.rpc("record_gift_view", { p_short_id: shortId, p_viewer_hash: await viewerHash(ip, ua, shortId), p_device: device(ua) });

@@ -1,5 +1,6 @@
 import "server-only";
 
+import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import type { GiftData, GiftLocale } from "@/lib/gift/schema";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
@@ -58,28 +59,29 @@ export type PublicGiftMeta = {
   look: string | null;
 };
 
-/** Metadata read path: deliberately avoids signing or returning media URLs. */
-export async function fetchPublicGiftMeta(shortId: string): Promise<PublicGiftMeta | null> {
+/**
+ * Metadata read path: deliberately avoids signing or returning media URLs. Reads only the handful of
+ * words it answers with, not the whole gift, and once per request (a page and its metadata both ask).
+ */
+export const fetchPublicGiftMeta = cache(async (shortId: string): Promise<PublicGiftMeta | null> => {
   const admin = getSupabaseAdminClient();
   if (!admin) return null;
   const { data, error } = await admin
     .from("gifts")
-    .select("locale, status, password_hash, data")
+    .select("locale, password_hash, recipient_name:data->>recipientName, sender_name:data->>senderName, title:data->>title, template_slug:data->>templateSlug, look:data->fields->>look")
     .eq("short_id", shortId)
     .in("status", ["live", "scheduled"])
     .maybeSingle();
   if (error || !data) return null;
-  const giftData = data.data && typeof data.data === "object" && !Array.isArray(data.data) ? (data.data as Record<string, unknown>) : {};
-  const fields = giftData.fields && typeof giftData.fields === "object" ? (giftData.fields as Record<string, unknown>) : null;
   return {
     locale: data.locale === "es" ? "es" : "en",
-    recipientName: String(giftData.recipientName ?? ""),
-    senderName: String(giftData.senderName ?? ""),
-    title: data.password_hash ? null : typeof giftData.title === "string" ? giftData.title : null,
-    templateSlug: typeof giftData.templateSlug === "string" ? giftData.templateSlug : null,
-    look: fields && typeof fields.look === "string" ? fields.look : null,
+    recipientName: data.recipient_name ?? "",
+    senderName: data.sender_name ?? "",
+    title: data.password_hash ? null : data.title,
+    templateSlug: data.template_slug,
+    look: data.look,
   };
-}
+});
 
 /** The one server-side read path for recipients. Goes through the SECURITY DEFINER RPC. */
 export async function fetchPublicGift(shortId: string, password?: string | null): Promise<PublicGift | null> {
