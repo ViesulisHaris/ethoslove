@@ -1,0 +1,145 @@
+{
+  "slug": "games-for-couples",
+  "keyword": "games for couples",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 8,
+            "trust": 10
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Speed couldn't be dealt from the rules (no pile sizes, no side piles); Gin Rummy's 'Use none' was unclear and never said who wins; Egyptian Rat Screw left out that an ace answers a challenge and how the game is won; 'Tape a note to it and it's a date' was unclear; the takeaway and study line overstated the Aron study (new vs dull task, not new vs favourite game)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Egyptian Rat Screw rules said only a face card answers a challenge; an ace does too (both languages)."
+          ],
+          "summary": "Fix the Egyptian Rat Screw challenge rule (face card or ace); replace 'Use none' in Gin Rummy; drop the three-adjective Patchwork line; Spanish FAQ questions used 'pueden' (ustedes) and one sentence mixed tú and vosotros. Every Ethos, game, template, board-game and study claim checked out against the code and sources."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Complete the Speed setup and Gin Rummy scoring, and the Egyptian Rat Screw win condition, in both languages; add a short co-op video games section, which ranking pages in both languages cover; the title promised 'sorted by mood' but the page is sorted by type of game."
+        }
+      ],
+      "applied": [
+        "Speed: full deal (5 in hand, 15 to draw, two middle cards, two side piles of five) and what happens when stuck, in both languages",
+        "Gin Rummy: knock wording, who scores, and gin defined",
+        "Egyptian Rat Screw: a face card or an ace answers; the challenge passes back; whoever ends with every card wins",
+        "Hot and cold note line made clear",
+        "Takeaway and study intro no longer overstate the Aron study",
+        "Patchwork description without three adjectives; Lost Cities scoring made accurate",
+        "Spanish FAQ questions in infinitive; 'Buscad'; 'entrante'; 'con una variante'",
+        "New h2 'Video games for couples' (It Takes Two with Friend's Pass, Overcooked 2, Stardew Valley), both languages",
+        "Title changed to 'Games for couples to play tonight, at home or out' (ES: 'en casa o fuera')",
+        "Dropped the four-letter code line (the web lobby joins by link only) and two roadmap sentences; noted the 52-card deck for all three card games; Spanish 'baraja francesa' moved to the section intro"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round 1 fixes made, except that Egyptian Rat Screw still said 'that many chances' with nothing to point to, and 'the last one' could read as the last card turned, giving the pile to the wrong player (both languages)."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made and correct; every claim re-verified. One Spanish fix: the moved 'baraja francesa' note came before the three games were named, so 'Los tres' pointed at nothing; put it last, as in the English."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All round 1 fixes made; title now matches the page and the video games section fills the gap. One fix: 'whoever played the last one' in Egyptian Rat Screw reads backwards (both languages)."
+        }
+      ],
+      "applied": [
+        "Egyptian Rat Screw: the challenge worded as a number of cards turned one at a time, and the pile goes to whoever played that face card or ace (EN and ES)",
+        "Spanish deck note moved to the end of the card section intro, as 'baraja francesa de 52 cartas'",
+        "Spanish Speed: 'una de las del centro' and 'si se acaban los montones laterales' (editor polish that heads off a fix)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats the usual long lists because you can start tonight from the first paragraph, with rules short enough to play from, a night-by-night table and date-out games with stakes."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Rules you can play from in a few lines, two-player board games each with a true one-line hook, a table matching each night to a game, and real free browser games described exactly as the code runs them, in Spanish that reads as Spain's."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are roundups of names or products; this gives playable rules for three card games, a two-player board game table, a which-game-for-which-night table and free games that open from a link."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'five to thirty minutes' takeaway could say 'half an hour or less'; 'Most games for a date out' since mini golf needs more than a napkin",
+        "Editor: subjunctive 'dé una palmada'; 'neighbors' spelling to match the game's blurb",
+        "Search: no spicy-games section needed; the truth-or-dare link covers it"
+      ]
+    }
+  ]
+}

@@ -109,7 +109,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Our free [couple games](/games) do this: one of you makes a room and sends the link in your chat, the other taps it, and you play on two phones with no app and no account. [Would you rather?](/games/would-you-rather) and [This or that?](/games/this-or-that) keep both picks secret until you've each chosen, and [How well do you know me?](/games/how-well-do-you-know-me) scores your guesses about each other. For a slow reply, the games page also has today's question and this week's challenge: you answer, send the link, and they answer before they see yours.",
+          text: "Our free [couple games](/games) do this: one of you makes a room and sends the link in your chat, the other taps it, and you play on two phones with no app and no account. [Would you rather?](/games/would-you-rather) and [This or that?](/games/this-or-that) keep both picks secret until you've each chosen, and [How well do you know me?](/games/how-well-do-you-know-me) scores your guesses about each other. For a slow reply, the games page also has today's question and this week's challenge: you answer, send the link, and they answer before they see yours. When you're together again, our [games for couples](/blog/games-for-couples) have card games, board games for two and games for a night out.",
         },
         { type: "h2", text: "How to keep a texting game from going flat" },
         {
@@ -275,7 +275,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Nuestros [juegos para parejas](/games) gratis funcionan así: uno crea una sala y manda el enlace por el chat, el otro lo toca y jugáis en dos móviles, sin app y sin cuenta. En [¿Qué prefieres?](/games/would-you-rather) y [¿Esto o aquello?](/games/this-or-that) las dos elecciones quedan ocultas hasta que ambos habéis elegido, y [¿Cuánto me conoces?](/games/how-well-do-you-know-me) puntúa lo que acertáis el uno del otro. Para cuando las respuestas tardan, la página de juegos tiene también la pregunta del día y el desafío de la semana: respondes, mandas el enlace y tu pareja contesta antes de ver lo tuyo.",
+          text: "Nuestros [juegos para parejas](/games) gratis funcionan así: uno crea una sala y manda el enlace por el chat, el otro lo toca y jugáis en dos móviles, sin app y sin cuenta. En [¿Qué prefieres?](/games/would-you-rather) y [¿Esto o aquello?](/games/this-or-that) las dos elecciones quedan ocultas hasta que ambos habéis elegido, y [¿Cuánto me conoces?](/games/how-well-do-you-know-me) puntúa lo que acertáis el uno del otro. Para cuando las respuestas tardan, la página de juegos tiene también la pregunta del día y el desafío de la semana: respondes, mandas el enlace y tu pareja contesta antes de ver lo tuyo. Cuando volváis a estar juntos, nuestros [juegos en pareja](/blog/games-for-couples) tienen juegos de cartas, juegos de mesa para dos y juegos para una noche fuera.",
         },
         { type: "h2", text: "Cómo evitar que un juego por chat se apague" },
         {

@@ -38,7 +38,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Games are one kind of date. For the rest, from cooking the same recipe to a film with a countdown, see our [long distance date ideas](/blog/virtual-date-ideas-long-distance).",
+          text: "Games are one kind of date. For the rest, from cooking the same recipe to a film with a countdown, see our [long distance date ideas](/blog/virtual-date-ideas-long-distance). For the nights you're in the same room, our [games for couples](/blog/games-for-couples) cover card games, board games made for two and games for a date out.",
         },
         { type: "h2", text: "Games to play on a call with nothing to set up" },
         {
@@ -204,7 +204,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Los juegos son un tipo de cita. Para el resto, de cocinar la misma receta a ver una película con cuenta atrás, mira nuestras [citas virtuales para parejas a distancia](/blog/virtual-date-ideas-long-distance).",
+          text: "Los juegos son un tipo de cita. Para el resto, de cocinar la misma receta a ver una película con cuenta atrás, mira nuestras [citas virtuales para parejas a distancia](/blog/virtual-date-ideas-long-distance). Para las noches en las que estéis en la misma habitación, nuestros [juegos en pareja](/blog/games-for-couples) incluyen juegos de cartas, juegos de mesa para dos y juegos para una cita fuera.",
         },
         { type: "h2", text: "Juegos para la videollamada sin preparar nada" },
         {

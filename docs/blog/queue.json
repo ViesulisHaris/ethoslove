@@ -1,18 +1,5 @@
 [
  {
-  "slug": "games-for-couples",
-  "keyword": "games for couples",
-  "keyword_es": "juegos para parejas",
-  "occasion": "just-because",
-  "templates": [
-   "scratch-card",
-   "fortune-cookie"
-  ],
-  "angle": "Games for two at home, on a date and on two phones, linking the site's free games; picked by 'juegos para parejas' (1,600, KD 0). Check overlap with games-to-play-over-text and long-distance-relationship-games before writing.",
-  "volume_es": 1600,
-  "difficulty": 0
- },
- {
   "slug": "happy-fathers-day-messages",
   "keyword": "happy fathers day messages",
   "keyword_es": "frases para el día del padre",
