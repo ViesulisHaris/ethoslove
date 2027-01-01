@@ -1,0 +1,99 @@
+{
+  "slug": "letter-to-my-grandmother",
+  "keyword": "letter to my grandma",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Split the 234-word sample letter into four quote blocks so its shape shows on a phone; cut the product pitch in the how-to-send paragraph and the 'opens with one tap' table cell (over VOICE.md's two mentions); soften 'exactly the kind they studied', since the study was about thank-you letters."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Every product claim checked against the manifests, schema, pour.ts, extras.tsx and the gift page. Fixes: 'lift' is UK usage; one clumsy Spanish line in the sample (Priya); 'directa' and 'enfadada' assume a female reader."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Descriptions promised a thank-you sample and missed the letter to a grandmother who has died; the type-size advice stopped at 14 point for a grandmother with poor sight; the Kumar and Epley line overstated what the study covered."
+        }
+      ],
+      "applied": [
+        "Split the sample letter into four quote blocks (EN and ES)",
+        "Replaced the 'voice, photos and a song' line with a plain suggestion to send it to her phone with an old photo; table cell now 'Tell her it's coming, and call once she's read it'",
+        "Kumar and Epley line now 'A letter that thanks your grandmother for something is the kind they studied' (EN and ES)",
+        "New EN and ES descriptions naming the full sample, birthday, far away, after she's died and weak eyes",
+        "Type size: 14 point as the least, 16 or 18 if her sight is poor, in body and FAQ (EN and ES)",
+        "'the lift' -> 'driving you'; Priya line rewritten; 've directa' -> 'pasa directamente'; 'enfadada' -> 'con un enfado'",
+        "Polish taken: cut 'Size matters more than most people think' (both reviewers); Spanish flatmate -> 'Una amiga que vino a casa' to match the English; 'la llamáis' -> 'la llamas'; 'sign with the name she calls you' to match the FAQ"
+      ],
+      "rejected": [
+        "Search: attributing 'large print 16 or more' to the RNIB page: the writer's search result for that page gave only regular 10-12 and clear print 14 (16-18 appeared in RNIB's Reading guide, not the cited page), so the 16-18 advice is written as the post's own advice, not RNIB's"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It gives a five-part plan, a whole letter to reshape tonight, and separate help for distance, birthdays, care homes, weak eyes and a grandma who has died, with details specific enough (the onion root, 'I remember' instead of 'Do you remember?') to send a friend over a page of generic samples. All round-one fixes made correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "A reader can copy a letter from this page today: a plan, a complete 230-word sample in a real voice, lines for her birthday, far away, a care home and after she's died, and type-size advice sourced to RNIB, where the top results offer generic templates or quotes. All round-one fixes checked."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Beats the current results (one-off personal essays, school-style samples and a wikiHow mirror) because one page has a five-part plan, a full sample with real detail, short notes and sections for distance, birthdays, care homes and after a death; titles and descriptions now promise only what it delivers. Judged from search results, as page fetches were blocked."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_for_later": [
+        "Reader: 'People who write thank-you letters tend to think...'; 'Say who each person is' in place of 'Put names next to people'",
+        "Search: a three-line sample for the care-home section; 'sample thank-you letter' heading; an FAQ on how to end the letter",
+        "Editor: 'nursing home' and 'caregiver' for US readers; drop 'británica' in the Spanish RNIB gloss; 'artículo' rather than 'post'"
+      ]
+    }
+  ]
+}

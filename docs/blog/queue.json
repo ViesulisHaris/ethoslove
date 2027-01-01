@@ -14,19 +14,6 @@
   "not_before": "2027-04-10"
  },
  {
-  "slug": "letter-to-my-grandmother",
-  "keyword": "letter to my grandma",
-  "keyword_es": "carta para mi abuela",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "recipe-box"
-  ],
-  "angle": "A letter to your grandmother (thank you, from far away, for her birthday) with sample paragraphs; picked by 'carta para mi abuela'.",
-  "volume_es": 70,
-  "difficulty": 0
- },
- {
   "slug": "anniversary-letter-to-girlfriend",
   "keyword": "anniversary letter to girlfriend",
   "keyword_es": "carta de aniversario para mi novia",
