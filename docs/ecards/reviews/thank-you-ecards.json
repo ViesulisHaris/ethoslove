@@ -1,0 +1,69 @@
+{
+  "slug": "thank-you-ecards",
+  "date": "2027-01-01",
+  "rounds": [
+    {
+      "fact": 9,
+      "searcher": 8,
+      "reader": 7,
+      "fixes": [
+        "Recipe Box: the ingredients are 'written by you (leave them empty and three of ours go in)', not 'all yours' (recipe-box/pour.ts:165-166).",
+        "Bouquet: 'one of your flowers opens wide', since the bloom is drawn from the sender's bouquet.",
+        "New FAQs: short thank you messages by recipient, thanking for a gift, sending free without signing up, digital thank you card vs ecard.",
+        "Description says text or email and no app; hero reworded away from anniversary-ecards' wording.",
+        "New sample lines: the free note (a bakery shift and a recital), jar label, recipe ingredient, toast opening (Ana and Tom, a spare room), award without 'elevator', the FAQ sample's last line.",
+        "Spanish: 'polvo que quitar con el dedo', 'el trofeo queda bien' instead of the calque 'juego limpio', 'sus pies de foto', 'quien te atendió en el hospital'.",
+        "Fewer echoes: 'gave up', moving house, the '…beats…' shape, two '…, not …' endings, the lead's 'design stays yours'.",
+        "The Spanish hero no longer says 'se pagan una vez' (gift-guides.test.ts refuses it)."
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 7,
+      "fixes": [
+        "Bouquet: 12 kinds of flower and two greens, not 14 kinds of flower (bouquet/catalogue.ts: eucalyptus and fern are greens).",
+        "New FAQs: a thank you ecard after a funeral; thanking a boss or a client (ES: at work, with nobody gendered). The sign-up answer opens 'Not quite' and says the checkout email makes or matches an account. Christmas ecards added to the related links.",
+        "Sample lines that echoed new-year-ecards replaced: the bouquet card (the ride to the ER), the award (four hours on hold with the bank), the host, nurse and colleague messages, the toast opening (Inés and Tom, the back room).",
+        "Boilerplate answers copied from sibling pages rewritten (how to send, app or account); 'a scene they tap through' reworded; the digital card FAQ says tap, tilt or shake.",
+        "Hero line reworded away from the anniversary shape; section 1 without 'gave up', the move or an 'X says less than Y' shape; recipe ending without ', not …'.",
+        "Spanish: 'peques' instead of 'hijos' and 'niños', 'lo que casi nadie menciona al irse', 'La persona a la que das las gracias', 'se pasó limpiándote', 'como enlace', quoted jar label."
+      ]
+    },
+    {
+      "fact": 9,
+      "searcher": 9,
+      "reader": 7,
+      "fixes": [
+        "Bouquet: the opening bloom only when the bouquet has a large flower in it (bouquet/Template.tsx:119-121); ES 'dos de follaje'.",
+        "New FAQ: is it too late to send a thank you (own the delay in one line; send a late one today rather than scheduling it).",
+        "Echoes of sibling pages removed: the towels (New Year), the sign-up answer (birthday), 'one detail changed' (birthday), text rather than email (Christmas), 'a scan opens the same link' (New Year).",
+        "Repeats within the page: 'sitting with' three times, Saturday three times, 'peques' five times, 'spares you', The Letter or the bouquet recommended three times (the work FAQ now suggests the jar for a manager).",
+        "Spanish: the free note's last sentence ('Cuando necesites librar un sábado, lo cubro yo'), the school sample's self-contradiction, the scheduling question names the card."
+      ]
+    },
+    {
+      "fact": 10,
+      "searcher": 10,
+      "reader": 7,
+      "fixes": [
+        "Idea bodies that echoed sibling pages rewritten: the award's brief and closing (anniversary), the jar's opening (valentines), the toast's opening (new-year), the Letter's twine and envelope (birthday, valentines, new-year).",
+        "QR answer no longer ends like valentines; the sign-up answer drops the new-year closing line; the messages FAQ intro reworded.",
+        "The 'what to write' sample no longer twins the free note (now a practice interview and a start date); The Letter or the bouquet recommended once fewer; the week rule said once fewer; craft line 'Thanks with the details in'.",
+        "American English: 'the ride home', 'a fuss about it'. Lead says tap, tilt or shake (fact-checker's optional note).",
+        "Spanish: 'fuiste la única persona', 'pasa al favor', one client named once ('quien te encargó un proyecto'), 'tienes que iniciar sesión'."
+      ]
+    },
+    {
+      "fact": 7,
+      "searcher": 9,
+      "reader": 7,
+      "fixes": [
+        "Not published: not 10/10/10 within five rounds. Applied to the draft afterwards:",
+        "The Toast: up to six photos rise with the bubbles and all of them, up to eight, follow the speech (the-toast/Template.tsx:276, :844-851); it said eight rise.",
+        "New FAQ: will I know when they open it (the first-open email and the reaction email, notify.ts:104-119).",
+        "Reader: Letter brief and body, award heading and Spanish body, lead sentences, sign-up, digital-card and scheduling answers reworded away from sibling pages; toast body no longer repeats its brief; 'stem by stem' cut; Spanish 'cada una con su pie', 'hasta el primer toque', 'alguien mayor de la familia', 'lo que hizo la otra persona'."
+      ]
+    }
+  ]
+}
