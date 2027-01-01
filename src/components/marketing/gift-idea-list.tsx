@@ -57,6 +57,7 @@ export async function GiftIdeaList({ ideas, locale, heading: Heading = "h3", cla
             <div className="mt-3 flex flex-wrap items-center gap-x-5">
               <Link
                 href={`/create/${idea.template}`}
+                prefetch={false}
                 data-testid="idea-make"
                 className="inline-flex min-h-11 items-center gap-1.5 rounded-sm text-sm font-semibold text-coral underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50 active:text-coral-deep"
               >

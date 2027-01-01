@@ -31,7 +31,7 @@ export function TripCards({ id, cards, columns = 3 }: { id: string; cards: reado
                   <img
                     src={card.image}
                     srcSet={card.srcSet ?? undefined}
-                    sizes={columns === 3 ? "(min-width: 1280px) 260px, (min-width: 640px) 45vw, 90vw" : "(min-width: 1280px) 400px, (min-width: 640px) 45vw, 90vw"}
+                    sizes={columns === 3 ? "(min-width: 1280px) 260px, (min-width: 640px) 45vw, (max-width: 639px) and (min-resolution: 2.2dppx) 260px, 90vw" : "(min-width: 1280px) 400px, (min-width: 640px) 45vw, (max-width: 639px) and (min-resolution: 2.2dppx) 260px, 90vw"}
                     alt=""
                     width={800}
                     height={600}

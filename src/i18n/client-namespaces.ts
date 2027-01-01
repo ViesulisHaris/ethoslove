@@ -25,6 +25,8 @@ export const CLIENT_NAMESPACES = {
   // every other marketing page's HTML.
   "(marketing)/layout": ["nav", "tour", "support", "notice"],
   "(marketing)/page": ["dates.where", "home.templates", "templates"],
+  // The front page for a link made for Dates: the same parts in another order.
+  "(marketing)/linked/page": ["dates.where", "home.templates", "templates"],
   "(marketing)/gifts/page": ["home", "occasions", "templates", "pricing", "money.plans", "money.account", "money.checkoutErrors", "money.recovery"],
   // The gift pages by kind and /digital-cards: the phone in their hero plays a gift (components/templates/page/hero-flatlay.tsx).
   "(marketing)/gifts/[slug]/page": ["templates"],

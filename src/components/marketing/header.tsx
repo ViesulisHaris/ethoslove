@@ -58,8 +58,11 @@ export function MarketingHeader({ signedIn = false }: { signedIn?: boolean }) {
             className="site-header-glass site-header-frost absolute inset-0 -z-10 rounded-full bg-white/50 shadow-[0_1px_0_rgba(255,255,255,0.85)_inset,0_24px_50px_-22px_rgba(120,20,60,0.5)] supports-backdrop-filter:backdrop-blur-sm"
           />
 
+          {/* Not prefetched: it is on every page and seldom pressed, and the front page is built ahead, whole, so
+              fetching it here put its data and its scripts on every other page. */}
           <Link
             href="/"
+            prefetch={false}
             aria-label={t("common.brand")}
             className="inline-flex h-11 shrink-0 items-center rounded-full px-1 transition-[scale] duration-200 active:scale-[0.97]"
           >
