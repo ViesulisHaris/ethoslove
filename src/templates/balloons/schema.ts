@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** Their age, as gold foil number balloons. Nothing shows without it. */

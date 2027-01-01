@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** The words that come up once the candles are out. Empty: "Happy birthday, {name}" in the gift's language. */

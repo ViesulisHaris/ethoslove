@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import type { Db } from "@/lib/commerce/db";
 import { CLICK_PLATFORMS, channelOf, cleanLanding, isHost, sourceOf, utmValue, type Channel, type ClickPlatform } from "./source";
 

@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { fetchPublicGift, passwordCookieName } from "@/lib/gift/public";
 import { passwordTries } from "@/lib/gift/password-tries";
 import { seal } from "@/lib/crypto";

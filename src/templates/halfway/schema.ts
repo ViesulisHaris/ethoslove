@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** A place on the postcard: the name as the sender picked it, and where it really is. */
 export const placeSchema = z.object({

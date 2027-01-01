@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   fortunes: z.array(z.string().trim().min(1).max(140)).min(3).max(20).default([]),

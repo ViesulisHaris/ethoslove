@@ -1,6 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { env, isConfigured } from "@/lib/env";
 import { OCCASIONS } from "@/config/occasions";
 import { rateLimit } from "@/lib/rate-limit";

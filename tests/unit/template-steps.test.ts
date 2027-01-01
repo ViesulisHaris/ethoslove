@@ -4,7 +4,7 @@ import { templateSeo } from "@/content/template-seo";
 import { TEMPLATE_STEPS, templateSteps } from "@/content/template-steps";
 import { TEMPLATE_MANIFESTS, getManifest } from "@/templates/manifests";
 import { loadFieldsSchema } from "@/templates/schemas";
-import { z } from "zod";
+import * as z from "zod";
 
 /**
  * "Change the ways when to send the gifts, as its kinda weird for letter, they should be good for

@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** One bubble per line. A line that is exactly "[photo]" inserts the next photo. */

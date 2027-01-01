@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** Their age: written on the big polaroid, and one guest has opinions about it. */

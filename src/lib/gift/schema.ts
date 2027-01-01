@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { MUSIC_TEXT_MAX, MUSIC_URL_MAX, clipText } from "./music-limits";
 import { isSongThumbnail, parseSongLink } from "./song-link";
 import { isUnwrapDay, isUnwrapImage, isUnwrapLink, UNWRAP_LIMITS, UNWRAP_TIME } from "./unwrap-rules";

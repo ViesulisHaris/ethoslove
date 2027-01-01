@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /**
  * What a review looks like on the way in. Short on purpose: it is a line for the next couple, not

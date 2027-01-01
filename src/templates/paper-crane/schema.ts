@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** The colours a sheet of paper comes in. Four, so the editor lays them out as buttons. */
 export const PAPER_IDS = ["ivory", "blush", "sage", "slate"] as const;

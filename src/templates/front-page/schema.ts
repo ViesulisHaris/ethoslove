@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** Masthead, e.g. "The Daily Ana". Defaults to "The Daily {name}". */

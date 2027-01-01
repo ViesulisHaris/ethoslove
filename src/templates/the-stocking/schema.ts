@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** What each thing in the stocking says, in the order they come out. Empty or missing ones say ours. */

@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import type Stripe from "stripe";
-import { z } from "zod";
+import * as z from "zod";
 import { getStripe } from "@/lib/stripe/server";
 import { ETHOS_APP } from "@/lib/stripe/line-items";
 import { fulfilCheckoutSession, sessionUserId } from "@/lib/stripe/fulfil";

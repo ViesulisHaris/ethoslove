@@ -1,5 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
-import { z } from "zod";
+import * as z from "zod";
 import type { Currency } from "@/lib/pricing/products";
 import { SUPPORT_LIMITS, SUPPORT_MODELS, costMicros, type SupportModelId } from "./config";
 import { supportSystemPrompt } from "./guide";

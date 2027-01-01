@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** The tassel colours the cap can be drawn with; each sets the cord, the band and the fringe. */
 export const TASSEL_IDS = ["gold", "crimson", "sky", "white"] as const;
