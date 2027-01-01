@@ -108,16 +108,14 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
   const admin = getSupabaseAdminClient();
   if (!admin) return { deleted: 0, kept: 0, errors: ["supabase_admin_not_configured"] };
 
-  const { data: gift, error } = await admin
-    .from("gifts")
-    .select("id, status, data, updated_at, storage_pruned_at")
-    .eq("id", giftId)
-    .maybeSingle();
-  if (error) return { deleted: 0, kept: 0, errors: [error.message] };
-  if (!gift) return { deleted: 0, kept: 0, errors: [], skipped: "not_found" };
-  if (gift.status === "scheduled") return { deleted: 0, kept: 0, errors: [], skipped: "scheduled" };
-  if (gift.status !== "live") return { deleted: 0, kept: 0, errors: [], skipped: "not_live" };
-  if (gift.storage_pruned_at) return { deleted: 0, kept: 0, errors: [], skipped: "already_pruned" };
+  // Whether there is anything to do, before the gift itself is read: this runs on every new opening,
+  // and all but the first few find it done already.
+  const { data: state, error: stateError } = await admin.from("gifts").select("status, storage_pruned_at").eq("id", giftId).maybeSingle();
+  if (stateError) return { deleted: 0, kept: 0, errors: [stateError.message] };
+  if (!state) return { deleted: 0, kept: 0, errors: [], skipped: "not_found" };
+  if (state.status === "scheduled") return { deleted: 0, kept: 0, errors: [], skipped: "scheduled" };
+  if (state.status !== "live") return { deleted: 0, kept: 0, errors: [], skipped: "not_live" };
+  if (state.storage_pruned_at) return { deleted: 0, kept: 0, errors: [], skipped: "already_pruned" };
 
   const { count, error: countError } = await admin
     .from("gift_views")
@@ -125,6 +123,11 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
     .eq("gift_id", giftId);
   if (countError) return { deleted: 0, kept: 0, errors: [countError.message] };
   if ((count ?? 0) < 1) return { deleted: 0, kept: 0, errors: [], skipped: "unopened" };
+
+  // What it lists and when it was last changed, read together: the mark below holds only for this copy.
+  const { data: gift, error } = await admin.from("gifts").select("data, updated_at").eq("id", giftId).maybeSingle();
+  if (error) return { deleted: 0, kept: 0, errors: [error.message] };
+  if (!gift) return { deleted: 0, kept: 0, errors: [], skipped: "not_found" };
 
   const keep = new Set(giftStorageObjectKeys(gift.data as Database["public"]["Tables"]["gifts"]["Row"]["data"]));
   const listed = await listStorageFiles(admin, GIFTS_BUCKET, giftId);

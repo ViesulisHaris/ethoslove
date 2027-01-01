@@ -76,9 +76,8 @@ describe("My gifts for the app", () => {
     ({
       id: "g1",
       short_id: "abcDEF123",
-      user_id: "user-1",
       template_slug: "kawaii",
-      data: { title: "For Leo", recipientName: "Leo", message: "private words" },
+      title: "For Leo",
       status: "live",
       is_premium: true,
       watermark: false,
@@ -118,7 +117,7 @@ describe("My gifts for the app", () => {
   });
 
   it("gives a draft with no title an empty one, and leaves an archived gift out", () => {
-    expect(appGift(row({ status: "draft", data: {} as DashboardGift["data"] }), "https://tryethos.io")).toMatchObject({ status: "draft", title: "" });
+    expect(appGift(row({ status: "draft", title: "" }), "https://tryethos.io")).toMatchObject({ status: "draft", title: "" });
     expect(appGift(row({ status: "archived" }), "https://tryethos.io")).toBeNull();
   });
 });
