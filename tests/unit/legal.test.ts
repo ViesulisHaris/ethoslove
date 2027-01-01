@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { LEGAL_DOCS, LETTER_ANCHOR, LETTER_LEGAL, WITHDRAW_DOCS, legalDocs, type LegalDoc } from "@/content/legal";
+import { COPYRIGHT_AGENT, COPYRIGHT_DOCS, LEGAL_DOCS, LEGAL_ENTITY, LETTER_ANCHOR, LETTER_LEGAL, WITHDRAW_DOCS, legalDocs, type LegalDoc } from "@/content/legal";
 import { CONTRIBUTION_LIMITS } from "@/lib/gift/schema";
 import { GROUP_RETENTION } from "@/lib/group/limits";
 import { CREATOR_COMMISSION_PCT, CREATOR_PAYOUT_MIN_EUR } from "@/lib/commerce/creators";
@@ -16,7 +16,7 @@ const withdrawal = (doc: LegalDoc) => section(doc, 9);
 
 describe("legal documents", () => {
   it("say the same things in English and Spanish, section by section", () => {
-    for (const doc of [LEGAL_DOCS.terms, LEGAL_DOCS.privacy, WITHDRAW_DOCS]) {
+    for (const doc of [LEGAL_DOCS.terms, LEGAL_DOCS.privacy, WITHDRAW_DOCS, COPYRIGHT_DOCS]) {
       expect(doc.es.sections.map((s) => s.paragraphs.length)).toEqual(doc.en.sections.map((s) => s.paragraphs.length));
       expect(doc.es.sections.map((s) => s.heading.split(".")[0])).toEqual(doc.en.sections.map((s) => s.heading.split(".")[0]));
     }
@@ -31,6 +31,29 @@ describe("legal documents", () => {
       for (const product of ["single", "extras", "pack", "upgrade", "pass", "giftcard", "pair"] as const) expect(s9).toContain(consentSentence(product, locale));
       // A membership's box states its own price and renewal, so each plan's is quoted.
       for (const plan of ["monthly", "yearly"] as const) expect(s9).toContain(consentSentence("membership", locale, { plan }));
+    }
+  });
+
+  // 17 U.S.C. § 512: the agent's details, the six parts of a notice, the 10 to 14 business days of a
+  // counter-notice and the repeat-infringer policy all have to be there, in the page and in the email it opens.
+  it("give a rights holder everything a copyright notice needs, and a sender the way to answer one", () => {
+    const words = {
+      en: { faith: "good faith belief", oath: "under penalty of perjury", sign: "signature", window: "no sooner than 10 and no later than 14 business days", repeat: "close the accounts of people who repeatedly infringe", phone: "phone " },
+      es: { faith: "de buena fe", oath: "bajo pena de perjurio", sign: "firma", window: "no antes de 10 ni después de 14 días hábiles", repeat: "Cerramos las cuentas de quienes infringen derechos de autor", phone: "teléfono " },
+    } as const;
+    for (const locale of ["en", "es"] as const) {
+      const doc = COPYRIGHT_DOCS[locale];
+      const w = words[locale];
+      for (const text of [section(doc, 2), doc.action.body]) for (const part of [w.faith, w.oath, w.sign]) expect(text.toLowerCase()).toContain(part.toLowerCase());
+      const agent = section(doc, 1);
+      for (const part of ["Copyright Agent", LEGAL_ENTITY.name, "LV-2137", LEGAL_ENTITY.email]) expect(agent).toContain(part);
+      // Never a made-up or an empty number: the line is there only once the real one is.
+      if (COPYRIGHT_AGENT.phone) expect(agent).toContain(`${w.phone}${COPYRIGHT_AGENT.phone}`);
+      else expect(agent).not.toMatch(new RegExp(`${w.phone}|null`));
+      expect(section(doc, 4)).toContain(w.window);
+      expect(section(doc, 5)).toContain(w.repeat);
+      expect(section(LEGAL_DOCS.terms[locale], 13)).toContain(`${locale === "es" ? "/es" : ""}/legal/copyright`);
+      expect(section(LEGAL_DOCS.terms[locale], 13)).toContain(w.repeat);
     }
   });
 

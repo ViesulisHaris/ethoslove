@@ -123,6 +123,7 @@ export function GET() {
     `- Em português (carta digital): ${SITE.url}${PT_LETTER_PATH}`,
     `- Terms: ${localizedUrl("en", "/legal/terms")}`,
     `- Privacy: ${localizedUrl("en", "/legal/privacy")}`,
+    `- Copyright notices: ${localizedUrl("en", "/legal/copyright")}`,
     `- Contact: ${BRAND.supportEmail}`,
     "",
   ];
