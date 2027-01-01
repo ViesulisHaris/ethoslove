@@ -113,7 +113,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Paper suits the first year, and the idea isn't new. In 1859, The Old Farmer's Almanac listed \"one year makes a paper wedding\", [TIME reported](https://time.com/4771179/history-anniversary-gifts-paper-silver-gold/) in its history of anniversary gifts. That custom was for married couples, but a letter is the paper gift anyone can give, and the one she's likeliest to keep.",
+          text: "Paper suits the first year, and the idea isn't new. In 1859, The Old Farmer's Almanac listed \"one year makes a paper wedding\", [TIME reported](https://time.com/4771179/history-anniversary-gifts-paper-silver-gold/) in its history of anniversary gifts. That custom was for married couples, but a letter is the paper gift anyone can give, and the one she's likeliest to keep. For the years after this one, our [anniversary letter to your girlfriend](/blog/anniversary-letter-to-girlfriend) has sample letters from six months to five years.",
         },
         {
           type: "list",
@@ -309,7 +309,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "El papel encaja con el primer año, y la idea no es nueva. En 1859, The Old Farmer's Almanac decía que «un año hace unas bodas de papel», según cuenta [TIME](https://time.com/4771179/history-anniversary-gifts-paper-silver-gold/) en su historia de los regalos de aniversario. Aquella costumbre era para matrimonios, pero una carta es el regalo de papel que puede hacer cualquiera, y el que tiene más papeletas de acabar guardado en un cajón.",
+          text: "El papel encaja con el primer año, y la idea no es nueva. En 1859, The Old Farmer's Almanac decía que «un año hace unas bodas de papel», según cuenta [TIME](https://time.com/4771179/history-anniversary-gifts-paper-silver-gold/) en su historia de los regalos de aniversario. Aquella costumbre era para matrimonios, pero una carta es el regalo de papel que puede hacer cualquiera, y el que tiene más papeletas de acabar guardado en un cajón. Para los años siguientes, nuestra [carta de aniversario para tu novia](/blog/anniversary-letter-to-girlfriend) tiene cartas de ejemplo de los seis meses a los cinco años.",
         },
         {
           type: "list",

@@ -1,0 +1,95 @@
+{
+  "slug": "anniversary-letter-to-girlfriend",
+  "keyword": "anniversary letter to girlfriend",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to clarify the takeaway 'Thank her for one thing she did, with when', drop the unsupported 'most people skip' opener of the thank-you section, and untangle the sentence linking three gift pages."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Keepsake's ticket number is generated, not chosen, so the card may only say the ticket's line is yours; the P.S. envelope holds the final surprise, so say where to write the promise; fix an ambiguous 'them' in the FAQ and an unclear 'la' in the Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Titles '4 letters by year' read as four letters a year: use 'examples'. Put 'aniversario' in the Spanish sample headings and 'short' in the six-month one, link the love letter post for 'make her cry', and reconcile the one-year length with the older one-year post (200 to 400 words)."
+        }
+      ],
+      "applied": [
+        "Reader's three fixes, with the Spanish to match",
+        "Editor's six fixes, and the Spanish polish 'Felices seis meses' and 'Por todos los años normales que nos quedan'",
+        "Search competitor's titles, headings, love-letter link and one-year length line; the Spanish title became 'Carta de aniversario para tu novia: 4 ejemplos por etapas' because the suggested one was 61 characters, over the 60 limit"
+      ],
+      "rejected": [
+        "Search polish to drop the /gifts link: the playbook asks for /gifts with the words 'digital gifts'; the reader's rewrite of that sentence was taken instead"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All three round-1 fixes made as asked. Better than the top results because it gives one structure, a by-year table and four complete, specific sample letters, so the reader can pick their stage and write hers tonight."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All six round-1 fixes made and checked against the Keepsake schema, Template.tsx and the editor labels; every product claim and both studies verified. Better than the top results because its advice and four sample letters are specific and true, and the Spanish is localised, not translated."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All ten round-1 fixes made in both languages. Beats page one because it pairs a four-part method and a by-year table with four detailed sample letters that change with the length of the relationship, where the others offer generic templates or message lists."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: note that the six-month sample is under 500 characters; trim 'texts and short messages'; drop the 200-400 line; shorten the first paragraph",
+        "Editor: 'two hundred and fifty to three hundred words' for the five-year letter; 'le da entrada'; 'mientras ella desliza la pantalla'; 'comprobó que'",
+        "Search: 'a hundred and twenty to a hundred and fifty words'; drop the /gifts link; inbound links from the 6-month and 3-year ideas posts"
+      ]
+    }
+  ]
+}

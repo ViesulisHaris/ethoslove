@@ -35,7 +35,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "End with \"Happy anniversary\", \"I love you\" and your name. The *then* is what makes it an anniversary letter rather than any love letter, and the *next* keeps it from turning into a eulogy for the early days. If you've never written him a letter at all, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) covers openings and sign-offs; this one is about the anniversary part. For a letter on an ordinary day, see our [love letter for your boyfriend](/blog/love-letter-for-boyfriend).",
+          text: "End with \"Happy anniversary\", \"I love you\" and your name. The *then* is what makes it an anniversary letter rather than any love letter, and the *next* keeps it from turning into a eulogy for the early days. If you've never written him a letter at all, our guide on [how to write a love letter](/blog/how-to-write-a-love-letter) covers openings and sign-offs; this one is about the anniversary part. For a letter on an ordinary day, see our [love letter for your boyfriend](/blog/love-letter-for-boyfriend). Writing to her instead? Our [anniversary letter to your girlfriend](/blog/anniversary-letter-to-girlfriend) has sample letters from six months to five years.",
         },
         {
           type: "quote",
@@ -174,7 +174,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Termina con «Feliz aniversario», «Te quiero» y tu nombre. El *antes* es lo que la convierte en una carta de aniversario y no en una carta de amor cualquiera, y el *después* evita que se quede en un homenaje póstumo a los primeros tiempos. Si nunca le has escrito una carta, nuestra guía de [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) explica cómo empezar y cómo despedirte; esta va de la parte del aniversario. Para una carta un día cualquiera, mira nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend).",
+          text: "Termina con «Feliz aniversario», «Te quiero» y tu nombre. El *antes* es lo que la convierte en una carta de aniversario y no en una carta de amor cualquiera, y el *después* evita que se quede en un homenaje póstumo a los primeros tiempos. Si nunca le has escrito una carta, nuestra guía de [cómo escribir una carta de amor](/blog/how-to-write-a-love-letter) explica cómo empezar y cómo despedirte; esta va de la parte del aniversario. Para una carta un día cualquiera, mira nuestra [carta de amor para tu novio](/blog/love-letter-for-boyfriend). ¿Le escribes a ella? Nuestra [carta de aniversario para tu novia](/blog/anniversary-letter-to-girlfriend) tiene cartas de ejemplo de los seis meses a los cinco años.",
         },
         {
           type: "quote",
