@@ -56,6 +56,7 @@ export function whenWalletReady(key: string, locale: "en" | "es", sale: { amount
   let stopped = false;
   let clear = () => {};
   const stop = () => {
+    if (stopped) return; // Stripe throws when a button is destroyed twice
     stopped = true;
     clear();
   };
@@ -75,8 +76,8 @@ export function whenWalletReady(key: string, locale: "en" | "es", sale: { amount
         buttonType: { applePay: "plain", googlePay: "plain" },
       });
       clear = () => {
-        button.destroy();
         host.remove();
+        button.destroy();
       };
       button.on("availablepaymentmethodschange", (event) => {
         // "None" can still turn into a wallet, so only a yes ends the asking.

@@ -38,7 +38,16 @@ type Sale = { template: string; product: string; bump: boolean; second: boolean;
  * then (api/stripe/checkout, `oneTap`). Paying sends the buyer to the same success page as Stripe's
  * page does, so the gift publishes itself the same way.
  */
-export function OneTapPay({ request, locale, disabled, sale }: { request: CheckoutRequest; locale: GiftLocale; disabled: boolean; sale: Sale }) {
+export function OneTapPay({ request, locale, disabled, sale, onRefused, onPaying }: {
+  request: CheckoutRequest;
+  locale: GiftLocale;
+  disabled: boolean;
+  sale: Sale;
+  /** The server wouldn't make the session: the sheet forgets a lower price that has ended, as its own button does. */
+  onRefused: (error: string) => void;
+  /** The wallet's payment is going through (or has stopped): the sheet's other pay buttons wait, so nothing is paid twice. */
+  onPaying: (paying: boolean) => void;
+}) {
   const t = useTranslations("editor.publishSheet");
   const key = env.stripePublishableKey;
   // Rendered in the browser only (the pay sheet loads this with ssr: false), so this reads the page.
@@ -49,6 +58,8 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
   const want = JSON.stringify(request);
   const [session, setSession] = useState<{ want: string; secret: string } | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
+  // While the wallet's payment goes through, the box stays as it is: unticking it would take the button away mid-payment.
+  const [paying, setPaying] = useState(false);
   const showCheckoutError = useCheckoutError();
 
   useEffect(() => {
@@ -68,7 +79,8 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
       if ("clientSecret" in result) setSession({ want, secret: result.clientSecret });
       else {
         setFailed(want);
-        track("one_tap_failed", { template: sale.template, product: sale.product, guest: sale.guest });
+        track("one_tap_failed", { template: sale.template, product: sale.product, guest: sale.guest, why: "session" });
+        onRefused(result.error);
         showCheckoutError(result.error);
       }
     });
@@ -92,7 +104,7 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
         <input
           type="checkbox"
           checked={ticked}
-          disabled={disabled}
+          disabled={disabled || paying}
           onChange={(e) => {
             setTicked(e.target.checked);
             // Ticked again after a session couldn't be made: asked for again.
@@ -113,7 +125,14 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
         ready ? (
           <div className="mt-3 min-h-12">
             <CheckoutElementsProvider key={ready} stripe={stripeFor(key, locale)} options={{ clientSecret: ready }}>
-              <Buttons sale={sale} onError={() => showCheckoutError("checkout")} />
+              <Buttons
+                sale={sale}
+                onPaying={(on) => {
+                  setPaying(on);
+                  onPaying(on);
+                }}
+                onError={() => showCheckoutError("declined")}
+              />
             </CheckoutElementsProvider>
           </div>
         ) : failed === want ? null : (
@@ -132,7 +151,10 @@ function Waiting({ className }: { className?: string }) {
   );
 }
 
-function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
+/** How long Stripe may take to say whether there is a button before the sheet says to use the one above. */
+const ANSWER_WAIT_MS = 12_000;
+
+function Buttons({ sale, onPaying, onError }: { sale: Sale; onPaying: (paying: boolean) => void; onError: () => void }) {
   const t = useTranslations("editor.publishSheet");
   const checkout = useCheckoutElements();
   // Stripe says, once its button has looked, whether there is one to show here after all.
@@ -145,6 +167,18 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
     said.current = what;
     track(what === "shown" ? "one_tap_button_shown" : "one_tap_unavailable", { template: sale.template, product: sale.product, guest: sale.guest });
   };
+  // No answer at all (a connection that stalls) is said too, in words, and never left as a spinner. A
+  // button that comes later still shows.
+  useEffect(() => {
+    if (answered) return;
+    const timer = window.setTimeout(() => {
+      setAnswered(true);
+      setNone(true);
+      track("one_tap_failed", { template: sale.template, product: sale.product, guest: sale.guest, why: "slow" });
+    }, ANSWER_WAIT_MS);
+    return () => window.clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- one wait per button
+  }, [answered]);
   const failedToLoad = checkout.type === "error";
   useEffect(() => {
     if (failedToLoad) say("unavailable");
@@ -168,9 +202,18 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
           setNone(!event.paymentMethods);
           say(event.paymentMethods ? "shown" : "unavailable");
         }}
+        onLoadError={() => {
+          setAnswered(true);
+          setNone(true);
+          say("unavailable");
+        }}
         onCancel={() => track("one_tap_cancelled", { template: sale.template, product: sale.product, guest: sale.guest })}
         onConfirm={async (event) => {
-          if (checkout.type !== "success") return;
+          if (checkout.type !== "success") {
+            event.paymentFailed({ reason: "fail" });
+            return;
+          }
+          onPaying(true);
           track("pay_clicked", { template: sale.template, product: sale.product, bump: sale.bump, second: sale.second, reply: sale.reply, guest: sale.guest, oneTap: true });
           if (sale.letterArm) track(freeTestEvent(sale.template, "pay", sale.letterArm), { guest: sale.guest, oneTap: true });
           if (sale.keepArm) {
@@ -182,8 +225,11 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
             rememberPayClick(sale.payArm);
           }
           adTrack({ name: "InitiateCheckout", contents: [{ id: sale.template, category: sale.category }], value: sale.total / 100, currency: sale.currency.toUpperCase() });
-          const result = await checkout.checkout.confirm({ expressCheckoutConfirmEvent: event });
-          if (result.type === "error") onError();
+          // Paid, Stripe takes the buyer to the success page; anything else frees the sheet again.
+          const result = await checkout.checkout.confirm({ expressCheckoutConfirmEvent: event }).catch(() => null);
+          if (result?.type === "success") return;
+          onPaying(false);
+          onError();
         }}
       />
       {none ? <p className="text-center text-sm text-muted-foreground">{t("oneTapNone")}</p> : null}

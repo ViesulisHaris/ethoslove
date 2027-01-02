@@ -169,8 +169,22 @@ export function Paywall({
   const [paying, setPaying] = useState(false);
   // Which button the spinner belongs on: the pay button, or "Or this one and your next two".
   const [payingPair, setPayingPair] = useState(false);
+  // A wallet payment going through under the pay button: nothing else can be paid or changed meanwhile.
+  const [walletPaying, setWalletPaying] = useState(false);
   // Taps that land together are one checkout, not one each.
   const going = useRef(false);
+  // Back from Stripe's page on a phone that kept this one as it was left: the pay button works again.
+  useEffect(() => {
+    const back = (e: PageTransitionEvent) => {
+      if (!e.persisted) return;
+      going.current = false;
+      setPaying(false);
+      setPayingPair(false);
+      setWalletPaying(false);
+    };
+    window.addEventListener("pageshow", back);
+    return () => window.removeEventListener("pageshow", back);
+  }, []);
   const showCheckoutError = useCheckoutError();
   const money = (minor: number) => formatAmount(minor, currency, locale);
   const noteHeadline = !note
@@ -257,8 +271,14 @@ export function Paywall({
     return <AppUnlock manifest={manifest} locale={locale} features={features} freeReply={freeReply} ownedElsewhere={ownedElsewhere} blocked={blocked} onUnlock={onAppUnlock} />;
   if (etsy && !freeReply) return <EtsyClaim slug={slug} locale={locale} guest={guest} returnTo={returnTo} blocked={blocked} onLeave={() => setEtsy(false)} />;
 
+  // Ended or used since the sheet opened: the usual price shows again, and the next tap pays it.
+  const forgetEnded = (error: string) => {
+    if (error.startsWith("personal_price_")) forgetPersonal();
+    if (error.startsWith("regional_price_")) forgetRegional();
+  };
+
   const pay = async (options: { withPair?: boolean } = {}) => {
-    if (going.current) return;
+    if (going.current || walletPaying) return;
     going.current = true;
     setPaying(true);
     const withPair = options.withPair === true && pairOn;
@@ -283,9 +303,7 @@ export function Paywall({
     }
     going.current = false;
     setPaying(false);
-    // Ended or used since the sheet opened: the usual price shows again, and the next tap pays it.
-    if (result.error.startsWith("personal_price_")) forgetPersonal();
-    if (result.error.startsWith("regional_price_")) forgetRegional();
+    forgetEnded(result.error);
     showCheckoutError(result.error);
   };
 
@@ -324,7 +342,7 @@ export function Paywall({
                 type="button"
                 role="radio"
                 aria-checked={on}
-                disabled={paying}
+                disabled={paying || walletPaying}
                 onClick={() => setPlan(row.id)}
                 data-testid={`plan-${row.id}`}
                 className={cn(
@@ -374,7 +392,7 @@ export function Paywall({
                 <input
                   type="checkbox"
                   checked={bump}
-                  disabled={paying}
+                  disabled={paying || walletPaying}
                   onChange={(e) => {
                     setBump(e.target.checked);
                     track("bump_toggled", { template: slug, on: e.target.checked, product: chosen });
@@ -501,11 +519,11 @@ export function Paywall({
         </p>
       ) : null}
 
-      {lowerOn ? null : <CreatorCodeField disabled={paying} applied={code} />}
+      {lowerOn ? null : <CreatorCodeField disabled={paying || walletPaying} applied={code} />}
 
       <Button
         className="mt-4 h-12 w-full rounded-full text-base"
-        disabled={paying || blocked}
+        disabled={paying || walletPaying || blocked}
         onClick={() => void pay()}
         data-testid="pay-single"
       >
@@ -516,13 +534,15 @@ export function Paywall({
         request={{ ...paywallRequest({ plan: chosen, slug, bump: bumpOn, second }), currency, returnTo, locale, ...priceAsked }}
         locale={locale}
         disabled={paying || blocked}
+        onRefused={forgetEnded}
+        onPaying={setWalletPaying}
         sale={{ template: slug, product: chosen, bump: bumpOn, second: second !== null, reply: freeReply, guest, total, category: manifest.tier, currency, letterArm, payArm, keepArm }}
       />
       {pairOn ? (
         <Button
           variant="outline"
           className="mt-3 h-11 w-full rounded-full text-[15px]"
-          disabled={paying || blocked}
+          disabled={paying || walletPaying || blocked}
           onClick={() => void pay({ withPair: true })}
           data-testid="pay-with-pair"
         >
@@ -549,7 +569,7 @@ export function Paywall({
                 <button
                   type="button"
                   onClick={keepRow.onPay}
-                  disabled={keepRow.busy || paying || blocked}
+                  disabled={keepRow.busy || paying || walletPaying || blocked}
                   className="mt-2 flex w-full items-start gap-3 rounded-xl border border-line p-3 text-left hover:border-ink/40 disabled:opacity-60"
                   data-testid="more-note-photos"
                 >

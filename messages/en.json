@@ -1777,6 +1777,7 @@
       "tooMany": "Too many tries. Wait a minute and try again.",
       "unavailable": "Payments are off for a moment. Try again in a little while.",
       "network": "No connection. Check it and try again.",
+      "declined": "That payment didn’t go through. Try again, or use the pay button above.",
       "generic": "Couldn’t open checkout. Please try again.",
       "alreadyMember": "You already have Ethos for Two: it’s on your account page.",
       "paymentIssue": "Your last payment didn’t go through: update your card on your account page first.",
