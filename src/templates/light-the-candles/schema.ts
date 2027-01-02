@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** What each candle stands for, in the order they are lit. */
 export const DEFAULT_THANKS = [

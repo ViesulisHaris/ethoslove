@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { z } from "zod";
+import * as z from "zod";
 import { createGiftSchema, giftDataBaseSchema } from "@/lib/gift/schema";
 import { NAMED_PARTS, refusedPart, withoutBlankSurprise, withoutRefusedExtras } from "@/lib/gift/unfinished-parts";
 import en from "../../messages/en.json";

@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 /** What the sender put inside the glass. */
 export const SCENES = ["homes", "tree", "cabin", "village"] as const;

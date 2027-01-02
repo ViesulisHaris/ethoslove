@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** What the plate says after each press, in order. Empty: four warnings in the gift's language, the second the recipient's name. */

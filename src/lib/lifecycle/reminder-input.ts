@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { REMINDER_NAME_MAX, REMINDER_OCCASIONS, isRealDay } from "@/lib/lifecycle/reminders";
 import { MONTHSARY_NAME_MAX } from "@/lib/lifecycle/monthsaries";
 

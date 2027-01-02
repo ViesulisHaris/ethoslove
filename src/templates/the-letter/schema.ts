@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { HEX_COLOR } from "@/lib/gift/schema";
 
 export const fieldsSchema = z.object({

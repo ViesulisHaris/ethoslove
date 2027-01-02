@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import { REPLY_TOKEN_PATTERN, readReplyToken } from "@/lib/commerce/reply-token";
 import { linkSecret } from "@/lib/lifecycle/links";

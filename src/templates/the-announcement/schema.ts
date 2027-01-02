@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** The serious lines before the reveal, one at a time. Empty: three straight-faced lines in the gift's language. `{name}` is the recipient. */

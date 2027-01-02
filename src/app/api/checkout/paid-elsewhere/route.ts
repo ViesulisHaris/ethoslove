@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { getCurrentUser } from "@/lib/auth/get-user";
 import { paidElsewhere } from "@/lib/commerce/paid-elsewhere";
 import { PAID_HERE_MAX } from "@/lib/editor/paid-here";

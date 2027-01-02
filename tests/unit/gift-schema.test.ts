@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { z } from "zod";
+import * as z from "zod";
 import { createGiftSchema, giftDataBaseSchema, parseGiftData } from "@/lib/gift/schema";
 import { parseRichText, richTextLength } from "@/lib/gift/rich-text";
 

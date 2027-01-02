@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { z } from "zod";
+import * as z from "zod";
 import en from "../../messages/en.json";
 import es from "../../messages/es.json";
 import { TEMPLATE_GUIDES, templateGuideFaq, type BorrowField } from "@/content/template-guides";

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, MotionConfig } from "motion/react";
-import type { CoverId, GiftData, GiftLocale } from "@/lib/gift/schema";
+import type { CoverId, GiftData, GiftLocale, GiftMusic } from "@/lib/gift/schema";
 import { cn } from "@/lib/utils";
 import type { TemplateEvent, TemplateMode, TemplateModule } from "../types";
 import { loadTemplate, loadedTemplate } from "../registry";
@@ -20,7 +20,6 @@ import { UnwrapPeek } from "./UnwrapGift";
 import { withFieldDefaults } from "./field-defaults";
 import { isCatalogPreview } from "@/lib/gift/music";
 import { SongStrip, songStripOn } from "./SongStrip";
-import { demoSong } from "@/content/demo-songs";
 
 const MIN_LOADING_MS = 1600;
 
@@ -102,6 +101,11 @@ export function GiftRenderer({
   const [touchedFor, setTouchedFor] = useState<number | null>(null);
   const mod = loaded.slug === slug ? loaded.mod : null;
   const failed = loaded.slug === slug && loaded.mod === null && loaded.slug !== "";
+  // A demo's well-known song, by template. The list (content/demo-songs.ts, 13 KB) is fetched only by
+  // a demo that will use it: a gift someone made, which is most of what opens here, never needs it.
+  const wantsSong = mode === "demo" && !data && songStripOn();
+  const [demoMusic, setDemoMusic] = useState<{ slug: string; song: GiftMusic | undefined } | null>(null);
+  const songSettled = !wantsSong || demoMusic?.slug === slug;
 
   useEffect(() => {
     let active = true;
@@ -115,6 +119,19 @@ export function GiftRenderer({
   }, [slug]);
 
   useEffect(() => {
+    if (!wantsSong) return;
+    let active = true;
+    import("@/content/demo-songs")
+      .then((m) => m.demoSong(slug))
+      // Without the list the demo plays its library track, as it does with the strip off.
+      .catch(() => undefined)
+      .then((song) => active && setDemoMusic({ slug, song }));
+    return () => {
+      active = false;
+    };
+  }, [wantsSong, slug]);
+
+  useEffect(() => {
     if (mode === "preview") return;
     const id = setTimeout(() => setMinElapsed(true), MIN_LOADING_MS);
     return () => clearTimeout(id);
@@ -126,9 +143,10 @@ export function GiftRenderer({
   // gift someone made, and with the switch off a demo is exactly as it was.
   const base: GiftData | null = useMemo(() => {
     if (data) return data;
-    const song = mode === "demo" && songStripOn() ? demoSong(slug) : undefined;
-    return demo && song ? { ...demo, music: song } : demo;
-  }, [data, demo, mode, slug]);
+    // Behind the loading screen until the song is known, so the demo never starts on one track and changes to another.
+    if (!songSettled) return null;
+    return demo && demoMusic?.song ? { ...demo, music: demoMusic.song } : demo;
+  }, [data, demo, demoMusic, songSettled]);
   const resolved = useMemo(() => {
     if (!base) return base;
     const covered = coverOverride ? { ...base, cover: coverOverride } : coverFallback && !base.cover ? { ...base, cover: coverFallback } : base;

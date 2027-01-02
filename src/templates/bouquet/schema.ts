@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 import { DEFAULT_STEMS, FLOWER_IDS, MAX_STEMS } from "./catalogue";
 
 export const stemSchema = z.object({

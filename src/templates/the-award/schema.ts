@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** The line before the drum roll. Empty: "And the award goes to…" in the gift's language. */

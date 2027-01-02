@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { getCurrentUser } from "@/lib/auth/get-user";
 import { isConfigured } from "@/lib/env";
 import { rateLimit } from "@/lib/rate-limit";

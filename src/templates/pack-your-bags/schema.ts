@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const TRIP_KINDS = ["flight", "road", "train"] as const;
 export type TripKind = (typeof TRIP_KINDS)[number];

@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { z } from "zod";
+import * as z from "zod";
 import en from "../../messages/en.json";
 import es from "../../messages/es.json";
 import { distanceKm } from "@/lib/dates/geo";

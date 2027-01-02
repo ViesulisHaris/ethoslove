@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { z } from "zod";
+import * as z from "zod";
 import { cleanLine } from "@/lib/group/clean";
 import { UUID, answer, failed, jsonBody, notThere, organiser } from "@/lib/group/http";
 import { GROUP_LIMITS } from "@/lib/group/limits";

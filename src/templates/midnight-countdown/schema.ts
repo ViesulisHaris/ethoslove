@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   skyline: z.enum(["city", "sea", "mountains"]).default("city"),

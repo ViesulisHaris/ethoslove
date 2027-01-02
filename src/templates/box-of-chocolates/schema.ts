@@ -1,4 +1,4 @@
-import { z } from "zod";
+import * as z from "zod";
 
 export const fieldsSchema = z.object({
   /** What each chocolate is about, in the order they lie. Empty or missing ones say ours. */
