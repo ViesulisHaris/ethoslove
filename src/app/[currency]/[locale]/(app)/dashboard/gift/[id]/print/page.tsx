@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { GiftData, GiftLocale } from "@/lib/gift/schema";
 import { getCurrentUser } from "@/lib/auth/get-user";
-import { getGiftDetail, holidayExtraOf } from "@/lib/gift/dashboard";
+import { getMyGift, holidayExtraOf } from "@/lib/gift/dashboard";
 import { GIFTS_BUCKET, isStoragePath, storageObjectKey } from "@/lib/gift/assets";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
 import { readQrDesign } from "@/lib/qr/compose";
@@ -20,10 +20,10 @@ import { PrintCard } from "@/components/dashboard/print-card";
  */
 const printable = cache(async (id: string, wantsTag: boolean) => {
   const user = await getCurrentUser();
-  const detail = user ? await getGiftDetail(user.id, id) : null;
-  if (!user || !detail) return null;
-  const tag = wantsTag && (await holidayExtraOf(user.id, detail.gift)) === "tree-tag";
-  return { detail, tag };
+  const gift = user ? await getMyGift(user.id, id) : null;
+  if (!user || !gift) return null;
+  const tag = wantsTag && (await holidayExtraOf(user.id, gift)) === "tree-tag";
+  return { gift, tag };
 });
 
 /** Not indexed. The Tree Tag's sheet is named for it, in the gift's language as the tags are. */
@@ -31,7 +31,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[cu
   const { locale, id } = await params;
   const found = (await searchParams).shape === "tree-tag" ? await printable(id, true) : null;
   if (!found?.tag) return { robots: { index: false } };
-  const t = await getTranslations({ locale: (found.detail.gift.data as unknown as Partial<GiftData>).locale ?? locale, namespace: "editor.share.treeTag" });
+  const t = await getTranslations({ locale: (found.gift.data as unknown as Partial<GiftData>).locale ?? locale, namespace: "editor.share.treeTag" });
   return { robots: { index: false }, title: t("title") };
 }
 
@@ -56,9 +56,9 @@ export default async function PrintCardPage({ params, searchParams }: PageProps<
   const query = await searchParams;
   const found = await printable(id, query.shape === "tree-tag");
   if (!found) notFound();
-  const { detail } = found;
-  const data = detail.gift.data as unknown as Partial<GiftData>;
-  const url = `${SITE.url}${SITE.giftPath}/${detail.gift.short_id}`;
+  const { gift } = found;
+  const data = gift.data as unknown as Partial<GiftData>;
+  const url = `${SITE.url}${SITE.giftPath}/${gift.short_id}`;
   const accent = normalHex(data.accentColor, "#d6336c");
   const design = readQrDesign(query, accent);
   const photoUrl = design.centre === "photo" ? await photoFor(data, design.photo) : null;

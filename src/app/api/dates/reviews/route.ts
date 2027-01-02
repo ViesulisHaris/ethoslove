@@ -27,8 +27,10 @@ export async function GET(request: NextRequest) {
   const locale = request.nextUrl.searchParams.get("locale") === "es" ? "es" : "en";
   const db = getSupabaseAdminClient();
   if (!db) return NextResponse.json({ reviews: [] });
-  const user = await getCurrentUser();
-  const { data: newest, error } = await db.from("place_reviews").select(COLUMNS).eq("place_id", placeId).order("created_at", { ascending: false }).limit(LIST_MAX);
+  const [user, { data: newest, error }] = await Promise.all([
+    getCurrentUser(),
+    db.from("place_reviews").select(COLUMNS).eq("place_id", placeId).order("created_at", { ascending: false }).limit(LIST_MAX),
+  ]);
   if (error) return NextResponse.json({ error: "unavailable" }, { status: 503 });
   let data = newest ?? [];
   // The reader's own review, even when it is older than the newest fifty: the form edits it rather than

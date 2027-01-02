@@ -1,4 +1,3 @@
-import type { GiftData } from "@/lib/gift/schema";
 import type { DashboardGift } from "@/lib/gift/dashboard";
 
 /**
@@ -27,13 +26,12 @@ export type AppGift = {
 export function appGift(gift: DashboardGift, origin: string): AppGift | null {
   // The dashboard leaves archived gifts out already; anything else unexpected is left out here too.
   if (gift.status !== "draft" && gift.status !== "scheduled" && gift.status !== "live") return null;
-  const data = (gift.data ?? {}) as Partial<GiftData>;
   return {
     id: gift.id,
     shortId: gift.short_id,
     templateSlug: gift.template_slug,
     status: gift.status,
-    title: typeof data.title === "string" ? data.title : "",
+    title: gift.title,
     recipientName: gift.recipientName,
     locale: gift.locale === "es" ? "es" : "en",
     createdAt: gift.created_at,
