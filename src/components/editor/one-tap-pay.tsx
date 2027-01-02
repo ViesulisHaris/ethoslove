@@ -14,7 +14,8 @@ import { consentSentence } from "@/lib/stripe/line-items";
 import { startOneTapCheckout, useCheckoutError } from "@/components/pricing/checkout";
 import type { CheckoutRequest } from "@/components/pricing/offers";
 import { Link } from "@/i18n/navigation";
-import { stripeFor, walletHere, type Wallet } from "@/components/pricing/wallet";
+import { cn } from "@/lib/utils";
+import { stripeFor, walletHere, WALLETS_ONLY, whenWalletReady, type Wallet } from "@/components/pricing/wallet";
 
 // Moved beside stripeFor (components/pricing/wallet.ts) so the share screen's card can ask too.
 export { walletHere };
@@ -24,14 +25,16 @@ function offered(): boolean {
   return env.oneTap || new URLSearchParams(window.location.search).get("onetap") === "1";
 }
 
-// Stripe.js (stripeFor) loads only once someone ticks the box: nothing of Stripe's runs on the pay sheet before.
+// Stripe.js (stripeFor) loads with the pay sheet, and only in a browser that may have a wallet: Stripe
+// alone knows whether there is a card in it (whenWalletReady). The privacy policy's cookie section says so.
 
 type Sale = { template: string; product: string; bump: boolean; second: boolean; reply: boolean; guest: boolean; total: number; category: string; currency: string; letterArm?: "note" | "classic" | null; payArm?: PayArm | null; keepArm?: KeepArm | null };
 
 /**
  * One-tap Apple Pay or Google Pay on the pay sheet, under the pay button that opens Stripe's page.
  * Stripe's own page asks for the withdrawal tickbox; here nothing of Stripe's would, so the box is
- * ours and comes first: the button appears once it is ticked, from a session the server makes only
+ * ours and comes first, and only where Stripe says the button will follow: nobody ticks it to be told
+ * there is no wallet. The button appears once it is ticked, from a session the server makes only
  * then (api/stripe/checkout, `oneTap`). Paying sends the buyer to the same success page as Stripe's
  * page does, so the gift publishes itself the same way.
  */
@@ -40,12 +43,20 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
   const key = env.stripePublishableKey;
   // Rendered in the browser only (the pay sheet loads this with ssr: false), so this reads the page.
   const [wallet] = useState<Wallet | null>(() => (offered() ? walletHere() : null));
+  const [here, setHere] = useState(false);
   const [ticked, setTicked] = useState(false);
   // One session per plan and bump: changing either asks for a new one, which the button re-mounts on.
   const want = JSON.stringify(request);
   const [session, setSession] = useState<{ want: string; secret: string } | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
   const showCheckoutError = useCheckoutError();
+
+  useEffect(() => {
+    if (!wallet || !key || here || sale.total <= 0) return;
+    return whenWalletReady(key, locale, { amount: sale.total, currency: sale.currency }, () => setHere(true));
+    // The total moves with every option on the sheet; whether there is a wallet doesn't depend on it.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wallet, key, here, locale, sale.currency, sale.total > 0]);
 
   const ready = session?.want === want ? session.secret : null;
   const asking = ticked && !disabled && !ready && failed !== want;
@@ -57,6 +68,7 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
       if ("clientSecret" in result) setSession({ want, secret: result.clientSecret });
       else {
         setFailed(want);
+        track("one_tap_failed", { template: sale.template, product: sale.product, guest: sale.guest });
         showCheckoutError(result.error);
       }
     });
@@ -67,7 +79,7 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [asking, want]);
 
-  if (!wallet || !key) return null;
+  if (!wallet || !key || !here) return null;
   return (
     <div className="mt-4" data-testid="one-tap">
       <p className="flex items-center gap-3 text-xs text-muted-foreground">
@@ -83,6 +95,8 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
           disabled={disabled}
           onChange={(e) => {
             setTicked(e.target.checked);
+            // Ticked again after a session couldn't be made: asked for again.
+            setFailed(null);
             if (e.target.checked) track("one_tap_ticked", { template: sale.template, product: sale.product, guest: sale.guest });
           }}
           className="size-5 shrink-0 accent-coral"
@@ -103,12 +117,18 @@ export function OneTapPay({ request, locale, disabled, sale }: { request: Checko
             </CheckoutElementsProvider>
           </div>
         ) : failed === want ? null : (
-          <p className="mt-3 flex min-h-12 items-center justify-center" role="status">
-            <Loader2 aria-hidden="true" className="size-4 animate-spin text-muted-foreground" />
-          </p>
+          <Waiting className="mt-3" />
         )
       ) : null}
     </div>
+  );
+}
+
+function Waiting({ className }: { className?: string }) {
+  return (
+    <p className={cn("flex h-12 items-center justify-center", className)} role="status">
+      <Loader2 aria-hidden="true" className="size-4 animate-spin text-muted-foreground" />
+    </p>
   );
 }
 
@@ -117,6 +137,7 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
   const checkout = useCheckoutElements();
   // Stripe says, once its button has looked, whether there is one to show here after all.
   const [none, setNone] = useState(false);
+  const [answered, setAnswered] = useState(false);
   // Counted once per button: Stripe may say the same thing again as the sheet re-renders.
   const said = useRef<"shown" | "unavailable" | null>(null);
   const say = (what: "shown" | "unavailable") => {
@@ -131,10 +152,11 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
   }, [failedToLoad]);
   if (checkout.type === "error") return <p className="text-center text-sm text-ink">{t("oneTapNone")}</p>;
   return (
-    <>
+    <div className="relative">
+      {answered ? null : <Waiting className="absolute inset-x-0 top-0" />}
       <ExpressCheckoutElement
         options={{
-          paymentMethods: { applePay: "auto", googlePay: "auto", link: "never", paypal: "never", amazonPay: "never", klarna: "never" },
+          paymentMethods: WALLETS_ONLY,
           buttonType: { applePay: "buy", googlePay: "buy" },
           buttonHeight: 48,
           buttonTheme: undefined,
@@ -142,6 +164,7 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
           paymentMethodOrder: undefined,
         }}
         onAvailablePaymentMethodsChange={(event) => {
+          setAnswered(true);
           setNone(!event.paymentMethods);
           say(event.paymentMethods ? "shown" : "unavailable");
         }}
@@ -164,6 +187,6 @@ function Buttons({ sale, onError }: { sale: Sale; onError: () => void }) {
         }}
       />
       {none ? <p className="text-center text-sm text-muted-foreground">{t("oneTapNone")}</p> : null}
-    </>
+    </div>
   );
 }
