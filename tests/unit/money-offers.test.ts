@@ -21,6 +21,7 @@ import {
   payTotal,
   paywallRequest,
   groupOnSheet,
+  etsyBoxOnFreeGift,
   guestPaysOnSheet,
   pick3Href,
   pick3Offered,
@@ -212,6 +213,32 @@ describe("the publish sheet's “One payment, no subscription”", () => {
     expect(groupOnSheet({ groupEnabled: false, groupDraft: true, needsGroup: true })).toEqual({ signIn: "plain", pay: "not_on_sale" });
     // Signed out it is still never the guest's pay panel, on or off: that would take money and not send it.
     expect(guestPaysOnSheet({ wouldNeedPayment: true, paymentsEnabled: true, groupDraft: true })).toBe(false);
+  });
+
+  it("an Etsy buyer is asked for the order number where a free template would go out free, and nobody else is", () => {
+    const free = { etsy: true, tier: "free" as const, authed: false, guestCanPay: false, groupDraft: false, unlocked: false, decision: null, ...web };
+    const sent = decidePublish(letter, ready, { unlocked: false }, none);
+    const mine = { ...free, authed: true, decision: sent };
+    // The Letter with nothing paid in it: a guest, and an account the order isn't on yet.
+    expect(etsyBoxOnFreeGift(free)).toBe(true);
+    expect(etsyBoxOnFreeGift(mine)).toBe(true);
+    // Everyone who didn't come from Etsy: as before.
+    expect(etsyBoxOnFreeGift({ ...free, etsy: false })).toBe(false);
+    expect(etsyBoxOnFreeGift({ ...mine, etsy: false })).toBe(false);
+    // The order is on the account, or it isn't known yet: no box, and nothing asked twice.
+    expect(etsyBoxOnFreeGift({ ...mine, unlocked: true, decision: decidePublish(letter, ready, { unlocked: true }, none) })).toBe(false);
+    expect(etsyBoxOnFreeGift({ ...mine, unlocked: null, decision: null })).toBe(false);
+    // Something paid in the gift: the pay panel holds the box, and two would be one too many.
+    expect(etsyBoxOnFreeGift({ ...free, guestCanPay: true })).toBe(false);
+    expect(etsyBoxOnFreeGift({ ...mine, decision: decidePublish(letter, ready, { unlocked: false }, { ...none, removeWatermark: true }) })).toBe(false);
+    // Still missing a name: the checklist first.
+    expect(etsyBoxOnFreeGift({ ...mine, decision: decidePublish(letter, { ...ready, recipientName: "" }, { unlocked: false }, none) })).toBe(false);
+    // A premium template (a free reply, a creator's gift), a group card, the app, and a server that can't check.
+    expect(etsyBoxOnFreeGift({ ...mine, tier: "premium" })).toBe(false);
+    for (const off of [{ groupDraft: true }, { inApp: true }, { supabaseConfigured: false }, { paymentsEnabled: false }]) {
+      expect(etsyBoxOnFreeGift({ ...free, ...off })).toBe(false);
+      expect(etsyBoxOnFreeGift({ ...mine, ...off })).toBe(false);
+    }
   });
 
   it("is said wherever the sheet asks for money: the paywall, make it special, the upgrade, the app's unlock", () => {

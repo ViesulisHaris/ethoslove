@@ -1750,6 +1750,7 @@
       "submit": "Send my gift",
       "checking": "Checking with Etsy…",
       "notEtsy": "Not from Etsy? See the prices",
+      "notEtsyFree": "Not from Etsy? Send the free version",
       "openOther": "Open {template}",
       "onAccount": "Your order is on the Ethos account for {email}. Sign in to send your gift.",
       "reviewTitle": "Bought it on Etsy?",
