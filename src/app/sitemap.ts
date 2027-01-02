@@ -102,6 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
     { path: "/legal/terms", priority: 0.3, changeFrequency: "yearly" },
     { path: "/legal/privacy", priority: 0.3, changeFrequency: "yearly" },
+    { path: "/legal/copyright", priority: 0.2, changeFrequency: "yearly" },
     { path: "/legal/withdraw", priority: 0.2, changeFrequency: "yearly" },
   ];
   return pages.flatMap(({ path, priority, changeFrequency, images, language, lastModified = pageUpdated(path), locales = routing.locales }) => {

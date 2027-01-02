@@ -244,6 +244,7 @@ async function saveDraftUnlogged(raw: unknown): Promise<ActionResult<{ savedAt: 
     .eq("user_id", ctx.user.id)
     .single();
   if (!row) return { ok: false, error: unreadGift(rowError) };
+  if (row.status === TAKEN_DOWN) return { ok: false, error: "not_found" };
   // An old copy of a draft left on a phone must never land on a gift that went live since.
   if (input.data.expectDraft && row.status !== "draft") return { ok: false, error: "not_draft" };
   // A gift that is out is read by its recipient: it keeps both names, as it always had to.
@@ -346,6 +347,13 @@ export async function publishGift(raw: unknown): Promise<PublishResult> {
   return logRefusal("publishGift", raw, await publishGiftUnlogged(raw));
 }
 
+/**
+ * A gift we took down, over a copyright notice for instance (docs/COPYRIGHT.md): set by hand in the
+ * database. Its link opens nothing and its owner can't edit, publish or copy it back out; it is kept
+ * so that it can be put back.
+ */
+const TAKEN_DOWN = "archived";
+
 type PublishResult = ActionResult<{ shortId: string; status: "live" | "scheduled"; holidayExtra: HolidayExtra | null; takenBack?: string[]; usedGift?: true; ideaNotice?: string }>;
 
 async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
@@ -361,6 +369,7 @@ async function publishGiftUnlogged(raw: unknown): Promise<PublishResult> {
     .eq("user_id", ctx.user.id)
     .single();
   if (giftError || !gift) return { ok: false, error: unreadGift(giftError) };
+  if (gift.status === TAKEN_DOWN) return { ok: false, error: "not_found" };
 
   // Only the password's hash is stored, so the editor can't send back the one a gift has: undefined
   // leaves that as it is (lib/editor/gift-password.ts).
@@ -606,7 +615,7 @@ export async function loadGiftForEdit(giftId: string): Promise<ActionResult<{ id
     .eq("id", giftId)
     .eq("user_id", ctx.user.id)
     .single();
-  if (error || !data) return { ok: false, error: "not_found" };
+  if (error || !data || data.status === TAKEN_DOWN) return { ok: false, error: "not_found" };
   return {
     ok: true,
     data: {
@@ -657,8 +666,8 @@ export async function getEntitlement(templateSlug: string): Promise<{ unlocked: 
 export async function duplicateGift(giftId: string): Promise<ActionResult<{ giftId: string }>> {
   const ctx = await requireContext();
   if (!ctx.ok) return { ok: false, error: ctx.error };
-  const { data: source } = await ctx.supabase.from("gifts").select("template_slug, data, locale").eq("id", giftId).eq("user_id", ctx.user.id).single();
-  if (!source) return { ok: false, error: "not_found" };
+  const { data: source } = await ctx.supabase.from("gifts").select("template_slug, data, locale, status").eq("id", giftId).eq("user_id", ctx.user.id).single();
+  if (!source || source.status === TAKEN_DOWN) return { ok: false, error: "not_found" };
   for (let attempt = 0; attempt < 4; attempt++) {
     const { data, error } = await ctx.supabase
       .from("gifts")

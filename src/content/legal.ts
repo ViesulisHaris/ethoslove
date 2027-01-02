@@ -32,6 +32,14 @@ export const LEGAL_ENTITY = {
 export const LEGAL_UPDATED: string = REGIONAL_ON ? REGIONAL_WRITTEN : "2026-12-03";
 
 /**
+ * The terms' own date, so the withdrawal page doesn't move when only they change: 1 Jan 2027, for the
+ * sentence on copyright notices and repeat infringers (section 13). The copyright page (COPYRIGHT_DOCS)
+ * was written the same day. Never earlier than LEGAL_UPDATED.
+ */
+export const TERMS_UPDATED: string = "2027-01-01";
+export const COPYRIGHT_UPDATED: string = "2027-01-01";
+
+/**
  * The privacy policy's own date, so the terms don't move when only it changes: 25 Dec 2026, for the payment numbers kept in the browser
  * (section 12); before that 4 Dec 2026, for the request for a review (REVIEW_LEGAL); before that 27 Nov 2026, for the two unsent-gift emails (UNSENT_LEGAL); before that 25 Nov, for the
  * rooms entry in section 12. Never earlier than LEGAL_UPDATED (it holds the group cards' paragraphs too).
@@ -315,7 +323,7 @@ const termsEn = (g: boolean): LegalDoc => ({
       heading: "13. Reporting illegal content, and how we moderate",
       paragraphs: [
         `Point of contact. Our single point of contact under the EU Digital Services Act, for users as well as for authorities, the European Commission and the European Board for Digital Services, is ${E.email}. You can write to us in English, Spanish or Latvian.`,
-        `Reporting content. If you believe a gift, review, reaction or anything else on the Service is illegal or breaks these terms, email ${E.email} with: the link to the gift, or to the place and the review concerned; why you believe it is illegal or breaks our rules; your name and email address (not needed if you are reporting child sexual abuse material); and a statement that you believe in good faith that your report is accurate and complete. Rights holders can send copyright notices the same way.`,
+        `Reporting content. If you believe a gift, review, reaction or anything else on the Service is illegal or breaks these terms, email ${E.email} with: the link to the gift, or to the place and the review concerned; why you believe it is illegal or breaks our rules; your name and email address (not needed if you are reporting child sexual abuse material); and a statement that you believe in good faith that your report is accurate and complete. Rights holders can send copyright notices the same way: our Copyright page (${BRAND.domain}/legal/copyright) says what a notice needs and how to answer one. We close the accounts of people who repeatedly infringe copyright.`,
         ...(g ? [GROUP.en.report] : []),
         "What happens next. We confirm that we've received your report, review the content without undue delay, carefully and objectively, and tell you what we decided and how you can challenge it. Decisions are made by a person, not by an automated system. If content suggests a threat to someone's life or safety, we inform the authorities.",
         "If we act on your content or account. We don't review gifts or reviews before they're published, and we have no general obligation to monitor them. If we remove or restrict your content, or suspend or close your account, we'll tell you (if we have your email address) what we did and for how long, why (the law or the rule in these terms), whether it followed a report, and how you can challenge it, unless the law stops us.",
@@ -517,7 +525,7 @@ const termsEs = (g: boolean): LegalDoc => ({
       heading: "13. Denuncia de contenido ilegal y cómo moderamos",
       paragraphs: [
         `Punto de contacto. Nuestro punto único de contacto según el Reglamento de Servicios Digitales de la UE, tanto para usuarios como para las autoridades, la Comisión Europea y la Junta Europea de Servicios Digitales, es ${E.email}. Puedes escribirnos en inglés, español o letón.`,
-        `Cómo denunciar contenido. Si crees que un regalo, una reseña, una reacción o cualquier otro contenido del Servicio es ilegal o incumple estos términos, escribe a ${E.email} indicando: el enlace al regalo, o al sitio y la reseña en cuestión; por qué crees que es ilegal o incumple nuestras normas; tu nombre y tu correo (no hacen falta si denuncias material de abuso sexual infantil); y una declaración de que crees de buena fe que tu denuncia es exacta y completa. Los titulares de derechos pueden enviar por la misma vía sus avisos sobre derechos de autor.`,
+        `Cómo denunciar contenido. Si crees que un regalo, una reseña, una reacción o cualquier otro contenido del Servicio es ilegal o incumple estos términos, escribe a ${E.email} indicando: el enlace al regalo, o al sitio y la reseña en cuestión; por qué crees que es ilegal o incumple nuestras normas; tu nombre y tu correo (no hacen falta si denuncias material de abuso sexual infantil); y una declaración de que crees de buena fe que tu denuncia es exacta y completa. Los titulares de derechos pueden enviar por la misma vía sus avisos sobre derechos de autor: nuestra página de derechos de autor (${BRAND.domain}/es/legal/copyright) explica qué debe incluir un aviso y cómo responder a uno. Cerramos las cuentas de quienes infringen derechos de autor de forma reiterada.`,
         ...(g ? [GROUP.es.report] : []),
         "Qué pasa después. Te confirmamos que hemos recibido la denuncia, revisamos el contenido sin demoras indebidas, con diligencia y objetividad, y te comunicamos lo que hemos decidido y cómo puedes impugnarlo. Las decisiones las toma una persona, no un sistema automatizado. Si un contenido hace pensar que la vida o la seguridad de alguien corre peligro, avisamos a las autoridades.",
         "Si actuamos sobre tu contenido o tu cuenta. No revisamos los regalos ni las reseñas antes de que se publiquen y no tenemos una obligación general de supervisarlos. Si retiramos o limitamos tu contenido, o suspendemos o cerramos tu cuenta, te diremos (si tenemos tu correo) qué hemos hecho y durante cuánto tiempo, por qué (la ley o la norma de estos términos), si fue a raíz de una denuncia y cómo puedes impugnarlo, salvo que la ley nos lo impida.",
@@ -1369,6 +1377,130 @@ export const WITHDRAW_DOCS: Record<GiftLocale, WithdrawDoc> = {
           `El botón de arriba abre un correo para nosotros con el asunto ya escrito y un breve formulario que rellenar. Envíalo desde la dirección con la que pagaste, o dinos cuál era, e indica qué compraste. No tienes que dar ninguna explicación ni usar el formulario: basta con cualquier mensaje claro a ${E.email} antes de que termine el plazo.`,
           "Te confirmamos por correo que lo hemos recibido y te hacemos el reembolso en un plazo de 14 días, con el mismo medio de pago y sin ningún coste para ti: todo lo que pagaste o, en Ethos for Two si pediste que empezara de inmediato, todo salvo los días que estuvo activo. Después retiramos de tu cuenta lo que compraste: los regalos que necesitan un desbloqueo vuelven a tus borradores (sección 10), y el código de una tarjeta regalo deja de funcionar. Ethos for Two termina en ese momento para los dos y no se vuelve a cobrar; si pagaste por los días que estuvo activo, los regalos publicados en esos días siguen en línea.",
         ],
+      },
+    ],
+  },
+};
+
+/**
+ * Who receives copyright notices, as 17 U.S.C. § 512(c)(2) wants it shown: name, address, phone and
+ * email, the same as in the US Copyright Office's directory (docs/COPYRIGHT.md): change one, change both.
+ * The number is the public one, for these notices; the page prints no phone line while `phone` is null.
+ */
+export const COPYRIGHT_AGENT: { phone: string | null } = { phone: "+1 (332) 283-5656" };
+
+/**
+ * Copyright notices and counter-notices (/legal/copyright), linked from the footer and the terms: the
+ * notice-and-takedown steps of 17 U.S.C. § 512, beside the Digital Services Act's in terms s.13. The
+ * two lists are the statute's own ((c)(3)(A) and (g)(3)); don't shorten them.
+ */
+export type CopyrightDoc = LegalDoc & { action: { label: string; subject: string; body: string } };
+
+const agentLine = (locale: GiftLocale) => {
+  const phone = COPYRIGHT_AGENT.phone ? `${locale === "es" ? "teléfono" : "phone"} ${COPYRIGHT_AGENT.phone}, ` : "";
+  return locale === "es"
+    ? `Agente designado para avisos de derechos de autor: Copyright Agent, ${E.name}, ${E.address.replace("Latvia", "Letonia")}, ${phone}${E.email}.`
+    : `Designated agent for copyright notices: Copyright Agent, ${E.name}, ${E.address}, ${phone}${E.email}.`;
+};
+
+export const COPYRIGHT_DOCS: Record<GiftLocale, CopyrightDoc> = {
+  en: {
+    title: "Copyright",
+    intro: `People add their own photos, music, video and words to ${B}. If something here uses your work without permission, tell us and we'll deal with it quickly. This page says what to send, what we do with it, and how to answer if your own content was taken down. It follows the US Digital Millennium Copyright Act (DMCA, 17 U.S.C. § 512), and you can use it wherever you live.`,
+    action: {
+      label: "Email a copyright notice",
+      subject: "Copyright notice",
+      body: "1. The work that was copied (a description, or a link to the original):\n\n2. The link on tryethos.io to what copies it, and which part (photo, song, text…):\n\n3. My name, address, phone number and email:\n\n4. I have a good faith belief that the use described above is not authorized by the copyright owner, its agent or the law.\n\n5. The information in this notice is accurate and, under penalty of perjury, I am the owner of the copyright or authorized to act for the owner.\n\n6. Signature (type your full name):\n",
+    },
+    sections: [
+      {
+        heading: "1. Where to send a notice",
+        paragraphs: [agentLine("en"), "Email is the fastest way. This contact is for copyright only: for anything else that is illegal or breaks our rules, see section 13 of our Terms of Service."],
+      },
+      {
+        heading: "2. What a notice must include",
+        paragraphs: [
+          "The work you say was copied, or a list of them if there are several.",
+          "The link to the gift or page that copies it, and which part of it, so that we can find it.",
+          "How to reach you: your name, address, phone number and email.",
+          "This statement: “I have a good faith belief that the use described is not authorized by the copyright owner, its agent or the law.”",
+          "This statement: “The information in this notice is accurate and, under penalty of perjury, I am the owner of the copyright or authorized to act for the owner.”",
+          "Your signature. Typing your full name is enough.",
+          "Before you write, consider whether the use could be allowed by law, such as fair use or quotation. Someone who knowingly misrepresents that something infringes can have to pay the damages it causes.",
+        ],
+      },
+      {
+        heading: "3. What we do with it",
+        paragraphs: [
+          "When a notice is complete, we promptly remove the content or block access to it, and tell you. If something is missing, we write back and ask for it.",
+          "If we have the email address of the person who posted it, we tell them what was removed and why, and send them the notice, including the name and contact details in it, so that they can answer. If you'd rather they didn't see your own details, send the notice through a representative.",
+        ],
+      },
+      {
+        heading: "4. If your content was removed by mistake",
+        paragraphs: [
+          `If you had the right to use it, or we took down the wrong thing, send a counter-notice to the same address, ${E.email}. It must include:`,
+          "What was removed, and the link where it was.",
+          "This statement: “I swear, under penalty of perjury, that I have a good faith belief that the material was removed or disabled as a result of mistake or misidentification.”",
+          "Your name, address and phone number, and a statement that you consent to the jurisdiction of the US federal district court for the district where you live or, if you live outside the United States, of any district where we may be found, and that you will accept service of process from the person who sent the notice or their agent.",
+          "Your signature. Typing your full name is enough.",
+          "We send the counter-notice to the person who complained. Unless they tell us they have gone to court over it, we put the content back no sooner than 10 and no later than 14 business days after we received your counter-notice.",
+          "You can also ask us to look at the decision again without a counter-notice, as section 13 of our Terms of Service explains. Nothing on this page limits your rights under the law of the country where you live.",
+        ],
+      },
+      {
+        heading: "5. Repeat infringers",
+        paragraphs: ["We close the accounts of people who repeatedly infringe copyright, in appropriate circumstances. A notice that was withdrawn, or successfully answered with a counter-notice, doesn't count against an account."],
+      },
+    ],
+  },
+  es: {
+    title: "Derechos de autor",
+    intro: `Las personas añaden a ${B} sus propias fotos, música, vídeos y textos. Si algo de lo que hay aquí usa tu obra sin permiso, dínoslo y nos ocuparemos con rapidez. Esta página explica qué enviar, qué hacemos con ello y cómo responder si lo retirado era tuyo. Sigue la ley estadounidense de derechos de autor en internet (DMCA, 17 U.S.C. § 512), y puedes usarla vivas donde vivas.`,
+    action: {
+      label: "Enviar un aviso por correo",
+      subject: "Aviso de derechos de autor",
+      body: "1. La obra copiada (una descripción o un enlace al original):\n\n2. El enlace de tryethos.io a lo que la copia, y qué parte (foto, canción, texto…):\n\n3. Mi nombre, dirección, teléfono y correo:\n\n4. Creo de buena fe que el uso descrito no está autorizado por el titular de los derechos, su representante ni la ley.\n\n5. La información de este aviso es exacta y, bajo pena de perjurio, soy el titular de los derechos o estoy autorizado a actuar en su nombre.\n\n6. Firma (escribe tu nombre completo):\n",
+    },
+    sections: [
+      {
+        heading: "1. Dónde enviar un aviso",
+        paragraphs: [agentLine("es"), "El correo electrónico es la vía más rápida. Este contacto es solo para derechos de autor: para cualquier otra cosa ilegal o que incumpla nuestras normas, consulta la sección 13 de nuestros Términos del servicio."],
+      },
+      {
+        heading: "2. Qué debe incluir un aviso",
+        paragraphs: [
+          "La obra que dices que se ha copiado, o una lista si son varias.",
+          "El enlace al regalo o a la página que la copia, y qué parte es, para que podamos encontrarla.",
+          "Cómo contactar contigo: tu nombre, dirección, teléfono y correo.",
+          "Esta declaración: «Creo de buena fe que el uso descrito no está autorizado por el titular de los derechos, su representante ni la ley».",
+          "Esta declaración: «La información de este aviso es exacta y, bajo pena de perjurio, soy el titular de los derechos o estoy autorizado a actuar en su nombre».",
+          "Tu firma. Basta con escribir tu nombre completo.",
+          "Antes de escribir, piensa si la ley podría permitir ese uso, como el uso legítimo (fair use) o la cita. Quien afirma a sabiendas y en falso que algo infringe derechos puede tener que pagar los daños que cause.",
+        ],
+      },
+      {
+        heading: "3. Qué hacemos con él",
+        paragraphs: [
+          "Cuando un aviso está completo, retiramos el contenido o bloqueamos el acceso a él sin demora, y te lo decimos. Si falta algo, te escribimos para pedírtelo.",
+          "Si tenemos el correo de quien lo publicó, le decimos qué se ha retirado y por qué, y le enviamos el aviso, con el nombre y los datos de contacto que contenga, para que pueda responder. Si prefieres que no vea tus datos, envía el aviso a través de un representante.",
+        ],
+      },
+      {
+        heading: "4. Si tu contenido se retiró por error",
+        paragraphs: [
+          `Si tenías derecho a usarlo, o retiramos lo que no era, envía una contranotificación a la misma dirección, ${E.email}. Debe incluir:`,
+          "Qué se retiró y el enlace donde estaba.",
+          "Esta declaración: «Juro, bajo pena de perjurio, que creo de buena fe que el material se retiró o se bloqueó por un error o una identificación equivocada».",
+          "Tu nombre, dirección y teléfono, y una declaración de que aceptas la jurisdicción del tribunal federal de distrito de Estados Unidos del lugar donde vives o, si vives fuera de Estados Unidos, la de cualquier distrito en el que se nos pueda encontrar, y de que aceptarás las notificaciones judiciales de quien envió el aviso o de su representante.",
+          "Tu firma. Basta con escribir tu nombre completo.",
+          "Enviamos la contranotificación a quien se quejó. Salvo que nos diga que ha acudido a los tribunales por ello, volvemos a publicar el contenido no antes de 10 ni después de 14 días hábiles desde que recibimos tu contranotificación.",
+          "También puedes pedirnos que revisemos la decisión sin una contranotificación, como explica la sección 13 de nuestros Términos del servicio. Nada de esta página limita los derechos que te da la ley del país donde vives.",
+        ],
+      },
+      {
+        heading: "5. Infractores reincidentes",
+        paragraphs: ["Cerramos las cuentas de quienes infringen derechos de autor de forma reiterada, cuando las circunstancias lo justifican. Un aviso que se retiró, o al que se respondió con éxito con una contranotificación, no cuenta en contra de una cuenta."],
       },
     ],
   },

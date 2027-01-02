@@ -68,6 +68,7 @@ export async function MarketingFooter() {
           {press ? <FooterLink href={press.href}>{press.label}</FooterLink> : null}
           <FooterLink href="/legal/terms">{t("footer.terms")}</FooterLink>
           <FooterLink href="/legal/privacy">{t("footer.privacy")}</FooterLink>
+          <FooterLink href="/legal/copyright">{t("footer.copyright")}</FooterLink>
           {/* EU consumer law wants the way to withdraw easy to find, on every page (CRD art. 11a). */}
           <FooterLink href="/legal/withdraw">{t("footer.withdraw")}</FooterLink>
           <FooterLink href="/creators">{t("growth.creators.eyebrow")}</FooterLink>

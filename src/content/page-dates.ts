@@ -1,6 +1,6 @@
 import { ABOUT_PATH, ABOUT_UPDATED } from "@/content/about";
 import { ECARD_PAGES } from "@/content/ecards";
-import { LEGAL_UPDATED, PRIVACY_UPDATED } from "@/content/legal";
+import { COPYRIGHT_UPDATED, LEGAL_UPDATED, PRIVACY_UPDATED, TERMS_UPDATED } from "@/content/legal";
 import { PRESS_PATH } from "@/content/press";
 import { PT_LETTER_PATH, PT_LETTER_UPDATED } from "@/content/pt-letter";
 import { ADVENT_CALENDAR_LIVE, CELEBRATE_GIFTS_LIVE } from "@/templates/held";
@@ -209,7 +209,9 @@ export const PAGE_UPDATED: Readonly<Record<string, string>> = {
   "/pricing": "2026-11-26",
   // The date the legal pages print at the top.
   "/legal/*": LEGAL_UPDATED,
+  "/legal/terms": TERMS_UPDATED,
   "/legal/privacy": PRIVACY_UPDATED,
+  "/legal/copyright": COPYRIGHT_UPDATED,
   [ABOUT_PATH]: ABOUT_UPDATED,
   [PT_LETTER_PATH]: PT_LETTER_UPDATED,
   // Each ecard page (content/ecards) carries its own day: the routine that writes them adds one at a time.
