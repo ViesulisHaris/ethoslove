@@ -1,5 +1,29 @@
 [
  {
+  "slug": "valentines-day-pick-up-lines",
+  "keyword": "valentines day pick up lines",
+  "keyword_es": "piropos de san valentín",
+  "occasion": "valentines",
+  "templates": [
+   "fortune-cookie",
+   "doodle-note",
+   "sticker-bomb"
+  ],
+  "angle": "Valentine's pick-up lines sorted by who they're for (a partner of years, a crush, a group chat), cheesy ones that work because they're cheesy, and how to deliver one; picked by 'piropos de san valentín', where the Spanish results are generic phrase lists, not piropos. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "mothers-day-poems",
+  "keyword": "mothers day poems",
+  "keyword_es": "poemas para el día de la madre",
+  "occasion": "mothers-day",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "popup-card"
+  ],
+  "angle": "Short original Mother's Day poems by who's writing (a child, a grown son or daughter, from far away, for a mother who has died), plus how to write four lines of your own; picked by the Spanish keyword, where results are old anthologies. UK Mother's Day is 7 March 2027. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
   "slug": "happy-fathers-day-messages",
   "keyword": "happy fathers day messages",
   "keyword_es": "frases para el día del padre",
@@ -133,5 +157,217 @@
   "difficulty": 0,
   "rd": 2,
   "note": "Skipped 11 Dec 2026: Google's results for \"good morning beautiful\" are Steve Holy's song (knowledge panel, videos, lyrics), not texts to send, and the texting searches are covered by good-morning-messages-for-her. Retry only as a narrower phrase such as \"good morning beautiful text\" (590, KD 11). Still skipped 16 Dec 2026 for the 11 Dec reason. Still skipped 22 Dec 2026 for the same reason. Still skipped 29 Dec 2026 for the same reason (not rechecked: the search-data balance fell under $1)."
+ },
+ {
+  "slug": "songs-to-dedicate-to-your-girlfriend",
+  "keyword": "songs to dedicate to your girlfriend",
+  "keyword_es": "canciones para dedicar a mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "on-repeat",
+   "vinyl",
+   "music-box"
+  ],
+  "angle": "Songs to dedicate to her sorted by the moment (early days, years in, long distance, after a fight), and how to send one with a line that says why; the Spanish results are radio-station lists. Pairs with songs-to-dedicate-to-your-boyfriend. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "virtual-birthday-cake",
+  "keyword": "virtual birthday cake",
+  "keyword_es": "tarta de cumpleaños virtual",
+  "occasion": "birthday",
+  "templates": [
+   "birthday-cinema",
+   "light-the-candles",
+   "popup-card"
+  ],
+  "angle": "A birthday cake they can blow out on their phone: what a virtual cake can do, when it beats a photo of a cake, and what to write with it. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "funny-awards-for-boyfriend",
+  "keyword": "funny awards for boyfriend",
+  "keyword_es": "premios divertidos para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "the-award",
+   "the-council",
+   "front-page"
+  ],
+  "angle": "Funny award titles for a boyfriend (best blanket thief, most improved dishwasher loader) with the citation to write under each; the results are printable certificate shops. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "memory-jar-ideas",
+  "keyword": "memory jar ideas",
+  "keyword_es": "bote de los recuerdos",
+  "occasion": "just-because",
+  "templates": [
+   "jar-of-reasons",
+   "paper-hearts",
+   "scrapbook"
+  ],
+  "angle": "What to put in a memory jar for a partner or a friend, prompts for the notes, and how to keep one going through a year. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "time-capsule-letter",
+  "keyword": "time capsule letter",
+  "keyword_es": "carta para abrir en el futuro",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "midnight-countdown"
+  ],
+  "angle": "How to write a letter meant to be opened years later, for a partner, a child or yourself: what to put in, what dates well and what doesn't, and how to make sure it opens on the day. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "photo-collage-ideas-for-boyfriend",
+  "keyword": "photo collage ideas for boyfriend",
+  "keyword_es": "collage de fotos para mi novio",
+  "occasion": "just-because",
+  "templates": [
+   "favorite-person",
+   "coquette",
+   "scrapbook"
+  ],
+  "angle": "Photo collage ideas for him by theme (a year in photos, firsts, then and now), which photos to pick and what to write beside them; picked by the Spanish keyword, where the results are craft videos and shops. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "happy-birthday-mother-in-law",
+  "keyword": "happy birthday mother in law",
+  "keyword_es": "feliz cumpleaños suegra",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "bouquet",
+   "popup-card"
+  ],
+  "angle": "Birthday messages for a mother-in-law by how close you are (new to the family, years in, from your partner and you), warm without being stiff; picked by 'feliz cumpleaños suegra', where results are thin phrase lists. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "happy-birthday-granddaughter",
+  "keyword": "happy birthday granddaughter",
+  "keyword_es": "feliz cumpleaños nieta",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "party-animals",
+   "birthday-cinema"
+  ],
+  "angle": "Birthday messages for a granddaughter by age (little, teenager, grown), with what grandparents can say that parents can't; picked by the Spanish keyword. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "happy-birthday-grandson",
+  "keyword": "happy birthday grandson",
+  "keyword_es": "feliz cumpleaños nieto",
+  "occasion": "birthday",
+  "templates": [
+   "the-letter",
+   "party-animals",
+   "birthday-cinema"
+  ],
+  "angle": "Birthday messages for a grandson by age, with a memory-led structure for a longer one; picked by the Spanish keyword. Links to letter-to-my-grandson. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "letter-to-my-brother",
+  "keyword": "letter to my brother",
+  "keyword_es": "carta para mi hermano",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake"
+  ],
+  "angle": "What to put in a letter to your brother (a shared childhood detail, his wedding, a hard year, the thing you never said), with sample paragraphs; pairs with letter-to-my-sister. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "letter-to-my-grandfather",
+  "keyword": "letter to my grandpa",
+  "keyword_es": "carta para mi abuelo",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "keepsake"
+  ],
+  "angle": "A letter to a grandfather, living or gone: questions to ask him, memories to name, and sample paragraphs; pairs with letter-to-my-grandmother. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "miss-you-messages-for-him",
+  "keyword": "miss you messages for him",
+  "keyword_es": "frases de te echo de menos para mi novio",
+  "occasion": "long-distance",
+  "templates": [
+   "the-letter",
+   "text-thread",
+   "halfway"
+  ],
+  "angle": "Miss-you messages for him by situation (a work trip, long distance, a week apart, after a fight), with when to send them; the pair to miss-you-messages-for-her. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "thank-you-message-for-girlfriend",
+  "keyword": "thank you message for girlfriend",
+  "keyword_es": "mensaje de agradecimiento para mi novia",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "the-award",
+   "jar-of-reasons"
+  ],
+  "angle": "Thank-you messages for a girlfriend that name the specific thing she did, by situation (a hard month, a surprise, everyday things); the pair to thank-you-message-for-boyfriend. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "i-love-you-in-italian",
+  "keyword": "i love you in italian",
+  "keyword_es": "te quiero en italiano",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "text-thread"
+  ],
+  "angle": "Ti amo versus ti voglio bene and the phrases around them, with how to say and write each, checked against a dictionary; same format as the French and German posts. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "free-gift-ideas-for-boyfriend",
+  "keyword": "free gift ideas for boyfriend",
+  "keyword_es": "regalos para mi novio sin dinero",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "the-fine-print",
+   "jar-of-reasons"
+  ],
+  "angle": "Gifts for him that cost nothing but time (a letter, coupons, a playlist, a planned day), with how long each takes; picked by the Spanish keyword. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "goodbye-letter-to-a-friend",
+  "keyword": "goodbye letter to a friend moving away",
+  "keyword_es": "carta de despedida para una amiga",
+  "occasion": "just-because",
+  "templates": [
+   "the-letter",
+   "scrapbook",
+   "halfway"
+  ],
+  "angle": "A goodbye letter for a friend who is moving: what to say, how not to make it a eulogy, and sample paragraphs; picked by the Spanish keyword, which has far more searches than the English. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
+ },
+ {
+  "slug": "advent-calendar-ideas-for-boyfriend",
+  "keyword": "advent calendar ideas for boyfriend",
+  "keyword_es": "ideas calendario de adviento para mi novio",
+  "occasion": "christmas",
+  "templates": [
+   "the-stocking",
+   "string-the-lights"
+  ],
+  "angle": "Twenty-four things to put behind the doors for him, free and cheap, plus notes to write on the days you have nothing. Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch). The Advent Calendar template is held back (src/templates/held.ts); add it here if it is live by then.",
+  "not_before": "2027-09-22"
+ },
+ {
+  "slug": "letter-to-my-crush",
+  "keyword": "letter to my crush",
+  "keyword_es": "carta para mi crush",
+  "occasion": "just-because",
+  "templates": [
+   "doodle-note",
+   "the-letter",
+   "heart-popup"
+  ],
+  "angle": "How to write a letter to a crush that says enough without saying too much: a structure, sample letters by how well you know them, and how to hand it over. Distinct from secret-admirer-notes (anonymous) and how-to-ask posts (the spoken question). Added on the 2 Jan 2027 refill (no search data: balance under $1; chosen with WebSearch)."
  }
 ]

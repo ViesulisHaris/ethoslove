@@ -90,7 +90,7 @@ export const post: BlogPost = {
           items: [
             "**Recreate your first date.** The same restaurant and the same order, or the same food ordered in, on the same sofa, if that's how it started. Tell them at the door: \"We're going back to the beginning.\"",
             "**Cook the meal from a trip.** The pasta you had in Lisbon, the curry from that week away. Shop the day before. If it goes wrong, you have a better story than any restaurant would give you.",
-            "**A candlelit dinner at home, done properly.** A tablecloth, real napkins, the playlist you made, phones in a drawer. It's the same food, but they'll notice the effort.",
+            "**A candlelit dinner at home, done properly.** A tablecloth, real napkins, the playlist you made, phones in a drawer. It's the same food, but they'll notice the effort. For the whole evening planned, from the menu to the moment the gift opens, see [Valentine's Day ideas at home](/blog/valentines-day-ideas-at-home).",
             "**Read them the beginning.** Scroll back to the first messages you ever sent each other and read them aloud. Expect to laugh at both of you.",
             "**A tour of your story.** Walk or drive past the places that matter: where you met, your first home together, the bench where you made up after your worst argument. End at somewhere warm with dessert.",
             "**Their film night, entirely.** Their pick, their snacks, the blanket they like, and no comments from you about the plot.",
@@ -303,7 +303,7 @@ export const post: BlogPost = {
           items: [
             "**Repite vuestra primera cita.** El mismo restaurante y lo mismo para pedir, o la misma comida a domicilio en el mismo sofá si así empezó todo. Díselo en la puerta: «Volvemos al principio».",
             "**Cocina el plato de un viaje.** La pasta que comisteis en Lisboa, el curry de aquellas vacaciones. Haz la compra el día antes. Si sale mal, tendréis una historia mejor que la de cualquier restaurante.",
-            "**Una cena con velas en casa, como es debido.** Mantel, servilletas de tela, la lista de canciones que hiciste, los móviles en un cajón. La comida es la misma, pero notará el esfuerzo.",
+            "**Una cena con velas en casa, como es debido.** Mantel, servilletas de tela, la lista de canciones que hiciste, los móviles en un cajón. La comida es la misma, pero notará el esfuerzo. Para la noche entera planeada, del menú al momento en que se abre el regalo, mira las [ideas para San Valentín en casa](/blog/valentines-day-ideas-at-home).",
             "**Léele el principio.** Busca los primeros mensajes que os mandasteis y léeselos en voz alta. Cuenta con reíros de los dos.",
             "**Un recorrido por vuestra historia.** Pasa con esa persona, andando o en coche, por los sitios importantes: donde os conocisteis, vuestro primer piso juntos, el banco donde hicisteis las paces después de la peor discusión. Termina en algún sitio calentito con postre.",
             "**Su noche de peli, entera.** Su película, lo que le apetezca picar, su manta favorita y ni un comentario tuyo sobre el argumento.",

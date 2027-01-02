@@ -1,0 +1,104 @@
+{
+  "slug": "valentines-day-ideas-at-home",
+  "keyword": "valentines day ideas at home",
+  "search_data": "skipped: DataForSEO balance $0.66, under the $1 floor; competitor view from WebSearch only",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The lead promised 'six dinners' but the sixth is a breakfast; the Sunday breakfast line said it works 'with children asleep next door', which is wrong at breakfast time. Polish: the heading 'can't go wrong' next to pasta that 'goes wrong', a massage idea."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The anniversary post doesn't go 'room by room'; Fortune Cookie adds the message as its own last cookie, so 'make the last fortune the message' was wrong; 'corner shop print' fails US and UK readers; Spanish calques ('siguen llegando', 'bailar lento', 'mueve las horas', 'nada hay que calcular', 'con ellos', 'graciosa/gracia') and the template's Spanish name is 'La carta'. All claims otherwise verified against the manifests, Template.tsx, extras.tsx, fill.ts and the date."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Spa night and painting together recur across the current top results (Redfin, LoveToKnow, WeddingWire) and the post had neither: add both, in both languages. Polish: 'set to open now' is unclear, a heading with 'what to do at home', links to the for-him and girlfriend ideas posts."
+        }
+      ],
+      "applied": [
+        "Lead: 'six dinners' to 'dinner ideas' (EN and ES)",
+        "Sunday breakfast line rewritten: children help carry the tray (EN and ES)",
+        "Added a spa night and painting each other to the after-dinner list (EN and ES)",
+        "Anniversary-post link now says it has more on setting the room (EN and ES)",
+        "Fortune Cookie note: the last cookie holds your message (EN and ES)",
+        "'corner shop print' to 'a print from a photo kiosk'",
+        "Spanish: 'siguen emocionando', 'bailar agarrados', 'Adapta las horas', 'No hay que calcular nada', 'Se acuerdan de que te sentaste a la mesa', 'divertida... esa es la mitad', 'La carta'",
+        "Polish taken where it heads off a fix: 'a fraction of that' now has a clear subject; the table's gift row says 'scheduled to open at 9:30'; the questions game has three decks, as messages/en.json says; Spanish 'una copa servida'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Both round-1 fixes made. Instead of a pile of unrelated ideas it gives one evening you can run this week: the night to pick, a timed order with what to have ready, dinners, games, words to send and a set moment for the gift, with versions for children and for no money."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes made and every claim verified against the manifests, Template.tsx, extras.tsx, scheduled-screen.tsx, fill.ts, messages/en.json and the two sources. Top results are lists of unconnected ideas; this gives one timed evening, a plan for the 14th falling on a Sunday, a version for parents and lines to borrow."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Spa night and painting added in both languages. It turns the usual idea list (cooking, spa, painting, games, picnic, kids) into one timed evening with a what-to-have-ready table, dinners, a children's version, a free version, the 2027 Sunday answer and lines to borrow."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Heading 'can't go wrong' to 'you can pull off' (reader)",
+        "NRF phrasing 'second only to jewelry' (reader)",
+        "Heading with 'what to do at home on Valentine's Day' (search)",
+        "'Paint each other's portrait' / 'Pintad un retrato del otro' (search, editor)",
+        "FAQ answer to mention spa night and painting (search)",
+        "Links to the for-him and girlfriend ideas posts (search)",
+        "Indoor camp-out wording; film after dessert (search)",
+        "'tienda de fotos o máquina de revelado'; 'a fifteen-minute foot rub'; 'dishes' for 'washing-up' (editor)"
+      ]
+    }
+  ]
+}
