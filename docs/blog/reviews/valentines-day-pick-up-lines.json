@@ -1,0 +1,232 @@
+{
+  "slug": "valentines-day-pick-up-lines",
+  "keyword": "valentines day pick up lines",
+  "search_data": "skipped: DataForSEO balance $0.66, under the $1 floor; competitor view from WebSearch only",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 8,
+            "trust": 9
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "The text schedule planned a commute home on a Sunday; three text lines garbled ('in my phone, being cute', 'it looked exhausting', 'on read, or unwatered'); the library-card kids' line broke the joke; the Merriam-Webster paragraph repeated the research in a tangled sentence; the Doodle Note card's 'Both say yes' was unclear."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 8,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [
+            "Factual error: the post says Word Histories found \"Did it hurt when you fell from heaven?\" in The Tampa Tribune in January 1985. The 1985 text Word Histories quotes is a back-and-forth (\"Were you hurt?\" / \"Hurt? When?\" / \"When you fell.\" / \"Fell?\" / \"When you fell from heaven?\"), not that sentence. The quote is misattributed in the EN and ES body. One-sentence fix below."
+          ],
+          "summary": "Fix the Tampa Tribune misquote; say the Doodle Note answers are yours to write (defaults differ); 'a snack' and 'check you out' are double meanings in the clean section; 'Maths' is UK only; Spanish: 'te quiere' narrower than 'likes you', 'no de los de la caja', translated text lines, gender agreement, '¿Eres patatas fritas?'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 8,
+            "search": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Top results cover flirty lines for him or her and the post had none (add a section and an FAQ); the 'Have you tried the coffee here?' example read as the study's; 'cute' lines rated worst contradicted the 'cute lines for a crush' heading; 'a snack' and 'check you out' double meanings; 'Are you home?' reads as a real question."
+        }
+      ],
+      "applied": [
+        "Text schedule: 'before dinner' replaces 'on the way home', with new morning, mid-afternoon and before-dinner lines (EN and ES)",
+        "Plants, kids' crayon and fries lines rewritten; 'Maths' row now 'Numbers'",
+        "Doodle Note card: you write both answers, so both mean yes",
+        "Research paragraph: 100 lines, 'jokey, canned ones (cute/flippant)', the article's own 'What do you think of this band?' example; FAQ answer to match",
+        "Word Histories sentence now describes the 1985 exchange accurately, with its date (EN and ES)",
+        "Merriam-Webster paragraph deleted (EN and ES)",
+        "New section 'Flirty Valentine's pick-up lines for him or her' with a privacy tip, and an FAQ on it (EN and ES)",
+        "Nerdy section now links the Valentine's messages for him and her posts; the flirty-questions link moved to the flirty section",
+        "Spanish: 'a quien ya le gustas' x3, 'no de los de la caja', natural text lines, gender-neutral 'jugador dos (o mi jugadora dos)'"
+      ],
+      "rejected": [
+        "Editor's 'You're the best bookmark' kids' line: took the search reviewer's crayon line instead, which is still a pick-up line",
+        "Search's 'Is your name Home?' polish: the row was replaced by the reader's before-dinner fix"
+      ]
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made. The text intro said to send three ending before dinner while the table has six ending at night; the Doodle Note card's 'You write both answers, so both mean yes' didn't follow, and the crush section promises a way out while the note has no 'no' box. Polish: 'No respawns needed' doesn't land."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "All round-1 fixes are in and correct, and every claim checks against the code and today's sources; it sorts lines by who they're for, gives a send-time schedule and a true line to follow each, and adds a sourced history and research note, which none of the unsorted top lists cover."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "The 'jokey, canned' fix hadn't reached the Spanish FAQ, which said 'cursi' lines rate worst while the post recommends cursi lines. Polish: the flirty section is for him or her but links a boyfriend-only post; 'Sin vidas extra' reads oddly."
+        }
+      ],
+      "applied": [
+        "ES FAQ: 'graciosillas y prefabricadas'",
+        "Text intro: pick three or four from the table, spread from morning to night (EN and ES)",
+        "Doodle Note card: both boxes mean yes, so save it for a crush you're fairly sure of; you write the question and both answers (EN and ES)",
+        "Polish taken to head off a fix: flirty-questions link framed as for a boyfriend; 'player two' line now 'I'd give you the good controller' / 'Contigo no necesito vidas extra'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-2 fixes made correctly. 'A small grin' in the delivery paragraph contradicted step 1's 'Say it with a straight face'. Polish: wording of the lead's last clause, a more Valentine's partner line, 'Nerdy' heading."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Every product and source claim checks against the template code and the two outside pages, and the round-3 edits are correct in both languages; sorted by who the lines are for, with send times, a true line to follow each and sourced research, which the top lists lack."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The top results are big undifferentiated lists and, in Spanish, romantic-phrase dumps, while this post sorts usable lines by recipient and time of day and says how to deliver each and what true sentence to follow it with."
+        }
+      ],
+      "applied": [
+        "Delivery paragraph: 'a straight face' replaces 'a small grin' (ES 'cara muy seria' replaces 'media sonrisa')"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 4,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-3 fix made correctly. The 'player two' timing had the roles backwards: the line suits the moment you hand them the second controller. Polish: the lead's last clause, a more Valentine's partner line, the 'Nerdy' heading."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It's the only page for this search that sorts the lines by who they're for, tells you how and when to deliver one, and backs it with a cited study and the traced first print appearance of the most famous line; every product detail checks out against the code."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Instead of a pile of 45 to 65 lines, it tells you which line suits which person, when to send it, how to deliver it and what sincere thing to say after."
+        }
+      ],
+      "applied": [
+        "'Player two' timing: 'when you hand them the second controller' (ES 'cuando le pasas el segundo mando')",
+        "Polish raised in two rounds, taken to head off a fix: the lead now ends 'and how to follow each one with a true sentence' (ES 'y cómo acompañar cada uno con una frase sincera')"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 5,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It beats a top-result list of lines because it sorts them by who they're for, says when to send each one and what true sentence to put after it, and warns where a line would backfire."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The lines are sorted by who they're for, each with when and how to say it and the true sentence to follow, with a timed all-day text schedule, a hobby table and two sourced facts where rival list pages have padded one-liners."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the 45 to 65 line lists that rank, it says which line to use on whom, when to send it and what sincere sentence to say next, in both English and Spanish."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: Sticker Bomb note 'the shortest lines fit' could say 'only a few words fit'; the crush line 'dinner, you, Saturday?' could say Sunday night",
+        "Editor: 'had people rate 100 opening lines' could be 'studied 100 opening lines'; 'straight face' appears three times",
+        "Search: 'deliver it deadpan' in the partner section; reword the Spanish lead-in to the flirty-questions link"
+      ]
+    }
+  ]
+}

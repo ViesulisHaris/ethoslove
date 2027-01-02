@@ -214,7 +214,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Match the caption to what's in the photo: a pizza pun under a sunset just confuses people. Our [Valentine's Day photo ideas](/blog/valentines-day-photo-ideas) have pictures worth captioning.",
+          text: "Match the caption to what's in the photo: a pizza pun under a sunset just confuses people. Our [Valentine's Day photo ideas](/blog/valentines-day-photo-ideas) have pictures worth captioning, and if you'd rather say something out loud, our [Valentine's Day pick-up lines](/blog/valentines-day-pick-up-lines) come with how to deliver them.",
         },
         {
           type: "template",
@@ -462,7 +462,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Que el pie encaje con lo que sale en la foto: una frase de pizza bajo una puesta de sol solo despista. En nuestras [ideas de fotos para San Valentín](/blog/valentines-day-photo-ideas) hay fotos que merecen un buen pie.",
+          text: "Que el pie encaje con lo que sale en la foto: una frase de pizza bajo una puesta de sol solo despista. En nuestras [ideas de fotos para San Valentín](/blog/valentines-day-photo-ideas) hay fotos que merecen un buen pie, y si prefieres decir algo en voz alta, nuestros [piropos de San Valentín](/blog/valentines-day-pick-up-lines) vienen con cómo decirlos.",
         },
         {
           type: "template",
