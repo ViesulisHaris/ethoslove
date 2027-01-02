@@ -1,0 +1,147 @@
+{
+  "slug": "letter-to-my-future-husband",
+  "keyword": "letter to my future husband",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 9,
+            "usable": 9,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked to square 'three things' in the lead with 'four pieces' in the first section, to say the samples are shorter than the 300-400 words advised, to reword the odd proposal-post link, to say the scheduled link still has to be sent to him, and to make clear Keepsake holds one letter, not a stack of them."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "All product claims verified against the code. Asked to drop Leeds (European city; VOICE says Lisbon), fix an FAQ line that contradicted the body on mid-planning, cut a three-adjective sentence, fix Spanish 'lo que quieres de él', 'al final del pasillo' and two 'cuándo' errors, and write Keepsake's tier with {free:keepsake} instead of typing 'paid once'."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "answers": 9,
+            "better": 9,
+            "search": 9,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a heading with 'wedding day' (70 searches a month for the wedding-day variant), a greeting and sign-off for a husband whose name you don't know yet, as the top results give, and a correct sign-off instruction (a letter closes with your name, not his)."
+        }
+      ],
+      "applied": [
+        "Lead and first section now agree on three pieces, with the unsaid thing as an optional extra (EN, ES)",
+        "New line after the structure list: the samples are about 100 words, use them for tone",
+        "Proposal link reworded for a reader thinking of asking him herself",
+        "Scheduling paragraph says to send him the link the night before",
+        "Keepsake card: for a look back at your story or one of the letters, typed out with photos",
+        "H2 'A letter to your husband on your wedding day' / 'Una carta para tu marido el día de la boda'",
+        "Greeting and sign-off for a not-yet-met husband added (Dear future husband / Hi, stranger; Querido futuro esposo / Hola, desconocido)",
+        "Sign off with your name, or whatever he calls you",
+        "Leeds removed: 'two hours from home'",
+        "FAQ: 'when there's no ceremony waiting' (EN, ES)",
+        "Cut 'Warm, specific and short will always read well.'",
+        "Spanish fixes: 'lo que te gusta de él', 'en el altar', 'decírtelo cuando esté molesta', 'decírselo cuando algo vaya mal'",
+        "Keepsake tier written as {free:keepsake} (EN, ES)"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It splits the search into the three letters the reader might mean (engagement, wedding morning, before you've met), gives a sendable sample for each and says who hands it over and when; all five round-1 fixes made correctly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 9,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-1 fixes made, except the FAQ line 'when there's no ceremony waiting', which reads wrongly for the middle of the planning. Asked for 'a bad day in the middle of the planning, to remind him what the wedding is for' in both languages ('la mitad de los preparativos' also read as 'half the preparations')."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The one page that covers the engagement, wedding-morning and not-yet-met letters together, each with a specific sample and a way to hand it over, where the results mostly handle one of these; round-1 fixes all made."
+        }
+      ],
+      "applied": [
+        "FAQ 'When should I give my fiancé a letter?': 'The week after the proposal works well too, and so does a bad day in the middle of the planning, to remind him what the wedding is for.' / 'También funcionan la semana después de la pedida y un mal día en plena organización, para recordarle para qué es la boda.'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "It splits the search into the three letters the reader might mean (engagement, wedding morning, before you've met), gives a sendable sample for each and says who hands it over and when."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The only page for this search that answers all three letters the searcher might mean, each with a believable sample and a concrete when-and-how, and every product claim checks out against the code; round-2 fix made in both languages."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "No ranking page covers the engagement, wedding-morning and not-yet-met letters together with samples and a handover table; headings use the searchers' words and nothing overlaps an existing post."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish_not_applied": [
+        "Reader: 'shorter than a full page' for 'shorter than that'; say scheduling is a paid extra in the body",
+        "Editor: ES FAQ 'que se la entregue su testigo o una amiga'",
+        "Search: suggest copying it out by hand; mention prayer letters for the not-yet-met version"
+      ]
+    }
+  ]
+}

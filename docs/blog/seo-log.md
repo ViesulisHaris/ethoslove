@@ -7306,3 +7306,5 @@ Written by `scripts/seo/dfs.sh`: one row per call, cost in USD.
 | 2027-01-01T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: games-for-couples |
 | 2027-01-01T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: 3-year-anniversary-ideas |
 | 2027-01-01T10:20Z | dataforseo_labs/google/keyword_overview/live | 0.01248 | blog: 3-year-anniversary-ideas |
+| 2027-01-02T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.0126 | blog: letter-to-my-future-husband |
+| 2027-01-02T06:20Z | dataforseo_labs/google/keyword_overview/live | 0.01236 | blog: letter-to-my-future-husband |

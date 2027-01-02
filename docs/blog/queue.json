@@ -14,19 +14,6 @@
   "not_before": "2027-04-10"
  },
  {
-  "slug": "letter-to-my-future-husband",
-  "keyword": "letter to my future husband",
-  "keyword_es": "carta para mi futuro esposo",
-  "occasion": "just-because",
-  "templates": [
-   "the-letter",
-   "keepsake"
-  ],
-  "angle": "A letter to the man you will marry, for the engagement or the wedding morning, with structure, sample lines and how to schedule it to open on the day.",
-  "volume": 140,
-  "difficulty": 0
- },
- {
   "slug": "letter-to-my-sister",
   "keyword": "letter to my sister",
   "keyword_es": "carta para mi hermana",
