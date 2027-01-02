@@ -222,6 +222,10 @@ export function PublishSheet({
   const uploadsInFlight = Object.values(state.assets).some(
     (a) => a.status === "uploading" || a.status === "processing",
   );
+  // Photos picked a moment ago and not ready yet. They are nowhere but on this page, not in the gift and
+  // not kept on the device, so leaving it to pay or to sign in would send the gift without them.
+  const preparing = Object.values(state.assets).some((a) => a.status === "processing");
+  const unusable = Object.values(state.assets).filter((a) => a.kind === "photo" && a.status === "error" && a.error === "processing_failed").length;
   const uploadTotals = useMemo(() => {
     const local = Object.values(state.assets).filter((a) => a.local || a.status === "processing");
     return { total: local.length, done: local.filter((a) => a.status === "uploaded").length };
@@ -348,7 +352,8 @@ export function PublishSheet({
       ? { photos: serialized.photos.length, longLetter: notePaid.includes("longLetter"), thumbs: (state.data?.photos ?? []).slice(0, 4).map((photo) => photo.url) }
       : null;
   const noteOthers = options.removeWatermark || options.schedule || options.password || notePaid.some((extra) => extra !== "photos" && extra !== "longLetter");
-  const [strippingNote, setStrippingNote] = useState(false);
+  const [stripping, setStrippingNote] = useState(false);
+  const strippingNote = stripping || preparing;
   const money = (minor: number) => formatAmount(minor, currency, locale);
   const noteThumbs = (state.data?.photos ?? []).slice(0, 5).map((photo) => photo.url);
   // "A note with photos" can be bought for this gift: the "keep" version, a note of one to five
@@ -364,7 +369,7 @@ export function PublishSheet({
   }, [open, keepArm, pricedNote, state.authed]);
   /** Straight to checkout for one product on this template, from the step that takes the photos out. */
   const payFromKeepStep = async (product: "photos" | "extras") => {
-    if (keepPaying) return;
+    if (keepPaying || preparing) return;
     setKeepPaying(true);
     track(product === "photos" ? "letter_keep_tap" : "letter_keepfull_tap", { guest: !state.authed });
     track("pay_clicked", { template: slug, product, bump: false, second: false, reply: false, guest: !state.authed });
@@ -642,9 +647,10 @@ export function PublishSheet({
   // "One payment, no subscription" under a free publish read as if sending it cost something.
   const asksForMoney = publishAsksForMoney({ authed: state.authed, supabaseConfigured, inApp, paymentsEnabled, wouldNeedPayment, decision, giftReady: useGiftReady });
   // Guests can't upload before they have an account; those uploads run right after payment.
-  const guestProblems = problems.filter((p) => p !== "uploadsPending");
+  // One still being prepared can't wait for that: it has to be in the gift before they leave.
+  const guestProblems = problems.filter((p) => p !== "uploadsPending" || preparing);
   // The simpler panel folds a finished checklist into one line; anything still missing opens it again.
-  const checklistDone = payArm === "one" && (state.authed ? problems : guestProblems).length === 0;
+  const checklistDone = payArm === "one" && problems.every((p) => !state.authed && p === "uploadsPending");
 
   // Back from Stripe, signed in, everything in place: one less tap.
   // (Never past an unticked Terms box: termsMissing is declared above, with the box.)
@@ -656,6 +662,7 @@ export function PublishSheet({
     Boolean(decision?.ok) &&
     !busy &&
     !published &&
+    !preparing &&
     problems.every((p) => p === "uploadsPending");
   // A signed-in sender the panel will not let through: said to the server log once per state, a few
   // seconds in, so a gift that is paid for and stuck can be found (reasons and file states, no content).
@@ -804,14 +811,28 @@ export function PublishSheet({
               <section className="mt-7 rounded-xl border border-line bg-card p-5" data-testid="app-sign-in">
                 <p className="font-display text-xl">{t("signInTitle")}</p>
                 <p className="mt-1 mb-4 text-sm text-muted-foreground">{freeReply ? t("signInBlurbFreeReply") : t("signInBlurb")}</p>
-                <Button className="h-12 w-full rounded-full text-base" onClick={() => void signInInApp()}>
+                <Button className="h-12 w-full rounded-full text-base" disabled={preparing} onClick={() => void signInInApp()}>
                   {t("appSignIn")}
                 </Button>
               </section>
             ) : null}
+            {preparing ? (
+              <Notice tone="info" className="mt-6" data-testid="photos-preparing">
+                <span role="status" className="flex items-center gap-2.5">
+                  <Loader2 aria-hidden="true" className="size-4 shrink-0 animate-spin" />
+                  {t("photosPreparing")}
+                </span>
+              </Notice>
+            ) : unusable > 0 ? (
+              // Never ready, so not in the gift: said here, before they pay for it without.
+              <Notice tone="warn" className="mt-6" data-testid="photos-unusable">
+                {t("photosUnusable", { n: unusable })}
+              </Notice>
+            ) : null}
+
             {!state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? (
               <>
-                {paidElsewhere}
+                {preparing ? null : paidElsewhere}
                 <Paywall
                   manifest={manifest}
                   currency={currency}
@@ -856,13 +877,14 @@ export function PublishSheet({
                           : t("signInBlurb")}
                 </p>
                 {/* The card has its own title and blurb: no second "Welcome back" to a first-time guest (walk-make-8). */}
-                <AuthForm mode="login" next={next} compact bare />
+                {/* Signing in can leave the page, and a photo still being prepared would stay behind. */}
+                {preparing ? null : <AuthForm mode="login" next={next} compact bare />}
                 {!quiet && (ideaMode === "all" || (ideaMode === "buyers" && wouldNeedPayment && paymentsEnabled)) ? <IdeaWhereNote className="mt-3 text-center text-balance" /> : null}
               </section>
             ) : null}
 
             {state.authed && groupShown.pay === "panel" ? (
-              <GroupPayPanel manifest={manifest} currency={currency} locale={locale} ownedRows={ownedRows} returnTo={next} paymentsEnabled={paymentsEnabled} inApp={inApp} />
+              <GroupPayPanel manifest={manifest} currency={currency} locale={locale} ownedRows={ownedRows} returnTo={next} paymentsEnabled={paymentsEnabled} inApp={inApp} blocked={preparing} />
             ) : state.authed && groupShown.pay === "not_on_sale" ? (
               // A draft that holds a group's notes, opened while group cards are off: there is nothing
               // to buy, so no price and no button, only what checkout itself would answer.
@@ -876,14 +898,14 @@ export function PublishSheet({
                 photos={serialized?.photos.length ?? 0}
                 name={state.data.recipientName.trim()}
                 opensWhen={opensWhen}
-                busy={busy}
+                busy={busy || preparing}
                 onSend={() => void publish({ useGift: true })}
                 onPayInstead={() => setPayInstead(true)}
               />
             ) : state.authed && decision && !decision.ok && decision.reason === "payment_required" ? (
               paymentsEnabled || inApp ? (
                 <>
-                  {paidElsewhere}
+                  {preparing ? null : paidElsewhere}
                   <Paywall
                     manifest={manifest}
                     currency={currency}
@@ -894,7 +916,7 @@ export function PublishSheet({
                     returnTo={next}
                     freeReply={freeReply}
                     upgrade={upgrade}
-                    blocked={false}
+                    blocked={preparing}
                     ownedElsewhere={ownedElsewhere}
                     onAppUnlock={unlockInApp}
                     note={noteOffer}

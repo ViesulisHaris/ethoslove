@@ -14,6 +14,7 @@ import { groupGiftsEnabled } from "@/lib/group/flag";
 import { GroupUnavailableError, forgetGroupPhotos, keysOutOfCard, markGroupSent } from "@/lib/group/store";
 import { sendSignedGiftEmails } from "@/lib/group/signed-email";
 import { GIFTS_BUCKET, giftIdOfStoragePath, storageObjectKey } from "@/lib/gift/assets";
+import { giveCopyItsFiles, handOverFiles } from "@/lib/gift/own-files";
 import { deleteGiftStorage } from "@/lib/gift/storage-cleanup";
 import { lastChange } from "@/lib/gift/last-change";
 import { giftStoragePaths } from "@/lib/gift/storage-paths";
@@ -666,6 +667,9 @@ export async function duplicateGift(giftId: string): Promise<ActionResult<{ gift
       .select("id")
       .single();
     if (!error && data) {
+      // Its own photos, song and clip, so that deleting or changing the other gift never reaches this one.
+      const admin = getSupabaseAdminClient();
+      if (admin) await giveCopyItsFiles(admin, { userId: ctx.user.id, giftId: data.id, data: withoutHolidayExtra(source.data) }).catch((e) => console.error(`[gift-copy] files still shared: ${(e as Error).message}`));
       revalidatePath("/dashboard");
       return { ok: true, data: { giftId: data.id } };
     }
@@ -684,6 +688,13 @@ export async function deleteGift(giftId: string): Promise<ActionResult<null>> {
     .eq("user_id", ctx.user.id)
     .single();
   if (!gift) return { ok: false, error: "not_found" };
+  // A copy made before copies had their own files still uses this gift's: it gets them first.
+  const admin = getSupabaseAdminClient();
+  const handed = admin ? await handOverFiles(admin, { userId: ctx.user.id, giftId: gift.id }) : { errors: [] };
+  if (handed.errors.length) {
+    console.error(`[gift-delete] kept, a copy still needs its files: ${handed.errors.join("; ")}`);
+    return { ok: false, error: "storage_cleanup_failed" };
+  }
   const cleanup = await deleteGiftStorage(gift.id);
   if (cleanup.errors.length) return { ok: false, error: "storage_cleanup_failed" };
   // A group card's waiting photos go with it. Its rows cascade from the gift; the files are removed

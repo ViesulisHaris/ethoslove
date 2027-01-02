@@ -642,6 +642,8 @@
       "uploadsAfterPay": "Photos upload right after payment.",
       "ownedElsewhere": "Your purchase covers {templates}. This is a different template.",
       "openOwned": "Open {template} instead",
+      "photosPreparing": "Getting your photos ready. This only takes a moment.",
+      "photosUnusable": "{n, plural, one {One photo couldn’t be opened, so it isn’t in this gift. Close this to add another copy.} other {# photos couldn’t be opened, so they aren’t in this gift. Close this to add other copies.}}",
       "uploadingCount": "Uploading your files, {done} of {total}",
       "retryUploads": "Try again",
       "failed": {

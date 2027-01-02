@@ -642,6 +642,8 @@
       "uploadsAfterPay": "Las fotos se suben justo después del pago.",
       "ownedElsewhere": "Tu compra incluye {templates}. Esta es otra plantilla.",
       "openOwned": "Abrir {template}",
+      "photosPreparing": "Estamos preparando tus fotos. Es solo un momento.",
+      "photosUnusable": "{n, plural, one {No se pudo abrir una foto, así que no está en este regalo. Cierra esto para añadir otra copia.} other {No se pudieron abrir # fotos, así que no están en este regalo. Cierra esto para añadir otras copias.}}",
       "uploadingCount": "Subiendo tus archivos, {done} de {total}",
       "retryUploads": "Reintentar",
       "failed": {

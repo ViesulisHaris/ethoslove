@@ -500,11 +500,16 @@ export const useEditor = create<EditorState>((set, get) => {
 
   /** Files on their way up, by id, whichever of the photo picker, the autosave and Publish sent them. */
   const goingUp = new Map<string, Promise<void>>();
+  /** How often a photo was cropped or turned here. A trip that set off with an older one counts for nothing. */
+  const edits = new Map<string, number>();
 
   /** Sends a file up, once: whoever asks for it while it is on its way waits for that trip. */
   const uploadAsset = (id: string): Promise<void> => {
-    if (get().assets[id]?.status === "uploading") return goingUp.get(id) ?? Promise.resolve();
-    const sent = sendUp(id).finally(() => {
+    const onItsWay = goingUp.get(id);
+    if (get().assets[id]?.status === "uploading") return onItsWay ?? Promise.resolve();
+    // A photo cropped while it was going up is sent after that trip, never beside it: both go to the
+    // same place in Storage, and on a slow connection the uncropped one could land last and stay.
+    const sent = (onItsWay ? onItsWay.then(() => sendUp(id)) : sendUp(id)).finally(() => {
       if (goingUp.get(id) === sent) goingUp.delete(id);
     });
     goingUp.set(id, sent);
@@ -523,7 +528,9 @@ export const useEditor = create<EditorState>((set, get) => {
     if (!asset || !s.giftId || !s.authed || !SUPABASE_CONFIGURED || asset.storagePath || asset.status === "uploading") return;
     // Claimed before the first await, so two queues running at once can't both send it.
     setAsset(id, { status: "uploading", progress: 0, error: undefined });
-    const fail = (error: string) => setAsset(id, { status: "error", error, progress: 0 });
+    const edit = edits.get(id);
+    const replaced = () => edits.get(id) !== edit;
+    const fail = (error: string) => void (replaced() || setAsset(id, { status: "error", error, progress: 0 }));
     // The client library loads here, not with the editor: only a signed-in sender who is
     // uploading has a use for it.
     const { getSupabaseBrowserClient } = await import("@/lib/supabase/client");
@@ -559,8 +566,11 @@ export const useEditor = create<EditorState>((set, get) => {
     let failure = "network";
     for (let attempt = 0; attempt < 3; attempt++) {
       if (attempt) await new Promise((r) => setTimeout(r, attempt === 1 ? 1500 : 4000));
+      // Cropped since: the new one is waiting for this trip to end.
+      if (replaced()) return;
       try {
-        await uploadBlob({ url, headers, blob, timeoutMs: timeoutFor(blob.size), onProgress: (f) => setAsset(id, { progress: f }) });
+        await uploadBlob({ url, headers, blob, timeoutMs: timeoutFor(blob.size), onProgress: (f) => void (replaced() || setAsset(id, { progress: f })) });
+        if (replaced()) return;
         setAsset(id, { status: "uploaded", storagePath: path, progress: 1, error: undefined });
         persistLocal();
         persistRemote();
@@ -986,6 +996,7 @@ export const useEditor = create<EditorState>((set, get) => {
       if (!blob) return;
       const { blob: out, width, height } = await transformImage(blob, opts);
       await putBlob(id, out);
+      edits.set(id, (edits.get(id) ?? 0) + 1);
       if (asset?.objectUrl) URL.revokeObjectURL(asset.objectUrl);
       const objectUrl = URL.createObjectURL(out);
       set((s) => ({
