@@ -28,25 +28,50 @@ export type PublicGift = {
 const SIGNED_TTL = 60 * 60 * 24 * 7;
 const SIGNED_REVALIDATE = 60 * 60 * 24 * 6;
 
-const getSignedAssetUrlMap = unstable_cache(
-  async (paths: string[]): Promise<Record<string, string>> => {
-    const admin = getSupabaseAdminClient();
-    if (!admin) return {};
-    const unique = Array.from(new Set(paths.filter(isStoragePath))).sort();
-    if (unique.length === 0) return {};
+type SignedLinks = { at: number; map: Record<string, string> };
 
-    const { data: signed } = await admin.storage
-      .from(GIFTS_BUCKET)
-      .createSignedUrls(unique.map(storageObjectKey), SIGNED_TTL);
-    const map: Record<string, string> = {};
-    signed?.forEach((row, i) => {
-      if (row.signedUrl) map[unique[i]] = row.signedUrl;
-    });
-    return map;
-  },
-  ["gift-signed-assets-v1"],
-  { revalidate: SIGNED_REVALIDATE },
-);
+/** Links for a gift's files, or an error when Storage gave none or left some out. */
+class LinksMissing extends Error {
+  constructor(readonly map: Record<string, string>, message: string) {
+    super(message);
+  }
+}
+
+async function signLinks(paths: string[]): Promise<SignedLinks> {
+  const admin = getSupabaseAdminClient();
+  if (!admin) throw new LinksMissing({}, "not configured");
+  const { data: signed, error } = await admin.storage.from(GIFTS_BUCKET).createSignedUrls(paths.map(storageObjectKey), SIGNED_TTL);
+  const map: Record<string, string> = {};
+  signed?.forEach((row, i) => {
+    if (row.signedUrl) map[paths[i]] = row.signedUrl;
+  });
+  const missing = paths.length - Object.keys(map).length;
+  if (missing) throw new LinksMissing(map, error?.message ?? `${missing} of ${paths.length} files not signed`);
+  return { at: Date.now(), map };
+}
+
+// Only a full set is kept: an error is never cached. A few seconds of trouble in Storage used to be
+// kept as "no links", and the gift's photos stayed away for six days.
+const keptLinks = unstable_cache(signLinks, ["gift-signed-assets-v2"], { revalidate: SIGNED_REVALIDATE });
+
+async function getSignedAssetUrlMap(asked: string[]): Promise<Record<string, string>> {
+  const paths = Array.from(new Set(asked.filter(isStoragePath))).sort();
+  if (paths.length === 0) return {};
+  try {
+    const kept = await keptLinks(paths);
+    // Past its time the cache still answers once with what it had, while it fetches anew. Links made
+    // over a week ago have run out, so a gift opened again after that gets new ones straight away.
+    return Date.now() - kept.at < SIGNED_REVALIDATE * 1000 ? kept.map : (await signLinks(paths)).map;
+  } catch (first) {
+    // Once more, for a hiccup. What can be shown is shown, and the next opening asks again.
+    try {
+      return (await signLinks(paths)).map;
+    } catch (e) {
+      console.error(`[gift] files without a link: ${(e as Error).message}`);
+      return { ...(first instanceof LinksMissing ? first.map : {}), ...(e instanceof LinksMissing ? e.map : {}) };
+    }
+  }
+}
 
 export type PublicGiftMeta = {
   locale: GiftLocale;

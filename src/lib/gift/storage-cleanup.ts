@@ -3,7 +3,8 @@ import "server-only";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import type { Database } from "@/lib/supabase/types";
 import { GIFTS_BUCKET, REACTIONS_BUCKET } from "./assets";
-import { giftStorageObjectKeys } from "./storage-paths";
+import { pathsOthersUse } from "./own-files";
+import { giftStorageObjectKeys, giftStoragePathFromKey } from "./storage-paths";
 
 type AdminClient = NonNullable<ReturnType<typeof getSupabaseAdminClient>>;
 type Bucket = typeof GIFTS_BUCKET | typeof REACTIONS_BUCKET;
@@ -131,14 +132,24 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
   if (listed.errors.length) return { deleted: 0, kept: keep.size, errors: listed.errors };
 
   const leftovers = listed.files.filter((file) => !keep.has(file.key));
-  const stale = leftovers.filter((file) => file.putAt <= Date.now() - LEFTOVER_AFTER_MS).map((file) => file.key);
+  let stale = leftovers.filter((file) => file.putAt <= Date.now() - LEFTOVER_AFTER_MS).map((file) => file.key);
+  let shared = 0;
+  if (stale.length) {
+    // Taken out of this gift, but not out of a copy made of it while it was still in.
+    const { data: owner, error: unread } = await admin.from("gifts").select("user_id").eq("id", giftId).maybeSingle();
+    const others = owner ? await pathsOthersUse(admin, owner.user_id, giftId) : { paths: new Set<string>(), error: unread?.message ?? "gift gone" };
+    if (others.error) return { deleted: 0, kept: keep.size, errors: [others.error] };
+    const all = stale.length;
+    stale = stale.filter((key) => !others.paths.has(giftStoragePathFromKey(key)));
+    shared = all - stale.length;
+  }
   const removeErrors = await removeStorageKeys(admin, GIFTS_BUCKET, stale);
   if (removeErrors.length) return { deleted: 0, kept: keep.size, errors: removeErrors };
 
   // Marked as done once nothing is left waiting: until then a later opening, or the daily job, looks again.
   // The mark is when its sender last changed it (last-change.ts), and only if that is still so: an edit
   // made meanwhile keeps its own time, and is looked at the next time round.
-  const waiting = leftovers.length - stale.length;
+  const waiting = leftovers.length - stale.length - shared;
   if (waiting === 0)
     await admin
       .from("gifts")
@@ -146,5 +157,5 @@ export async function pruneOpenedGiftStorage(giftId: string): Promise<StorageCle
       .eq("id", giftId)
       .eq("updated_at", gift.updated_at);
 
-  return { deleted: stale.length, kept: keep.size + waiting, errors: [] };
+  return { deleted: stale.length, kept: keep.size + waiting + shared, errors: [] };
 }

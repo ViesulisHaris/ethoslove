@@ -51,6 +51,7 @@ export function AuthForm({
   email: knownEmail = "",
   title,
   subtitle,
+  stay = false,
 }: {
   mode: "login" | "signup";
   next?: string;
@@ -60,6 +61,8 @@ export function AuthForm({
   /** Said instead of "Welcome back" where the form is a step in something else (the editor's group card panel), with the line under it. */
   title?: string;
   subtitle?: string;
+  /** Only the emailed code, which signs in without leaving the page: for a page that holds something leaving would lose. */
+  stay?: boolean;
 }) {
   const t = useTranslations("auth");
   const locale = useLocale();
@@ -156,7 +159,7 @@ export function AuthForm({
         <div className="mt-6 flex flex-col items-center rounded-xl bg-accent p-6 text-center">
           <MailCheck className="size-8 text-coral" aria-hidden="true" />
           <p className="mt-3 font-medium">{t("linkSent")}</p>
-          <p className="mt-1 text-sm text-muted-foreground">{t("linkSentDetail", { email })}</p>
+          <p className="mt-1 text-sm text-muted-foreground">{t(stay ? "codeSentDetail" : "linkSentDetail", { email })}</p>
           <form onSubmit={verifyCode} className="mt-5 flex w-full max-w-xs flex-col gap-2">
             <Label htmlFor="otp" className="text-xs text-muted-foreground">{t("codeLabel")}</Label>
             <div className="flex gap-2">
@@ -178,7 +181,7 @@ export function AuthForm({
                 {codeState === "checking" ? "…" : t("verify")}
               </Button>
             </div>
-            {codeState === "wrong" ? <p role="alert" className="text-xs text-destructive">{t("codeWrong")}</p> : <p className="text-xs text-muted-foreground">{t("codeHint")}</p>}
+            {codeState === "wrong" ? <p role="alert" className="text-xs text-destructive">{t("codeWrong")}</p> : stay ? null : <p className="text-xs text-muted-foreground">{t("codeHint")}</p>}
           </form>
           <button type="button" onClick={() => { setStatus("idle"); setCode(""); }} className="mt-4 text-xs text-muted-foreground underline underline-offset-4">
             {t("useAnotherEmail")}
@@ -285,23 +288,27 @@ export function AuthForm({
             ) : null}
           </form>
 
-          <div className="my-6 flex items-center gap-3 text-xs text-muted-foreground uppercase">
-            <span className="h-px flex-1 bg-border" />
-            {t("or")}
-            <span className="h-px flex-1 bg-border" />
-          </div>
-          <div className="flex flex-col gap-3">
-            {APPLE_ENABLED ? (
-              <Button variant="outline" className="h-11 w-full rounded-full" onClick={() => oauth("apple")}>
-                <AppleIcon />
-                {t("continueWithApple")}
-              </Button>
-            ) : null}
-            <Button variant="outline" className="h-11 w-full rounded-full" onClick={() => oauth("google")}>
-              <GoogleIcon />
-              {t("continueWithGoogle")}
-            </Button>
-          </div>
+          {stay ? null : (
+            <>
+              <div className="my-6 flex items-center gap-3 text-xs text-muted-foreground uppercase">
+                <span className="h-px flex-1 bg-border" />
+                {t("or")}
+                <span className="h-px flex-1 bg-border" />
+              </div>
+              <div className="flex flex-col gap-3">
+                {APPLE_ENABLED ? (
+                  <Button variant="outline" className="h-11 w-full rounded-full" onClick={() => oauth("apple")}>
+                    <AppleIcon />
+                    {t("continueWithApple")}
+                  </Button>
+                ) : null}
+                <Button variant="outline" className="h-11 w-full rounded-full" onClick={() => oauth("google")}>
+                  <GoogleIcon />
+                  {t("continueWithGoogle")}
+                </Button>
+              </div>
+            </>
+          )}
           {/* Said where the address is given, while the email about an unsent gift is on (lib/lifecycle/unsent-flag.ts). */}
           {unsentEmailsOn() ? (
             <p className="mt-4 text-center text-xs text-balance text-muted-foreground" data-testid="unsent-note">
@@ -311,12 +318,14 @@ export function AuthForm({
         </>
       )}
 
-      <p className="mt-7 text-center text-sm text-muted-foreground">
-        {mode === "login" ? t("noAccount") : t("haveAccount")}{" "}
-        <Link href={mode === "login" ? "/signup" : "/login"} className="inline-block py-2 font-medium text-coral">
-          {mode === "login" ? t("signupTitle") : t("loginTitle")}
-        </Link>
-      </p>
+      {stay ? null : (
+        <p className="mt-7 text-center text-sm text-muted-foreground">
+          {mode === "login" ? t("noAccount") : t("haveAccount")}{" "}
+          <Link href={mode === "login" ? "/signup" : "/login"} className="inline-block py-2 font-medium text-coral">
+            {mode === "login" ? t("signupTitle") : t("loginTitle")}
+          </Link>
+        </p>
+      )}
       <p className="mt-4 text-center text-xs text-muted-foreground">
         {t.rich("legalNote", {
           terms: (chunks) => (

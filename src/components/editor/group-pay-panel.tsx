@@ -25,6 +25,7 @@ export function GroupPayPanel({
   returnTo,
   paymentsEnabled,
   inApp = false,
+  blocked = false,
 }: {
   manifest: TemplateManifest;
   currency: Currency;
@@ -36,6 +37,8 @@ export function GroupPayPanel({
   paymentsEnabled: boolean;
   /** Inside the iPhone app nothing is sold outside the App Store: the panel says where to finish. */
   inApp?: boolean;
+  /** A photo is still being prepared: leaving for Stripe now would lose it. */
+  blocked?: boolean;
 }) {
   const t = useTranslations("editor.group.pay");
   const showCheckoutError = useCheckoutError();
@@ -51,7 +54,7 @@ export function GroupPayPanel({
   }, [manifest.slug, stepUp]);
 
   const pay = async () => {
-    if (busy) return;
+    if (busy || blocked) return;
     setBusy(true);
     track("group_pay_tap", { template: manifest.slug, stepUp });
     const result = await startCheckout({ product: "group", templateSlugs: [manifest.slug], currency, returnTo, locale }, { total: amount, category: manifest.tier });
@@ -85,7 +88,7 @@ export function GroupPayPanel({
         </p>
       ) : paymentsEnabled ? (
         <>
-          <Button type="button" className="mt-5 h-12 w-full rounded-full text-base" disabled={busy} onClick={() => void pay()} data-testid="group-pay-button">
+          <Button type="button" className="mt-5 h-12 w-full rounded-full text-base" disabled={busy || blocked} onClick={() => void pay()} data-testid="group-pay-button">
             {busy ? <Loader2 className="size-4 animate-spin" aria-hidden="true" /> : null}
             <span>{busy ? t("starting") : t("button", { price })}</span>
           </Button>

@@ -375,6 +375,28 @@ describe("fulfilment, guest", () => {
     expect(unlocks("u9")).toEqual([`the-letter@${PURCHASE}`]);
   });
 
+  // 2 Jan 2027: seen once with a real database, and the buyer was told their payment couldn't be confirmed.
+  it.each([[true, "confirms the purchase, with no second receipt"], [false, "still fails for a key that isn't this purchase's"]])("refused by the session's own key while the other path wrote it (%s): %s", async (written) => {
+    useDb({ profiles: [{ id: "u9", email: "buyer@example.com", locale: "en" }] });
+    const { meta } = metadata({ product: "single", templateSlugs: ["vinyl"] });
+    const db = state.db as { from: (table: string) => Record<string, unknown> };
+    const from = db.from.bind(db);
+    db.from = (table) => {
+      const query = from(table);
+      if (table !== "purchases") return query;
+      return Object.assign(Object.create(query), {
+        upsert: () => {
+          if (written) fake.tables.purchases = [{ id: PURCHASE, user_id: "u9", product: "single", status: "paid", kind: "single", stripe_session_id: "cs_test_1" }];
+          return { select: async () => ({ data: null, error: { code: "23505", message: 'duplicate key value violates unique constraint "purchases_stripe_session_id_key"' } }) };
+        },
+      });
+    };
+    const result = await fulfilCheckoutSession(session(meta));
+    expect(result.ok).toBe(written);
+    expect(unlocks("u9")).toEqual(written ? [`vinyl@${PURCHASE}`] : []);
+    expect(mail.notifyReceipt).not.toHaveBeenCalled();
+  });
+
   it("fills in what the live site's webhook didn't know when it wrote the purchase first", async () => {
     useDb({ purchases: [{ id: PURCHASE, user_id: "u9", product: "single", status: "paid", amount: 2398, currency: "eur", kind: null }] });
     const { meta } = metadata({ product: "single", templateSlugs: ["vinyl"], addEverything: true }, { ref: "tt-bio" });

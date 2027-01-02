@@ -10,6 +10,8 @@ import { AuthForm } from "@/components/auth/auth-form";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { track } from "@/lib/analytics/track";
+import { useEditor } from "@/lib/editor/store";
+import { useStranded } from "@/lib/editor/stranded";
 import { ETSY_MODE, rememberedEtsyOrder } from "@/lib/etsy/order-memory";
 
 /**
@@ -51,6 +53,9 @@ const ERRORS = new Set(["invalid_input", "email_required", "order_not_found", "n
  */
 export function EtsyClaim({ slug, locale, guest, returnTo, blocked, onLeave }: { slug: string; locale: GiftLocale; guest: boolean; returnTo: string; blocked: boolean; onLeave: () => void }) {
   const t = useTranslations("money.etsy");
+  // A checked order leaves the page, and a photo still being prepared would stay behind.
+  const stranded = useStranded();
+  const preparing = useEditor((s) => Object.values(s.assets).some((a) => a.status === "processing")) || stranded > 0;
   const [order, setOrder] = useState("");
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState(false);
@@ -156,7 +161,7 @@ export function EtsyClaim({ slug, locale, guest, returnTo, blocked, onLeave }: {
                 {t("openOther", { template: getManifest(other)?.name[locale] ?? other })}
               </Link>
             ) : null}
-            <Button type="submit" className="mt-1 h-12 w-full rounded-full text-base" disabled={busy || blocked} data-testid="etsy-submit">
+            <Button type="submit" className="mt-1 h-12 w-full rounded-full text-base" disabled={busy || blocked || preparing} data-testid="etsy-submit">
               {busy ? <Loader2 aria-hidden="true" className="size-4 animate-spin" /> : null}
               <span>{busy ? t("checking") : t("submit")}</span>
             </Button>
