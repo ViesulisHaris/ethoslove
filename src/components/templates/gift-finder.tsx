@@ -424,6 +424,7 @@ export function GiftFinder({
                    */}
                   <Link
                     href={`/create/${pick.slug}?ref=${REF}`}
+                    prefetch={false}
                     data-make
                     onClick={() => track("finder_pick", { template: pick.slug, action: "make" })}
                     className={cn(

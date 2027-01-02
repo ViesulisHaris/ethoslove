@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Check } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { ideaImage } from "@/lib/dates/art";
@@ -130,15 +131,13 @@ async function MembershipArt() {
       {/* every template: three real posters, fanned */}
       <div className="absolute top-[63cqw] left-[3cqw] h-[36cqw] w-[44cqw]">
         {POSTERS.map((slug, i) => (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
+          <Image
             key={slug}
             src={`/templates/${slug}/poster.jpg`}
             alt=""
             width={1170}
             height={1800}
-            loading="lazy"
-            decoding="async"
+            sizes="(min-width: 640px) 120px, 80px"
             className="absolute top-0 w-[19.5cqw] rounded-[1.6cqw] object-cover shadow-dusk-poster ring-[0.5cqw] ring-photo-paper/90"
             style={{ left: `${i * 11}cqw`, rotate: `${[-12, -2, 9][i]}deg`, translate: `0 ${[1.5, 0, 2][i]}cqw`, zIndex: i === 1 ? 2 : 1 }}
           />

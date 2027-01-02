@@ -26,6 +26,7 @@ export function HeroBestSellers({ label, picks }: { label: string; picks: HomePi
           <li key={m.slug} className="min-w-0">
             <Link
               href={`/create/${m.slug}`}
+              prefetch={false}
               onClick={() => track("gallery_pick", { template: m.slug, action: "home" })}
               data-hero-pick={m.slug}
               className="group block rounded-2xl focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2 focus-visible:ring-offset-blush-paper focus-visible:outline-none"

@@ -376,7 +376,7 @@ export function TripMatcher({ trips, giftSlug }: { trips: MatcherTrip[]; giftSlu
                         <img
                           src={trip.image}
                           srcSet={trip.srcSet ?? undefined}
-                          sizes="(min-width: 1280px) 260px, (min-width: 640px) 30vw, 90vw"
+                          sizes="(min-width: 1280px) 260px, (min-width: 640px) 30vw, (max-width: 639px) and (min-resolution: 2.2dppx) 260px, 90vw"
                           alt=""
                           width={800}
                           height={600}

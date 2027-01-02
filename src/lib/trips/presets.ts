@@ -1451,7 +1451,12 @@ export const getTrip = (id: string): Trip | undefined => TRIPS.find((t) => t.id 
 
 export const stopName = (stop: TripStop, locale: "en" | "es"): string => (locale === "es" && stop.es ? stop.es : stop.name);
 
-/** The smaller of the two sizes, for cards and phones. */
+/**
+ * The smaller of the two sizes, for cards and phones. A sharp phone asks for about 980 px for a card as
+ * wide as its screen, and the next file up is 1600 px: a megabyte of /trips was six of them. So the
+ * cards' `sizes` tell a screen past 2.2x that its slot is 260px, as heroSizes does (lib/dates/art.ts),
+ * and it takes this one, still two pixels in each of its own.
+ */
 export const tripImageSm = (path: string): string => path.replace(/\.webp$/, "-sm.webp");
 export const tripSrcSet = (path: string): string => `${tripImageSm(path)} 800w, ${path} 1600w`;
 

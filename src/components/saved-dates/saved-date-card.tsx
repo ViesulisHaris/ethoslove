@@ -82,7 +82,7 @@ function TripCoverImage({ trip }: { trip: TripCover | undefined }) {
   if (!trip) return <span className="absolute inset-0 bg-[linear-gradient(160deg,#dff0ff_0%,#c9dcf6_100%)]" />;
   return (
     <span className="absolute inset-0" style={{ background: `linear-gradient(160deg, ${trip.from} 0%, ${trip.to} 100%)` }}>
-      <img src={trip.src} srcSet={trip.srcSet} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
+      <img src={trip.src} srcSet={trip.srcSet} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, (max-width: 639px) and (min-resolution: 2.2dppx) 260px, 100vw" alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
     </span>
   );
 }

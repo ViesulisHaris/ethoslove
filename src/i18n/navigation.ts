@@ -1,5 +1,6 @@
 import { createNavigation } from "next-intl/navigation";
 import type { Currency } from "@/lib/pricing/products";
+import { pageOfLinked } from "@/lib/linked-path";
 import { LOCALES } from "./locales";
 import { routing } from "./routing";
 
@@ -19,8 +20,9 @@ const INSIDE_PREFIX = new RegExp(`^/(?:${CURRENCY_SEGMENTS.join("|")})/(?:${LOCA
  * the HTML and another in the browser: React error #418 on those pages. Both now read the same path.
  */
 export function publicPathname(pathname: string): string {
-  const bare = pathname.replace(INSIDE_PREFIX, "");
-  return bare === "" ? "/" : bare;
+  const bare = pathname.replace(INSIDE_PREFIX, "") || "/";
+  // The twin a link was served (src/lib/linked-path.ts) is drawn one segment below the page it stands for.
+  return pageOfLinked(bare) ?? bare;
 }
 
 export function usePathname(): string {

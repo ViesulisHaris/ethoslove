@@ -26,6 +26,9 @@ import { cn } from "@/lib/utils";
 import { posterFit } from "./poster-fit";
 import { useHoverFilm } from "./use-hover-film";
 
+/** A card's width in a grid of them, as the browser picks its poster's file; a row that scrolls sideways passes its own. */
+const GRID_SIZES = "(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw";
+
 /**
  * Gallery card. Poster at rest, the captured preview video plays on hover,
  * and "Try the live demo" mounts the real template inside the card.
@@ -34,7 +37,7 @@ import { useHoverFilm } from "./use-hover-film";
  * `linkQuery` rides on the card's two links (`?ref=watermark`), so where a visitor came from is in
  * the address of the editor they open, and survives a reload there on its way to checkout.
  */
-export function TemplateCard({ manifest, index = 0, badge, linkQuery = "", marker }: { manifest: TemplateManifest; index?: number; badge?: Featured; linkQuery?: string; marker?: string }) {
+export function TemplateCard({ manifest, index = 0, badge, linkQuery = "", marker, sizes = GRID_SIZES }: { manifest: TemplateManifest; index?: number; badge?: Featured; linkQuery?: string; marker?: string; sizes?: string }) {
   const locale = useLocale() as GiftLocale;
   const t = useTranslations();
   const [live, setLive] = useState(false);
@@ -93,7 +96,7 @@ export function TemplateCard({ manifest, index = 0, badge, linkQuery = "", marke
               // The tagline says what the poster shows; Bing flags an empty alt on every card.
               alt={manifest.tagline[locale]}
               fill
-              sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+              sizes={sizes}
               quality={75}
               priority={above}
               decoding={above ? "sync" : "async"}
@@ -160,7 +163,8 @@ export function TemplateCard({ manifest, index = 0, badge, linkQuery = "", marke
         {/* Never cut ("…", walk-front-15): three lines' room, a longer tagline takes a fourth, and the buttons below sit level along a row of cards whatever their lines do (the card fills its row's height, the buttons keep to its foot). */}
         <p data-card-line className="mt-1 min-h-[3lh] text-sm text-muted-foreground">{manifest.tagline[locale]}</p>
         <div className="mt-auto flex items-center gap-4 pt-3">
-          <Link href={`/create/${manifest.slug}${linkQuery}`} className="inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-full bg-forest px-4 text-sm font-medium text-cream transition-colors hover:bg-forest-raised sm:flex-none">
+          {/* Not prefetched: the editor is rendered per visit, so each card on screen asked the server twice for a page most visitors never open, and the tap asks for it again anyway. The other cards' links to it are the same. */}
+          <Link href={`/create/${manifest.slug}${linkQuery}`} prefetch={false} className="inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-full bg-forest px-4 text-sm font-medium text-cream transition-colors hover:bg-forest-raised sm:flex-none">
             {t("templates.makeThis")}
             <ArrowRight className="size-3.5" />
           </Link>
