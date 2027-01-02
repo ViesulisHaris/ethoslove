@@ -209,6 +209,34 @@ export function guestPaysOnSheet(sheet: { wouldNeedPayment: boolean; paymentsEna
 }
 
 /**
+ * Whether the send screen asks an Etsy buyer for their order number where it would otherwise let the
+ * gift go out free. What they bought is the full version, footer off, also of a free template (The
+ * Letter, Constellations: docs/marketing/ETSY.md), and with nothing paid in the gift there is no pay
+ * panel to hold the "Bought on Etsy" box: until 2 Jan 2027 they were asked only to sign in, and the
+ * gift they had paid for went out with the free one's footer. Signed in, it waits for the account's
+ * answer, and is never shown to one that has the template's unlock: the order is on it already.
+ */
+export function etsyBoxOnFreeGift(sheet: {
+  etsy: boolean;
+  tier: "free" | "premium";
+  authed: boolean;
+  /** The pay panel is shown to this guest: it holds the box itself. */
+  guestCanPay: boolean;
+  supabaseConfigured: boolean;
+  paymentsEnabled: boolean;
+  inApp: boolean;
+  groupDraft: boolean;
+  /** The account has the template's unlock; null until that is known. */
+  unlocked: boolean | null;
+  /** lib/gift/publish.ts's rule for a signed-in sender; null until their entitlement is known. */
+  decision: PublishDecision | null;
+}): boolean {
+  if (!sheet.etsy || sheet.tier !== "free" || !sheet.supabaseConfigured || !sheet.paymentsEnabled || sheet.inApp || sheet.groupDraft) return false;
+  if (!sheet.authed) return !sheet.guestCanPay;
+  return sheet.unlocked === false && sheet.decision?.ok === true;
+}
+
+/**
  * What the send screen says of a group card, for a draft that holds a group's notes on a template
  * made for them. With group cards on: the sign-in line that says a card is sent from an account,
  * and for a signed-in sender who has not paid for it, the card's own pay panel. With them off the

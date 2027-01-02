@@ -12,10 +12,15 @@ import { Input } from "@/components/ui/input";
 import { track } from "@/lib/analytics/track";
 import { ETSY_MODE, rememberedEtsyOrder } from "@/lib/etsy/order-memory";
 
+/** Told to every part of the page that reads the mode, when one of them changes it. */
+const ETSY_MODE_CHANGED = "ethos-etsy-mode";
+
 /**
  * Whether this visitor came from an Etsy order (the PDF's link, /etsy/<slug> → /create/<slug>?etsy=1).
  * Kept for the tab, so signing in on the way doesn't lose it. Read after mounting: the server can't
- * know, and the pay sheet only opens after a tap anyway.
+ * know, and the pay sheet only opens after a tap anyway. The send sheet and the pay panel in it both
+ * read it, so "Not from Etsy?" in one is heard by the other, and takes `etsy=1` off the address: left
+ * there, the next part to open would read it and bring the box back.
  */
 export function useEtsyMode(): [boolean, (on: boolean) => void] {
   const [on, setOn] = useState(false);
@@ -29,9 +34,18 @@ export function useEtsyMode(): [boolean, (on: boolean) => void] {
       // Storage blocked: only the link itself says so.
       setOn(new URLSearchParams(window.location.search).get("etsy") === "1");
     }
+    const changed = (event: Event) => setOn((event as CustomEvent<boolean>).detail);
+    window.addEventListener(ETSY_MODE_CHANGED, changed);
+    return () => window.removeEventListener(ETSY_MODE_CHANGED, changed);
   }, []);
   const set = (next: boolean) => {
     setOn(next);
+    window.dispatchEvent(new CustomEvent(ETSY_MODE_CHANGED, { detail: next }));
+    const url = new URL(window.location.href);
+    if (!next && url.searchParams.has("etsy")) {
+      url.searchParams.delete("etsy");
+      window.history.replaceState(window.history.state, "", url.toString());
+    }
     try {
       if (next) sessionStorage.setItem(ETSY_MODE, "1");
       else sessionStorage.removeItem(ETSY_MODE);
@@ -48,8 +62,9 @@ const ERRORS = new Set(["invalid_input", "email_required", "order_not_found", "n
  * "Bought on Etsy": in place of prices, the order number (and, without an account, an email). The
  * server asks Etsy whether that order is paid and for this template (app/api/etsy/claim); then the
  * gift goes out the way a paid one does, through the sign-in a guest checkout gets.
+ * `free`: without the order this gift would go out free, so the way out of the box names no prices.
  */
-export function EtsyClaim({ slug, locale, guest, returnTo, blocked, onLeave }: { slug: string; locale: GiftLocale; guest: boolean; returnTo: string; blocked: boolean; onLeave: () => void }) {
+export function EtsyClaim({ slug, locale, guest, returnTo, blocked, free = false, onLeave }: { slug: string; locale: GiftLocale; guest: boolean; returnTo: string; blocked: boolean; free?: boolean; onLeave: () => void }) {
   const t = useTranslations("money.etsy");
   const [order, setOrder] = useState("");
   const [email, setEmail] = useState("");
@@ -161,8 +176,8 @@ export function EtsyClaim({ slug, locale, guest, returnTo, blocked, onLeave }: {
               <span>{busy ? t("checking") : t("submit")}</span>
             </Button>
           </form>
-          <button type="button" onClick={onLeave} className="mt-3 min-h-11 w-full text-center text-sm text-muted-foreground underline-offset-4 hover:text-ink hover:underline">
-            {t("notEtsy")}
+          <button type="button" onClick={onLeave} data-testid="etsy-leave" className="mt-3 min-h-11 w-full text-center text-sm text-muted-foreground underline-offset-4 hover:text-ink hover:underline">
+            {t(free ? "notEtsyFree" : "notEtsy")}
           </button>
         </>
       )}

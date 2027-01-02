@@ -34,7 +34,7 @@ import { refusalOf } from "@/lib/gift/publish-refusals";
 import { BRAND } from "@/config/brand";
 import { getIdeaHint } from "@/app/actions/monthly-idea";
 import type { IdeaHint, IdeaMode } from "@/lib/lifecycle/monthly-idea";
-import { useEtsyMode } from "./etsy-claim";
+import { EtsyClaim, useEtsyMode } from "./etsy-claim";
 import { FreeTermsBox } from "./free-terms-box";
 import { IdeaWhereNote } from "./idea-where-note";
 import { Button } from "@/components/ui/button";
@@ -47,7 +47,7 @@ import {
 } from "@/components/ui/sheet";
 import { AuthForm } from "@/components/auth/auth-form";
 import { keepAsWritten } from "@/components/shared/keep-as-written";
-import { groupOnSheet, guestPaysOnSheet, publishAsksForMoney, replyTokenFrom, resumePath, templatePlan, type UpgradeQuote } from "@/components/pricing/offers";
+import { etsyBoxOnFreeGift, groupOnSheet, guestPaysOnSheet, publishAsksForMoney, replyTokenFrom, resumePath, templatePlan, type UpgradeQuote } from "@/components/pricing/offers";
 import { fetchUpgradeQuote } from "@/components/pricing/upgrade-quote";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/config/site";
@@ -118,7 +118,7 @@ export function PublishSheet({
   // app's, and once the app says a purchase went through the gift goes out as it does back from Stripe.
   const inApp = useInApp();
   // Inside the app or in Etsy mode the monthly idea's notice can't be shown: no box, no line, no enrolment.
-  const [etsy] = useEtsyMode();
+  const [etsy, setEtsy] = useEtsyMode();
   const quiet = inApp || etsy;
   const [ideaHintNow, setIdeaHintNow] = useState<IdeaHint>("none");
   const [appUnlocked, setAppUnlocked] = useState(false);
@@ -582,6 +582,19 @@ export function PublishSheet({
   // Whether group cards are on or off: the server asks for the group card's own unlock either way.
   const groupDraft = Boolean(manifest.features.group && (serialized?.contributions?.length ?? 0) > 0);
   const guestCanPay = guestPaysOnSheet({ wouldNeedPayment, paymentsEnabled, groupDraft });
+  // Bought on Etsy, with nothing paid in the gift: the order number all the same, never the free way out.
+  const etsyBox = etsyBoxOnFreeGift({
+    etsy,
+    tier: manifest.tier,
+    authed: state.authed,
+    guestCanPay,
+    supabaseConfigured,
+    paymentsEnabled,
+    inApp,
+    groupDraft,
+    unlocked: entitlement ? entitlement.unlocked : null,
+    decision,
+  });
   // Paid for in this browser with another address (./paid-elsewhere): said above the pay panel, and
   // only when this gift would cost nothing more on that account. A gift that is out stays where it is.
   const elsewhere = usePaidElsewhere(slug, state.userId, state.hydrated && state.status === "draft" && supabaseConfigured && paymentsEnabled && !quiet && wouldNeedPayment);
@@ -650,6 +663,8 @@ export function PublishSheet({
   // (Never past an unticked Terms box: termsMissing is declared above, with the box.)
   const canAutoPublish =
     !termsMissing &&
+    // An Etsy buyer who signed in before giving the order number: the free version must not go out on its own.
+    !etsyBox &&
     (appUnlocked || goesOutByItself({ resume, status: state.status, keptHere: state.keptHere })) &&
     open &&
     state.authed &&
@@ -836,12 +851,13 @@ export function PublishSheet({
                 />
               </>
             ) : null}
-            {noteOffer && noteFree && !state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? (
+            {/* Never to an Etsy buyer, whose order covers what this takes out. */}
+            {noteOffer && noteFree && !etsy && !state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? (
               <FreeNoteOption photos={noteOffer.photos} chars={noteLetter} max={FREE_NOTE_MAX_CHARS} others={noteOthers} busy={strippingNote} onShorten={shortenNote} onSendFree={sendAsNote} onAsk={askedToSendFree} keep={keepStep} />
             ) : null}
             {/* A guest who isn't ready to pay: one email with the way back to this gift (api/gift/later). */}
             {manifest.tier === "premium" && !state.authed && supabaseConfigured && !inApp && guestCanPay && !showSignIn ? <EmailMeGift slug={manifest.slug} locale={locale} /> : null}
-            {!state.authed && supabaseConfigured && !inApp && (!guestCanPay || showSignIn) ? (
+            {!state.authed && supabaseConfigured && !inApp && !etsyBox && (!guestCanPay || showSignIn) ? (
               <section className="mt-7 rounded-xl border border-line bg-card p-5" data-testid="publish-sign-in">
                 <p className="font-display text-xl">{t("signInTitle")}</p>
                 <p className="mt-1 mb-4 text-sm text-muted-foreground">
@@ -859,6 +875,10 @@ export function PublishSheet({
                 <AuthForm mode="login" next={next} compact bare />
                 {!quiet && (ideaMode === "all" || (ideaMode === "buyers" && wouldNeedPayment && paymentsEnabled)) ? <IdeaWhereNote className="mt-3 text-center text-balance" /> : null}
               </section>
+            ) : null}
+
+            {etsyBox ? (
+              <EtsyClaim slug={slug} locale={locale} guest={!state.authed} returnTo={next} blocked={!state.authed && guestProblems.length > 0} free onLeave={() => setEtsy(false)} />
             ) : null}
 
             {state.authed && groupShown.pay === "panel" ? (
@@ -914,7 +934,7 @@ export function PublishSheet({
                 </Notice>
               )
             ) : null}
-            {noteOffer && noteFree && state.authed && !needsGroup && decision && !decision.ok && decision.reason === "payment_required" ? (
+            {noteOffer && noteFree && !etsy && state.authed && !needsGroup && decision && !decision.ok && decision.reason === "payment_required" ? (
               <FreeNoteOption photos={noteOffer.photos} chars={noteLetter} max={FREE_NOTE_MAX_CHARS} others={noteOthers} busy={strippingNote} onShorten={shortenNote} onSendFree={sendAsNote} onAsk={askedToSendFree} keep={keepStep} />
             ) : null}
 
@@ -966,6 +986,7 @@ export function PublishSheet({
                 ((decision && !decision.ok && decision.reason === "payment_required") ||
                   (!state.authed && guestCanPay && !showSignIn) ||
                   (!state.authed && inApp) ||
+                  etsyBox ||
                   // Under the sign-in card a disabled "Publish now" does nothing (walk-make-8).
                   (!state.authed && supabaseConfigured)) &&
                   "hidden",

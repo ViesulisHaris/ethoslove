@@ -393,8 +393,8 @@ describe("the send screen", () => {
 
   it("gives every payment and sign-in the address that names this gift", () => {
     expect(sheet).toContain("const next = resumePath(slug, asReply, state.comesBackBy());");
-    // Checkout from the pay panel, the group card's and the step that keeps the photos, and signing in.
-    expect(sheet.match(/returnTo(?:=\{|: )next\b/g)).toHaveLength(4);
+    // Checkout from the pay panel, the group card's and the step that keeps the photos, the Etsy order's box, and signing in.
+    expect(sheet.match(/returnTo(?:=\{|: )next\b/g)).toHaveLength(5);
     expect(sheet).toContain("<AuthForm mode=\"login\" next={next} compact bare />");
     expect(sheet).not.toMatch(/returnTo=\{(?!next\})/);
   });
