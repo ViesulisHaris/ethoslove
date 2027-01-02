@@ -21,6 +21,7 @@ import { startCheckout, useCheckoutError } from "@/components/pricing/checkout";
 import { useCurrency } from "@/lib/pricing/use-currency";
 import { getManifest } from "@/templates/manifests";
 import { useEditor } from "@/lib/editor/store";
+import { useStranded } from "@/lib/editor/stranded";
 import { stuckUploads, type StuckUpload } from "@/lib/editor/failed-uploads";
 import { refusedPart, type NamedPart } from "@/lib/gift/unfinished-parts";
 import { LIMITS } from "@/config/site";
@@ -224,7 +225,11 @@ export function PublishSheet({
   );
   // Photos picked a moment ago and not ready yet. They are nowhere but on this page, not in the gift and
   // not kept on the device, so leaving it to pay or to sign in would send the gift without them.
-  const preparing = Object.values(state.assets).some((a) => a.status === "processing");
+  const processing = Object.values(state.assets).some((a) => a.status === "processing");
+  // The same for files the browser wouldn't keep. Signed in they are on their way up; a guest signs in first.
+  const stranded = useStranded();
+  const preparing = processing || stranded > 0;
+  const mustSignIn = !processing && stranded > 0 && !state.authed;
   const unusable = Object.values(state.assets).filter((a) => a.kind === "photo" && a.status === "error" && a.error === "processing_failed").length;
   const uploadTotals = useMemo(() => {
     const local = Object.values(state.assets).filter((a) => a.local || a.status === "processing");
@@ -244,6 +249,8 @@ export function PublishSheet({
     return () => window.clearTimeout(id);
   }, [open]);
   const lastingProblem = stuckItems.some((item) => item.reason !== "waiting");
+  // A photo or song this device no longer has: never sent without by itself. The sender adds it again, or takes it out.
+  const lost = stuckItems.some((item) => item.reason === "missing");
   const showStuck = stuckItems.length > 0 && (lastingProblem || graceOver);
   const failedLabel = (item: StuckUpload) =>
     item.group === "song"
@@ -663,6 +670,7 @@ export function PublishSheet({
     !busy &&
     !published &&
     !preparing &&
+    !lost &&
     problems.every((p) => p === "uploadsPending");
   // A signed-in sender the panel will not let through: said to the server log once per state, a few
   // seconds in, so a gift that is paid for and stuck can be found (reasons and file states, no content).
@@ -776,7 +784,7 @@ export function PublishSheet({
                       .map((key) => <ChecklistItem key={key} bad={problems.includes(key)} label={t(`problems.${key}`, { min: groupRules.min, max: key === "contributionNote" ? groupRules.noteMax : groupRules.max })} />)
                   : null}
               </ul>
-              {state.authed && showStuck ? (
+              {(state.authed || lost) && showStuck ? (
                 <div className="mt-3 rounded-2xl border border-coral/40 bg-coral/5 p-3" role="alert" data-testid="failed-uploads">
                   <ul className="flex flex-col gap-3">
                     {stuckItems.map((item) => (
@@ -811,12 +819,19 @@ export function PublishSheet({
               <section className="mt-7 rounded-xl border border-line bg-card p-5" data-testid="app-sign-in">
                 <p className="font-display text-xl">{t("signInTitle")}</p>
                 <p className="mt-1 mb-4 text-sm text-muted-foreground">{freeReply ? t("signInBlurbFreeReply") : t("signInBlurb")}</p>
-                <Button className="h-12 w-full rounded-full text-base" disabled={preparing} onClick={() => void signInInApp()}>
+                <Button className="h-12 w-full rounded-full text-base" disabled={processing} onClick={() => void signInInApp()}>
                   {t("appSignIn")}
                 </Button>
               </section>
             ) : null}
-            {preparing ? (
+            {mustSignIn && !showSignIn && !inApp ? (
+              <Notice tone="warn" className="mt-6" data-testid="photos-stranded">
+                <p>{t("photosStranded")}</p>
+                <Button type="button" variant="outline" className="mt-3 h-10 w-full rounded-full" onClick={() => setShowSignIn(true)} data-testid="stranded-sign-in">
+                  {t("photosStrandedSignIn")}
+                </Button>
+              </Notice>
+            ) : preparing && !mustSignIn ? (
               <Notice tone="info" className="mt-6" data-testid="photos-preparing">
                 <span role="status" className="flex items-center gap-2.5">
                   <Loader2 aria-hidden="true" className="size-4 shrink-0 animate-spin" />
@@ -866,7 +881,9 @@ export function PublishSheet({
               <section className="mt-7 rounded-xl border border-line bg-card p-5" data-testid="publish-sign-in">
                 <p className="font-display text-xl">{t("signInTitle")}</p>
                 <p className="mt-1 mb-4 text-sm text-muted-foreground">
-                  {groupShown.signIn === "group"
+                  {mustSignIn
+                    ? t("photosStranded")
+                    : groupShown.signIn === "group"
                     ? t("signInBlurbGroup")
                     : groupShown.signIn === "plain"
                       ? t("signInBlurb")
@@ -878,7 +895,7 @@ export function PublishSheet({
                 </p>
                 {/* The card has its own title and blurb: no second "Welcome back" to a first-time guest (walk-make-8). */}
                 {/* Signing in can leave the page, and a photo still being prepared would stay behind. */}
-                {preparing ? null : <AuthForm mode="login" next={next} compact bare />}
+                {processing ? null : mustSignIn ? <AuthForm mode="login" next={next} compact bare stay /> : <AuthForm mode="login" next={next} compact bare />}
                 {!quiet && (ideaMode === "all" || (ideaMode === "buyers" && wouldNeedPayment && paymentsEnabled)) ? <IdeaWhereNote className="mt-3 text-center text-balance" /> : null}
               </section>
             ) : null}

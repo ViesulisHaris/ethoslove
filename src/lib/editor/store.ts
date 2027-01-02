@@ -760,7 +760,7 @@ export const useEditor = create<EditorState>((set, get) => {
               swept[id] = swept[path] = `idb:${id}`;
             } else assets[id] = { id, kind: assets[id]?.kind ?? "photo", local: false, storagePath: path, status: "uploaded", progress: 1, objectUrl: map[path] };
           }
-          const rehydrated = await rehydrate({ ...here, data: withRefs(here.data, swept, swept), uploaded }, assets, { nameMissing: true });
+          const rehydrated = await rehydrate({ ...here, data: withRefs(here.data, swept, swept), uploaded }, assets);
           data = shown(rehydrated.data);
           assets = rehydrated.assets;
           keptHere = true;
@@ -775,6 +775,7 @@ export const useEditor = create<EditorState>((set, get) => {
           removeWatermark = left.removeWatermark;
         }
       } else if (local) {
+        // Named, not dropped: a guest back from paying would otherwise see the gift go out by itself without it.
         const rehydrated = await rehydrate(local, {});
         data = rehydrated.data;
         assets = rehydrated.assets;
@@ -1543,10 +1544,10 @@ export function pageScope(slug: string, reply: boolean): string {
 }
 
 /**
- * Turn a stored draft (idb refs) back into previewable object URLs. A file whose blob is gone is
- * dropped, or with `nameMissing` left pointing at it, so the checklist names it (stuckUploads).
+ * Turn a stored draft (idb refs) back into previewable object URLs. A file whose blob is gone
+ * is left pointing at it, so the checklist names it (stuckUploads).
  */
-async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecord>, { nameMissing = false } = {}) {
+async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecord>) {
   const assets: Record<string, AssetRecord> = { ...existing };
   const ids = localAssetIds(local.data);
   const blobs = new Map<string, Blob>();
@@ -1563,7 +1564,10 @@ async function rehydrate(local: EditorDraft, existing: Record<string, AssetRecor
     // name can be the photo as it was before a crop.
     const stored = local.uploaded?.[id] ?? (blob ? undefined : existing[id]?.storagePath);
     if (!blob) {
-      if (!stored) return nameMissing ? `idb:${id}` : undefined;
+      if (!stored) {
+        assets[id] = { id, kind, local: false, status: "error", error: "missing_blob", progress: 0 };
+        return `idb:${id}`;
+      }
       // With the address it is shown by: a save finds a clip and its still frame by it (refsByUrl).
       assets[id] = { ...existing[id], id, kind, local: false, storagePath: stored, status: "uploaded", progress: 1 };
       return stored;

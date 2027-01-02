@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { track } from "@/lib/analytics/track";
 import { useEditor } from "@/lib/editor/store";
+import { useStranded } from "@/lib/editor/stranded";
 import { ETSY_MODE, rememberedEtsyOrder } from "@/lib/etsy/order-memory";
 
 /**
@@ -53,7 +54,8 @@ const ERRORS = new Set(["invalid_input", "email_required", "order_not_found", "n
 export function EtsyClaim({ slug, locale, guest, returnTo, blocked, onLeave }: { slug: string; locale: GiftLocale; guest: boolean; returnTo: string; blocked: boolean; onLeave: () => void }) {
   const t = useTranslations("money.etsy");
   // A checked order leaves the page, and a photo still being prepared would stay behind.
-  const preparing = useEditor((s) => Object.values(s.assets).some((a) => a.status === "processing"));
+  const stranded = useStranded();
+  const preparing = useEditor((s) => Object.values(s.assets).some((a) => a.status === "processing")) || stranded > 0;
   const [order, setOrder] = useState("");
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState(false);
