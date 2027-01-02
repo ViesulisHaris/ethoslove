@@ -49,6 +49,13 @@ test("a plain Letter asks an Etsy buyer for the order number, and sends it with 
   await expect(sheet.getByTestId("publish-sign-in")).toHaveCount(0);
   await expect(sheet.getByTestId("pay-panel")).toHaveCount(0);
   await expect(sheet.getByTestId("free-note-send")).toHaveCount(0);
+  // Where the free Letter isn't the short note, it needs a photo before anything can be sent (lib/gift/free-tier.ts).
+  if (await sheet.getByTestId("etsy-submit").isDisabled()) {
+    await page.keyboard.press("Escape");
+    await page.locator('input[type="file"][accept*="image"]').first().setInputFiles(path.join(process.cwd(), "public", "demo", "photos", "p1.webp"));
+    await expect(page.getByRole("button", { name: "Remove" })).toHaveCount(1, { timeout: 30_000 });
+    await send(page);
+  }
   await sheet.getByTestId("etsy-order").fill("4213425511");
   await sheet.getByTestId("etsy-email").fill("maya@example.com");
   await sheet.getByTestId("etsy-submit").click();
