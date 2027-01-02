@@ -357,3 +357,19 @@ test.describe("changing things around it", () => {
     }
   });
 });
+
+/** Needs a server with the regional price on for the Philippines, and the same setting in this run (regional-price.spec.ts). */
+test.describe("a lower price that ends while the sheet is open", () => {
+  test.skip(!(process.env.REGIONAL_PRICE_COUNTRIES ?? "").split(",").includes("PH"), "the regional price isn't switched on for this run");
+  test.use({ timezoneId: "Asia/Manila", extraHTTPHeaders: { "x-vercel-ip-country": "PH" } });
+
+  test("is said, and the wallet's next session is at the usual price", async ({ page, userAgent }) => {
+    const { pay, wallet, asked } = await ticked(page, { ...hasWallet(userAgent), sessions: [{ status: 409, json: { error: "regional_price_unavailable" } }, MADE] });
+    await expect(page.getByText("That price isn’t available any more, so the usual price shows again.")).toBeVisible();
+    await expect(pay).toHaveText("Pay €9.99 and send");
+    await expect(wallet).toBeVisible();
+    expect(asked[0]).toMatchObject({ regionalPrice: true });
+    expect(asked[1]).not.toHaveProperty("regionalPrice");
+    expect(asked.length).toBe(2);
+  });
+});
