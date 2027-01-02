@@ -550,7 +550,10 @@ async function claimGuest(admin: Admin, session: Stripe.Checkout.Session, sold: 
       { onConflict: "id", ignoreDuplicates: true },
     )
     .select("id");
-  if (error) return { reason: error.message };
+  // The webhook and the success page wrote it at the same instant: the database can refuse the second by
+  // the session's own unique key rather than skip it by the id. It is recorded, by the other one.
+  const beaten = error?.code === "23505" && (await admin.from("purchases").select("user_id").eq("id", sold.purchaseId).maybeSingle()).data?.user_id === userId;
+  if (error && !beaten) return { reason: error.message };
   const claimed = (data ?? []).length > 0;
   // Written first by another deployment's webhook (the live site shares the database and the Stripe
   // account): fill in what that code doesn't know about.
