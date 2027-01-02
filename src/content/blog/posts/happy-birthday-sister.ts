@@ -162,7 +162,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "If you've drifted or argued, a birthday is a safe door to leave open. Keep it short, don't mention the fight, and don't ask for anything back: \"Happy birthday. I think of you more than I say. No reply needed.\"",
+          text: "If you've drifted or argued, a birthday is a safe door to leave open. Keep it short, don't mention the fight, and don't ask for anything back: \"Happy birthday. I think of you more than I say. No reply needed.\" If you want to say more than a birthday line can hold, our guide to a [letter to your sister](/blog/letter-to-my-sister) has a short apology letter to start from.",
         },
         { type: "h2", text: "How to wish your sister happy birthday in a unique way" },
         {
@@ -378,7 +378,7 @@ export const post: BlogPost = {
         },
         {
           type: "p",
-          text: "Si os habéis distanciado o habéis discutido, un cumpleaños es una buena excusa para dejar la puerta abierta. Que sea corto, no menciones la pelea y no pidas nada a cambio: «Feliz cumpleaños. Pienso en ti más de lo que digo. No hace falta que contestes».",
+          text: "Si os habéis distanciado o habéis discutido, un cumpleaños es una buena excusa para dejar la puerta abierta. Que sea corto, no menciones la pelea y no pidas nada a cambio: «Feliz cumpleaños. Pienso en ti más de lo que digo. No hace falta que contestes». Si quieres decir más de lo que cabe en una felicitación, nuestra guía de la [carta para tu hermana](/blog/letter-to-my-sister) tiene una carta de disculpa corta para empezar.",
         },
         { type: "h2", text: "Cómo felicitar a tu hermana de forma original" },
         {

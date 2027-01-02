@@ -1,0 +1,140 @@
+{
+  "slug": "letter-to-my-sister",
+  "keyword": "letter to my sister",
+  "rounds": [
+    {
+      "round": 1,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 9,
+            "trust": 10
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a line saying the samples are shorter than the 250 to 400 words advised on purpose, so a reader knows to add their own scenes. Polish: the new-baby timing wording, the NPR caveat, making clear that scheduling is a paid extra."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 8,
+            "spanish": 8
+          },
+          "overall": 8,
+          "dealbreakers": [],
+          "summary": "Asked to stop the NPR paragraph implying a direction from a correlation (both languages), to replace a stock 'which is exactly why a letter lands' closer, and for Spanish fixes: 'y encima' for a calque, 'Solo quería que no', 'provocar la siguiente', maleta for bolso in the table, 'entre 250 y 400'. Polish: P.S. envelope only shows with a surprise, gender-neutral swaps in the Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 9,
+            "search": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Asked for a birthday letter sample, the biggest thing the ranking pages (and the Spanish results) cover that the post had no sample for, with the counts in the lead and description updated. Polish: long estrangement, a letter to a sister who has died, brothers writing in Spanish."
+        }
+      ],
+      "applied": [
+        "Added a line after the structure saying the samples are short on purpose (both languages)",
+        "NPR caveat rewritten as 'a correlation, not proof that warmth causes it' (both languages)",
+        "Replaced 'which is exactly why a letter lands' with a plainer line",
+        "Spanish: 'y encima', 'Solo quería que no', 'provocar la siguiente', 'En su maleta', 'entre 250 y 400'",
+        "New h2 'A birthday letter to your sister' with an answer-first paragraph and a sample, in both languages; lead and description now say six sample letters",
+        "Polish taken: dropped the Keepsake P.S. envelope (it shows only with a surprise), gender-neutral Spanish in a takeaway and an FAQ, new-baby timing wording, said that scheduling comes with the paid extras in 'Send it to her phone'"
+      ],
+      "rejected": []
+    },
+    {
+      "round": 2,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "Round-one fix made. Asked that 'Send it to her phone' stop implying photos are free on the live site, where the free Letter is a note without photos (both languages). Polish: new-baby timing wording, the NPR line, a note that the wedding samples assume a husband."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 9,
+            "voice": 10,
+            "spanish": 9
+          },
+          "overall": 9,
+          "dealbreakers": [],
+          "summary": "All eight round-one fixes verified. Asked for the same photos fix (put 'with the paid extras' in front so it covers photos and the lock, true both ways) in both languages, and to replace the calque 'Átala a los años' in the Spanish birthday section. Polish: match the Spanish first paragraph to the new English, 'moment' rather than 'minute' (the time picker uses quarter hours), neutral Spanish in one FAQ."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The first page for 'letter to my sister' is mostly one writer's open letter about their own sister, while this post gives a structure, six adaptable letters for the main situations and when to hand each one over."
+        }
+      ],
+      "applied": [
+        "'Send it to her phone': 'With the paid extras it can include a few photos ... and stay locked', in both languages (the editor's wording, which is true with the free note on or off)",
+        "Spanish birthday section: 'Que hable del tiempo que pasa' for 'Átala a los años'",
+        "Polish taken to head off a fix: the Spanish first paragraph now matches the round-one English line; 'until the moment you choose' for 'the minute'"
+      ],
+      "rejected": [
+        "Reader's {note:A|B} version of the photos fix: the editor's single wording is true both ways and simpler, so it was used instead; the reader's point is fully met"
+      ]
+    },
+    {
+      "round": 3,
+      "reviews": [
+        {
+          "reviewer": "reader",
+          "scores": {
+            "answers": 10,
+            "usable": 10,
+            "trust": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "I could write the letter tonight from it: memory prompts, a five-part structure, six plain letters that sound like a real sibling (including one for after a fight) and when to hand each over, with the product only near the end and its costs stated plainly."
+        },
+        {
+          "reviewer": "editor",
+          "scores": {
+            "accuracy": 10,
+            "voice": 10,
+            "spanish": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "Unlike the top results, which list generic sister quotes or long sentimental templates, it gives a structure, six specific sample letters for the situations people search, a table on when to give each and two sourced findings, all checked against the code and equally natural in Spain Spanish."
+        },
+        {
+          "reviewer": "search",
+          "scores": {
+            "better": 10,
+            "search": 10
+          },
+          "overall": 10,
+          "dealbreakers": [],
+          "summary": "The first page is mostly one writer's open letter to their own sister or school-style samples, while this post gives a structure, six borrowable letters matched to the sister and the moment, what to leave out and when to hand it over."
+        }
+      ],
+      "applied": [],
+      "rejected": [],
+      "polish": [
+        "Reader: 'Handwritten if you can' in the wedding-morning row of the table",
+        "Editor and search: ES 'Con los extras de pago, el enlace puede llevar...' to make 'cerrado' read at once"
+      ]
+    }
+  ]
+}
