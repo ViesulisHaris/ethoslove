@@ -1777,6 +1777,7 @@
       "tooMany": "Demasiados intentos. Espera un minuto y vuelve a probar.",
       "unavailable": "Los pagos no están disponibles ahora mismo. Vuelve a probar en un rato.",
       "network": "Sin conexión. Compruébala y vuelve a intentarlo.",
+      "declined": "El pago no se ha completado. Inténtalo otra vez o usa el botón de pagar de arriba.",
       "generic": "No se ha podido abrir el pago. Inténtalo de nuevo.",
       "alreadyMember": "Ya tienes Ethos for Two: está en tu cuenta.",
       "paymentIssue": "Tu último pago no se completó: actualiza primero tu tarjeta en tu cuenta.",

@@ -55,6 +55,7 @@ export type CheckoutError =
   | "network"
   | "personalPriceEnded"
   | "regionalPriceEnded"
+  | "declined"
   | "generic";
 
 export function checkoutErrorKey(error: string): CheckoutError {
@@ -82,6 +83,9 @@ export function checkoutErrorKey(error: string): CheckoutError {
       return "personalPriceEnded";
     case "regional_price_unavailable":
       return "regionalPriceEnded";
+    // A wallet payment on the pay sheet that Stripe or the bank refused.
+    case "declined":
+      return "declined";
     case "network":
       return "network";
     default:

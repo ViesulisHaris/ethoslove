@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { CheckoutElementsProvider, ExpressCheckoutElement, useCheckoutElements } from "@stripe/react-stripe-js/checkout";
-import { stripeFor } from "@/components/pricing/wallet";
+import { stripeFor, WALLETS_ONLY } from "@/components/pricing/wallet";
 
 export type WalletEvents = {
   /** Stripe has drawn a wallet button. */
@@ -47,7 +47,7 @@ function Button({ events }: { events: WalletEvents }) {
   return (
     <ExpressCheckoutElement
       options={{
-        paymentMethods: { applePay: "auto", googlePay: "auto", link: "never", paypal: "never", amazonPay: "never", klarna: "never" },
+        paymentMethods: WALLETS_ONLY,
         buttonType: { applePay: "plain", googlePay: "plain" },
         buttonHeight: 48,
         buttonTheme: undefined,

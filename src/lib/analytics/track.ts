@@ -32,7 +32,8 @@ export type FunnelEvent =
   // The free Letter test (lib/gift/free-tier.ts). Vercel's reports count by event name, not by a
   // property, so each version has its own: a Letter started, its send screen opened, its pay tapped.
   // The one-tap path under the pay button (components/editor/one-tap-pay.tsx): the box ticked, the
-  // wallet's button shown, no wallet to show after all, and the wallet's own sheet closed unpaid.
+  // wallet's button shown, no wallet to show after all, no session to draw it from (an error was shown),
+  // and the wallet's own sheet closed unpaid.
   // A premium gift's pay panel, per panel shown (lib/editor/pay-sheet-split.ts): the send screen
   // opened with it, pay tapped on it, and a sale that followed a tap on it. Named per panel because
   // Vercel's reports count by event name.
@@ -45,6 +46,7 @@ export type FunnelEvent =
   | "one_tap_ticked"
   | "one_tap_button_shown"
   | "one_tap_unavailable"
+  | "one_tap_failed"
   | "one_tap_cancelled"
   // Two more gifts on the share screen (components/editor/two-more-gifts.tsx) and a gift ready used at publish.
   | "pair_offer_shown"

@@ -44,10 +44,64 @@ export async function googlePayReady(key: string, locale: "en" | "es", amount: n
   }
 }
 
-// Stripe.js loads only when a wallet button is about to be drawn: nothing of Stripe's runs before.
-// One promise for the page, whichever button asks first.
+/**
+ * Whether Stripe would draw an Apple Pay or Google Pay button here, asked before any box or button is
+ * shown and without a Checkout Session. walletHere() only guesses: every Android Chrome and every
+ * Apple device says yes, card or no card, and half the people who ticked the pay sheet's box on that
+ * guess were then told there was nothing to pay with. So the same Stripe button the sheet would draw,
+ * with the same "only if it is set up" rule, is made off screen and asked. `onHere` runs once, when
+ * there is a wallet; with none, or when Stripe can't load, it never runs. Returns what stops the asking.
+ */
+export function whenWalletReady(key: string, locale: "en" | "es", sale: { amount: number; currency: string }, onHere: () => void): () => void {
+  let stopped = false;
+  let clear = () => {};
+  const stop = () => {
+    if (stopped) return; // Stripe throws when a button is destroyed twice
+    stopped = true;
+    clear();
+  };
+  stripeFor(key, locale)
+    .then((stripe) => {
+      if (stopped || !stripe) return;
+      const host = document.createElement("div");
+      host.setAttribute("aria-hidden", "true");
+      host.inert = true;
+      // Off screen rather than display: none, so the button is laid out as a real one would be.
+      host.style.cssText = "position:fixed;left:-9999px;top:0;width:320px;height:48px;overflow:hidden";
+      document.body.append(host);
+      clear = () => host.remove();
+      const button = stripe.elements({ mode: "payment", amount: sale.amount, currency: sale.currency }).create("expressCheckout", {
+        paymentMethods: WALLETS_ONLY,
+        // The narrowest button: one too wide for its box can be left out, which would read as "no wallet".
+        buttonType: { applePay: "plain", googlePay: "plain" },
+      });
+      clear = () => {
+        host.remove();
+        button.destroy();
+      };
+      button.on("availablepaymentmethodschange", (event) => {
+        // "None" can still turn into a wallet, so only a yes ends the asking.
+        if (stopped || !event.paymentMethods) return;
+        stop();
+        onHere();
+      });
+      button.on("loaderror", stop);
+      button.mount(host);
+    })
+    .catch(stop);
+  return stop;
+}
+
+/** Apple Pay and Google Pay where they are set up, and nothing else: what every wallet button of ours asks Stripe for. */
+export const WALLETS_ONLY = { applePay: "auto", googlePay: "auto", link: "never", paypal: "never", amazonPay: "never", klarna: "never" } as const;
+
+// Stripe.js loads only when a wallet button may be drawn: nothing of Stripe's runs before.
+// One promise for the page, whichever button asks first; a load that failed is tried again by the next.
 let stripePromise: Promise<StripeJs | null> | null = null;
 export function stripeFor(key: string, locale: "en" | "es"): Promise<StripeJs | null> {
-  stripePromise ??= loadStripe(key, { locale });
+  stripePromise ??= loadStripe(key, { locale }).catch((error: unknown) => {
+    stripePromise = null;
+    throw error;
+  });
   return stripePromise;
 }
